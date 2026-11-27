@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Partyquiz</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="play">
+  <div class="play-wrap" id="join">
+    <h1 id="title" style="margin-top:12vh">Partyquiz</h1>
+    <p class="muted">Ett lag per mobil. Velg et godt lagnavn – det vises på TV-en.</p>
+    <input id="name" maxlength="24" placeholder="Lagnavn" autocomplete="off">
+    <button class="primary" id="joinBtn" style="font-size:1.2rem">Bli med</button>
+    <div class="play-msg" id="joinMsg"></div>
+  </div>
+
+  <div class="play-wrap hidden" id="game">
+    <div class="play-head">
+      <b id="teamName"></b>
+      <span><span id="jokerBadge"></span> <span class="score" id="score">0 p</span></span>
+    </div>
+    <div class="play-timer hidden" id="timer"></div>
+    <div id="area" class="play-area"></div>
+    <div class="play-msg" id="msg"></div>
+    <button id="leave" style="align-self:center;font-size:.85rem">Bytt lag</button>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/play.js"></script>
+</body>
+</html>

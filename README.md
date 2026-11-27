@@ -1,2 +1,100 @@
-# QuizShow
-QuizShow
+﻿# Partyquiz
+
+Sosial quiz for ett rom: **storskjerm på TV-en**, **mobilen som buzzer/svarskjerm** og et **quizmasterpanel**.
+Musikk fra Spotify (Premium), video fra YouTube, bilder som avsløres gradvis, og vanlige spørsmål.
+
+## Engangsoppsett
+
+1. Installer [Node.js](https://nodejs.org) (versjon 18 eller nyere) og kjør `npm install` i denne mappen.
+2. Spotify: gå til <https://developer.spotify.com/dashboard> og lag en app.
+   - **Redirect URI:** `http://127.0.0.1:8080/tv` (nøyaktig slik – Spotify godtar ikke `localhost`)
+   - TV-siden selv åpnes på `http://localhost:8080/tv` (YouTube blokkerer mange videoer på IP-adresser).
+     Innloggingen går automatisk via 127.0.0.1 og lagres lokalt i `spotify-token.json` (bare tilgjengelig fra PC-en selv).
+   - Kryss av for **Web API** og **Web Playback SDK**
+   - Kopier **Client ID** – du limer den inn på TV-siden første gang.
+   - Uten Spotify: trykk «Fortsett uten Spotify» på TV-siden (YouTube, bilder og spørsmål virker fortsatt).
+
+## Kjøre quizen
+
+```powershell
+npm start
+```
+
+| Side | Hvor | Adresse |
+|---|---|---|
+| **TV** | Bærbar PC koblet til TV-en med HDMI (F11 = fullskjerm). Chrome eller Edge. | `http://localhost:8080/tv` |
+| **Quizmaster** | PC-en (egen fane) eller din mobil på samme wifi | `http://<PC-ens IP>:8080/host` |
+| **Deltakere** | Én mobil per lag – skann QR-koden på TV-en | `http://<PC-ens IP>:8080/play` |
+
+Adressene skrives ut når serveren starter. Første gang Windows spør om brannmur for Node.js:
+tillat **private nettverk**, ellers når ikke mobilene fram.
+
+## Spillflyt
+
+1. **Lobby** – TV-en viser QR-kode, lagene blir med.
+2. **Rundestart** – TV-en viser rundenavnet. Lagene kan bruke **jokeren** (dobbel poeng i én runde, én gang per quiz). Quizmaster trykker «Start runden».
+3. **Spørsmål** – avhengig av svarmodus:
+   - **Buzzer:** quizmaster spiller klipp/avslører bildenivå (Mellomrom). Første lag som buzzer stopper musikken. Riktig → poeng (flere jo tidligere). Feil → laget er utestengt på spørsmålet.
+   - **Flervalg / fritekst / tall:** lagene svarer på mobilen. Start nedtelling (T), lås svar (L), **vis alles svar på TV-en (S)** – det er her latteren kommer – og så fasit og poeng (V). Poeng regnes ut automatisk.
+   - **Muntlig/papir:** vis fasit og gi poeng manuelt med + / −.
+4. **Resultat** – podium på TV-en etter siste spørsmål.
+
+## Lage egen quiz – `quiz.json`
+
+Rediger fila og trykk **Last quiz.json på nytt** i quizmasterpanelet. En quiz består av runder med spørsmål:
+
+```json
+{ "title": "Fredagsquiz", "rounds": [ { "name": "Runde 1", "info": "Forklaring", "hideScores": false, "questions": [ ... ] } ] }
+```
+
+`hideScores: true` skjuler poengtavla i runden (fin til finalen).
+
+### Medier (`media`)
+
+| Type | Eksempel | Merknad |
+|---|---|---|
+| Spotify | `{ "kind": "spotify", "track": "a-ha Take On Me", "start": 0, "steps": [1, 3, 5] }` | `track` = søketekst, `spotify:track:ID` eller en `open.spotify.com/track/...`-lenke. `steps` = klipplengder i sekunder. |
+| YouTube | `{ "kind": "youtube", "id": "jofNR_WkoCE", "start": 30, "end": 60, "mute": true, "rate": 0.5, "steps": [4, 8] }` | `id` er koden etter `watch?v=`. `mute` = uten lyd (lyden slås på ved fasit). `rate` = 0.25–2. |
+| Bilde | `{ "kind": "image", "src": "/media/bilde.jpg", "reveal": "zoom", "levels": 5 }` | `reveal`: `zoom` (med `zoom`: 8 og `focus`: [x, y] 0–1), `pixelate`, `blur`, `blocks`, `silhouette` (krever PNG med gjennomsiktig bakgrunn) eller `none`. Egne bilder legges i `public/media/`. |
+| Ingen | (utelat `media`) | Teksten i `text` vises stort på TV-en – fint til emoji-rebus. |
+
+### Svarmodus (`mode`)
+
+| Modus | Felter | Poeng |
+|---|---|---|
+| `buzz` (standard for Spotify) | `answer` | `points` per steg, f.eks. `[3, 2, 1]` |
+| `choice` (standard når `choices` finnes) | `choices`, `correct` (0 = første) | `points` + 1 i fartsbonus til raskeste riktige |
+| `text` | `answer`, `accept` (alternative svar) | `points`. Retting tåler små skrivefeil; quizmaster kan overstyre. |
+| `number` | `answer` (tall eller `"auto:year"` = Spotify-utgivelsesår), `unit` | Nærmeste lag får `points`, eksakt svar +1 |
+| `oral` | `answer` | Gis manuelt |
+
+Andre felter: `text` (spørsmålet), `timer` (sekunder), `hint` (vises bare for quizmaster), `speedBonus` (true/false).
+
+**Tips til «forkledde» låter i Spotify:** søk etter *Karaoke version*, *Instrumental*, *Rockabye Baby*,
+*Vitamin String Quartet*, *Postmodern Jukebox*, *Hayseed Dixie*, *8-bit*, *slowed + reverb*.
+
+## Autopilot – quiz uten quizmaster
+
+```
+npm run auto
+```
+
+Starter `quiz-auto.json` (eller `node server.js minfil.json`). Alt går av seg selv:
+lagene blir med via QR, **en mobil trykker «Start quiz»**, og så går rundeintro → spørsmål → fasit → neste automatisk.
+
+- Alle spørsmål er flervalg (4 alternativer). Ett svar per lag – det kan ikke endres.
+- **Fartspoeng:** riktig svar gir 100 p ved umiddelbart svar, ned mot 50 p når tiden er ute. Jokeren dobler.
+- Nedtellingen starter først når låta/videoen faktisk spiller (svarknappene er låst til da). Bilder blir tydeligere mens tiden går.
+- Fasit vises med en gang alle lag har svart, ellers når tiden er ute.
+- Innstillinger øverst i fila: `"autopilot": { "intro": 8, "reveal": 8, "timer": 20, "maxPoints": 100 }`. `timer` kan også settes per spørsmål.
+- Quizmasterpanelet kan fortsatt åpnes for å hoppe over spørsmål eller justere poeng, men trengs ikke.
+
+## Kjente begrensninger
+
+- Buzz-rekkefølgen er rekkefølgen serveren mottar trykkene i (på samme wifi: noen få millisekunder forskjell).
+- Ingen passord på quizmasterpanelet – alle på wifi-en kan i teori åpne `/host`.
+- Spilltilstanden ligger i minnet og nullstilles hvis serveren startes på nytt.
+- Spotify kan bare spille på én enhet om gangen per konto.
+- Noen YouTube-videoer tillater ikke innebygging. TV-en sjekker alle videoene ved oppstart og markerer dem med ✓ / ⚠ i quizmasterpanelet. Logg inn med YouTube Premium i nettleseren for å slippe reklame.
+- TV-en legger en mørk stripe over toppen av YouTube-videoen for å skjule tittelen. Det strider strengt tatt mot YouTubes utviklervilkår – greit til privat bruk, men verdt å vite.
+- Spørsmål fra/om deltakerne og kart-runder er ikke med ennå.

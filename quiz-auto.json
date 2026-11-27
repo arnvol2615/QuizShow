@@ -1,0 +1,52 @@
+{
+  "title": "Autoquiz",
+  "autopilot": { "intro": 8, "reveal": 8, "timer": 20, "maxPoints": 100 },
+  "rounds": [
+    {
+      "name": "Hvilken låt?",
+      "info": "Låta starter – velg riktig tittel så fort dere kan!",
+      "questions": [
+        { "text": "Hvilken låt er dette?", "media": { "kind": "spotify", "track": "a-ha Take On Me", "start": 0 }, "choices": ["The Sun Always Shines on T.V.", "Take On Me", "Hunting High and Low", "Stay on These Roads"], "correct": 1, "timer": 15 },
+        { "text": "Hvilken låt er dette?", "media": { "kind": "spotify", "track": "Queen Another One Bites the Dust", "start": 0 }, "choices": ["Under Pressure", "We Will Rock You", "Another One Bites the Dust", "Radio Ga Ga"], "correct": 2, "timer": 15 },
+        { "text": "Hvilken artist?", "media": { "kind": "spotify", "track": "Dua Lipa Levitating", "start": 30 }, "choices": ["Dua Lipa", "Rita Ora", "Ava Max", "Sigrid"], "correct": 0, "timer": 15 },
+        { "text": "Hvilken låt er dette?", "media": { "kind": "spotify", "track": "ABBA Gimme! Gimme! Gimme!", "start": 0 }, "choices": ["Dancing Queen", "Mamma Mia", "Voulez-Vous", "Gimme! Gimme! Gimme!"], "correct": 3, "timer": 15 }
+      ]
+    },
+    {
+      "name": "Når kom den?",
+      "info": "Hør låta og gjett utgivelsesåret.",
+      "questions": [
+        { "text": "Hvilket år kom denne?", "media": { "kind": "spotify", "track": "Toto Africa", "start": 20 }, "choices": ["1979", "1982", "1986", "1990"], "correct": 1 },
+        { "text": "Hvilket år kom denne?", "media": { "kind": "spotify", "track": "Oasis Wonderwall", "start": 0 }, "choices": ["1993", "1995", "1997", "1999"], "correct": 1 },
+        { "text": "Hvilket år kom denne?", "media": { "kind": "spotify", "track": "Avicii Wake Me Up", "start": 0 }, "choices": ["2011", "2012", "2013", "2015"], "correct": 2 }
+      ]
+    },
+    {
+      "name": "Musikkvideo uten lyd",
+      "info": "Se – ikke hør! Hvilken låt er det?",
+      "questions": [
+        { "text": "Hvilken låt?", "media": { "kind": "youtube", "id": "dQw4w9WgXcQ", "start": 25, "mute": true }, "choices": ["Take On Me", "Never Gonna Give You Up", "Together Forever", "Careless Whisper"], "correct": 1, "timer": 15 },
+        { "text": "Hvilken låt?", "media": { "kind": "youtube", "id": "9bZkp7q19f0", "start": 20, "mute": true }, "choices": ["Gentleman", "Dynamite", "Gangnam Style", "Gee"], "correct": 2, "timer": 15 }
+      ]
+    },
+    {
+      "name": "Bilder",
+      "info": "Bildet blir tydeligere mens tiden går – men da får dere færre poeng.",
+      "questions": [
+        { "text": "Hvilket kunstverk?", "media": { "kind": "image", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=1200", "reveal": "pixelate", "levels": 5 }, "choices": ["Solsikker", "Stjernenatt", "Skrik", "Vannliljer"], "correct": 1 },
+        { "text": "Hvilket byggverk?", "media": { "kind": "image", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg?width=1200", "reveal": "blur", "levels": 4 }, "choices": ["Akropolis", "Pantheon", "Colosseum", "Alhambra"], "correct": 2 },
+        { "text": "Hvem malte dette?", "media": { "kind": "image", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?width=1200", "reveal": "zoom", "zoom": 12, "focus": [0.42, 0.3], "levels": 5 }, "choices": ["Michelangelo", "Rafael", "Rembrandt", "Leonardo da Vinci"], "correct": 3 }
+      ]
+    },
+    {
+      "name": "Lynrunde",
+      "info": "Vanlige spørsmål – bare 10 sekunder!",
+      "questions": [
+        { "text": "Hva er hovedstaden i Australia?", "choices": ["Sydney", "Melbourne", "Canberra", "Perth"], "correct": 2, "timer": 10 },
+        { "text": "Hvor mange ben har en edderkopp?", "choices": ["6", "8", "10", "12"], "correct": 1, "timer": 10 },
+        { "text": "Hvilket grunnstoff har symbolet Fe?", "choices": ["Fluor", "Jern", "Fosfor", "Bly"], "correct": 1, "timer": 10 },
+        { "text": "Hvilket land har flest innbyggere?", "choices": ["Kina", "USA", "India", "Indonesia"], "correct": 2, "timer": 10 }
+      ]
+    }
+  ]
+}

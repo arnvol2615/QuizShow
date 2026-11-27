@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Partyquiz – TV</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="tv">
+
+  <!-- Førstegangsoppsett: Spotify Client ID -->
+  <div id="setup" class="setup panel hidden">
+    <h1>Koble til Spotify</h1>
+    <ol>
+      <li>Gå til <b>developer.spotify.com/dashboard</b> og lag en app (gratis).</li>
+      <li>Under <i>Redirect URIs</i>, legg inn nøyaktig: <code id="redirectUri"></code></li>
+      <li>Kryss av for <b>Web API</b> og <b>Web Playback SDK</b>, og lagre.</li>
+      <li>Kopier <b>Client ID</b> og lim den inn her:</li>
+    </ol>
+    <div class="row" style="flex-wrap:nowrap">
+      <input id="clientId" placeholder="Client ID">
+      <button class="primary" id="saveClient">Logg inn</button>
+    </div>
+    <p><button id="noSpotify">Fortsett uten Spotify</button>
+      <span class="muted">(YouTube, bilder og vanlige spørsmål virker fortsatt)</span></p>
+  </div>
+
+  <!-- Startknapp (nettleseren krever et klikk før lyd kan spilles) -->
+  <div id="startGate" class="setup panel hidden" style="text-align:center">
+    <h1>Klar!</h1>
+    <p class="muted" id="gateMsg">Klikk for å starte lyd og koble til avspillerne.</p>
+    <button class="primary" id="startBtn" style="font-size:1.4rem">Start storskjerm</button>
+    <p><button id="logout">Bytt / logg ut av Spotify</button></p>
+  </div>
+
+  <div id="screen" class="tv-grid hidden">
+    <div class="tv-main">
+      <div id="head" class="tv-head"></div>
+      <div id="stage" class="stage">
+        <div id="ytWrap" class="yt-wrap hidden">
+          <div id="yt"></div>
+          <div id="ytMask" class="yt-mask"></div>
+          <div id="ytCurtain" class="yt-curtain">▶</div>
+        </div>
+        <canvas id="imgCanvas" class="img-canvas hidden"></canvas>
+        <div id="dyn" class="dyn"></div>
+      </div>
+      <div id="foot" class="tv-foot"></div>
+      <div id="timerBar" class="timer-bar hidden"><span></span></div>
+    </div>
+    <div class="board panel">
+      <h2 id="boardTitle">Poeng</h2>
+      <ol id="board"></ol>
+    </div>
+  </div>
+
+  <div id="buzzOverlay" class="buzz-overlay hidden">
+    <div><div class="lbl">BUZZ!</div><div class="who" id="buzzWho"></div></div>
+  </div>
+  <div class="tv-status" id="status"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/tv.js"></script>
+</body>
+</html>

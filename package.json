@@ -1,0 +1,16 @@
+{
+  "name": "partyquiz",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Sosial musikkquiz med Spotify, storskjerm og mobil-buzzere",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "auto": "node server.js quiz-auto.json"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  }
+}

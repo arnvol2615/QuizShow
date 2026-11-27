@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Partyquiz – Quizmaster</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="host">
+    <div style="display:grid;gap:1rem;align-content:start">
+      <div class="panel row" style="justify-content:space-between">
+        <h1 id="title">Quizmaster</h1>
+        <span class="badge" id="tvBadge">TV</span>
+      </div>
+
+      <div id="buzzBox" class="buzz-box hidden">
+        <div id="buzzName"></div>
+        <div class="row" style="margin-top:.6rem">
+          <button class="primary" id="right">✓ Riktig (R)</button>
+          <button class="danger" id="wrong">✗ Feil (F)</button>
+          <button id="clearBuzz">Ignorer</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h2>Nå</h2>
+        <div id="cur"></div>
+      </div>
+
+      <div class="panel hidden" id="ansPanel">
+        <h2>Svar fra lagene</h2>
+        <div id="answers"></div>
+      </div>
+
+      <div class="panel">
+        <h2>Spørsmål</h2>
+        <div class="qlist" id="qlist"></div>
+        <div class="row" style="margin-top:.6rem">
+          <button id="lobby">Vis lobby / QR</button>
+          <button id="end">Vis resultat</button>
+          <button id="reload">Last quiz.json på nytt</button>
+          <button id="resetGame">Ny quiz (nullstill)</button>
+        </div>
+      </div>
+    </div>
+
+    <div style="display:grid;gap:1rem;align-content:start">
+      <div class="panel">
+        <h2>Lag</h2>
+        <div id="teams"></div>
+        <p class="muted" style="font-size:.85rem">Deltakere: <span id="joinUrl"></span></p>
+      </div>
+      <div class="panel">
+        <h2>Hurtigtaster</h2>
+        <p class="muted" style="font-size:.9rem;margin:0;line-height:1.7">
+          <b>Mellomrom</b> neste klipp/nivå · <b>P</b> pause · <b>O</b> fortsett<br>
+          <b>R</b> riktig · <b>F</b> feil (buzz)<br>
+          <b>T</b> start nedtelling · <b>L</b> lås svar · <b>S</b> vis svar på TV<br>
+          <b>V</b> vis fasit · <b>N</b> neste
+        </p>
+      </div>
+    </div>
+  </div>
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/host.js"></script>
+</body>
+</html>

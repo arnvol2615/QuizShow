@@ -1,0 +1,81 @@
+{
+  "title": "Fredagsquiz",
+  "rounds": [
+    {
+      "name": "Intro 1–3–5",
+      "info": "Hvor fort kjenner dere igjen låta? Buzz! Jo kortere klipp, jo flere poeng.",
+      "questions": [
+        { "media": { "kind": "spotify", "track": "a-ha Take On Me", "start": 0, "steps": [1, 3, 5] }, "points": [3, 2, 1], "answer": "a-ha – Take On Me" },
+        { "media": { "kind": "spotify", "track": "Michael Jackson Billie Jean", "start": 0, "steps": [1, 3, 5] }, "points": [3, 2, 1], "answer": "Michael Jackson – Billie Jean" },
+        { "media": { "kind": "spotify", "track": "Nirvana Smells Like Teen Spirit", "start": 0, "steps": [1, 3, 5] }, "points": [3, 2, 1], "answer": "Nirvana – Smells Like Teen Spirit" },
+        { "media": { "kind": "spotify", "track": "ABBA Dancing Queen", "start": 0, "steps": [1, 3, 5] }, "points": [3, 2, 1], "answer": "ABBA – Dancing Queen" }
+      ]
+    },
+    {
+      "name": "Forkledd",
+      "info": "Kjente låter i helt andre klær. Hva er originalen?",
+      "questions": [
+        { "media": { "kind": "spotify", "track": "Rockabye Baby Smells Like Teen Spirit", "start": 0, "steps": [5, 10, 20] }, "points": [3, 2, 1], "answer": "Nirvana – Smells Like Teen Spirit (vuggevise)" },
+        { "media": { "kind": "spotify", "track": "Postmodern Jukebox Thrift Shop", "start": 0, "steps": [5, 10, 20] }, "points": [3, 2, 1], "answer": "Macklemore – Thrift Shop (Postmodern Jukebox)" },
+        { "media": { "kind": "spotify", "track": "Hayseed Dixie Highway to Hell", "start": 0, "steps": [5, 10, 20] }, "points": [3, 2, 1], "answer": "AC/DC – Highway to Hell (bluegrass)" }
+      ]
+    },
+    {
+      "name": "Musikkvideo uten lyd",
+      "info": "Se – ikke hør! Buzz når dere vet hvilken låt det er.",
+      "questions": [
+        { "media": { "kind": "youtube", "id": "dQw4w9WgXcQ", "start": 25, "mute": true, "steps": [4, 8, 15] }, "mode": "buzz", "points": [3, 2, 1], "answer": "Rick Astley – Never Gonna Give You Up" },
+        { "media": { "kind": "youtube", "id": "9bZkp7q19f0", "start": 20, "mute": true, "steps": [4, 8, 15] }, "mode": "buzz", "points": [3, 2, 1], "answer": "PSY – Gangnam Style" },
+        { "media": { "kind": "youtube", "id": "djV11Xbc914", "start": 60, "mute": true, "steps": [4, 8, 15] }, "mode": "buzz", "points": [3, 2, 1], "answer": "a-ha – Take On Me" }
+      ]
+    },
+    {
+      "name": "Kunst og kjente steder",
+      "info": "Bildet avsløres litt etter litt.",
+      "questions": [
+        { "text": "Hvilket kunstverk?", "media": { "kind": "image", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?width=1200", "reveal": "zoom", "zoom": 12, "focus": [0.42, 0.3], "levels": 5 }, "mode": "buzz", "points": [5, 4, 3, 2, 1], "answer": "Mona Lisa – Leonardo da Vinci" },
+        { "text": "Hvilket kunstverk?", "media": { "kind": "image", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=1200", "reveal": "pixelate", "levels": 5 }, "mode": "buzz", "points": [5, 4, 3, 2, 1], "answer": "Stjernenatt – Vincent van Gogh" },
+        { "text": "Hvilket byggverk?", "media": { "kind": "image", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg?width=1200", "reveal": "blur", "levels": 4 }, "mode": "text", "answer": "Colosseum", "accept": ["Colosseo", "Kolosseum", "Colosseum i Roma"], "points": 2, "timer": 30 },
+        { "text": "Hvem malte dette?", "media": { "kind": "image", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg?width=1200", "reveal": "blocks", "levels": 5 }, "choices": ["Vincent van Gogh", "Edvard Munch", "Gustav Klimt", "Claude Monet"], "correct": 1, "points": 2, "timer": 20 }
+      ]
+    },
+    {
+      "name": "Gjett året",
+      "info": "Hvilket år kom låta ut? Laget som er nærmest får poeng – eksakt svar gir bonus!",
+      "questions": [
+        { "media": { "kind": "spotify", "track": "Queen Bohemian Rhapsody", "start": 0, "steps": [15] }, "mode": "number", "answer": "auto:year", "points": 2, "timer": 40 },
+        { "media": { "kind": "spotify", "track": "Kygo Firestone", "start": 0, "steps": [15] }, "mode": "number", "answer": "auto:year", "points": 2, "timer": 40 }
+      ]
+    },
+    {
+      "name": "Emoji-rebus",
+      "info": "Hvilken film er dette? Skriv svaret på mobilen.",
+      "questions": [
+        { "text": "🧊👸❄️⛄", "mode": "text", "answer": "Frost", "accept": ["Frozen"], "points": 2, "timer": 30 },
+        { "text": "🦁👑🐗🐒", "mode": "text", "answer": "Løvenes konge", "accept": ["The Lion King", "Lion King", "Løvenes kong"], "points": 2, "timer": 30 },
+        { "text": "🚢🧊💑🎻", "mode": "text", "answer": "Titanic", "points": 2, "timer": 30 },
+        { "text": "🦖🏝️🧬🚙", "mode": "text", "answer": "Jurassic Park", "accept": ["Jurassic World"], "points": 2, "timer": 30 }
+      ]
+    },
+    {
+      "name": "Klassisk",
+      "info": "Gode gamle quizspørsmål – flervalg gir bonus til raskeste riktige lag.",
+      "questions": [
+        { "text": "Hva er hovedstaden i Australia?", "choices": ["Sydney", "Canberra", "Melbourne", "Perth"], "correct": 1, "points": 2 },
+        { "text": "Hvor mange tangenter har et vanlig piano?", "mode": "number", "answer": 88, "points": 2 },
+        { "text": "Hvor høy er Galdhøpiggen?", "mode": "number", "answer": 2469, "unit": "moh.", "points": 2 },
+        { "text": "Hvilket land har flest innbyggere?", "choices": ["Kina", "USA", "India", "Indonesia"], "correct": 2, "points": 2 }
+      ]
+    },
+    {
+      "name": "Finale: Fortsett teksten",
+      "info": "Musikken stopper – første lag som buzzer må synge neste linje! Poengtavla er skjult 🤫",
+      "hideScores": true,
+      "questions": [
+        { "media": { "kind": "spotify", "track": "Queen Don't Stop Me Now", "start": 40, "steps": [18] }, "mode": "buzz", "points": 3, "answer": "Queen – Don't Stop Me Now", "hint": "Fasit: neste linje – sjekk teksten i Spotify-appen. Juster start/steps så musikken stopper midt i en linje." },
+        { "media": { "kind": "spotify", "track": "Bon Jovi Livin' On A Prayer", "start": 45, "steps": [17] }, "mode": "buzz", "points": 3, "answer": "Bon Jovi – Livin' On A Prayer", "hint": "Fasit: neste linje – sjekk teksten i Spotify-appen. Juster start/steps." },
+        { "text": "Papirspørsmål: Hvilket land vant Eurovision i 1985, og med hvilken låt?", "mode": "oral", "answer": "Norge – Bobbysocks: «La det swinge»", "points": 2, "hint": "Gi 1 poeng per riktig del med + i lagslista." }
+      ]
+    }
+  ]
+}

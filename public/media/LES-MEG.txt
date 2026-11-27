@@ -1,0 +1,1 @@
+Legg egne bilder her og bruk dem i quiz.json som "src": "/media/filnavn.jpg".

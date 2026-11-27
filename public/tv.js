@@ -1,0 +1,685 @@
+// Partyquiz – TV-side (storskjerm).
+// Spiller Spotify (Web Playback SDK) og YouTube (IFrame API), avslører bilder og viser svar/poeng.
+
+// To adresser for samme side:
+//  - http://localhost:PORT/tv  – selve storskjermen. YouTube blokkerer mange videoer på IP-adresser, men godtar "localhost".
+//  - http://127.0.0.1:PORT/tv  – brukes bare til Spotify-innlogging (Spotify krever 127.0.0.1 som redirect).
+// Innloggingen lagres på den lokale serveren, så localhost-siden kan hente den.
+const PORT_PART = location.port ? ':' + location.port : '';
+const LOGIN_ORIGIN = `http://127.0.0.1${PORT_PART}`;
+const TV_URL = `http://localhost${PORT_PART}/tv`;
+const REDIRECT_URI = `${LOGIN_ORIGIN}/tv`;
+const LOGIN_MODE = location.hostname === '127.0.0.1';
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const sleep = (ms) => new Promise(r => setTimeout(r, ms));
+const SCOPES = 'streaming user-read-email user-read-private user-modify-playback-state user-read-playback-state';
+const VOLUME = 0.8;
+const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
+
+// I innloggingsmodus skal siden ikke registrere seg som TV hos serveren
+const socket = LOGIN_MODE ? { on() {}, emit() {} } : io({ query: { role: 'tv' } });
+let S = null;                 // siste tilstand fra server
+let clockOffset = 0;          // serverNow - Date.now()
+let resolved = {};            // qIndex -> spotify-treff
+let spotifyTracks = [];
+let player = null, deviceId = null, useSpotify = true;
+let started = false;
+
+// =====================================================================
+// Spotify-innlogging (PKCE – ingen hemmelighet trengs)
+// =====================================================================
+let auth = null;   // { clientId, access, refresh, expiresAt } – lagret på den lokale serveren
+async function loadAuth() {
+  try { const r = await fetch('/api/spotify'); auth = await r.json(); } catch { auth = null; }
+  if (!auth || !auth.clientId) auth = null;
+}
+async function saveAuth(a) {
+  auth = a;
+  await fetch('/api/spotify', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(a) });
+}
+async function clearAuth() { auth = null; await fetch('/api/spotify', { method: 'DELETE' }).catch(() => {}); }
+
+const b64url = (bytes) => btoa(String.fromCharCode(...new Uint8Array(bytes))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+
+// Kjører på 127.0.0.1: sender brukeren til Spotify
+async function startLogin(clientId) {
+  const verifier = b64url(crypto.getRandomValues(new Uint8Array(64)));
+  const challenge = b64url(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier)));
+  sessionStorage.setItem('pq_verifier', verifier);
+  sessionStorage.setItem('pq_client', clientId);
+  location.href = 'https://accounts.spotify.com/authorize?' + new URLSearchParams({
+    client_id: clientId, response_type: 'code', redirect_uri: REDIRECT_URI,
+    scope: SCOPES, code_challenge_method: 'S256', code_challenge: challenge,
+  });
+}
+async function tokenRequest(clientId, params) {
+  const r = await fetch('https://accounts.spotify.com/api/token', {
+    method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+    body: new URLSearchParams({ client_id: clientId, ...params }),
+  });
+  const j = await r.json();
+  if (!r.ok) throw new Error(j.error_description || j.error || 'Innlogging feilet');
+  return { access: j.access_token, refresh: j.refresh_token, expiresAt: Date.now() + (j.expires_in - 60) * 1000 };
+}
+// Kjører på 127.0.0.1: starter innlogging, tar imot svaret fra Spotify og sender brukeren videre til localhost
+async function handleLoginMode() {
+  const p = new URLSearchParams(location.search);
+  document.body.innerHTML = '<div class="setup panel"><h1>Spotify-innlogging …</h1></div>';
+  try {
+    if (p.get('login')) return startLogin(p.get('login'));
+    if (p.get('error')) alert('Spotify sa nei: ' + p.get('error'));
+    if (p.get('code')) {
+      const clientId = sessionStorage.getItem('pq_client');
+      const t = await tokenRequest(clientId, { grant_type: 'authorization_code', code: p.get('code'), redirect_uri: REDIRECT_URI, code_verifier: sessionStorage.getItem('pq_verifier') });
+      await saveAuth({ clientId, ...t });
+    }
+  } catch (e) { alert('Innlogging feilet: ' + e.message); }
+  location.replace(TV_URL);
+}
+async function accessToken() {
+  if (!auth?.access) throw new Error('Ikke logget inn');
+  if (Date.now() > auth.expiresAt) {
+    const t = await tokenRequest(auth.clientId, { grant_type: 'refresh_token', refresh_token: auth.refresh });
+    await saveAuth({ ...auth, ...t, refresh: t.refresh || auth.refresh });
+  }
+  return auth.access;
+}
+async function api(method, pathname, body) {
+  const r = await fetch('https://api.spotify.com/v1' + pathname, {
+    method, headers: { Authorization: 'Bearer ' + await accessToken(), 'Content-Type': 'application/json' },
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  if (r.status === 204) return null;
+  const text = await r.text();
+  const j = text ? JSON.parse(text) : null;
+  if (!r.ok) throw new Error(j?.error?.message || ('Spotify-feil ' + r.status));
+  return j;
+}
+
+let lastStatus = null;
+function status(msg, ready = true) {
+  $('status').textContent = msg;
+  lastStatus = { ready, message: msg };
+  socket.emit('tvStatus', lastStatus);
+}
+// Send status på nytt hvis serveren har startet på nytt
+socket.on('connect', () => {
+  if (lastStatus) socket.emit('tvStatus', lastStatus);
+  if (spotifyTracks.length) resolveTracks();
+});
+
+// =====================================================================
+// Spotify-avspiller
+// =====================================================================
+let playerReady;
+function initSpotify() {
+  return new Promise((created) => {
+    let ready; playerReady = new Promise(r => { ready = r; });
+    window.onSpotifyWebPlaybackSDKReady = () => {
+      player = new Spotify.Player({
+        name: 'Partyquiz TV',
+        getOAuthToken: (cb) => accessToken().then(cb).catch(e => status('Token-feil: ' + e.message, false)),
+        volume: VOLUME,
+      });
+      player.addListener('ready', async ({ device_id }) => {
+        deviceId = device_id;
+        try { await api('PUT', '/me/player', { device_ids: [device_id], play: false }); } catch { /* ok */ }
+        status('Spotify klar ✓');
+        ready();
+      });
+      player.addListener('not_ready', () => status('Spotify mistet forbindelsen', false));
+      player.addListener('initialization_error', ({ message }) => { status('Spotify init-feil: ' + message, false); ready(); });
+      player.addListener('authentication_error', ({ message }) => { status('Spotify-innloggingsfeil: ' + message + ' – logg inn på nytt', false); clearAuth(); ready(); });
+      player.addListener('account_error', () => { status('Spotify Premium kreves', false); ready(); });
+      player.addListener('playback_error', ({ message }) => {
+        if (/not allowed/i.test(message)) { console.warn('Spotify:', message); return; } // ufarlig (pause når ingenting spiller)
+        status('Spotify-avspillingsfeil: ' + message);
+      });
+      player.addListener('player_state_changed', (s) => {
+        spPlaying = !!s && !s.paused;
+        reportPlaying();
+        if (spPlaying) {
+          // Bare vekk ventere som venter på akkurat denne låta (eller hvilken som helst låt)
+          const t = s.track_window?.current_track;
+          const uris = [t?.uri, t?.linked_from?.uri].filter(Boolean);
+          for (let k = spWaiters.length - 1; k >= 0; k--) {
+            const w = spWaiters[k];
+            if (!w.uri || uris.includes(w.uri)) { spWaiters.splice(k, 1); w.fn(s); }
+          }
+        }
+      });
+      created();
+    };
+    const sc = document.createElement('script');
+    sc.src = 'https://sdk.scdn.co/spotify-player.js';
+    document.head.appendChild(sc);
+  });
+}
+
+let spPlaying = false, spPrepared = null, spTimer = null;
+const spWaiters = [];
+const spWaitPlaying = (ms = 4000, uri = null) => new Promise((res) => {
+  const w = { uri, fn: (s) => { clearTimeout(t); res(s); } };
+  const t = setTimeout(() => { const k = spWaiters.indexOf(w); if (k >= 0) spWaiters.splice(k, 1); res(null); }, ms);
+  spWaiters.push(w);
+});
+let spBusy = Promise.resolve();
+const spQueue = (fn) => (spBusy = spBusy.then(fn).catch(e => status('Spotify: ' + e.message)));
+const spOk = () => player && deviceId;
+
+// Laster låta i forkant (stille), så klippet starter raskt når quizmasteren trykker
+async function spPrepare(uri, startSec) {
+  if (!spOk()) return;
+  if (!uri) { status('Fant ikke låta i Spotify – sjekk quiz.json'); return; }
+  clearTimeout(spTimer);
+  spPrepared = null;
+  await player.setVolume(0);                      // stille mens låta lastes
+  if (spPlaying) await player.pause().catch(() => {});   // stopp forrige låt (den spiller videre etter fasit)
+  // Vent til akkurat den nye låta spiller – ikke bare "noe" spiller
+  const started = spWaitPlaying(5000, uri);
+  await api('PUT', `/me/player/play?device_id=${deviceId}`, { uris: [uri], position_ms: Math.round(startSec * 1000) });
+  if (!(await started)) { await player.pause().catch(() => {}); await player.setVolume(VOLUME); status('Spotify startet ikke låta – prøv igjen'); return; }
+  await player.pause();
+  await player.seek(Math.round(startSec * 1000));
+  await sleep(250);
+  const st = await player.getCurrentState();
+  if (st && !st.paused) await player.pause();     // sikkerhetsnett
+  await player.setVolume(VOLUME);
+  spPrepared = uri;
+}
+async function spPlay(uri, startSec, duration) {
+  if (!spOk() || !uri) return;
+  if (spPrepared !== uri) await spPrepare(uri, startSec);
+  if (spPrepared !== uri) return;   // klarte ikke å laste låta
+  clearTimeout(spTimer);
+  await player.seek(Math.round(startSec * 1000));
+  const playing = spWaitPlaying(2500);
+  await player.resume();
+  await playing;                               // tidtaking starter når lyden faktisk spiller
+  socket.emit('clipStarted');
+  if (duration) spTimer = setTimeout(() => player.pause(), duration * 1000);
+}
+// Spotify gir "The operation is not allowed" hvis man pauser noe som ikke spiller
+// eller fortsetter uten at en låt er lastet – derfor sjekker vi først.
+function spPause() { clearTimeout(spTimer); if (spOk() && spPlaying) player.pause().catch(() => {}); }
+function spResume() { clearTimeout(spTimer); if (spOk() && spPrepared && !spPlaying) player.resume().catch(() => {}); }
+
+async function resolveTracks() {
+  if (!spOk() || !spotifyTracks.length) return;
+  const out = {};
+  for (const { i, track } of spotifyTracks) {
+    try {
+      let t;
+      if (/^spotify:track:/.test(track)) t = await api('GET', '/tracks/' + track.split(':')[2]);
+      else if (/open\.spotify\.com\/track\//.test(track)) t = await api('GET', '/tracks/' + track.split('/track/')[1].split('?')[0]);
+      else t = (await api('GET', '/search?' + new URLSearchParams({ q: track, type: 'track', limit: '1' }))).tracks?.items?.[0];
+      out[i] = t ? { uri: t.uri, name: t.name, artist: t.artists.map(a => a.name).join(', '), image: t.album?.images?.[0]?.url || '', year: (t.album?.release_date || '').slice(0, 4) }
+        : { uri: null, name: '(ikke funnet)', artist: track };
+    } catch (e) { out[i] = { uri: null, name: '(feil: ' + e.message + ')', artist: track }; }
+  }
+  resolved = out;
+  socket.emit('resolved', out);
+  status(`Spotify klar ✓ – ${Object.values(out).filter(x => x.uri).length}/${spotifyTracks.length} låter funnet`);
+  if (S?.question?.mediaKind === 'spotify') setupMedia();
+}
+
+// =====================================================================
+// YouTube-avspiller
+// =====================================================================
+let yt = null, ytReady = false, ytPlaying = false, ytTimer = null, ytPendingDur = null, ytHasPlayed = false;
+function initYouTube() {
+  window.onYouTubeIframeAPIReady = () => {
+    yt = new YT.Player('yt', {
+      width: '100%', height: '100%',
+      playerVars: { controls: 0, disablekb: 1, rel: 0, iv_load_policy: 3, playsinline: 1, fs: 0, modestbranding: 1, cc_load_policy: 0 },
+      events: {
+        onReady: () => { ytReady = true; if (S?.question?.mediaKind === 'youtube') setupMedia(); },
+        onStateChange: (e) => {
+          ytPlaying = e.data === YT.PlayerState.PLAYING;
+          if (ytPlaying) {
+            ytHasPlayed = true;
+            // YouTube slår på undertekster automatisk for dempet video – de avslører svaret
+            hideCaptions();
+            const m = S?.question?.media;
+            if (m?.rate && m.rate !== 1) yt.setPlaybackRate(m.rate);
+            if (ytPendingDur) {
+              clearTimeout(ytTimer);
+              const d = ytPendingDur; ytPendingDur = null;
+              socket.emit('clipStarted');
+              ytTimer = setTimeout(() => yt.pauseVideo(), d * 1000 / (m?.rate || 1));
+            }
+          }
+          reportPlaying();
+          render();
+        },
+        onApiChange: () => hideCaptions(),
+        onError: (e) => status('YouTube-feil ' + e.data + (e.data === 101 || e.data === 150 ? ' (videoen tillater ikke innebygging)' : '')),
+      },
+    });
+  };
+  const sc = document.createElement('script');
+  sc.src = 'https://www.youtube.com/iframe_api';
+  document.head.appendChild(sc);
+}
+// Sjekker på forhånd at hver YouTube-video i quizen faktisk kan spilles her
+// (eiere kan blokkere innebygging – feil 101/150). Resultatet vises i quizmasterpanelet.
+let youtubeIds = [], ytCheckRunning = false;
+async function checkYouTube() {
+  if (ytCheckRunning || !started) return;
+  for (let k = 0; k < 50 && !window.YT?.Player; k++) await sleep(200);
+  if (!window.YT?.Player || !youtubeIds.length) return;
+  ytCheckRunning = true;
+  const out = {};
+  for (const id of [...new Set(youtubeIds.map(x => x.id))]) {
+    out[id] = await new Promise((resolve) => {
+      const holder = document.createElement('div');
+      holder.style.cssText = 'position:fixed;left:-9999px;top:0;width:200px;height:120px';
+      const inner = document.createElement('div'); holder.appendChild(inner); document.body.appendChild(holder);
+      let done = false, p;
+      const fin = (v) => { if (done) return; done = true; try { p.destroy(); } catch { /* ok */ } holder.remove(); resolve(v); };
+      p = new YT.Player(inner, {
+        width: 200, height: 120, videoId: id,
+        playerVars: { mute: 1, autoplay: 1, controls: 0, playsinline: 1 },
+        events: { onStateChange: (e) => { if (e.data === YT.PlayerState.PLAYING) fin('ok'); }, onError: (e) => fin('feil ' + e.data) },
+      });
+      setTimeout(() => fin('ukjent'), 8000);
+    });
+  }
+  ytCheckRunning = false;
+  socket.emit('ytChecked', out);
+  const bad = Object.values(out).filter(v => v.startsWith('feil')).length;
+  if (bad) status(`⚠ ${bad} YouTube-video(er) kan ikke spilles her – se quizmasterpanelet`);
+}
+socket.on('youtubeIds', (ids) => { youtubeIds = ids; checkYouTube(); });
+
+function hideCaptions() {
+  try { yt.setOption('captions', 'track', {}); } catch { /* ok */ }
+  try { yt.unloadModule('captions'); } catch { /* ok */ }
+}
+function ytPlay(startSec, duration) {
+  if (!ytReady) return;
+  clearTimeout(ytTimer);
+  ytPendingDur = duration || null;
+  yt.seekTo(startSec, true);
+  yt.playVideo();
+}
+function ytPause() { clearTimeout(ytTimer); ytPendingDur = null; if (ytReady) yt.pauseVideo(); }
+
+function reportPlaying() { socket.emit('playback', { playing: spPlaying || ytPlaying }); }
+
+// =====================================================================
+// Bilder (zoom / pikselering / uskarphet / ruter / silhuett)
+// =====================================================================
+const imgCache = {};
+function getImage(src) {
+  if (!imgCache[src]) {
+    const img = new Image();
+    img.onload = () => render();
+    img.onerror = () => status('Kunne ikke laste bilde: ' + src);
+    img.src = src;
+    imgCache[src] = img;
+  }
+  return imgCache[src];
+}
+function rng(seed) { let s = seed * 9301 + 49297; return () => ((s = (s * 9301 + 49297) % 233280) / 233280); }
+
+function drawImageStage(media, level, total, full) {
+  const cv = $('imgCanvas');
+  const img = getImage(media.src);
+  const box = $('stage').getBoundingClientRect();
+  const dpr = window.devicePixelRatio || 1;
+  cv.width = Math.max(1, box.width * dpr); cv.height = Math.max(1, box.height * dpr);
+  const ctx = cv.getContext('2d');
+  ctx.clearRect(0, 0, cv.width, cv.height);
+  if (!img.complete || !img.naturalWidth) return;
+
+  // Plasser bildet så stort som mulig i scenen
+  const r = Math.min(cv.width / img.naturalWidth, cv.height / img.naturalHeight);
+  const w = img.naturalWidth * r, h = img.naturalHeight * r;
+  const x = (cv.width - w) / 2, y = (cv.height - h) / 2;
+  const mode = full ? 'none' : (media.reveal || 'none');
+  const t = total > 1 ? level / (total - 1) : 1;  // 0 = mest skjult, 1 = siste nivå før fasit
+
+  ctx.save();
+  if (mode === 'zoom') {
+    const Z = media.zoom || 8;
+    const scale = Math.pow(Z, 1 - t * 0.85);
+    const [fx, fy] = media.focus || [0.5, 0.5];
+    const sw = img.naturalWidth / scale, sh = img.naturalHeight / scale;
+    const sx = Math.min(Math.max(fx * img.naturalWidth - sw / 2, 0), img.naturalWidth - sw);
+    const sy = Math.min(Math.max(fy * img.naturalHeight - sh / 2, 0), img.naturalHeight - sh);
+    ctx.drawImage(img, sx, sy, sw, sh, x, y, w, h);
+  } else if (mode === 'pixelate') {
+    const cells = Math.round(6 * Math.pow(2, level));
+    const pw = Math.max(1, cells), ph = Math.max(1, Math.round(cells * h / w));
+    const off = document.createElement('canvas'); off.width = pw; off.height = ph;
+    off.getContext('2d').drawImage(img, 0, 0, pw, ph);
+    ctx.imageSmoothingEnabled = false;
+    ctx.drawImage(off, 0, 0, pw, ph, x, y, w, h);
+  } else if (mode === 'blur') {
+    ctx.filter = `blur(${Math.round((1 - t * 0.9) * 40 * dpr)}px)`;
+    ctx.drawImage(img, x, y, w, h);
+  } else if (mode === 'blocks') {
+    ctx.drawImage(img, x, y, w, h);
+    const cols = 6, rows = 4, n = cols * rows;
+    const order = [...Array(n).keys()];
+    const rand = rng((S?.qIndex || 0) + 7);
+    for (let i = n - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)); [order[i], order[j]] = [order[j], order[i]]; }
+    const visible = Math.round(n * (level + 1) / (total + 1));
+    ctx.fillStyle = '#24274a'; ctx.strokeStyle = '#0f1020'; ctx.lineWidth = 3 * dpr;
+    for (const k of order.slice(visible)) {
+      const cx = x + (k % cols) * w / cols, cy = y + Math.floor(k / cols) * h / rows;
+      ctx.fillRect(cx, cy, w / cols + 1, h / rows + 1); ctx.strokeRect(cx, cy, w / cols, h / rows);
+    }
+  } else if (mode === 'silhouette') {
+    ctx.filter = 'brightness(0)';
+    ctx.drawImage(img, x, y, w, h);
+  } else {
+    ctx.drawImage(img, x, y, w, h);
+  }
+  ctx.restore();
+}
+window.addEventListener('resize', () => render());
+
+// =====================================================================
+// Medier for gjeldende spørsmål
+// =====================================================================
+let lastQ = -1, needSetup = false;
+function setupMedia() {
+  const q = S?.question;
+  if (!q) return;
+  const m = q.media || {};
+  clearTimeout(ytTimer); ytPendingDur = null; ytHasPlayed = false;
+  if (m.kind !== 'spotify') status(spOk() ? 'Spotify klar ✓' : useSpotify ? 'Spotify ikke tilkoblet' : 'Klar (uten Spotify) ✓', spOk() || !useSpotify);
+  if (m.kind !== 'spotify') spPause();
+  if (m.kind !== 'youtube' && ytReady) yt.stopVideo();
+  if (m.kind === 'spotify') {
+    const uri = resolved[S.qIndex]?.uri;
+    if (uri) spQueue(() => spPrepare(uri, m.start || 0));
+    else if (!spOk()) status(useSpotify ? 'Spotify er ikke klar' : 'Dette spørsmålet trenger Spotify (kjører uten)');
+  }
+  if (m.kind === 'youtube' && ytReady) {
+    yt.cueVideoById({ videoId: m.id, startSeconds: m.start || 0 });
+    m.mute ? yt.mute() : yt.unMute();
+    yt.setVolume(100);
+  }
+  if (m.kind === 'image') getImage(m.src);
+}
+
+function doStep(k) {
+  const q = S?.question; if (!q) return;
+  const m = q.media || {};
+  if (m.kind === 'spotify') spQueue(() => spPlay(resolved[S.qIndex]?.uri, m.start || 0, q.steps[k]));
+  if (m.kind === 'youtube') ytPlay(m.start || 0, q.steps[k]);
+  // bilder tegnes ut fra tilstanden i render()
+}
+function doReveal() {
+  const m = S?.question?.media || {};
+  if (m.kind === 'spotify') spQueue(async () => { if (spPrepared) spResume(); else await spPlay(resolved[S.qIndex]?.uri, m.start || 0, null); });
+  if (m.kind === 'youtube' && ytReady) {
+    if (m.mute && m.unmuteOnReveal !== false) yt.unMute();
+    clearTimeout(ytTimer);
+    if (!ytHasPlayed) yt.seekTo(m.start || 0, true);
+    yt.playVideo();
+  }
+}
+
+socket.on('cmd', (c) => {
+  if (!started) return;
+  const m = S?.question?.media || {};
+  if (c.type === 'load') needSetup = true;
+  if (c.type === 'step') doStep(c.step);
+  if (c.type === 'reveal') setTimeout(doReveal, 50);
+  if (c.type === 'pause') { spPause(); ytPause(); }
+  if (c.type === 'resume') { if (m.kind === 'spotify') spResume(); if (m.kind === 'youtube' && ytReady) yt.playVideo(); }
+  if (c.type === 'playFull') {
+    if (m.kind === 'spotify') spQueue(() => spPlay(resolved[S.qIndex]?.uri, m.start || 0, null));
+    if (m.kind === 'youtube') ytPlay(m.start || 0, null);
+  }
+});
+socket.on('state', (s) => {
+  S = s; clockOffset = s.serverNow - Date.now();
+  if (started && (needSetup || s.qIndex !== lastQ)) { lastQ = s.qIndex; needSetup = false; setupMedia(); }
+  render();
+});
+socket.on('spotifyTracks', (t) => { spotifyTracks = t; resolveTracks(); });
+socket.on('buzzSound', () => beep(440, 880));
+
+// =====================================================================
+// Lydeffekter
+// =====================================================================
+let actx = null;
+function beep(f1 = 440, f2 = 880, dur = 0.45) {
+  try {
+    actx ||= new AudioContext();
+    const o = actx.createOscillator(), g = actx.createGain();
+    o.type = 'square'; o.frequency.value = f1;
+    o.frequency.setValueAtTime(f2, actx.currentTime + 0.12);
+    g.gain.setValueAtTime(0.2, actx.currentTime);
+    g.gain.exponentialRampToValueAtTime(0.001, actx.currentTime + dur);
+    o.connect(g).connect(actx.destination); o.start(); o.stop(actx.currentTime + dur + 0.05);
+  } catch { /* ingen lyd */ }
+}
+
+// =====================================================================
+// Visning
+// =====================================================================
+const teamName = (id) => S.teams.find(t => t.id === id)?.name || '?';
+function fmtAnswer(q, v) {
+  if (v == null) return '–';
+  if (q.mode === 'choice') return `${LETTERS[v]}: ${q.choices?.[v] ?? ''}`;
+  if (q.mode === 'number') return `${Number(v).toLocaleString('nb-NO')}${q.unit ? ' ' + q.unit : ''}`;
+  return v;
+}
+
+function render() {
+  if (!S || $('screen').classList.contains('hidden')) return;
+  const q = S.question;
+  const phase = S.phase;
+  const head = $('head'), dyn = $('dyn'), foot = $('foot');
+  const kind = q?.mediaKind || 'none';
+  const inQuestion = q && !['lobby', 'roundIntro', 'end'].includes(phase);
+  const showAnswerGrid = ['answers', 'reveal'].includes(phase) && q && ['choice', 'text', 'number'].includes(q.mode);
+
+  // Media-elementer (persistente, så videoen ikke lastes på nytt)
+  const showYt = inQuestion && kind === 'youtube' && !(phase === 'answers');
+  $('ytWrap').classList.toggle('hidden', !showYt);
+  $('ytMask').classList.toggle('hidden', phase === 'reveal');
+  $('ytCurtain').classList.toggle('hidden', ytPlaying || ytHasPlayed || phase === 'reveal');
+  const showImg = inQuestion && kind === 'image' && phase !== 'answers';
+  $('imgCanvas').classList.toggle('hidden', !showImg);
+  if (showImg) drawImageStage(q.media, Math.max(0, S.step), q.steps.length, phase === 'reveal');
+  $('stage').classList.toggle('compact', inQuestion && (kind === 'none' || kind === 'spotify') && !showAnswerGrid);
+
+  // Bygg innholdet i midlertidige strenger og bytt bare ut det som faktisk endres
+  // (ellers starter animasjoner på nytt ved hver oppdatering)
+  const out = { head: '', dyn: '', foot: '' };
+  const H = { set innerHTML(v) { out.head = v; } }, D = { set innerHTML(v) { out.dyn = v; } }, F = { set innerHTML(v) { out.foot = v; } };
+  renderContent(q, phase, kind, showAnswerGrid, H, D, F);
+  for (const [k, el] of [['head', head], ['dyn', dyn], ['foot', foot]]) if (el.dataset.html !== out[k]) { el.innerHTML = out[k]; el.dataset.html = out[k]; }
+
+  renderBoardEtc(q, phase, inQuestion);
+}
+
+function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot) {
+
+  if (phase === 'lobby' || !q) {
+    dyn.innerHTML = `
+      <h1 class="tv-title">${esc(S.title)}</h1>
+      <img class="qr" src="${S.joinQr}" alt="QR-kode">
+      <div class="join-url">${esc(S.joinUrl)}</div>
+      <p class="muted" style="font-size:1.4vw">Skann koden og skriv lagnavn – én mobil per lag</p>
+      ${S.autopilot ? `<div class="auto-note">${S.teams.length ? '▶ Trykk <b>Start quiz</b> på en mobil når alle lag er med' : 'Ingen quizmaster – alle svarer på mobilen. Raske riktige svar gir mest poeng!'}</div>` : ''}`;
+  } else if (phase === 'roundIntro') {
+    const jokers = S.teams.filter(t => t.jokerRound === q.roundIndex);
+    dyn.innerHTML = `
+      <div class="tv-qnum">Runde ${q.roundNo} av ${q.roundCount}</div>
+      <h1 class="tv-title">${esc(q.round)}</h1>
+      ${q.roundInfo ? `<div class="tv-roundinfo">${esc(q.roundInfo)}</div>` : ''}
+      <div class="joker-call">🃏 Vil dere doble poengene i denne runden? Bruk jokeren på mobilen <b>nå</b>!</div>
+      ${jokers.length ? `<div class="joker-list">${jokers.map(t => `<span>🃏 ${esc(t.name)}</span>`).join('')}</div>` : ''}
+      ${S.autoNextAt ? `<div class="auto-count">Starter om <span data-countdown></span> s</div>` : ''}`;
+  } else if (phase === 'end') {
+    const top = S.teams.slice(0, 3);
+    const order = [top[1], top[0], top[2]];
+    dyn.innerHTML = `
+      <h1 class="tv-title">Resultat</h1>
+      <div class="podium">${order.map((t, i) => t ? `
+        <div class="pod p${[2, 1, 3][i]}"><div class="pname">${esc(t.name)}</div><div class="pscore">${t.score} p</div>
+        <div class="pblock">${[2, 1, 3][i]}</div></div>` : '<div></div>').join('')}</div>`;
+  } else {
+    // ---------- Spørsmål ----------
+    head.innerHTML = `
+      <div class="tv-round">${esc(q.round)}</div>
+      <div class="tv-qnum">Spørsmål ${S.qIndex + 1} av ${S.qCount}</div>
+      ${q.text ? `<div class="tv-qtext ${kind === 'none' && !q.choices ? ([...q.text].length <= 12 ? 'huge' : 'large') : ''}">${esc(q.text)}</div>` : ''}`;
+
+    const visual = kind === 'image' || kind === 'youtube';
+    if (showAnswerGrid && !(phase === 'reveal' && visual)) {
+      dyn.innerHTML = answerGrid(q);
+    } else if (kind === 'spotify' && phase !== 'reveal') {
+      dyn.innerHTML = `<div class="eq ${spPlaying ? 'on' : ''}">${'<span></span>'.repeat(7)}</div>`;
+    }
+
+    if (phase === 'reveal') {
+      const r = q.resolved;
+      const cover = kind === 'spotify' && r?.image ? `<img class="cover" src="${esc(r.image)}" alt="">` : '';
+      if (!showAnswerGrid && kind !== 'youtube' && kind !== 'image') dyn.innerHTML = cover;
+      foot.innerHTML = `<div class="answer">${esc(q.answer)}</div>
+        ${kind === 'spotify' && r && q.mode !== 'number' ? `<div class="muted" style="font-size:1.4vw">${esc(r.artist)} – ${esc(r.name)} (${esc(r.year)})</div>` : ''}
+        ${showAnswerGrid && visual ? resultChips(q) : awardLine(q)}
+        ${S.autoNextAt ? `<div class="auto-count">${S.qIndex + 1 < S.qCount ? 'Neste spørsmål' : 'Resultat'} om <span data-countdown></span> s</div>` : ''}`;
+    } else if (q.mode === 'buzz') {
+      foot.innerHTML = kind === 'spotify' || kind === 'youtube' || (kind === 'image' && q.steps.length > 1) ? `<div class="steps">${q.steps.map((sec, i) => `
+        <div class="step ${i <= S.step ? 'done' : ''}"><div><b>${kind === 'image' ? i + 1 : sec + 's'}</b>${q.points[i] ?? q.points.at(-1)} p</div></div>`).join('')}</div>`
+        : `<div class="muted" style="font-size:1.6vw">Buzz når dere vet svaret!</div>`;
+    } else if (q.mode === 'choice' && phase !== 'answers') {
+      foot.innerHTML = `<div class="choices">${q.choices.map((c, i) => `<div class="choice c${i}"><b>${LETTERS[i]}</b> ${esc(c)}</div>`).join('')}</div>
+        <div class="answered">${S.answeredBy.length} av ${S.teams.length} lag har svart</div>`;
+    } else if (q.mode === 'text' || q.mode === 'number') {
+      foot.innerHTML = phase === 'answers' ? '' : `<div class="answered">${phase === 'closed' ? '🔒 Svarene er låst' : '📱 Svar på mobilen'} · ${S.answeredBy.length} av ${S.teams.length} lag har svart</div>`;
+    } else if (q.mode === 'oral') {
+      foot.innerHTML = `<div class="muted" style="font-size:1.6vw">Svar muntlig eller på papir</div>`;
+    }
+  }
+
+}
+
+function renderBoardEtc(q, phase, inQuestion) {
+  // Nedtelling
+  const tb = $('timerBar');
+  if (S.deadline && phase === 'question') {
+    tb.classList.remove('hidden');
+    const left = Math.max(0, S.deadline - (Date.now() + clockOffset));
+    tb.firstElementChild.style.width = Math.min(100, left / ((q?.timer || 30) * 10)) + '%';
+    tb.dataset.secs = Math.ceil(left / 1000);
+  } else tb.classList.add('hidden');
+
+  // Poengtavle
+  $('boardTitle').textContent = S.scoresHidden ? 'Poeng 🤫 skjult' : 'Poeng';
+  const rIdx = q?.roundIndex;
+  $('board').innerHTML = S.teams.map(t => {
+    const answered = inQuestion && q.mode !== 'buzz' && q.mode !== 'oral' && phase === 'question' && S.answeredBy.includes(t.id);
+    return `<li class="${S.lockedOut.includes(t.id) ? 'out' : ''} ${answered ? 'answered-team' : ''}">
+      <span>${t.jokerRound === rIdx && rIdx != null ? '🃏 ' : ''}${esc(t.name)}${answered ? ' ✓' : ''}</span>
+      <span class="s">${t.score ?? '?'}</span></li>`;
+  }).join('') || '<li class="muted">Ingen lag ennå</li>';
+
+  // Buzz
+  const bt = S.teams.find(t => t.id === S.buzz);
+  $('buzzOverlay').classList.toggle('hidden', !bt);
+  if (bt) $('buzzWho').textContent = bt.name;
+}
+
+function answerGrid(q) {
+  const ans = q.answers || {};
+  const ids = S.teams.map(t => t.id).filter(id => ans[id]);
+  if (!ids.length) return '<div class="muted" style="font-size:2vw">Ingen svar kom inn 🤷</div>';
+  let dist = '';
+  if (q.mode === 'choice') {
+    const counts = q.choices.map((_, i) => ids.filter(id => ans[id].value === i).length);
+    dist = `<div class="dist">${q.choices.map((c, i) => `
+      <div class="dbar c${i} ${S.phase === 'reveal' && q.correct === i ? 'right' : ''} ${S.phase === 'reveal' && q.correct !== i ? 'dim' : ''}">
+        <div class="dfill" style="height:${counts[i] / ids.length * 100}%"></div><b>${LETTERS[i]}</b><span>${counts[i]}</span></div>`).join('')}</div>`;
+  }
+  return dist + `<div class="agrid">${ids.map(id => {
+    const a = ans[id];
+    let cls = '';
+    if (S.phase === 'reveal') cls = q.mode === 'number' ? ((q.winners || []).includes(id) ? 'right' : 'wrong') : (a.correct ? 'right' : 'wrong');
+    return `<div class="acard ${cls}"><div class="aname">${esc(teamName(id))}</div><div class="aval">${esc(fmtAnswer(q, a.value))}</div></div>`;
+  }).join('')}</div>`;
+}
+// Kompakt resultatlinje under bilde/video ved fasit
+function resultChips(q) {
+  const ans = q.answers || {}, aw = q.awarded || {};
+  const ids = S.teams.map(t => t.id).filter(id => ans[id]);
+  if (!ids.length) return '';
+  return `<div class="awards">${ids.map(id => {
+    const ok = q.mode === 'number' ? (q.winners || []).includes(id) : ans[id].correct;
+    return `<span class="${ok ? 'chip-right' : 'chip-wrong'}">${esc(teamName(id))}: ${esc(fmtAnswer(q, ans[id].value))}${aw[id] ? ` <b>+${aw[id]}</b>` : ''}</span>`;
+  }).join('')}</div>`;
+}
+function awardLine(q) {
+  const aw = q.awarded || {};
+  const list = Object.entries(aw).filter(([, p]) => p);
+  if (!list.length) return '';
+  return `<div class="awards">${list.map(([id, p]) => `<span>${esc(teamName(id))} <b>+${p}</b></span>`).join('')}</div>`;
+}
+setInterval(() => { if (S?.deadline) render(); }, 250);
+// Autopilot-nedtelling (oppdaterer bare tallet, så diff-tegningen ikke starter animasjoner på nytt)
+function countdown() { return Math.max(0, Math.ceil(((S?.autoNextAt || 0) - (Date.now() + clockOffset)) / 1000)); }
+setInterval(() => { if (S?.autoNextAt) document.querySelectorAll('[data-countdown]').forEach(el => { el.textContent = countdown(); }); }, 250);
+
+// =====================================================================
+// Oppstart
+// =====================================================================
+(async function boot() {
+  if (LOGIN_MODE) return handleLoginMode();
+
+  $('redirectUri').textContent = REDIRECT_URI;
+  $('saveClient').onclick = () => {
+    const v = $('clientId').value.trim();
+    if (v) location.href = `${LOGIN_ORIGIN}/tv?login=${encodeURIComponent(v)}`;
+  };
+  $('logout').onclick = async () => { await clearAuth(); localStorage.removeItem('pq_nospotify'); location.reload(); };
+  $('noSpotify').onclick = () => { localStorage.setItem('pq_nospotify', '1'); location.reload(); };
+
+  await loadAuth();
+  useSpotify = !localStorage.getItem('pq_nospotify');
+
+  if (useSpotify && !auth?.access) {
+    $('clientId').value = auth?.clientId || '';
+    $('setup').classList.remove('hidden');
+    status('Venter på Spotify-innlogging', false);
+    return;
+  }
+  initYouTube();
+  $('startGate').classList.remove('hidden');
+  if (useSpotify) {
+    $('startBtn').disabled = true;
+    $('gateMsg').textContent = 'Laster Spotify-avspilleren …';
+    await initSpotify();
+    $('startBtn').disabled = false;
+  }
+  $('gateMsg').textContent = useSpotify ? 'Klikk for å starte lyd og koble til avspillerne.' : 'Kjører uten Spotify.';
+  $('startBtn').onclick = async () => {
+    $('startBtn').disabled = true;
+    beep(660, 990, 0.2);
+    if (useSpotify) {
+      player.activateElement?.();   // må skje direkte i klikket for at nettleseren skal tillate lyd
+      $('gateMsg').textContent = 'Kobler til Spotify …';
+      player.connect();
+      await Promise.race([playerReady, sleep(10000)]);
+      if (!deviceId) status('Spotify koblet ikke til – sjekk Premium/innlogging', false);
+    } else status('Klar (uten Spotify) ✓');
+    started = true;
+    $('startGate').classList.add('hidden');
+    $('screen').classList.remove('hidden');
+    lastQ = S?.qIndex ?? -1; setupMedia();
+    render();
+    resolveTracks();
+    checkYouTube();
+  };
+})();

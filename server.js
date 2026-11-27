@@ -71,7 +71,8 @@ const asArray = (p, fallback) => Array.isArray(p) ? p.map(Number) : (p != null ?
 function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
   const media = { kind: 'none', ...(q.media || {}) };
   let steps = [];
-  const autoTimer = auto ? (Number(q.timer) || auto.timer) : 0;
+  const autoNumber = auto && q.mode === 'number';
+  const autoTimer = auto ? (Number(q.timer) || (autoNumber ? Math.max(30, auto.timer) : auto.timer)) : 0;
   if (media.kind === 'spotify') steps = asArray(media.steps, [auto ? autoTimer : 10]);
   else if (media.kind === 'youtube') {
     const len = media.end ? Math.max(1, media.end - (media.start || 0)) : 15;
@@ -81,8 +82,8 @@ function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
     const n = reveal === 'none' || reveal === 'silhouette' ? 1 : (Number(media.levels) || 5);
     steps = Array.from({ length: n }, (_, i) => i + 1);
   }
-  // Autopilot: alt er flervalg med fartspoeng
-  const mode = auto ? 'choice' : (q.mode || (media.kind === 'spotify' ? 'buzz' : q.choices ? 'choice' : 'oral'));
+  // Autopilot: flervalg med fartspoeng, eller gjett et tall (poeng etter hvor nært)
+  const mode = auto ? (autoNumber ? 'number' : 'choice') : (q.mode || (media.kind === 'spotify' ? 'buzz' : q.choices ? 'choice' : 'oral'));
   return {
     roundIndex, round: round.name, roundInfo: round.info || '', hideScores: !!round.hideScores, firstInRound,
     text: q.text || '',
@@ -207,6 +208,25 @@ function scoreQuestion() {
       const t = Math.min(1, Math.max(0, (a.at - state.openedAt) / T));
       award(id, Math.round(base * (1 - t / 2)));
     }
+    return;
+  }
+  if (quiz.auto && q.mode === 'number') {
+    // Gjetting etter rangering: nærmeste får mest, nest nærmeste litt mindre osv.
+    // Poeng = maks × (antall lag − plass) / antall lag, f.eks. 4 lag: 100 / 75 / 50 / 25.
+    // Like langt unna = samme plass. Helt eksakt svar gir 20 % bonus.
+    const target = Number(targetValue(q));
+    if (!Number.isFinite(target)) return;
+    const list = Object.entries(state.answers)
+      .map(([id, a]) => ({ id, v: Number(a.value) }))
+      .filter(x => Number.isFinite(x.v))
+      .map(x => ({ ...x, diff: Math.abs(x.v - target) }))
+      .sort((x, y) => x.diff - y.diff);
+    const n = Math.max(list.length, Object.values(state.teams).filter(t => t.connected).length);
+    list.forEach((x, i) => {
+      const place = list.findIndex(y => y.diff === x.diff);   // delt plass ved likt avvik
+      const pts = Math.round(base * (n - place) / n) + (x.diff === 0 ? Math.round(base * 0.2) : 0);
+      if (pts > 0) award(x.id, pts);
+    });
     return;
   }
   if (q.mode === 'choice' || q.mode === 'text') {

@@ -84,6 +84,8 @@ lagene blir med via QR, **en mobil trykker «Start quiz»**, og så går rundein
 
 - Alle spørsmål er flervalg (4 alternativer). Ett svar per lag – det kan ikke endres.
 - **Fartspoeng:** riktig svar gir 100 p ved umiddelbart svar, ned mot 50 p når tiden er ute. Jokeren dobler.
+- **Gjett tallet** (`"mode": "number"`, f.eks. lengde/vekt/høyde): lagene skriver et tall, og poeng gis etter
+  plassering – nærmest får mest (4 lag: 100 / 75 / 50 / 25), likt avvik deler plass, eksakt svar gir +20 %. Standardtid 30 s.
 - Nedtellingen starter først når låta/videoen faktisk spiller (svarknappene er låst til da). Bilder blir tydeligere mens tiden går.
 - Fasit vises med en gang alle lag har svart, ellers når tiden er ute.
 - Innstillinger øverst i fila: `"autopilot": { "intro": 8, "reveal": 8, "timer": 20, "maxPoints": 100 }`. `timer` kan også settes per spørsmål.

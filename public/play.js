@@ -144,7 +144,8 @@ function render() {
       const submit = () => { const v = $('ans').value.trim(); if (v) send(isNum ? v.replace(',', '.') : v); };
       $('sendAns').onclick = submit;
       $('ans').addEventListener('keydown', (e) => { if (e.key === 'Enter') submit(); });
-      msg = !open ? '🔒 Svarene er låst' : myAnswer != null ? `Sendt: «${myAnswer}»` : '';
+      msg = locked ? `✔ Sendt: «${myAnswer}» – venter på de andre` : !open ? '🔒 Svarene er låst'
+        : myAnswer != null ? `Sendt: «${myAnswer}»` : S.autopilot && isNum ? 'Nærmest får mest poeng, så nest nærmest osv. – ett svar' : '';
     }
   }
   $('msg').textContent = msg;

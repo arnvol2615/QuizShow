@@ -39,6 +39,17 @@
       ]
     },
     {
+      "name": "Gjett!",
+      "info": "Skriv inn et tall. Nærmest får mest poeng, nest nærmest litt mindre – og eksakt svar gir bonus!",
+      "questions": [
+        { "text": "Hvor høy er Galdhøpiggen?", "mode": "number", "answer": 2469, "unit": "moh." },
+        { "text": "Hvor høyt er Eiffeltårnet (med antenne)?", "mode": "number", "answer": 330, "unit": "meter" },
+        { "text": "Hvor mye veier en standard gullbarre (Good Delivery)?", "mode": "number", "answer": 12.4, "unit": "kg" },
+        { "text": "Hvor mange knokler har et voksent menneske?", "mode": "number", "answer": 206, "unit": "knokler" },
+        { "text": "Hvor langt er det i snitt fra jorda til månen?", "mode": "number", "answer": 384400, "unit": "km" }
+      ]
+    },
+    {
       "name": "Lynrunde",
       "info": "Vanlige spørsmål – bare 10 sekunder!",
       "questions": [

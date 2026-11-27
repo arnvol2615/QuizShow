@@ -14,7 +14,7 @@ const LOGIN_MODE = location.hostname === '127.0.0.1';
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
-const SCOPES = 'streaming user-read-email user-read-private user-modify-playback-state user-read-playback-state';
+const SCOPES = 'streaming user-read-email user-read-private user-modify-playback-state user-read-playback-state playlist-read-private playlist-read-collaborative';
 const VOLUME = 0.8;
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
 
@@ -78,11 +78,15 @@ async function handleLoginMode() {
   } catch (e) { alert('Innlogging feilet: ' + e.message); }
   location.replace(TV_URL);
 }
+// Fornyelse skjer på serveren (den bruker også Spotify til spilleliste-runder, og Spotify bytter
+// refresh-token ved hver fornyelse – to steder som fornyet hver for seg ville slått hverandre ut).
 async function accessToken() {
   if (!auth?.access) throw new Error('Ikke logget inn');
   if (Date.now() > auth.expiresAt) {
-    const t = await tokenRequest(auth.clientId, { grant_type: 'refresh_token', refresh_token: auth.refresh });
-    await saveAuth({ ...auth, ...t, refresh: t.refresh || auth.refresh });
+    const r = await fetch('/api/spotify/token');
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || !j.access) throw new Error(j.error || 'Kunne ikke fornye Spotify-innloggingen');
+    auth = { ...auth, access: j.access, expiresAt: j.expiresAt };
   }
   return auth.access;
 }
@@ -592,6 +596,7 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot) {
       <img class="qr" src="${S.joinQr}" alt="QR-kode">
       <div class="join-url">${esc(S.joinUrl)}</div>
       <p class="muted" style="font-size:1.4vw">Skann koden og skriv lagnavn – én mobil per lag</p>
+      ${S.playlistInfo ? `<div class="playlist-info">${esc(S.playlistInfo)}</div>` : ''}
       ${S.autopilot ? `<div class="auto-note">${S.teams.length ? '▶ Trykk <b>Start quiz</b> på en mobil når alle lag er med' : 'Ingen quizmaster – alle svarer på mobilen. Raske riktige svar gir mest poeng!'}</div>` : ''}`;
   } else if (phase === 'roundIntro') {
     const jokers = S.teams.filter(t => t.jokerRound === q.roundIndex);

@@ -323,6 +323,15 @@
       ]
     },
     {
+      "name": "90-tallshits",
+      "info": "Tilfeldige 90-tallslåter fra Spotify. Hvilken låt er det?",
+      "search": "year:1990-1999",
+      "count": 4,
+      "ask": "title",
+      "start": 30,
+      "clip": 15
+    },
+    {
       "name": "Emoji-rebus",
       "info": "Hvilken film er dette? Skriv svaret på mobilen.",
       "questions": [

@@ -41,6 +41,39 @@ app.post('/api/spotify', express.json(), (req, res) => {
   spotifyAuth = { clientId, access, refresh, expiresAt };
   try { fs.writeFileSync(TOKEN_FILE, JSON.stringify(spotifyAuth)); } catch { /* ok */ }
   res.json({ ok: true });
+  expandPlaylists();   // ny innlogging: lag spilleliste-runder
+});
+
+let refreshing = null;
+async function spotifyToken() {
+  if (!spotifyAuth?.access) throw new Error('Spotify er ikke innlogget – logg inn på TV-siden');
+  if (Date.now() < (spotifyAuth.expiresAt || 0)) return spotifyAuth.access;
+  refreshing ||= (async () => {
+    try {
+      const r = await fetch('https://accounts.spotify.com/api/token', {
+        method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({ client_id: spotifyAuth.clientId, grant_type: 'refresh_token', refresh_token: spotifyAuth.refresh }),
+      });
+      const j = await r.json();
+      if (!r.ok) throw new Error('Spotify-innloggingen er utløpt – logg inn på nytt på TV-siden');
+      spotifyAuth = { ...spotifyAuth, access: j.access_token, refresh: j.refresh_token || spotifyAuth.refresh, expiresAt: Date.now() + (j.expires_in - 60) * 1000 };
+      try { fs.writeFileSync(TOKEN_FILE, JSON.stringify(spotifyAuth)); } catch { /* ok */ }
+    } finally { refreshing = null; }
+  })();
+  await refreshing;
+  return spotifyAuth.access;
+}
+async function spApi(p) {
+  const r = await fetch('https://api.spotify.com/v1' + p, { headers: { Authorization: 'Bearer ' + await spotifyToken() } });
+  if (!r.ok) { const e = new Error('Spotify svarte ' + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+// Gyldig access token for TV-siden. Bare serveren fornyer tokenet: Spotify bytter refresh-token
+// ved hver fornyelse, så hvis både TV og server fornyet hver for seg ville den ene miste tilgangen.
+app.get('/api/spotify/token', async (req, res) => {
+  if (!isLoopback(req)) return res.status(403).end();
+  try { const access = await spotifyToken(); res.json({ access, expiresAt: spotifyAuth.expiresAt }); }
+  catch (e) { res.status(401).json({ error: e.message }); }
 });
 app.delete('/api/spotify', (req, res) => {
   if (!isLoopback(req)) return res.status(403).end();
@@ -117,16 +150,27 @@ function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
   };
 }
 
+// Råinnholdet i quizfila + spørsmål laget automatisk fra Spotify (spilleliste-/søkerunder)
+let quizRaw = null;
+let playlistGen = {};   // runde-indeks i fila -> genererte spørsmål
 function loadQuiz() {
-  const raw = JSON.parse(fs.readFileSync(QUIZ_FILE, 'utf8'));
+  quizRaw = JSON.parse(fs.readFileSync(QUIZ_FILE, 'utf8'));
+  return buildQuiz();
+}
+function buildQuiz() {
+  const raw = quizRaw;
   // "autopilot": true (eller { intro, reveal, timer, maxPoints }) = quiz uten quizmaster
   const a = raw.autopilot;
   const auto = a ? { intro: 8, reveal: 8, timer: 20, maxPoints: 100, ...(typeof a === 'object' ? a : {}) } : null;
-  const rounds = (raw.rounds || []).map((r, i) => ({ name: r.name, info: r.info || '', hideScores: !!r.hideScores, index: i }));
+  // Runder uten spørsmål (f.eks. spilleliste som ikke er hentet ennå) hoppes over
+  const src = (raw.rounds || []).map((r, i) => ({ r, qs: isAutoRound(r) ? (playlistGen[i] || []) : (r.questions || []) }))
+    .filter(x => x.qs.length);
+  const rounds = src.map(({ r }, i) => ({ name: r.name, info: r.info || '', hideScores: !!r.hideScores, index: i }));
   const questions = [];
-  (raw.rounds || []).forEach((r, ri) => (r.questions || []).forEach((q, qi) => questions.push(normalizeQuestion(q, r, ri, qi === 0, auto))));
+  src.forEach(({ r, qs }, ri) => qs.forEach((q, qi) => questions.push(normalizeQuestion(q, r, ri, qi === 0, auto))));
   return { title: raw.title || 'Quiz', rounds, questions, auto };
 }
+const isAutoRound = (r) => !!(r.playlist || r.search);
 let quiz = loadQuiz();
 
 // ---------- Tilstand ----------
@@ -147,6 +191,7 @@ const state = {
   ytCheck: {},        // YouTube-id -> 'ok' | 'feil 150' | ...
   autoNextAt: 0,      // autopilot: når neste skjerm kommer (for nedtelling)
   waitingMedia: false,
+  playlistInfo: '',   // status for spilleliste-/søkerunder
 };
 const cur = () => quiz.questions[state.qIndex];
 const youtubeIds = () => quiz.questions.map((q, i) => q.media.kind === 'youtube' ? { i, id: q.media.id } : null).filter(Boolean);
@@ -283,7 +328,7 @@ function publicState(forTv) {
     deadline: state.deadline,
     answeredBy: Object.keys(state.answers),
     tv: state.tv,
-    autopilot: !!quiz.auto, autoNextAt: state.autoNextAt, waitingMedia: state.waitingMedia,
+    autopilot: !!quiz.auto, autoNextAt: state.autoNextAt, waitingMedia: state.waitingMedia, playlistInfo: state.playlistInfo,
     question: null,
   };
   if (q) {
@@ -331,6 +376,108 @@ function broadcast() {
   io.to('host').emit('hostState', hostState());
 }
 const tvCmd = (cmd) => io.to('tv').emit('cmd', cmd);
+const spotifyTrackList = () => quiz.questions.map((q, i) => q.media.kind === 'spotify' ? { i, track: q.media.track } : null).filter(Boolean);
+
+// ---------- Spilleliste-/søkerunder: spørsmål med automatiske alternativer ----------
+// I quizfila: { "name": "...", "playlist": "<lenke>" } eller { "name": "...", "search": "year:1980-1989" },
+// pluss valgfritt "count" (antall spørsmål, 5), "ask" ("title" | "artist" | "year" | "mix"),
+// "start" (sekunder inn i låta, 30) og "clip" (klipplengde i sekunder).
+const shuffle = (a) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+// Fjerner «- Remastered 2011», «(Radio Edit)» o.l., som ellers avslører hvilket alternativ som er ekte
+const JUNK = /remaster|radio edit|single version|album version|mono|stereo|live|edit\b|version|mix\b|feat\.|with\b|from\b.*soundtrack/i;
+function cleanTitle(s) {
+  return String(s).replace(/\s*[\(\[]([^\)\]]*)[\)\]]/g, (m, inner) => JUNK.test(inner) ? '' : m)
+    .replace(/\s+-\s+.*$/, (m) => JUNK.test(m) ? '' : m).trim();
+}
+function simplifyTrack(t) {
+  if (!t || t.type !== 'track' || t.is_local || !t.uri?.startsWith('spotify:track:')) return null;
+  return {
+    uri: t.uri, name: cleanTitle(t.name), artist: t.artists?.[0]?.name || '?',
+    year: (t.album?.release_date || '').slice(0, 4), dur: (t.duration_ms || 0) / 1000,
+  };
+}
+async function fetchPlaylistTracks(link) {
+  const id = (String(link).match(/playlist[\/:]([A-Za-z0-9]+)/) || [])[1] || String(link).trim();
+  const out = [];
+  try {
+    for (let offset = 0; offset < 500; offset += 100) {
+      const j = await spApi(`/playlists/${id}/tracks?limit=100&offset=${offset}`);
+      out.push(...(j.items || []).map(it => simplifyTrack(it.track || it.item)).filter(Boolean));
+      if (!j.next) break;
+    }
+  } catch (e) {
+    if (e.status === 404 || e.status === 403) throw new Error('fant ikke spillelista. Spotifys egne spillelister (f.eks. «All Out 80s») er sperret for nye apper – lag en egen kopi i Spotify-appen, og sjekk at den er offentlig');
+    throw e;
+  }
+  return out;
+}
+async function searchTracks(q) {
+  const out = [];
+  for (let offset = 0; offset < 50; offset += 10) {   // små sider – virker også der Spotify begrenser «limit»
+    const j = await spApi('/search?' + new URLSearchParams({ q, type: 'track', limit: '10', offset: String(offset) }));
+    const items = j.tracks?.items || [];
+    out.push(...items.map(simplifyTrack).filter(Boolean));
+    if (items.length < 10) break;
+  }
+  return out;
+}
+function generateRound(r, tracks) {
+  // Fjern duplikater (samme låt i flere versjoner) og bland
+  const seen = new Set();
+  const pool = shuffle(tracks).filter(t => { const k = norm(t.name) + '|' + norm(t.artist); if (seen.has(k) || !t.name) return false; seen.add(k); return true; });
+  if (pool.length < 4) throw new Error(`for få låter (${pool.length}) – trenger minst 4`);
+  const asks = !r.ask || r.ask === 'mix' ? ['title', 'artist', 'year'] : [r.ask];
+  const thisYear = new Date().getFullYear();
+  const picks = pool.slice(0, Math.min(Number(r.count) || 5, pool.length));
+  const distinct = (vals, not) => { const s = new Set([norm(not)]); return shuffle(vals).filter(v => { const k = norm(v); if (!k || s.has(k)) return false; s.add(k); return true; }); };
+  return picks.map((t, i) => {
+    let ask = asks[i % asks.length], correct = null, wrong = [];
+    if (ask === 'artist') { wrong = distinct(pool.map(x => x.artist), t.artist).slice(0, 3); correct = t.artist; }
+    if (ask === 'year') {
+      const y = Number(t.year);
+      if (y) { wrong = shuffle([-6, -5, -4, -3, -2, -1, 1, 2, 3, 4, 5, 6]).map(o => y + o).filter(v => v <= thisYear).slice(0, 3).map(String); correct = String(y); }
+    }
+    if (wrong.length < 3) { ask = 'title'; wrong = distinct(pool.map(x => x.name), t.name).slice(0, 3); correct = t.name; }
+    let choices = shuffle([correct, ...wrong]);
+    if (ask === 'year') choices = choices.sort();   // årstall i stigende rekkefølge
+    const clip = Number(r.clip) || 0;
+    const start = t.dur ? Math.max(0, Math.min(Number(r.start ?? 30), t.dur - (clip || 20) - 5)) : Number(r.start ?? 30);
+    return {
+      text: { title: 'Hvilken låt er dette?', artist: 'Hvem er artisten?', year: 'Hvilket år kom denne?' }[ask],
+      media: { kind: 'spotify', track: t.uri, start: Math.round(start), ...(clip ? { steps: [clip] } : {}) },
+      choices, correct: choices.indexOf(correct),
+      answer: `${t.artist} – ${t.name}${ask === 'year' ? ` (${t.year})` : ''}`,
+    };
+  });
+}
+// Lager (nye, tilfeldige) spørsmål for alle spilleliste-/søkerunder. Bare mellom spill – aldri midt i et.
+let expanding = null;
+function expandPlaylists() {
+  if (expanding) return expanding;
+  expanding = (async () => {
+    const list = (quizRaw.rounds || []).map((r, i) => [r, i]).filter(([r]) => isAutoRound(r));
+    if (!list.length) return;
+    if (!['lobby', 'end'].includes(state.phase)) return;
+    if (!spotifyAuth?.access) { state.playlistInfo = '🎵 Spilleliste-rundene lages når Spotify er innlogget på TV-siden'; broadcast(); return; }
+    const info = [];
+    for (const [r, i] of list) {
+      try {
+        const tracks = r.playlist ? await fetchPlaylistTracks(r.playlist) : await searchTracks(r.search);
+        playlistGen[i] = generateRound(r, tracks);
+        info.push(`✓ ${r.name}: ${playlistGen[i].length} spørsmål`);
+      } catch (e) { playlistGen[i] = []; info.push(`⚠ ${r.name}: ${e.message}`); }
+    }
+    if (!['lobby', 'end'].includes(state.phase)) return;   // spillet startet mens vi hentet
+    quiz = buildQuiz();
+    state.resolved = {};
+    state.playlistInfo = info.join(' · ');
+    console.log('  Spilleliste-runder: ' + state.playlistInfo);
+    io.to('tv').emit('spotifyTracks', spotifyTrackList());
+    io.to('host').emit('toast', state.playlistInfo);
+    broadcast();
+  })().finally(() => { expanding = null; });
+  return expanding;
+}
 
 // ---------- Flyt ----------
 let deadlineTimer = null;
@@ -458,7 +605,7 @@ io.on('connection', (socket) => {
     socket.join('tv');
     state.tv = { connected: true, ready: false, message: 'TV koblet til' };
     socket.emit('state', publicState(true));
-    socket.emit('spotifyTracks', quiz.questions.map((q, i) => q.media.kind === 'spotify' ? { i, track: q.media.track } : null).filter(Boolean));
+    socket.emit('spotifyTracks', spotifyTrackList());
     socket.emit('youtubeIds', youtubeIds());
     broadcast();
     socket.on('tvStatus', (s) => { state.tv = { connected: true, ...s }; broadcast(); });
@@ -538,14 +685,16 @@ io.on('connection', (socket) => {
       try {
         clearAuto(); clearDeadline(); quiz = loadQuiz(); state.resolved = {}; state.ytCheck = {}; state.qIndex = -1; state.phase = 'lobby';
         io.to('tv').emit('youtubeIds', youtubeIds());
-        io.to('tv').emit('spotifyTracks', quiz.questions.map((q, i) => q.media.kind === 'spotify' ? { i, track: q.media.track } : null).filter(Boolean));
+        io.to('tv').emit('spotifyTracks', spotifyTrackList());
         socket.emit('toast', `Quiz lastet (${quiz.questions.length} spørsmål)`);
+        playlistGen = {}; expandPlaylists();
       } catch (e) { socket.emit('toast', 'Feil i quiz.json: ' + e.message); }
       broadcast();
     });
     socket.on('resetGame', () => {
       for (const t of Object.values(state.teams)) { t.score = 0; t.jokerRound = null; }
       clearDeadline(); clearAuto(); state.qIndex = -1; state.phase = 'lobby'; broadcast();
+      expandPlaylists();   // nye tilfeldige låter i spilleliste-rundene
     });
     return;
   }
@@ -604,9 +753,13 @@ io.on('connection', (socket) => {
   });
 
   // Autopilot: hvilken som helst mobil kan starte quizen (og spille på nytt etter slutt)
-  socket.on('autoStart', () => {
+  socket.on('autoStart', async () => {
     if (!quiz.auto || !mine() || !['lobby', 'end'].includes(state.phase)) return;
-    if (state.phase === 'end') for (const x of Object.values(state.teams)) { x.score = 0; x.jokerRound = null; }
+    if (state.phase === 'end') {
+      for (const x of Object.values(state.teams)) { x.score = 0; x.jokerRound = null; }
+      await expandPlaylists();   // nye tilfeldige låter i spilleliste-rundene
+    } else await expanding;     // vent hvis rundene fortsatt lages
+    if (!['lobby', 'end'].includes(state.phase)) return;
     loadQuestion(0);
   });
 
@@ -622,6 +775,7 @@ io.on('connection', (socket) => {
 });
 
 server.listen(PORT, () => {
+  expandPlaylists();
   console.log(`\n  Partyquiz kjører! (${path.basename(QUIZ_FILE)}${quiz.auto ? ' – autopilot, ingen quizmaster' : ''})\n`);
   console.log(`  TV (åpne på PC-en, koble til TV):  http://localhost:${PORT}/tv`);
   console.log(`  Quizmaster (PC eller mobil):       http://${lanAddress()}:${PORT}/host`);

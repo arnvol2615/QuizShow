@@ -190,3 +190,4 @@ body.play { min-height: 100vh; display: flex; flex-direction: column; }
 .pmap { height: 52vh; width: 100%; border-radius: 12px; overflow: hidden; }
 /* Lagenes etiketter til venstre for nålen, fasit til høyre – så de ikke dekker hverandre */
 .pin:not(.truth) .pin-label { left: auto; right: 14px; }
+.playlist-info { margin-top: 1vw; font-size: 1.1vw; color: var(--muted); max-width: 80%; text-align: center; }

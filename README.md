@@ -72,6 +72,27 @@ Rediger fila og trykk **Last quiz.json på nytt** i quizmasterpanelet. En quiz b
 
 Andre felter: `text` (spørsmålet), `timer` (sekunder), `hint` (vises bare for quizmaster), `speedBonus` (true/false).
 
+### Spilleliste- og søkerunder (automatiske alternativer)
+
+En runde kan lages automatisk fra Spotify – du skriver ingen spørsmål selv, og det blir nye tilfeldige låter hver gang
+(ved oppstart, «Spill igjen», nullstilling og «Last quiz på nytt»):
+
+```json
+{ "name": "80-tallet", "search": "year:1980-1989", "count": 5, "ask": "mix", "start": 30 }
+{ "name": "Vår spilleliste", "playlist": "https://open.spotify.com/playlist/...", "count": 6, "ask": "mix" }
+```
+
+- `playlist`: lenke til en spilleliste (Del → Kopier lenke i Spotify-appen), **eller** `search`: Spotify-søk,
+  f.eks. `year:1980-1989`, `year:2000-2009 genre:pop` eller `artist:ABBA`.
+- `ask`: `title` (hvilken låt?), `artist`, `year` eller `mix` (veksler). Gale alternativer hentes fra andre låter i samme liste/søk,
+  årstall lages rundt riktig år.
+- `count` (antall spørsmål), `start` (sekunder inn i låta, standard 30), `clip` (klipplengde).
+- Status vises på TV-en i lobbyen. Runden hoppes over hvis Spotify ikke er innlogget eller lista ikke finnes.
+- **Begrensninger:** Spotifys *egne* redaksjonelle spillelister (f.eks. «All Out 80s», «Today's Top Hits») er sperret for nye
+  Spotify-apper – lag en egen kopi (… → Legg til i annen spilleliste) eller bruk en spilleliste en person har laget.
+  Private spillelister krever at du logger inn på nytt på TV-siden (Bytt / logg ut av Spotify).
+  Spotify oppgir ofte året for remaster/samleplate, så årstallsspørsmål kan bomme for eldre låter.
+
 **Tips til «forkledde» låter i Spotify:** søk etter *Karaoke version*, *Instrumental*, *Rockabye Baby*,
 *Vitamin String Quartet*, *Postmodern Jukebox*, *Hayseed Dixie*, *8-bit*, *slowed + reverb*.
 

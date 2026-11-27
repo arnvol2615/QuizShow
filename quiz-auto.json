@@ -129,6 +129,22 @@
       ]
     },
     {
+      "name": "80-tallet",
+      "info": "Tilfeldige 80-tallslåter fra Spotify – nye låter hver gang dere spiller!",
+      "search": "year:1980-1989",
+      "count": 5,
+      "ask": "mix",
+      "start": 30
+    },
+    {
+      "name": "Vår spilleliste",
+      "info": "Låter fra spillelista vår – gjett tittel, artist eller år.",
+      "playlist": "",
+      "count": 6,
+      "ask": "mix",
+      "start": 30
+    },
+    {
       "name": "Musikkvideo uten lyd",
       "info": "Se – ikke hør! Hvilken låt er det?",
       "questions": [

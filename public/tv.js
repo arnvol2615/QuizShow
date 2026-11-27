@@ -135,6 +135,8 @@ function initSpotify() {
       player.addListener('account_error', () => { status('Spotify Premium kreves', false); ready(); });
       player.addListener('playback_error', ({ message }) => {
         if (/not allowed/i.test(message)) { console.warn('Spotify:', message); return; } // ufarlig (pause når ingenting spiller)
+        // Spotify har sluppet låta (f.eks. etter lang pause) – last den på nytt neste gang
+        if (/no list was loaded/i.test(message)) { console.warn('Spotify:', message); spPrepared = null; return; }
         status('Spotify-avspillingsfeil: ' + message);
       });
       player.addListener('player_state_changed', (s) => {
@@ -180,7 +182,7 @@ async function spPrepare(uri, startSec) {
   // Vent til akkurat den nye låta spiller – ikke bare "noe" spiller
   const started = spWaitPlaying(5000, uri);
   await api('PUT', `/me/player/play?device_id=${deviceId}`, { uris: [uri], position_ms: Math.round(startSec * 1000) });
-  if (!(await started)) { await player.pause().catch(() => {}); await player.setVolume(VOLUME); status('Spotify startet ikke låta – prøv igjen'); return; }
+  if (!(await started)) { if (spPlaying) await player.pause().catch(() => {}); await player.setVolume(VOLUME); status('Spotify startet ikke låta – prøv igjen'); return; }
   await player.pause();
   await player.seek(Math.round(startSec * 1000));
   await sleep(250);
@@ -191,7 +193,8 @@ async function spPrepare(uri, startSec) {
 }
 async function spPlay(uri, startSec, duration) {
   if (!spOk() || !uri) return;
-  if (spPrepared !== uri) await spPrepare(uri, startSec);
+  // Sjekk at låta faktisk fortsatt er lastet i spilleren – Spotify kan ha sluppet den
+  if (spPrepared !== uri || !(await spHasTrack(uri))) await spPrepare(uri, startSec);
   if (spPrepared !== uri) return;   // klarte ikke å laste låta
   clearTimeout(spTimer);
   await player.seek(Math.round(startSec * 1000));
@@ -199,12 +202,25 @@ async function spPlay(uri, startSec, duration) {
   await player.resume();
   await playing;                               // tidtaking starter når lyden faktisk spiller
   socket.emit('clipStarted');
-  if (duration) spTimer = setTimeout(() => player.pause(), duration * 1000);
+  if (duration) spTimer = setTimeout(() => { if (spPlaying) player.pause().catch(() => {}); }, duration * 1000);
+}
+async function spHasTrack(uri) {
+  const st = await player.getCurrentState().catch(() => null);
+  const t = st?.track_window?.current_track;
+  return !!t && [t.uri, t.linked_from?.uri].includes(uri);
 }
 // Spotify gir "The operation is not allowed" hvis man pauser noe som ikke spiller
 // eller fortsetter uten at en låt er lastet – derfor sjekker vi først.
 function spPause() { clearTimeout(spTimer); if (spOk() && spPlaying) player.pause().catch(() => {}); }
-function spResume() { clearTimeout(spTimer); if (spOk() && spPrepared && !spPlaying) player.resume().catch(() => {}); }
+function spResume() {
+  clearTimeout(spTimer);
+  if (!spOk() || !spPrepared || spPlaying) return;
+  const uri = spPrepared;
+  spQueue(async () => {
+    if (await spHasTrack(uri)) await player.resume().catch(() => {});
+    else await spPlay(uri, S?.question?.media?.start || 0, null);   // låta var sluppet – last og spill på nytt
+  });
+}
 
 async function resolveTracks() {
   if (!spOk() || !spotifyTracks.length) return;

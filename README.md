@@ -56,6 +56,7 @@ Rediger fila og trykk **Last quiz.json på nytt** i quizmasterpanelet. En quiz b
 | Spotify | `{ "kind": "spotify", "track": "a-ha Take On Me", "start": 0, "steps": [1, 3, 5] }` | `track` = søketekst, `spotify:track:ID` eller en `open.spotify.com/track/...`-lenke. `steps` = klipplengder i sekunder. |
 | YouTube | `{ "kind": "youtube", "id": "jofNR_WkoCE", "start": 30, "end": 60, "mute": true, "rate": 0.5, "steps": [4, 8] }` | `id` er koden etter `watch?v=`. `mute` = uten lyd (lyden slås på ved fasit). `rate` = 0.25–2. |
 | Bilde | `{ "kind": "image", "src": "/media/bilde.jpg", "reveal": "zoom", "levels": 5 }` | `reveal`: `zoom` (med `zoom`: 8 og `focus`: [x, y] 0–1), `pixelate`, `blur`, `blocks`, `silhouette` (krever PNG med gjennomsiktig bakgrunn) eller `none`. Egne bilder legges i `public/media/`. |
+| Satellitt | `{ "kind": "satellite", "lat": 48.858, "lon": 2.294, "zoomFrom": 19, "zoomTo": 13, "levels": 5 }` | Flyfoto (gratis, Esri) som zoomer ett steg per nivå fra `zoomFrom` til `zoomTo` (2 = hele jorda, 19 = hustak). Lavt → høyt = zoom **inn** mot landemerket (fint for «Fra lufta»), høyt → lavt = zoom **ut** fra et nærbilde. Koordinater: høyreklikk i Google Maps / OpenStreetMap og kopier. |
 | Ingen | (utelat `media`) | Teksten i `text` vises stort på TV-en – fint til emoji-rebus. |
 
 ### Svarmodus (`mode`)
@@ -66,6 +67,7 @@ Rediger fila og trykk **Last quiz.json på nytt** i quizmasterpanelet. En quiz b
 | `choice` (standard når `choices` finnes) | `choices`, `correct` (0 = første) | `points` + 1 i fartsbonus til raskeste riktige |
 | `text` | `answer`, `accept` (alternative svar) | `points`. Retting tåler små skrivefeil; quizmaster kan overstyre. |
 | `number` | `answer` (tall eller `"auto:year"` = Spotify-utgivelsesår), `unit` | Nærmeste lag får `points`, eksakt svar +1 |
+| `map` (kartnål) | `answer` (stedsnavn), `location`: [lat, lon] (utelates for satellitt – da brukes bildets sted), `mapView`: `{ "center": [65, 14], "zoom": 4 }` (startutsnitt på mobilen, f.eks. Norge) | Lagene setter en nål på et kart på mobilen. TV-en viser alle nålene, fasit og avstand i km. Nærmeste lag får `points` (autopilot: etter plassering) |
 | `oral` | `answer` | Gis manuelt |
 
 Andre felter: `text` (spørsmålet), `timer` (sekunder), `hint` (vises bare for quizmaster), `speedBonus` (true/false).
@@ -84,6 +86,7 @@ lagene blir med via QR, **en mobil trykker «Start quiz»**, og så går rundein
 
 - Alle spørsmål er flervalg (4 alternativer). Ett svar per lag – det kan ikke endres.
 - **Fartspoeng:** riktig svar gir 100 p ved umiddelbart svar, ned mot 50 p når tiden er ute. Jokeren dobler.
+- **Kartnål** (`"mode": "map"`) poengsettes på samme måte som gjetting: nærmest først.
 - **Gjett tallet** (`"mode": "number"`, f.eks. lengde/vekt/høyde): lagene skriver et tall, og poeng gis etter
   plassering – nærmest får mest (4 lag: 100 / 75 / 50 / 25), likt avvik deler plass, eksakt svar gir +20 %. Standardtid 30 s.
 - Nedtellingen starter først når låta/videoen faktisk spiller (svarknappene er låst til da). Bilder blir tydeligere mens tiden går.

@@ -20,6 +20,8 @@ const server = http.createServer(app);
 const io = new Server(server);
 
 app.use(express.static(path.join(__dirname, 'public')));
+// Leaflet (kart) serveres lokalt fra node_modules
+app.use('/leaflet', express.static(path.join(__dirname, 'node_modules', 'leaflet', 'dist')));
 
 // ---------- Spotify-innlogging (deles mellom 127.0.0.1 og localhost) ----------
 // Spotify krever redirect til 127.0.0.1, mens YouTube blokkerer mange videoer på IP-adresser
@@ -71,8 +73,8 @@ const asArray = (p, fallback) => Array.isArray(p) ? p.map(Number) : (p != null ?
 function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
   const media = { kind: 'none', ...(q.media || {}) };
   let steps = [];
-  const autoNumber = auto && q.mode === 'number';
-  const autoTimer = auto ? (Number(q.timer) || (autoNumber ? Math.max(30, auto.timer) : auto.timer)) : 0;
+  const autoFree = auto && (q.mode === 'number' || q.mode === 'map');   // fritt svar i autopilot
+  const autoTimer = auto ? (Number(q.timer) || (autoFree ? Math.max(30, auto.timer) : auto.timer)) : 0;
   if (media.kind === 'spotify') steps = asArray(media.steps, [auto ? autoTimer : 10]);
   else if (media.kind === 'youtube') {
     const len = media.end ? Math.max(1, media.end - (media.start || 0)) : 15;
@@ -81,9 +83,20 @@ function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
     const reveal = media.reveal || 'none';
     const n = reveal === 'none' || reveal === 'silhouette' ? 1 : (Number(media.levels) || 5);
     steps = Array.from({ length: n }, (_, i) => i + 1);
+  } else if (media.kind === 'satellite') {
+    // Satellittbilde som zoomer ut steg for steg: { lat, lon, zoomFrom, zoomTo, levels }
+    media.zoomFrom = Number(media.zoomFrom) || 18;
+    media.zoomTo = Number(media.zoomTo) || 11;
+    const n = Math.max(1, Number(media.levels) || 5);
+    steps = Array.from({ length: n }, (_, i) => i + 1);
   }
-  // Autopilot: flervalg med fartspoeng, eller gjett et tall (poeng etter hvor nært)
-  const mode = auto ? (autoNumber ? 'number' : 'choice') : (q.mode || (media.kind === 'spotify' ? 'buzz' : q.choices ? 'choice' : 'oral'));
+  // Fasit-sted for kartspørsmål: "location": [lat, lon] (satellitt-spørsmål bruker bildets sted)
+  const location = Array.isArray(q.location) ? q.location.map(Number)
+    : media.kind === 'satellite' && media.lat != null ? [Number(media.lat), Number(media.lon)] : null;
+  // Autopilot: flervalg med fartspoeng, eller fritt svar (tall/kartnål) med poeng etter plassering
+  const mode = auto ? (autoFree ? q.mode : 'choice')
+    : (q.mode || (q.choices ? 'choice' : media.kind === 'spotify' || media.kind === 'satellite' ? 'buzz' : 'oral'));
+  const nPts = Math.min(steps.length, 5);   // buzz med steg: f.eks. 3/2/1 eller 5/4/3/2/1
   return {
     roundIndex, round: round.name, roundInfo: round.info || '', hideScores: !!round.hideScores, firstInRound,
     text: q.text || '',
@@ -95,9 +108,11 @@ function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
     answer: q.answer ?? '',             // fasit (tekst / tall / "auto:year")
     accept: q.accept || [],
     unit: q.unit || '',
-    points: auto ? [auto.maxPoints] : asArray(q.points, mode === 'buzz' && steps.length > 1 ? [3, 2, 1] : [2]),
+    points: auto ? [auto.maxPoints] : asArray(q.points, mode === 'buzz' && steps.length > 1 ? Array.from({ length: nPts }, (_, i) => nPts - i) : [2]),
     speedBonus: q.speedBonus ?? (mode === 'choice'),
-    timer: auto ? autoTimer : (Number(q.timer) || (mode === 'choice' ? 20 : mode === 'text' || mode === 'number' ? 40 : 0)),
+    timer: auto ? autoTimer : (Number(q.timer) || (mode === 'choice' ? 20 : mode === 'text' || mode === 'number' ? 40 : mode === 'map' ? 45 : 0)),
+    location,                           // [lat, lon] for kartspørsmål
+    mapView: q.mapView || null,         // startvisning på mobilkartet: { center: [lat, lon], zoom }
     hint: q.hint || '',
   };
 }
@@ -152,6 +167,7 @@ function targetValue(q, i = state.qIndex) {
 }
 function displayAnswer(q, i = state.qIndex) {
   if (q.mode === 'choice' && q.choices) return q.choices[q.correct] ?? '';
+  if (q.mode === 'map') return q.answer || (q.location ? q.location.map(x => x.toFixed(3)).join(', ') : '?');
   const v = targetValue(q, i);
   const r = state.resolved[i];
   if (q.answer === 'auto:year') return `${v ?? '?'}${r ? ` – ${r.artist}: ${r.name}` : ''}`;
@@ -175,18 +191,28 @@ function isCorrect(q, a) {
   if (q.mode === 'text') return autoCorrectText(q, a.value);
   return null;
 }
+// Avstand mellom to punkter på jorda i km
+function haversine([la1, lo1], [la2, lo2]) {
+  const r = Math.PI / 180;
+  const a = Math.sin((la2 - la1) * r / 2) ** 2 + Math.cos(la1 * r) * Math.cos(la2 * r) * Math.sin((lo2 - lo1) * r / 2) ** 2;
+  return 6371 * 2 * Math.asin(Math.min(1, Math.sqrt(a)));
+}
+// Hvor langt et svar bommer: tallforskjell (tall) eller km (kart). NaN hvis det ikke kan måles.
+function distanceOf(q, value, i = state.qIndex) {
+  if (q.mode === 'map') return q.location && Array.isArray(value) ? haversine(value, q.location) : NaN;
+  const target = Number(targetValue(q, i)), v = Number(value);
+  return Number.isFinite(target) && Number.isFinite(v) ? Math.abs(v - target) : NaN;
+}
 function numberWinners(q) {
-  const target = Number(targetValue(q));
-  if (!Number.isFinite(target)) return [];
   let best = Infinity, ids = [];
   for (const [id, a] of Object.entries(state.answers)) {
-    const v = Number(a.value);
-    if (!Number.isFinite(v)) continue;
-    const diff = Math.abs(v - target);
+    const diff = distanceOf(q, a.value);
+    if (!Number.isFinite(diff)) continue;
     if (diff < best) { best = diff; ids = [id]; } else if (diff === best) ids.push(id);
   }
   return ids;
 }
+const isMeasured = (q) => q.mode === 'number' || q.mode === 'map';
 
 function award(teamId, pts) {
   const t = state.teams[teamId]; const q = cur();
@@ -210,21 +236,19 @@ function scoreQuestion() {
     }
     return;
   }
-  if (quiz.auto && q.mode === 'number') {
-    // Gjetting etter rangering: nærmeste får mest, nest nærmeste litt mindre osv.
+  if (quiz.auto && isMeasured(q)) {
+    // Gjetting (tall eller kartnål) etter rangering: nærmeste får mest, nest nærmeste litt mindre osv.
     // Poeng = maks × (antall lag − plass) / antall lag, f.eks. 4 lag: 100 / 75 / 50 / 25.
-    // Like langt unna = samme plass. Helt eksakt svar gir 20 % bonus.
-    const target = Number(targetValue(q));
-    if (!Number.isFinite(target)) return;
+    // Like langt unna = samme plass. Helt eksakt tall gir 20 % bonus.
     const list = Object.entries(state.answers)
-      .map(([id, a]) => ({ id, v: Number(a.value) }))
-      .filter(x => Number.isFinite(x.v))
-      .map(x => ({ ...x, diff: Math.abs(x.v - target) }))
+      .map(([id, a]) => ({ id, diff: distanceOf(q, a.value) }))
+      .filter(x => Number.isFinite(x.diff))
+      .map(x => q.mode === 'map' ? { ...x, diff: Math.round(x.diff) } : x)   // kart: like på hele km
       .sort((x, y) => x.diff - y.diff);
     const n = Math.max(list.length, Object.values(state.teams).filter(t => t.connected).length);
     list.forEach((x, i) => {
       const place = list.findIndex(y => y.diff === x.diff);   // delt plass ved likt avvik
-      const pts = Math.round(base * (n - place) / n) + (x.diff === 0 ? Math.round(base * 0.2) : 0);
+      const pts = Math.round(base * (n - place) / n) + (x.diff === 0 && q.mode === 'number' ? Math.round(base * 0.2) : 0);
       if (pts > 0) award(x.id, pts);
     });
     return;
@@ -232,9 +256,9 @@ function scoreQuestion() {
   if (q.mode === 'choice' || q.mode === 'text') {
     const correct = Object.entries(state.answers).filter(([, a]) => isCorrect(q, a)).sort((x, y) => x[1].at - y[1].at);
     correct.forEach(([id], i) => award(id, base + (q.speedBonus && i === 0 ? 1 : 0)));
-  } else if (q.mode === 'number') {
-    const target = Number(targetValue(q));
-    for (const id of numberWinners(q)) award(id, base + (Number(state.answers[id].value) === target ? 1 : 0));
+  } else if (isMeasured(q)) {
+    // Nærmeste vinner; eksakt tall gir +1
+    for (const id of numberWinners(q)) award(id, base + (q.mode === 'number' && distanceOf(q, state.answers[id].value) === 0 ? 1 : 0));
   }
 }
 
@@ -268,12 +292,15 @@ function publicState(forTv) {
       roundNo: q.roundIndex + 1, roundCount: quiz.rounds.length,
       text: q.text, mode: q.mode, choices: q.choices, steps: q.steps, points: q.points, unit: q.unit, timer: q.timer,
       mediaKind: q.media.kind,
+      mapView: q.mode === 'map' ? q.mapView : null,
+      location: state.phase === 'reveal' ? q.location : null,
       answer: state.phase === 'reveal' ? displayAnswer(q) : null,
       correct: state.phase === 'reveal' ? q.correct : null,
       answers: showAnswers ? Object.fromEntries(Object.entries(state.answers).map(([id, a]) => [id, {
         value: a.value, correct: state.phase === 'reveal' ? isCorrect(q, a) : null,
+        dist: state.phase === 'reveal' && isMeasured(q) ? distanceOf(q, a.value) : null,
       }])) : null,
-      winners: state.phase === 'reveal' && q.mode === 'number' ? numberWinners(q) : null,
+      winners: state.phase === 'reveal' && isMeasured(q) ? numberWinners(q) : null,
       awarded: state.phase === 'reveal' ? state.awarded : null,
     };
     if (forTv) {
@@ -293,8 +320,9 @@ function hostState() {
     current: q ? { ...q, display: displayAnswer(q), resolved: state.resolved[state.qIndex] || null, ytCheck: q.media.kind === 'youtube' ? (state.ytCheck[q.media.id] || null) : null } : null,
     hostAnswers: Object.fromEntries(Object.entries(state.answers).map(([id, a]) => [id, {
       value: a.value, at: a.at - state.openedAt, override: a.override ?? null, auto: q ? isCorrect(q, { ...a, override: null }) : null,
+      dist: q && isMeasured(q) ? distanceOf(q, a.value) : null,
     }])),
-    numberWinners: q?.mode === 'number' ? numberWinners(q) : [],
+    numberWinners: q && isMeasured(q) ? numberWinners(q) : [],
   };
 }
 function broadcast() {
@@ -324,7 +352,7 @@ function startDeadline() {
   clearTimeout(deadlineTimer);
   deadlineTimer = setTimeout(() => { state.deadline = 0; reveal(); }, secs * 1000);
   // Bilder avsløres gradvis mens tiden går
-  if (q.media.kind === 'image' && q.steps.length > 1) {
+  if ((q.media.kind === 'image' || q.media.kind === 'satellite') && q.steps.length > 1) {
     for (let k = 1; k < q.steps.length; k++) after(secs * k / q.steps.length, () => {
       if (state.phase === 'question') { state.step = k; broadcast(); }
     });
@@ -364,7 +392,7 @@ function loadQuestion(i, skipIntro = false) {
   state.qIndex = i;
   const q = cur();
   state.phase = q.firstInRound && !skipIntro ? 'roundIntro' : 'question';
-  state.step = (q.media.kind === 'image' || q.media.kind === 'none') ? 0 : -1;
+  state.step = ['image', 'satellite', 'none'].includes(q.media.kind) ? 0 : -1;
   state.playing = false;
   state.buzz = null;
   state.lockedOut = [];
@@ -554,11 +582,17 @@ io.on('connection', (socket) => {
 
   socket.on('answer', (value, ack) => {
     const t = mine(); const q = cur();
-    if (!t || !q || state.phase !== 'question' || !['choice', 'text', 'number'].includes(q.mode)) return ack?.({ error: 'Svar er stengt' });
+    if (!t || !q || state.phase !== 'question' || !['choice', 'text', 'number', 'map'].includes(q.mode)) return ack?.({ error: 'Svar er stengt' });
     let v = value;
     if (q.mode === 'choice') { v = Number(value); if (!(v >= 0 && v < (q.choices?.length || 0))) return; }
     if (q.mode === 'text') v = String(value ?? '').trim().slice(0, 80);
     if (q.mode === 'number') { v = Number(String(value).replace(',', '.').replace(/\s/g, '')); if (!Number.isFinite(v)) return ack?.({ error: 'Skriv et tall' }); }
+    if (q.mode === 'map') {
+      const lat = Number(value?.lat), lon = Number(value?.lon);
+      if (!(Math.abs(lat) <= 90 && Number.isFinite(lon))) return ack?.({ error: 'Sett en nål på kartet' });
+      const wrapped = ((lon + 180) % 360 + 360) % 360 - 180;   // kartet kan være scrollet rundt jorda
+      v = [Math.round(lat * 1e5) / 1e5, Math.round(wrapped * 1e5) / 1e5];
+    }
     const prev = state.answers[t.id];
     if (quiz.auto && prev) return ack?.({ error: 'Du har allerede svart' });
     if (state.waitingMedia) return ack?.({ error: 'Vent til klippet starter' });

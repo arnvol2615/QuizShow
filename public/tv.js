@@ -397,7 +397,67 @@ function drawImageStage(media, level, total, full) {
   }
   ctx.restore();
 }
-window.addEventListener('resize', () => render());
+window.addEventListener('resize', () => { satMap?.invalidateSize(); resMap?.invalidateSize(); render(); });
+
+// =====================================================================
+// Kart: satellitt som zoomer ut, og resultatkart med lagenes nåler
+// =====================================================================
+let satMap = null, satKey = '';
+// Begge retninger virker: zoomFrom > zoomTo = zoom ut (tett på → oversikt),
+// zoomFrom < zoomTo = zoom inn (oversikt → landemerket).
+function satZoom(m, level, total, reveal) {
+  if (reveal) return m.zoomTo > m.zoomFrom ? m.zoomTo : Math.max(2, m.zoomTo - 2);   // fasit: landemerket / litt mer oversikt
+  return total > 1 ? m.zoomFrom - (m.zoomFrom - m.zoomTo) * level / (total - 1) : m.zoomFrom;
+}
+function renderSatellite(q, show, reveal) {
+  $('satMap').classList.toggle('hidden', !show);
+  if (!show) return;
+  const m = q.media;
+  if (!satMap) satMap = makeMap('satMap', 'sat', false);
+  const z = satZoom(m, Math.max(0, S.step), q.steps.length, reveal);
+  const key = S.qIndex + ':' + z;
+  if (key === satKey) return;
+  const first = !satKey.startsWith(S.qIndex + ':');
+  satKey = key;
+  satMap.invalidateSize();
+  if (first) satMap.setView([m.lat, m.lon], z, { animate: false });
+  else satMap.flyTo([m.lat, m.lon], z, { duration: 2.5 });
+}
+
+let resMap = null, resLayer = null, resKey = '';
+function renderResults(q, show) {
+  $('resMap').classList.toggle('hidden', !show);
+  if (!show) return;
+  if (!resMap) { resMap = makeMap('resMap', 'osm', false); resLayer = L.layerGroup().addTo(resMap); }
+  const key = JSON.stringify([S.qIndex, S.phase, q.answers, q.location]);
+  if (key === resKey) return;
+  resKey = key;
+  resMap.invalidateSize();
+  resLayer.clearLayers();
+  const truth = q.location, pts = [];
+  S.teams.forEach((t, i) => {
+    const a = q.answers?.[t.id];
+    if (!a || !Array.isArray(a.value)) return;
+    const color = TEAM_COLORS[i % TEAM_COLORS.length];
+    pts.push(a.value);
+    if (truth) L.polyline([a.value, truth], { color, weight: 3, dashArray: '6 8', opacity: 0.9 }).addTo(resLayer);
+    const win = (q.winners || []).includes(t.id);
+    L.marker(a.value, { icon: pinIcon(esc(t.name) + (a.dist != null ? ' · ' + fmtKm(a.dist) : ''), color, win ? 'win' : '') }).addTo(resLayer);
+  });
+  if (truth) {
+    pts.push(truth);
+    L.marker(truth, { icon: pinIcon('⭐ ' + esc(q.answer || 'Fasit'), '#fff', 'truth'), zIndexOffset: 1000 }).addTo(resLayer);
+  }
+  // Tilpass utsnittet etter at scenen har fått endelig størrelse (bunnteksten endres i samme runde)
+  const fit = () => {
+    resMap.invalidateSize();
+    if (pts.length > 1) resMap.fitBounds(pts, { padding: [60, 60], maxZoom: 13 });
+    else if (pts.length) resMap.setView(pts[0], 6);
+    else resMap.setView([30, 10], 2);
+  };
+  fit();
+  setTimeout(fit, 120);
+}
 
 // =====================================================================
 // Medier for gjeldende spørsmål
@@ -499,15 +559,20 @@ function render() {
   const inQuestion = q && !['lobby', 'roundIntro', 'end'].includes(phase);
   const showAnswerGrid = ['answers', 'reveal'].includes(phase) && q && ['choice', 'text', 'number'].includes(q.mode);
 
+  // Kartsvar: resultatkartet tar over scenen når svarene vises / ved fasit
+  const mapResults = inQuestion && q.mode === 'map' && ['answers', 'reveal'].includes(phase);
+
   // Media-elementer (persistente, så videoen ikke lastes på nytt)
-  const showYt = inQuestion && kind === 'youtube' && !(phase === 'answers');
+  const showYt = inQuestion && kind === 'youtube' && !(phase === 'answers') && !mapResults;
   $('ytWrap').classList.toggle('hidden', !showYt);
   $('ytMask').classList.toggle('hidden', phase === 'reveal');
   $('ytCurtain').classList.toggle('hidden', ytPlaying || ytHasPlayed || phase === 'reveal');
-  const showImg = inQuestion && kind === 'image' && phase !== 'answers';
+  const showImg = inQuestion && kind === 'image' && phase !== 'answers' && !mapResults;
   $('imgCanvas').classList.toggle('hidden', !showImg);
   if (showImg) drawImageStage(q.media, Math.max(0, S.step), q.steps.length, phase === 'reveal');
-  $('stage').classList.toggle('compact', inQuestion && (kind === 'none' || kind === 'spotify') && !showAnswerGrid);
+  renderSatellite(q, inQuestion && kind === 'satellite' && phase !== 'answers' && !mapResults, phase === 'reveal');
+  renderResults(q, mapResults);
+  $('stage').classList.toggle('compact', inQuestion && (kind === 'none' || kind === 'spotify') && !showAnswerGrid && !mapResults);
 
   // Bygg innholdet i midlertidige strenger og bytt bare ut det som faktisk endres
   // (ellers starter animasjoner på nytt ved hver oppdatering)
@@ -552,7 +617,7 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot) {
       <div class="tv-qnum">Spørsmål ${S.qIndex + 1} av ${S.qCount}</div>
       ${q.text ? `<div class="tv-qtext ${kind === 'none' && !q.choices ? ([...q.text].length <= 12 ? 'huge' : 'large') : ''}">${esc(q.text)}</div>` : ''}`;
 
-    const visual = kind === 'image' || kind === 'youtube';
+    const visual = kind === 'image' || kind === 'youtube' || kind === 'satellite';
     if (showAnswerGrid && !(phase === 'reveal' && visual)) {
       dyn.innerHTML = answerGrid(q);
     } else if (kind === 'spotify' && phase !== 'reveal') {
@@ -565,17 +630,18 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot) {
       if (!showAnswerGrid && kind !== 'youtube' && kind !== 'image') dyn.innerHTML = cover;
       foot.innerHTML = `<div class="answer">${esc(q.answer)}</div>
         ${kind === 'spotify' && r && q.mode !== 'number' ? `<div class="muted" style="font-size:1.4vw">${esc(r.artist)} – ${esc(r.name)} (${esc(r.year)})</div>` : ''}
-        ${showAnswerGrid && visual ? resultChips(q) : awardLine(q)}
+        ${(showAnswerGrid && visual) || q.mode === 'map' ? resultChips(q) : awardLine(q)}
         ${S.autoNextAt ? `<div class="auto-count">${S.qIndex + 1 < S.qCount ? 'Neste spørsmål' : 'Resultat'} om <span data-countdown></span> s</div>` : ''}`;
     } else if (q.mode === 'buzz') {
-      foot.innerHTML = kind === 'spotify' || kind === 'youtube' || (kind === 'image' && q.steps.length > 1) ? `<div class="steps">${q.steps.map((sec, i) => `
-        <div class="step ${i <= S.step ? 'done' : ''}"><div><b>${kind === 'image' ? i + 1 : sec + 's'}</b>${q.points[i] ?? q.points.at(-1)} p</div></div>`).join('')}</div>`
+      const levels = kind === 'image' || kind === 'satellite';
+      foot.innerHTML = kind === 'spotify' || kind === 'youtube' || (levels && q.steps.length > 1) ? `<div class="steps">${q.steps.map((sec, i) => `
+        <div class="step ${i <= S.step ? 'done' : ''}"><div><b>${levels ? i + 1 : sec + 's'}</b>${q.points[i] ?? q.points.at(-1)} p</div></div>`).join('')}</div>`
         : `<div class="muted" style="font-size:1.6vw">Buzz når dere vet svaret!</div>`;
     } else if (q.mode === 'choice' && phase !== 'answers') {
       foot.innerHTML = `<div class="choices">${q.choices.map((c, i) => `<div class="choice c${i}"><b>${LETTERS[i]}</b> ${esc(c)}</div>`).join('')}</div>
         <div class="answered">${S.answeredBy.length} av ${S.teams.length} lag har svart</div>`;
-    } else if (q.mode === 'text' || q.mode === 'number') {
-      foot.innerHTML = phase === 'answers' ? '' : `<div class="answered">${phase === 'closed' ? '🔒 Svarene er låst' : '📱 Svar på mobilen'} · ${S.answeredBy.length} av ${S.teams.length} lag har svart</div>`;
+    } else if (q.mode === 'text' || q.mode === 'number' || q.mode === 'map') {
+      foot.innerHTML = phase === 'answers' ? '' : `<div class="answered">${phase === 'closed' ? '🔒 Svarene er låst' : q.mode === 'map' ? '📍 Sett en nål på kartet på mobilen' : '📱 Svar på mobilen'} · ${S.answeredBy.length} av ${S.teams.length} lag har svart</div>`;
     } else if (q.mode === 'oral') {
       foot.innerHTML = `<div class="muted" style="font-size:1.6vw">Svar muntlig eller på papir</div>`;
     }
@@ -632,9 +698,12 @@ function resultChips(q) {
   const ans = q.answers || {}, aw = q.awarded || {};
   const ids = S.teams.map(t => t.id).filter(id => ans[id]);
   if (!ids.length) return '';
+  const measured = q.mode === 'number' || q.mode === 'map';
+  if (q.mode === 'map') ids.sort((x, y) => (ans[x].dist ?? Infinity) - (ans[y].dist ?? Infinity));   // nærmest først
   return `<div class="awards">${ids.map(id => {
-    const ok = q.mode === 'number' ? (q.winners || []).includes(id) : ans[id].correct;
-    return `<span class="${ok ? 'chip-right' : 'chip-wrong'}">${esc(teamName(id))}: ${esc(fmtAnswer(q, ans[id].value))}${aw[id] ? ` <b>+${aw[id]}</b>` : ''}</span>`;
+    const ok = measured ? (q.winners || []).includes(id) : ans[id].correct;
+    const val = q.mode === 'map' ? fmtKm(ans[id].dist) : fmtAnswer(q, ans[id].value);
+    return `<span class="${ok ? 'chip-right' : 'chip-wrong'}">${esc(teamName(id))}: ${esc(val)}${aw[id] ? ` <b>+${aw[id]}</b>` : ''}</span>`;
   }).join('')}</div>`;
 }
 function awardLine(q) {

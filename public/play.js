@@ -8,6 +8,8 @@ let S = null, clockOffset = 0;
 let myAnswer = null;          // eget svar på gjeldende spørsmål
 let answerQ = -1;             // hvilket spørsmål myAnswer gjelder
 let viewKey = '';
+let pmap = null;              // Leaflet-kart for kartspørsmål
+let pendingPin = null;        // { q, lat, lon } – nål satt, men ikke sendt
 
 function showGame(on) {
   $('join').classList.toggle('hidden', on);
@@ -73,12 +75,13 @@ function render() {
   } else tm.classList.add('hidden');
 
   const phase = S.phase, mode = q?.mode;
-  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia].join('|');
+  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
   if (key === viewKey) return;     // ikke tegn på nytt (bevarer tekst man skriver)
   viewKey = key;
 
   const area = $('area');
   let msg = '';
+  if (pmap) { pmap.remove(); pmap = null; }
   area.innerHTML = '';
 
   if (phase === 'lobby' || !q) {
@@ -106,8 +109,10 @@ function render() {
     const aw = q.awarded?.[me.teamId] || 0;
     let verdict = aw > 0 ? '✅' : (myAnswer != null || mode === 'buzz') ? '❌' : '🤷';
     if (mode === 'oral') verdict = '👀';
+    const dist = q.answers?.[me.teamId]?.dist;
     area.innerHTML = `<div class="big-note">${verdict}<br><small>${aw > 0 ? '+' + aw + ' poeng' : ''}</small></div>
-      <div class="reveal-answer">${esc(q.answer)}</div>`;
+      <div class="reveal-answer">${esc(q.answer)}</div>
+      ${mode === 'map' && dist != null ? `<p class="muted" style="text-align:center">Dere bommet med ${fmtKm(dist)}</p>` : ''}`;
     msg = 'Fasit vises på TV-en';
   } else if (mode === 'buzz') {
     let label = 'BUZZ!', enabled = false, cls = '';
@@ -134,6 +139,28 @@ function render() {
       area.querySelectorAll('[data-i]').forEach(b => b.onclick = () => send(Number(b.dataset.i)));
       msg = locked ? `✔ Svar sendt: ${LETTERS[myAnswer]} – venter på de andre` : S.waitingMedia ? '🎵 Gjør deg klar …' : !open ? '🔒 Svarene er låst'
         : myAnswer != null ? 'Svar sendt – du kan endre til tiden går ut' : S.autopilot ? 'Velg raskt – jo fortere, jo mer poeng!' : 'Velg et svar';
+    } else if (mode === 'map') {
+      // Kartnål: trykk på kartet, så «Send». Kartet kan zoomes og dras.
+      area.insertAdjacentHTML('beforeend', `<div id="pmap" class="pmap"></div>
+        <button class="primary" id="sendPin" style="font-size:1.2rem">📍 ${myAnswer != null && !locked ? 'Flytt nålen og send på nytt' : 'Send svar'}</button>`);
+      const mv = q.mapView || { center: [30, 10], zoom: 1 };
+      pmap = makeMap('pmap', 'osm', true);
+      pmap.setView(mv.center, mv.zoom);
+      let marker = null;
+      const place = (ll) => { if (marker) marker.setLatLng(ll); else marker = L.marker(ll, { icon: pinIcon('', '#ff4d6d') }).addTo(pmap); };
+      const sent = Array.isArray(myAnswer) ? myAnswer : myAnswer?.lat != null ? [myAnswer.lat, myAnswer.lon] : null;
+      const pending = pendingPin?.q === S.qIndex ? [pendingPin.lat, pendingPin.lon] : null;
+      if (pending || sent) place(pending || sent);
+      if (sent && !pending) pmap.setView(sent, Math.max(mv.zoom, 4));
+      const btn = $('sendPin');
+      btn.disabled = !open || !pending;
+      if (open) pmap.on('click', (e) => {
+        pendingPin = { q: S.qIndex, lat: e.latlng.lat, lon: e.latlng.lng };
+        place(e.latlng); btn.disabled = false;
+      });
+      btn.onclick = () => { if (pendingPin?.q === S.qIndex) { const p = pendingPin; pendingPin = null; send({ lat: p.lat, lon: p.lon }); } };
+      msg = locked ? '✔ Nål sendt – venter på de andre' : S.waitingMedia ? '🎵 Gjør deg klar …' : !open ? '🔒 Svarene er låst'
+        : sent ? 'Nål sendt – du kan flytte den til tiden går ut' : 'Trykk på kartet der du tror det er, og send';
     } else {
       const isNum = mode === 'number';
       area.insertAdjacentHTML('beforeend', `

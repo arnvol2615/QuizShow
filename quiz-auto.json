@@ -1,62 +1,624 @@
 {
   "title": "Autoquiz",
-  "autopilot": { "intro": 8, "reveal": 8, "timer": 20, "maxPoints": 100 },
+  "autopilot": {
+    "intro": 8,
+    "reveal": 8,
+    "timer": 20,
+    "maxPoints": 100
+  },
   "rounds": [
     {
       "name": "Hvilken låt?",
       "info": "Låta starter – velg riktig tittel så fort dere kan!",
       "questions": [
-        { "text": "Hvilken låt er dette?", "media": { "kind": "spotify", "track": "a-ha Take On Me", "start": 0 }, "choices": ["The Sun Always Shines on T.V.", "Take On Me", "Hunting High and Low", "Stay on These Roads"], "correct": 1, "timer": 15 },
-        { "text": "Hvilken låt er dette?", "media": { "kind": "spotify", "track": "Queen Another One Bites the Dust", "start": 0 }, "choices": ["Under Pressure", "We Will Rock You", "Another One Bites the Dust", "Radio Ga Ga"], "correct": 2, "timer": 15 },
-        { "text": "Hvilken artist?", "media": { "kind": "spotify", "track": "Dua Lipa Levitating", "start": 30 }, "choices": ["Dua Lipa", "Rita Ora", "Ava Max", "Sigrid"], "correct": 0, "timer": 15 },
-        { "text": "Hvilken låt er dette?", "media": { "kind": "spotify", "track": "ABBA Gimme! Gimme! Gimme!", "start": 0 }, "choices": ["Dancing Queen", "Mamma Mia", "Voulez-Vous", "Gimme! Gimme! Gimme!"], "correct": 3, "timer": 15 }
+        {
+          "text": "Hvilken låt er dette?",
+          "media": {
+            "kind": "spotify",
+            "track": "a-ha Take On Me",
+            "start": 0
+          },
+          "choices": [
+            "The Sun Always Shines on T.V.",
+            "Take On Me",
+            "Hunting High and Low",
+            "Stay on These Roads"
+          ],
+          "correct": 1,
+          "timer": 15
+        },
+        {
+          "text": "Hvilken låt er dette?",
+          "media": {
+            "kind": "spotify",
+            "track": "Queen Another One Bites the Dust",
+            "start": 0
+          },
+          "choices": [
+            "Under Pressure",
+            "We Will Rock You",
+            "Another One Bites the Dust",
+            "Radio Ga Ga"
+          ],
+          "correct": 2,
+          "timer": 15
+        },
+        {
+          "text": "Hvilken artist?",
+          "media": {
+            "kind": "spotify",
+            "track": "Dua Lipa Levitating",
+            "start": 30
+          },
+          "choices": [
+            "Dua Lipa",
+            "Rita Ora",
+            "Ava Max",
+            "Sigrid"
+          ],
+          "correct": 0,
+          "timer": 15
+        },
+        {
+          "text": "Hvilken låt er dette?",
+          "media": {
+            "kind": "spotify",
+            "track": "ABBA Gimme! Gimme! Gimme!",
+            "start": 0
+          },
+          "choices": [
+            "Dancing Queen",
+            "Mamma Mia",
+            "Voulez-Vous",
+            "Gimme! Gimme! Gimme!"
+          ],
+          "correct": 3,
+          "timer": 15
+        }
       ]
     },
     {
       "name": "Når kom den?",
       "info": "Hør låta og gjett utgivelsesåret.",
       "questions": [
-        { "text": "Hvilket år kom denne?", "media": { "kind": "spotify", "track": "Toto Africa", "start": 20 }, "choices": ["1979", "1982", "1986", "1990"], "correct": 1 },
-        { "text": "Hvilket år kom denne?", "media": { "kind": "spotify", "track": "Oasis Wonderwall", "start": 0 }, "choices": ["1993", "1995", "1997", "1999"], "correct": 1 },
-        { "text": "Hvilket år kom denne?", "media": { "kind": "spotify", "track": "Avicii Wake Me Up", "start": 0 }, "choices": ["2011", "2012", "2013", "2015"], "correct": 2 }
+        {
+          "text": "Hvilket år kom denne?",
+          "media": {
+            "kind": "spotify",
+            "track": "Toto Africa",
+            "start": 20
+          },
+          "choices": [
+            "1979",
+            "1982",
+            "1986",
+            "1990"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Hvilket år kom denne?",
+          "media": {
+            "kind": "spotify",
+            "track": "Oasis Wonderwall",
+            "start": 0
+          },
+          "choices": [
+            "1993",
+            "1995",
+            "1997",
+            "1999"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Hvilket år kom denne?",
+          "media": {
+            "kind": "spotify",
+            "track": "Avicii Wake Me Up",
+            "start": 0
+          },
+          "choices": [
+            "2011",
+            "2012",
+            "2013",
+            "2015"
+          ],
+          "correct": 2
+        }
       ]
     },
     {
       "name": "Musikkvideo uten lyd",
       "info": "Se – ikke hør! Hvilken låt er det?",
       "questions": [
-        { "text": "Hvilken låt?", "media": { "kind": "youtube", "id": "dQw4w9WgXcQ", "start": 25, "mute": true }, "choices": ["Take On Me", "Never Gonna Give You Up", "Together Forever", "Careless Whisper"], "correct": 1, "timer": 15 },
-        { "text": "Hvilken låt?", "media": { "kind": "youtube", "id": "9bZkp7q19f0", "start": 20, "mute": true }, "choices": ["Gentleman", "Dynamite", "Gangnam Style", "Gee"], "correct": 2, "timer": 15 }
+        {
+          "text": "Hvilken låt?",
+          "media": {
+            "kind": "youtube",
+            "id": "dQw4w9WgXcQ",
+            "start": 25,
+            "mute": true
+          },
+          "choices": [
+            "Take On Me",
+            "Never Gonna Give You Up",
+            "Together Forever",
+            "Careless Whisper"
+          ],
+          "correct": 1,
+          "timer": 15
+        },
+        {
+          "text": "Hvilken låt?",
+          "media": {
+            "kind": "youtube",
+            "id": "9bZkp7q19f0",
+            "start": 20,
+            "mute": true
+          },
+          "choices": [
+            "Gentleman",
+            "Dynamite",
+            "Gangnam Style",
+            "Gee"
+          ],
+          "correct": 2,
+          "timer": 15
+        }
       ]
     },
     {
       "name": "Bilder",
       "info": "Bildet blir tydeligere mens tiden går – men da får dere færre poeng.",
       "questions": [
-        { "text": "Hvilket kunstverk?", "media": { "kind": "image", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=1200", "reveal": "pixelate", "levels": 5 }, "choices": ["Solsikker", "Stjernenatt", "Skrik", "Vannliljer"], "correct": 1 },
-        { "text": "Hvilket byggverk?", "media": { "kind": "image", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg?width=1200", "reveal": "blur", "levels": 4 }, "choices": ["Akropolis", "Pantheon", "Colosseum", "Alhambra"], "correct": 2 },
-        { "text": "Hvem malte dette?", "media": { "kind": "image", "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?width=1200", "reveal": "zoom", "zoom": 12, "focus": [0.42, 0.3], "levels": 5 }, "choices": ["Michelangelo", "Rafael", "Rembrandt", "Leonardo da Vinci"], "correct": 3 }
+        {
+          "text": "Hvilket kunstverk?",
+          "media": {
+            "kind": "image",
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?width=1200",
+            "reveal": "pixelate",
+            "levels": 5
+          },
+          "choices": [
+            "Solsikker",
+            "Stjernenatt",
+            "Skrik",
+            "Vannliljer"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Hvilket byggverk?",
+          "media": {
+            "kind": "image",
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Colosseum_in_Rome%2C_Italy_-_April_2007.jpg?width=1200",
+            "reveal": "blur",
+            "levels": 4
+          },
+          "choices": [
+            "Akropolis",
+            "Pantheon",
+            "Colosseum",
+            "Alhambra"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "Hvem malte dette?",
+          "media": {
+            "kind": "image",
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?width=1200",
+            "reveal": "zoom",
+            "zoom": 12,
+            "focus": [
+              0.42,
+              0.3
+            ],
+            "levels": 5
+          },
+          "choices": [
+            "Michelangelo",
+            "Rafael",
+            "Rembrandt",
+            "Leonardo da Vinci"
+          ],
+          "correct": 3
+        }
       ]
     },
     {
       "name": "Gjett!",
       "info": "Skriv inn et tall. Nærmest får mest poeng, nest nærmest litt mindre – og eksakt svar gir bonus!",
       "questions": [
-        { "text": "Hvor høy er Galdhøpiggen?", "mode": "number", "answer": 2469, "unit": "moh." },
-        { "text": "Hvor høyt er Eiffeltårnet (med antenne)?", "mode": "number", "answer": 330, "unit": "meter" },
-        { "text": "Hvor mye veier en standard gullbarre (Good Delivery)?", "mode": "number", "answer": 12.4, "unit": "kg" },
-        { "text": "Hvor mange knokler har et voksent menneske?", "mode": "number", "answer": 206, "unit": "knokler" },
-        { "text": "Hvor langt er det i snitt fra jorda til månen?", "mode": "number", "answer": 384400, "unit": "km" }
+        {
+          "text": "Hvor høy er Galdhøpiggen?",
+          "mode": "number",
+          "answer": 2469,
+          "unit": "moh."
+        },
+        {
+          "text": "Hvor høyt er Eiffeltårnet (med antenne)?",
+          "mode": "number",
+          "answer": 330,
+          "unit": "meter"
+        },
+        {
+          "text": "Hvor mye veier en standard gullbarre (Good Delivery)?",
+          "mode": "number",
+          "answer": 12.4,
+          "unit": "kg"
+        },
+        {
+          "text": "Hvor mange knokler har et voksent menneske?",
+          "mode": "number",
+          "answer": 206,
+          "unit": "knokler"
+        },
+        {
+          "text": "Hvor langt er det i snitt fra jorda til månen?",
+          "mode": "number",
+          "answer": 384400,
+          "unit": "km"
+        }
+      ]
+    },
+    {
+      "name": "Fra lufta",
+      "info": "Vi starter høyt over byen og zoomer inn mot et landemerke. Hva er det?",
+      "questions": [
+        {
+          "text": "Hva ser vi ovenfra?",
+          "media": {
+            "kind": "satellite",
+            "lat": 48.85826,
+            "lon": 2.2945,
+            "zoomFrom": 11,
+            "zoomTo": 18,
+            "levels": 5
+          },
+          "choices": [
+            "Triumfbuen",
+            "Eiffeltårnet",
+            "Louvre",
+            "Notre-Dame"
+          ],
+          "correct": 1,
+          "answer": "Eiffeltårnet, Paris"
+        },
+        {
+          "text": "Hva ser vi ovenfra?",
+          "media": {
+            "kind": "satellite",
+            "lat": 59.90753,
+            "lon": 10.75307,
+            "zoomFrom": 11,
+            "zoomTo": 18,
+            "levels": 5
+          },
+          "choices": [
+            "Operahuset i Oslo",
+            "Rådhuset i Oslo",
+            "Akershus festning",
+            "Munchmuseet"
+          ],
+          "correct": 0,
+          "answer": "Operahuset, Oslo"
+        },
+        {
+          "text": "Hva ser vi ovenfra?",
+          "media": {
+            "kind": "satellite",
+            "lat": 29.97923,
+            "lon": 31.1342,
+            "zoomFrom": 11,
+            "zoomTo": 17,
+            "levels": 5
+          },
+          "choices": [
+            "Petra",
+            "Chichén Itzá",
+            "Pyramidene i Giza",
+            "Angkor Wat"
+          ],
+          "correct": 2,
+          "answer": "Pyramidene i Giza, Egypt"
+        },
+        {
+          "text": "Hva ser vi ovenfra?",
+          "media": {
+            "kind": "satellite",
+            "lat": 40.68925,
+            "lon": -74.0445,
+            "zoomFrom": 11,
+            "zoomTo": 18,
+            "levels": 5
+          },
+          "answer": "Frihetsgudinnen, New York",
+          "choices": [
+            "Frihetsgudinnen",
+            "Empire State Building",
+            "Brooklyn Bridge",
+            "Central Park"
+          ],
+          "correct": 0
+        }
+      ]
+    },
+    {
+      "name": "Hvor i verden?",
+      "info": "Sett en nål på kartet på mobilen. Nærmest får mest poeng!",
+      "questions": [
+        {
+          "text": "Hvor i verden er vi?",
+          "mode": "map",
+          "media": {
+            "kind": "satellite",
+            "lat": 45.43713,
+            "lon": 12.33265,
+            "zoomFrom": 16,
+            "zoomTo": 12,
+            "levels": 3
+          },
+          "answer": "Venezia, Italia"
+        },
+        {
+          "text": "Hvor i verden er vi?",
+          "mode": "map",
+          "media": {
+            "kind": "satellite",
+            "lat": -22.9714,
+            "lon": -43.1826,
+            "zoomFrom": 15,
+            "zoomTo": 11,
+            "levels": 3
+          },
+          "answer": "Copacabana, Rio de Janeiro"
+        },
+        {
+          "text": "Hvor i Norge er vi?",
+          "mode": "map",
+          "mapView": {
+            "center": [
+              65,
+              14
+            ],
+            "zoom": 4
+          },
+          "media": {
+            "kind": "satellite",
+            "lat": 67.9329,
+            "lon": 13.0888,
+            "zoomFrom": 16,
+            "zoomTo": 11,
+            "levels": 3
+          },
+          "answer": "Reine i Lofoten"
+        },
+        {
+          "text": "Hvor i verden er vi?",
+          "mode": "map",
+          "media": {
+            "kind": "satellite",
+            "lat": -33.9628,
+            "lon": 18.4098,
+            "zoomFrom": 15,
+            "zoomTo": 11,
+            "levels": 3
+          },
+          "answer": "Taffelfjellet, Cape Town"
+        }
+      ]
+    },
+    {
+      "name": "Film og TV",
+      "info": "Kjenningsmelodier, innspillingssteder og emoji-rebuser fra film og serier.",
+      "questions": [
+        {
+          "text": "Hvilken serie?",
+          "media": {
+            "kind": "spotify",
+            "track": "The Rembrandts I'll Be There for You",
+            "start": 0
+          },
+          "choices": [
+            "Seinfeld",
+            "Friends",
+            "Frasier",
+            "How I Met Your Mother"
+          ],
+          "correct": 1,
+          "timer": 15
+        },
+        {
+          "text": "Hvilken serie?",
+          "media": {
+            "kind": "spotify",
+            "track": "Ramin Djawadi Game of Thrones Main Title",
+            "start": 0
+          },
+          "choices": [
+            "Vikings",
+            "The Witcher",
+            "Game of Thrones",
+            "Westworld"
+          ],
+          "correct": 2,
+          "timer": 15
+        },
+        {
+          "text": "Hvilken film?",
+          "media": {
+            "kind": "spotify",
+            "track": "John Williams The Imperial March Darth Vader's Theme",
+            "start": 0
+          },
+          "choices": [
+            "Star Wars",
+            "Star Trek",
+            "Indiana Jones",
+            "Jurassic Park"
+          ],
+          "correct": 0,
+          "timer": 15
+        },
+        {
+          "text": "Hvilken film var denne låta med i?",
+          "media": {
+            "kind": "spotify",
+            "track": "Survivor Eye of the Tiger",
+            "start": 0
+          },
+          "choices": [
+            "Top Gun",
+            "Karate Kid",
+            "Rambo",
+            "Rocky III"
+          ],
+          "correct": 3,
+          "timer": 15
+        },
+        {
+          "text": "Hvilken film var denne låta med i?",
+          "media": {
+            "kind": "spotify",
+            "track": "Whitney Houston I Will Always Love You",
+            "start": 60
+          },
+          "choices": [
+            "The Bodyguard",
+            "Titanic",
+            "Pretty Woman",
+            "Ghost"
+          ],
+          "correct": 0,
+          "timer": 15
+        },
+        {
+          "text": "Hvilken film ble spilt inn her?",
+          "media": {
+            "kind": "image",
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Hobbiton%2C%20New%20Zealand.jpg?width=1200",
+            "reveal": "pixelate",
+            "levels": 5
+          },
+          "choices": [
+            "Narnia",
+            "Ringenes herre",
+            "Harry Potter",
+            "Shrek"
+          ],
+          "correct": 1
+        },
+        {
+          "text": "Hvilken serie ble spilt inn i denne byen?",
+          "media": {
+            "kind": "image",
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Dubrovnik%20crop.jpg?width=1200",
+            "reveal": "blur",
+            "levels": 4
+          },
+          "choices": [
+            "Game of Thrones",
+            "The Crown",
+            "Vikings",
+            "Rome"
+          ],
+          "correct": 0
+        },
+        {
+          "text": "Hvilken serie ble spilt inn her?",
+          "media": {
+            "kind": "image",
+            "src": "https://commons.wikimedia.org/wiki/Special:FilePath/Highclere%20Castle.jpg?width=1200",
+            "reveal": "zoom",
+            "zoom": 6,
+            "focus": [
+              0.5,
+              0.45
+            ],
+            "levels": 5
+          },
+          "choices": [
+            "Bridgerton",
+            "The Crown",
+            "Downton Abbey",
+            "Peaky Blinders"
+          ],
+          "correct": 2
+        },
+        {
+          "text": "🦁👑",
+          "choices": [
+            "Junglebok",
+            "Løvenes konge",
+            "Madagaskar",
+            "Tarzan"
+          ],
+          "correct": 1,
+          "timer": 15
+        },
+        {
+          "text": "🚢🧊💔",
+          "choices": [
+            "Pirates of the Caribbean",
+            "Frost",
+            "Titanic",
+            "Poseidon"
+          ],
+          "correct": 2,
+          "timer": 15
+        }
       ]
     },
     {
       "name": "Lynrunde",
       "info": "Vanlige spørsmål – bare 10 sekunder!",
       "questions": [
-        { "text": "Hva er hovedstaden i Australia?", "choices": ["Sydney", "Melbourne", "Canberra", "Perth"], "correct": 2, "timer": 10 },
-        { "text": "Hvor mange ben har en edderkopp?", "choices": ["6", "8", "10", "12"], "correct": 1, "timer": 10 },
-        { "text": "Hvilket grunnstoff har symbolet Fe?", "choices": ["Fluor", "Jern", "Fosfor", "Bly"], "correct": 1, "timer": 10 },
-        { "text": "Hvilket land har flest innbyggere?", "choices": ["Kina", "USA", "India", "Indonesia"], "correct": 2, "timer": 10 }
+        {
+          "text": "Hva er hovedstaden i Australia?",
+          "choices": [
+            "Sydney",
+            "Melbourne",
+            "Canberra",
+            "Perth"
+          ],
+          "correct": 2,
+          "timer": 10
+        },
+        {
+          "text": "Hvor mange ben har en edderkopp?",
+          "choices": [
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          "correct": 1,
+          "timer": 10
+        },
+        {
+          "text": "Hvilket grunnstoff har symbolet Fe?",
+          "choices": [
+            "Fluor",
+            "Jern",
+            "Fosfor",
+            "Bly"
+          ],
+          "correct": 1,
+          "timer": 10
+        },
+        {
+          "text": "Hvilket land har flest innbyggere?",
+          "choices": [
+            "Kina",
+            "USA",
+            "India",
+            "Indonesia"
+          ],
+          "correct": 2,
+          "timer": 10
+        }
       ]
     }
   ]

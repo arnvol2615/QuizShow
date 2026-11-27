@@ -2,8 +2,8 @@
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
-const MODE_NAME = { buzz: 'buzzer', choice: 'flervalg', text: 'fritekst', number: 'tall', oral: 'muntlig/papir' };
-const MEDIA_ICON = { spotify: '🎵', youtube: '🎬', image: '🖼️', none: '❓' };
+const MODE_NAME = { buzz: 'buzzer', choice: 'flervalg', text: 'fritekst', number: 'tall', map: 'kartnål', oral: 'muntlig/papir' };
+const MEDIA_ICON = { spotify: '🎵', youtube: '🎬', image: '🖼️', satellite: '🛰️', none: '❓' };
 const socket = io({ query: { role: 'host' } });
 let S = null, clockOffset = 0;
 const send = (ev, arg) => socket.emit(ev, arg);
@@ -63,15 +63,16 @@ function render() {
     const mediaInfo = m.kind === 'spotify'
       ? `Spotify: ${r ? (r.uri ? `<span class="badge ok">${esc(r.artist)} – ${esc(r.name)} (${esc(r.year)})</span>` : `<span class="badge bad">${esc(r.name)}</span>`) : '<span class="badge">ikke sjekket</span>'} · start ${m.start}s`
       : m.kind === 'youtube' ? `YouTube: <span class="badge ${q.ytCheck === 'ok' ? 'ok' : q.ytCheck ? 'bad' : ''}">${esc(m.id)}${q.ytCheck && q.ytCheck !== 'ok' ? ' – kan ikke spilles (' + esc(q.ytCheck) + ')' : ''}</span> · ${m.start}s${m.end ? '–' + m.end + 's' : ''}${m.mute ? ' · uten lyd' : ''}${m.rate && m.rate !== 1 ? ' · ' + m.rate + 'x' : ''}`
-      : m.kind === 'image' ? `Bilde: <span class="badge">${esc(m.reveal || 'vanlig')}</span>` : '';
-    const stepBtns = q.steps.length && !(m.kind === 'image' && q.steps.length === 1) ? `<div class="row" style="margin-top:.5rem">${q.steps.map((sec, i) => `
+      : m.kind === 'image' ? `Bilde: <span class="badge">${esc(m.reveal || 'vanlig')}</span>`
+      : m.kind === 'satellite' ? `Satellitt: <span class="badge">zoom ${m.zoomFrom} → ${m.zoomTo}</span> · ${m.lat}, ${m.lon}` : '';
+    const stepBtns = q.steps.length && !((m.kind === 'image' || m.kind === 'satellite') && q.steps.length === 1) ? `<div class="row" style="margin-top:.5rem">${q.steps.map((sec, i) => `
       <button class="${i === S.step + 1 ? 'primary' : ''}" data-step="${i}" ${phase === 'reveal' ? 'disabled' : ''}>
-        ${m.kind === 'image' ? `Nivå ${i + 1}` : `▶ ${sec}s`}${q.mode === 'buzz' ? ` (${q.points[i] ?? q.points.at(-1)} p)` : ''}</button>`).join('')}
+        ${m.kind === 'image' || m.kind === 'satellite' ? `Nivå ${i + 1}` : `▶ ${sec}s`}${q.mode === 'buzz' ? ` (${q.points[i] ?? q.points.at(-1)} p)` : ''}</button>`).join('')}
       </div>` : '';
     const playCtl = m.kind === 'spotify' || m.kind === 'youtube' ? `<div class="row" style="margin-top:.5rem">
       ${btn('pause', '⏸ Pause')} ${btn('resume', '⏵ Fortsett')} ${btn('full', '↺ Spill fra start')}</div>` : '';
 
-    const answerMode = ['choice', 'text', 'number'].includes(q.mode);
+    const answerMode = ['choice', 'text', 'number', 'map'].includes(q.mode);
     const timeLeft = S.deadline ? Math.max(0, Math.ceil((S.deadline - (Date.now() + clockOffset)) / 1000)) : 0;
     const flow = [];
     if (answerMode) {
@@ -153,7 +154,7 @@ function statusLine(q) {
 
 function renderAnswers(q) {
   const panel = $('ansPanel');
-  const show = q && ['choice', 'text', 'number'].includes(q.mode) && !['lobby', 'roundIntro', 'end'].includes(S.phase);
+  const show = q && ['choice', 'text', 'number', 'map'].includes(q.mode) && !['lobby', 'roundIntro', 'end'].includes(S.phase);
   panel.classList.toggle('hidden', !show);
   if (!show) return;
   const A = S.hostAnswers;
@@ -163,6 +164,7 @@ function renderAnswers(q) {
     let val = a.value, mark = '';
     if (q.mode === 'choice') val = `${LETTERS[a.value]}: ${q.choices[a.value]}`;
     if (q.mode === 'number') { val = `${a.value}${q.unit ? ' ' + q.unit : ''}`; mark = S.numberWinners.includes(t.id) ? '<span class="badge ok">nærmest</span>' : ''; }
+    if (q.mode === 'map') { val = `📍 ${a.dist != null ? Math.round(a.dist).toLocaleString('nb-NO') + ' km unna' : a.value.join(', ')}`; mark = S.numberWinners.includes(t.id) ? '<span class="badge ok">nærmest</span>' : ''; }
     const eff = a.override ?? a.auto;
     if (q.mode === 'choice' || q.mode === 'text') mark = `<span class="badge ${eff ? 'ok' : 'bad'}">${eff ? 'riktig' : 'feil'}${a.override != null ? ' (manuelt)' : ''}</span>`;
     const toggle = q.mode === 'text' && S.phase !== 'reveal'

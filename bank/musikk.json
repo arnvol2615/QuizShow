@@ -1099,6 +1099,566 @@
     "decade": 1970,
     "answer": "Dancing Queen – ABBA",
     "key": "handling-Dancing Queen"
+   },
+   {
+    "text": "En fattig gutt på landet spiller gitar så godt at moren spår at han blir stjerne.",
+    "title": "Johnny B. Goode",
+    "artist": "Chuck Berry",
+    "decade": 1950,
+    "answer": "Johnny B. Goode – Chuck Berry",
+    "key": "handling-Johnny B. Goode"
+   },
+   {
+    "text": "Fangene holder dansefest inne i fengselet.",
+    "title": "Jailhouse Rock",
+    "artist": "Elvis Presley",
+    "decade": 1950,
+    "answer": "Jailhouse Rock – Elvis Presley",
+    "key": "handling-Jailhouse Rock"
+   },
+   {
+    "text": "En mann sier du kan gjøre hva du vil med ham – bare ikke tråkk på de blå skoene hans.",
+    "title": "Blue Suede Shoes",
+    "artist": "Carl Perkins",
+    "decade": 1950,
+    "answer": "Blue Suede Shoes – Carl Perkins",
+    "key": "handling-Blue Suede Shoes"
+   },
+   {
+    "text": "En fange hører toget passere og angrer på at han skjøt en mann.",
+    "title": "Folsom Prison Blues",
+    "artist": "Johnny Cash",
+    "decade": 1950,
+    "answer": "Folsom Prison Blues – Johnny Cash",
+    "key": "handling-Folsom Prison Blues"
+   },
+   {
+    "text": "En mann avfeier noen som en ubrukelig jakthund som aldri har fanget en kanin.",
+    "title": "Hound Dog",
+    "artist": "Elvis Presley",
+    "decade": 1950,
+    "answer": "Hound Dog – Elvis Presley",
+    "key": "handling-Hound Dog"
+   },
+   {
+    "text": "En gjeng bor sammen i en gul ubåt under havet.",
+    "title": "Yellow Submarine",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "answer": "Yellow Submarine – The Beatles",
+    "key": "handling-Yellow Submarine"
+   },
+   {
+    "text": "En mann advarer andre mot å havne i et beryktet hus i New Orleans, slik han selv gjorde.",
+    "title": "House of the Rising Sun",
+    "artist": "The Animals",
+    "decade": 1960,
+    "answer": "House of the Rising Sun – The Animals",
+    "key": "handling-House of the Rising Sun"
+   },
+   {
+    "text": "Noen minnes en gate i Liverpool med frisør, bankmann og brannmann.",
+    "title": "Penny Lane",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "answer": "Penny Lane – The Beatles",
+    "key": "handling-Penny Lane"
+   },
+   {
+    "text": "En kvinne krever å bli behandlet ordentlig når mannen kommer hjem.",
+    "title": "Respect",
+    "artist": "Aretha Franklin",
+    "decade": 1960,
+    "answer": "Respect – Aretha Franklin",
+    "key": "handling-Respect"
+   },
+   {
+    "text": "En mann i sorg vil at alt rundt ham skal males svart.",
+    "title": "Paint It Black",
+    "artist": "The Rolling Stones",
+    "decade": 1960,
+    "answer": "Paint It Black – The Rolling Stones",
+    "key": "handling-Paint It Black"
+   },
+   {
+    "text": "Å forelske seg beskrives som å falle ned i en brennende ring.",
+    "title": "Ring of Fire",
+    "artist": "Johnny Cash",
+    "decade": 1960,
+    "answer": "Ring of Fire – Johnny Cash",
+    "key": "handling-Ring of Fire"
+   },
+   {
+    "text": "En markedsselger og en sangerinne gifter seg og stifter familie.",
+    "title": "Ob-La-Di, Ob-La-Da",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "answer": "Ob-La-Di, Ob-La-Da – The Beatles",
+    "key": "handling-Ob-La-Di, Ob-La-Da"
+   },
+   {
+    "text": "En sanger ber oss se for oss en verden uten land, religion og eiendeler.",
+    "title": "Imagine",
+    "artist": "John Lennon",
+    "decade": 1970,
+    "answer": "Imagine – John Lennon",
+    "key": "handling-Imagine"
+   },
+   {
+    "text": "En gammel kortspiller gir livsråd til en fremmed på et tog.",
+    "title": "The Gambler",
+    "artist": "Kenny Rogers",
+    "decade": 1970,
+    "answer": "The Gambler – Kenny Rogers",
+    "key": "handling-The Gambler"
+   },
+   {
+    "text": "En showdanser på en nattklubb mister kjæresten i en slåsskamp med en gangster.",
+    "title": "Copacabana",
+    "artist": "Barry Manilow",
+    "decade": 1970,
+    "answer": "Copacabana – Barry Manilow",
+    "key": "handling-Copacabana"
+   },
+   {
+    "text": "To gamle frihetskjempere minnes natten de krysset en elv.",
+    "title": "Fernando",
+    "artist": "ABBA",
+    "decade": 1970,
+    "answer": "Fernando – ABBA",
+    "key": "handling-Fernando"
+   },
+   {
+    "text": "En kvinne som sliter med regningene drømmer om å gifte seg med en rik mann.",
+    "title": "Money, Money, Money",
+    "artist": "ABBA",
+    "decade": 1970,
+    "answer": "Money, Money, Money – ABBA",
+    "key": "handling-Money, Money, Money"
+   },
+   {
+    "text": "Skoleelever gjør opprør mot strenge lærere.",
+    "title": "Another Brick in the Wall",
+    "artist": "Pink Floyd",
+    "decade": 1970,
+    "answer": "Another Brick in the Wall – Pink Floyd",
+    "key": "handling-Another Brick in the Wall"
+   },
+   {
+    "text": "Noen lover å være der for en venn når alt er tungt.",
+    "title": "Bridge over Troubled Water",
+    "artist": "Simon & Garfunkel",
+    "decade": 1970,
+    "answer": "Bridge over Troubled Water – Simon & Garfunkel",
+    "key": "handling-Bridge over Troubled Water"
+   },
+   {
+    "text": "En kvinne kaster ut eksen som dukker opp igjen – hun klarer seg fint alene.",
+    "title": "I Will Survive",
+    "artist": "Gloria Gaynor",
+    "decade": 1970,
+    "answer": "I Will Survive – Gloria Gaynor",
+    "key": "handling-I Will Survive"
+   },
+   {
+    "text": "En mann lever et vilt liv på vei rett mot helvete, og trives med det.",
+    "title": "Highway to Hell",
+    "artist": "AC/DC",
+    "decade": 1970,
+    "answer": "Highway to Hell – AC/DC",
+    "key": "handling-Highway to Hell"
+   },
+   {
+    "text": "Ny teknologi gjør radiostjernene overflødige.",
+    "title": "Video Killed the Radio Star",
+    "artist": "The Buggles",
+    "decade": 1970,
+    "answer": "Video Killed the Radio Star – The Buggles",
+    "key": "handling-Video Killed the Radio Star"
+   },
+   {
+    "text": "En russisk mystiker får stor makt over tsarfamilien, men blir til slutt drept.",
+    "title": "Rasputin",
+    "artist": "Boney M.",
+    "decade": 1970,
+    "answer": "Rasputin – Boney M.",
+    "key": "handling-Rasputin"
+   },
+   {
+    "text": "Et spøkelse banker på vinduet til den hun elsket, ute på en øde hei.",
+    "title": "Wuthering Heights",
+    "artist": "Kate Bush",
+    "decade": 1970,
+    "answer": "Wuthering Heights – Kate Bush",
+    "key": "handling-Wuthering Heights"
+   },
+   {
+    "text": "En kvinne hører en sanger som synger som om han kjenner hele livet hennes.",
+    "title": "Killing Me Softly with His Song",
+    "artist": "Roberta Flack",
+    "decade": 1970,
+    "answer": "Killing Me Softly with His Song – Roberta Flack",
+    "key": "handling-Killing Me Softly with His Song"
+   },
+   {
+    "text": "Et ungt par drømmer om å rømme fra en småby som føles som en felle.",
+    "title": "Born to Run",
+    "artist": "Bruce Springsteen",
+    "decade": 1970,
+    "answer": "Born to Run – Bruce Springsteen",
+    "key": "handling-Born to Run"
+   },
+   {
+    "text": "En kvinne ved navn Annie blir angrepet i leiligheten sin.",
+    "title": "Smooth Criminal",
+    "artist": "Michael Jackson",
+    "decade": 1980,
+    "answer": "Smooth Criminal – Michael Jackson",
+    "key": "handling-Smooth Criminal"
+   },
+   {
+    "text": "En kvinne vil bare ha menn som har penger.",
+    "title": "Material Girl",
+    "artist": "Madonna",
+    "decade": 1980,
+    "answer": "Material Girl – Madonna",
+    "key": "handling-Material Girl"
+   },
+   {
+    "text": "En lynrask oppramsing av historiske hendelser fra 1949 til 1989.",
+    "title": "We Didn't Start the Fire",
+    "artist": "Billy Joel",
+    "decade": 1980,
+    "answer": "We Didn't Start the Fire – Billy Joel",
+    "key": "handling-We Didn't Start the Fire"
+   },
+   {
+    "text": "En jente fra en småby og en gutt fra storbyen tar nattoget mot et nytt liv.",
+    "title": "Don't Stop Believin'",
+    "artist": "Journey",
+    "decade": 1980,
+    "answer": "Don't Stop Believin' – Journey",
+    "key": "handling-Don't Stop Believin'"
+   },
+   {
+    "text": "En mann lengter etter en kvinne og et fjernt kontinent mens han venter på et fly.",
+    "title": "Africa",
+    "artist": "Toto",
+    "decade": 1980,
+    "answer": "Africa – Toto",
+    "key": "handling-Africa"
+   },
+   {
+    "text": "En ung kvinne forklarer foreldrene at hun bare vil kose seg.",
+    "title": "Girls Just Want to Have Fun",
+    "artist": "Cyndi Lauper",
+    "decade": 1980,
+    "answer": "Girls Just Want to Have Fun – Cyndi Lauper",
+    "key": "handling-Girls Just Want to Have Fun"
+   },
+   {
+    "text": "Er det noe rart i nabolaget ditt? Da vet du hvem du skal ringe.",
+    "title": "Ghostbusters",
+    "artist": "Ray Parker Jr.",
+    "decade": 1980,
+    "answer": "Ghostbusters – Ray Parker Jr.",
+    "key": "handling-Ghostbusters"
+   },
+   {
+    "text": "Ballonger på himmelen blir tatt for fiender og starter en krig.",
+    "title": "99 Luftballons",
+    "artist": "Nena",
+    "decade": 1980,
+    "answer": "99 Luftballons – Nena",
+    "key": "handling-99 Luftballons"
+   },
+   {
+    "text": "Et romskip forlater jorda for godt.",
+    "title": "The Final Countdown",
+    "artist": "Europe",
+    "decade": 1980,
+    "answer": "The Final Countdown – Europe",
+    "key": "handling-The Final Countdown"
+   },
+   {
+    "text": "Et ønske om å bytte plass med kjæresten, så de endelig kan forstå hverandre.",
+    "title": "Running Up That Hill",
+    "artist": "Kate Bush",
+    "decade": 1980,
+    "answer": "Running Up That Hill – Kate Bush",
+    "key": "handling-Running Up That Hill"
+   },
+   {
+    "text": "En protest mot bomber og vold i Nord-Irland.",
+    "title": "Zombie",
+    "artist": "The Cranberries",
+    "decade": 1990,
+    "answer": "Zombie – The Cranberries",
+    "key": "handling-Zombie"
+   },
+   {
+    "text": "En vandring langs Moskva-elva mens Øst-Europa forandrer seg.",
+    "title": "Wind of Change",
+    "artist": "Scorpions",
+    "decade": 1990,
+    "answer": "Wind of Change – Scorpions",
+    "key": "handling-Wind of Change"
+   },
+   {
+    "text": "En ung mann i et voldelig nabolag tror ikke han kommer til å bli gammel.",
+    "title": "Gangsta's Paradise",
+    "artist": "Coolio",
+    "decade": 1990,
+    "answer": "Gangsta's Paradise – Coolio",
+    "key": "handling-Gangsta's Paradise"
+   },
+   {
+    "text": "Kjærligheten lever videre selv om den man elsket er borte – til en film om et skip som sank.",
+    "title": "My Heart Will Go On",
+    "artist": "Céline Dion",
+    "decade": 1990,
+    "answer": "My Heart Will Go On – Céline Dion",
+    "key": "handling-My Heart Will Go On"
+   },
+   {
+    "text": "En liste over uheldige situasjoner, som regn på bryllupsdagen.",
+    "title": "Ironic",
+    "artist": "Alanis Morissette",
+    "decade": 1990,
+    "answer": "Ironic – Alanis Morissette",
+    "key": "handling-Ironic"
+   },
+   {
+    "text": "En kvinne innser at mannen hun trodde var perfekt, ikke var det likevel.",
+    "title": "Torn",
+    "artist": "Natalie Imbruglia",
+    "decade": 1990,
+    "answer": "Torn – Natalie Imbruglia",
+    "key": "handling-Torn"
+   },
+   {
+    "text": "En mann sitter alene en kjedelig søndag og venter på noen som ikke kommer.",
+    "title": "Lemon Tree",
+    "artist": "Fool's Garden",
+    "decade": 1990,
+    "answer": "Lemon Tree – Fool's Garden",
+    "key": "handling-Lemon Tree"
+   },
+   {
+    "text": "En kvinne er utro mens kjæresten hennes avtjener militærtjeneste.",
+    "title": "Macarena",
+    "artist": "Los del Río",
+    "decade": 1990,
+    "answer": "Macarena – Los del Río",
+    "key": "handling-Macarena"
+   },
+   {
+    "text": "En mann lever i en verden der absolutt alt har samme farge.",
+    "title": "Blue (Da Ba Dee)",
+    "artist": "Eiffel 65",
+    "decade": 1990,
+    "answer": "Blue (Da Ba Dee) – Eiffel 65",
+    "key": "handling-Blue (Da Ba Dee)"
+   },
+   {
+    "text": "Damer avviser menn uten jobb, bil og egen leilighet.",
+    "title": "No Scrubs",
+    "artist": "TLC",
+    "decade": 1990,
+    "answer": "No Scrubs – TLC",
+    "key": "handling-No Scrubs"
+   },
+   {
+    "text": "En lover å beskytte kjæresten i dårlige tider, som noe man holder over seg når det regner.",
+    "title": "Umbrella",
+    "artist": "Rihanna",
+    "decade": 2000,
+    "answer": "Umbrella – Rihanna",
+    "key": "handling-Umbrella"
+   },
+   {
+    "text": "En kvinne nekter å la seg sende til avrusning.",
+    "title": "Rehab",
+    "artist": "Amy Winehouse",
+    "decade": 2000,
+    "answer": "Rehab – Amy Winehouse",
+    "key": "handling-Rehab"
+   },
+   {
+    "text": "Etter bruddet innser hun at hun endelig har det bra.",
+    "title": "Since U Been Gone",
+    "artist": "Kelly Clarkson",
+    "decade": 2000,
+    "answer": "Since U Been Gone – Kelly Clarkson",
+    "key": "handling-Since U Been Gone"
+   },
+   {
+    "text": "En kvinne ber kjæresten pakke sakene sine – han er lett å erstatte.",
+    "title": "Irreplaceable",
+    "artist": "Beyoncé",
+    "decade": 2000,
+    "answer": "Irreplaceable – Beyoncé",
+    "key": "handling-Irreplaceable"
+   },
+   {
+    "text": "En kjæreste som skifter humør og mening hele tiden.",
+    "title": "Hot n Cold",
+    "artist": "Katy Perry",
+    "decade": 2000,
+    "answer": "Hot n Cold – Katy Perry",
+    "key": "handling-Hot n Cold"
+   },
+   {
+    "text": "En advarsel mot kvinner som bare er ute etter pengene dine.",
+    "title": "Gold Digger",
+    "artist": "Kanye West",
+    "decade": 2000,
+    "answer": "Gold Digger – Kanye West",
+    "key": "handling-Gold Digger"
+   },
+   {
+    "text": "En kvinne kysset en annen kvinne på fest – og likte det.",
+    "title": "I Kissed a Girl",
+    "artist": "Katy Perry",
+    "decade": 2000,
+    "answer": "I Kissed a Girl – Katy Perry",
+    "key": "handling-I Kissed a Girl"
+   },
+   {
+    "text": "Romeo og Julie – men denne gangen med lykkelig slutt.",
+    "title": "Love Story",
+    "artist": "Taylor Swift",
+    "decade": 2000,
+    "answer": "Love Story – Taylor Swift",
+    "key": "handling-Love Story"
+   },
+   {
+    "text": "En mann ser en vakker kvinne på T-banen sammen med en annen og vet at han aldri får henne.",
+    "title": "You're Beautiful",
+    "artist": "James Blunt",
+    "decade": 2000,
+    "answer": "You're Beautiful – James Blunt",
+    "key": "handling-You're Beautiful"
+   },
+   {
+    "text": "En kvinne får høre at eksen har giftet seg, og ønsker ham det beste.",
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "decade": 2010,
+    "answer": "Someone Like You – Adele",
+    "key": "handling-Someone Like You"
+   },
+   {
+    "text": "En kvinne ringer eksen mange år senere for å si unnskyld.",
+    "title": "Hello",
+    "artist": "Adele",
+    "decade": 2010,
+    "answer": "Hello – Adele",
+    "key": "handling-Hello"
+   },
+   {
+    "text": "En jente gir telefonnummeret sitt til en fyr hun nettopp har møtt.",
+    "title": "Call Me Maybe",
+    "artist": "Carly Rae Jepsen",
+    "decade": 2010,
+    "answer": "Call Me Maybe – Carly Rae Jepsen",
+    "key": "handling-Call Me Maybe"
+   },
+   {
+    "text": "En tenåring som ikke bryr seg om luksusen og pengene i popmusikken.",
+    "title": "Royals",
+    "artist": "Lorde",
+    "decade": 2010,
+    "answer": "Royals – Lorde",
+    "key": "handling-Royals"
+   },
+   {
+    "text": "En mann kjøper brukte klær for småpenger og føler seg fantastisk.",
+    "title": "Thrift Shop",
+    "artist": "Macklemore & Ryan Lewis",
+    "decade": 2010,
+    "answer": "Thrift Shop – Macklemore & Ryan Lewis",
+    "key": "handling-Thrift Shop"
+   },
+   {
+    "text": "En cowboy rir hesten sin inn til byen.",
+    "title": "Old Town Road",
+    "artist": "Lil Nas X",
+    "decade": 2010,
+    "answer": "Old Town Road – Lil Nas X",
+    "key": "handling-Old Town Road"
+   },
+   {
+    "text": "En prinsesse med iskrefter slutter å skjule hvem hun er.",
+    "title": "Let It Go",
+    "artist": "Idina Menzel",
+    "decade": 2010,
+    "answer": "Let It Go – Idina Menzel",
+    "key": "handling-Let It Go"
+   },
+   {
+    "text": "En kvinne lar ikke kritikerne ødelegge det gode humøret.",
+    "title": "Shake It Off",
+    "artist": "Taylor Swift",
+    "decade": 2010,
+    "answer": "Shake It Off – Taylor Swift",
+    "key": "handling-Shake It Off"
+   },
+   {
+    "text": "En hyllest til en venn som har gått bort.",
+    "title": "See You Again",
+    "artist": "Wiz Khalifa og Charlie Puth",
+    "decade": 2010,
+    "answer": "See You Again – Wiz Khalifa og Charlie Puth",
+    "key": "handling-See You Again"
+   },
+   {
+    "text": "En mann vil ta seg god tid når han forfører en kvinne.",
+    "title": "Despacito",
+    "artist": "Luis Fonsi og Daddy Yankee",
+    "decade": 2010,
+    "answer": "Despacito – Luis Fonsi og Daddy Yankee",
+    "key": "handling-Despacito"
+   },
+   {
+    "text": "En mann ser tilbake på livet sitt fra han var sju år og framover.",
+    "title": "7 Years",
+    "artist": "Lukas Graham",
+    "decade": 2010,
+    "answer": "7 Years – Lukas Graham",
+    "key": "handling-7 Years"
+   },
+   {
+    "text": "En jente har nettopp fått lappen og kjører forbi huset til eksen.",
+    "title": "drivers license",
+    "artist": "Olivia Rodrigo",
+    "decade": 2020,
+    "answer": "drivers license – Olivia Rodrigo",
+    "key": "handling-drivers license"
+   },
+   {
+    "text": "Etter bruddet kjøper hun blomster til seg selv.",
+    "title": "Flowers",
+    "artist": "Miley Cyrus",
+    "decade": 2020,
+    "answer": "Flowers – Miley Cyrus",
+    "key": "handling-Flowers"
+   },
+   {
+    "text": "En kvinne innrømmer at det er hun selv som er problemet.",
+    "title": "Anti-Hero",
+    "artist": "Taylor Swift",
+    "decade": 2020,
+    "answer": "Anti-Hero – Taylor Swift",
+    "key": "handling-Anti-Hero"
+   },
+   {
+    "text": "En kvinne ber om forståelse for at hun gikk fra ekteskapet.",
+    "title": "Easy On Me",
+    "artist": "Adele",
+    "decade": 2020,
+    "answer": "Easy On Me – Adele",
+    "key": "handling-Easy On Me"
    }
   ]
  },
@@ -1231,9 +1791,9 @@
      },
      "choices": [
       "Smells Like Teen Spirit",
-      "Come as You Are",
+      "Heart-Shaped Box",
       "Lithium",
-      "Heart-Shaped Box"
+      "Come as You Are"
      ],
      "correct": 0,
      "answer": "Smells Like Teen Spirit"
@@ -1246,12 +1806,12 @@
       "start": 20
      },
      "choices": [
-      "Somebody to Love",
-      "We Are the Champions",
+      "Bohemian Rhapsody",
       "Don't Stop Me Now",
-      "Bohemian Rhapsody"
+      "Somebody to Love",
+      "We Are the Champions"
      ],
-     "correct": 3,
+     "correct": 0,
      "answer": "Bohemian Rhapsody"
     },
     {
@@ -1262,12 +1822,12 @@
       "start": 20
      },
      "choices": [
-      "Uptown Funk",
-      "Happy",
       "Thrift Shop",
-      "Can’t Hold Us"
+      "Can’t Hold Us",
+      "Uptown Funk",
+      "Happy"
      ],
-     "correct": 2,
+     "correct": 0,
      "answer": "Thrift Shop"
     },
     {
@@ -1278,12 +1838,12 @@
       "start": 20
      },
      "choices": [
-      "Call Me Maybe",
+      "All About That Bass",
       "Shake It Off",
-      "Royals",
-      "All About That Bass"
+      "Call Me Maybe",
+      "Royals"
      ],
-     "correct": 3,
+     "correct": 0,
      "answer": "All About That Bass"
     },
     {
@@ -1294,12 +1854,12 @@
       "start": 20
      },
      "choices": [
-      "Zombie",
       "Karma Police",
-      "Creep",
-      "Wonderwall"
+      "Zombie",
+      "Wonderwall",
+      "Creep"
      ],
-     "correct": 2,
+     "correct": 3,
      "answer": "Creep"
     },
     {
@@ -1310,12 +1870,12 @@
       "start": 20
      },
      "choices": [
-      "T.N.T.",
-      "Thunderstruck",
+      "Back in Black",
       "Highway to Hell",
-      "Back in Black"
+      "T.N.T.",
+      "Thunderstruck"
      ],
-     "correct": 2,
+     "correct": 1,
      "answer": "Highway to Hell"
     },
     {
@@ -1326,12 +1886,12 @@
       "start": 20
      },
      "choices": [
-      "Bohemian Rhapsody",
-      "Hotel California",
+      "Sweet Child O’ Mine",
       "Stairway to Heaven",
-      "Sweet Child O’ Mine"
+      "Hotel California",
+      "Bohemian Rhapsody"
      ],
-     "correct": 0,
+     "correct": 3,
      "answer": "Bohemian Rhapsody"
     },
     {
@@ -1342,12 +1902,12 @@
       "start": 20
      },
      "choices": [
-      "Viva la Vida",
+      "Fix You",
       "Clocks",
-      "Yellow",
-      "Fix You"
+      "Viva la Vida",
+      "Yellow"
      ],
-     "correct": 0,
+     "correct": 2,
      "answer": "Viva la Vida"
     },
     {
@@ -1358,12 +1918,12 @@
       "start": 20
      },
      "choices": [
-      "Umbrella",
-      "Bad Romance",
+      "Toxic",
       "Oops!... I Did It Again",
-      "Toxic"
+      "Bad Romance",
+      "Umbrella"
      ],
-     "correct": 3,
+     "correct": 0,
      "answer": "Toxic"
     },
     {
@@ -1375,9 +1935,9 @@
      },
      "choices": [
       "Take On Me",
+      "Summer of ’69",
       "Hunting High and Low",
-      "The Sun Always Shines on T.V.",
-      "Summer of ’69"
+      "The Sun Always Shines on T.V."
      ],
      "correct": 0,
      "answer": "Take On Me"

@@ -655,6 +655,44 @@ function render() {
   renderBoardEtc(q, phase, inQuestion);
 }
 
+// Startskjerm: kategorier og antall spørsmål. I autopilot kan de velges her med musa (og av 👑-laget på mobilen).
+const tvSelected = () => S.setup?.cats || (S.categories || []).map(c => c.id);
+function tvSetup(again = false) {
+  const leader = S.teams.find(t => t.id === S.leader);
+  const who = leader ? ` – eller 👑 ${esc(leader.name)} på mobilen` : '';
+  if (!S.bankMode || !S.categories) {
+    if (!S.autopilot) return '';
+    return `<button class="tv-start" data-tvstart>${again ? '↻ Spill igjen' : '▶ Start quiz'}</button>
+      <div class="auto-note">${S.teams.length ? `Klikk når alle lag er med${who}` : 'Ingen quizmaster – alle svarer på mobilen. Raske riktige svar gir mest poeng!'}</div>`;
+  }
+  const sel = tvSelected(), edit = S.autopilot;
+  const chips = `<div class="cat-chips ${edit ? 'edit' : ''}">${S.categories.map(c => `<span class="${sel.includes(c.id) ? 'on' : ''}" ${edit ? `data-tvcat="${c.id}"` : ''}>${c.icon} ${esc(c.name)}</span>`).join('')}</div>`;
+  const count = S.setup.total ? `${S.setup.total} spørsmål fordelt på kategoriene` : `${S.setup.perRound} spørsmål per kategori`;
+  if (!edit) return chips + `<div class="muted" style="font-size:1.2vw">${S.building ? '⏳ Lager quiz …' : count + ' · velg kategorier hos quizmaster'}</div>`;
+  const btn = (attr, n, on) => `<button ${attr}="${n}" class="${on ? 'on' : ''}">${n}</button>`;
+  return chips + `
+    <div class="tv-counts">
+      <span class="muted">Per kategori:</span>${[3, 5, 8].map(n => btn('data-tvper', n, !S.setup.total && S.setup.perRound === n)).join('')}
+      <span class="muted" style="margin-left:1.5vw">Totalt:</span>${[15, 20, 30, 40].map(n => btn('data-tvtotal', n, S.setup.total === n)).join('')}
+    </div>
+    <button class="tv-start" data-tvstart ${S.building || !sel.length ? 'disabled' : ''}>${S.building ? '⏳ Lager quiz …' : again ? '↻ Spill igjen' : '▶ Start quiz'}</button>
+    <div class="auto-note">${S.teams.length ? `Velg og start her med musa${who}` : 'Ingen quizmaster – alle svarer på mobilen. Raske riktige svar gir mest poeng!'}</div>`;
+}
+// Klikk på startskjermen (innholdet tegnes på nytt ofte, så vi lytter på dokumentet)
+document.addEventListener('click', (e) => {
+  const el = e.target.closest('[data-tvcat],[data-tvper],[data-tvtotal],[data-tvstart]');
+  if (!el || el.disabled || !S?.autopilot) return;
+  if (el.dataset.tvcat) {
+    const set = new Set(tvSelected());
+    set.has(el.dataset.tvcat) ? set.delete(el.dataset.tvcat) : set.add(el.dataset.tvcat);
+    socket.emit('setup', { cats: S.categories.map(c => c.id).filter(id => set.has(id)) });
+  } else if (el.dataset.tvper) socket.emit('setup', { perRound: Number(el.dataset.tvper) });
+  else if (el.dataset.tvtotal) socket.emit('setup', { total: Number(el.dataset.tvtotal) });
+  else if (el.hasAttribute('data-tvstart')) {
+    if (S.phase === 'end' ? confirm('Starte quizen på nytt? Poengene nullstilles.') : (S.teams.length > 1 || confirm(S.teams.length ? 'Bare ett lag er med. Starte likevel?' : 'Ingen lag er med ennå. Starte likevel?'))) socket.emit('autoStart');
+  }
+});
+
 function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = []) {
 
   if (phase === 'lobby' || !q) {
@@ -663,10 +701,8 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
       <img class="qr" src="${S.joinQr}" alt="QR-kode">
       <div class="join-url">${esc(S.joinUrl)}</div>
       <p class="muted" style="font-size:1.4vw">Skann koden og skriv lagnavn – én mobil per lag</p>
-      ${S.bankMode && S.categories ? `<div class="cat-chips">${S.categories.map(c => `<span class="${(S.setup.cats || S.categories.map(x => x.id)).includes(c.id) ? 'on' : ''}">${c.icon} ${esc(c.name)}</span>`).join('')}</div>
-        <div class="muted" style="font-size:1.2vw">${S.building ? '⏳ Lager quiz …' : `${S.setup.total ? `${S.setup.total} spørsmål fordelt på kategoriene` : `${S.setup.perRound} spørsmål per kategori`} · velg kategorier ${S.autopilot ? 'på mobilen' : 'hos quizmaster'}`}</div>` : ''}
-      ${S.playlistInfo ? `<div class="playlist-info">${esc(S.playlistInfo)}</div>` : ''}
-      ${S.autopilot ? `<div class="auto-note">${S.teams.length ? '▶ Trykk <b>Start quiz</b> på en mobil når alle lag er med' : 'Ingen quizmaster – alle svarer på mobilen. Raske riktige svar gir mest poeng!'}</div>` : ''}`;
+      ${tvSetup()}
+      ${S.playlistInfo ? `<div class="playlist-info">${esc(S.playlistInfo)}</div>` : ''}`;
   } else if (phase === 'roundIntro') {
     const jokers = S.teams.filter(t => t.jokerRound === q.roundIndex);
     dyn.innerHTML = `
@@ -683,7 +719,8 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
       <h1 class="tv-title">Resultat</h1>
       <div class="podium">${order.map((t, i) => t ? `
         <div class="pod p${[2, 1, 3][i]}"><div class="pname">${esc(t.name)}</div><div class="pscore">${t.score} p</div>
-        <div class="pblock">${[2, 1, 3][i]}</div></div>` : '<div></div>').join('')}</div>`;
+        <div class="pblock">${[2, 1, 3][i]}</div></div>` : '<div></div>').join('')}</div>
+      ${S.autopilot ? tvSetup(true) : ''}`;
   } else {
     // ---------- Spørsmål ----------
     head.innerHTML = `
@@ -751,7 +788,7 @@ function renderBoardEtc(q, phase, inQuestion) {
   $('board').innerHTML = S.teams.map(t => {
     const answered = inQuestion && q.mode !== 'buzz' && q.mode !== 'oral' && phase === 'question' && S.answeredBy.includes(t.id);
     return `<li class="${S.lockedOut.includes(t.id) ? 'out' : ''} ${answered ? 'answered-team' : ''}">
-      <span>${t.jokerRound === rIdx && rIdx != null ? '🃏 ' : ''}${esc(t.name)}${answered ? ' ✓' : ''}</span>
+      <span>${t.jokerRound === rIdx && rIdx != null ? '🃏 ' : ''}${S.leader === t.id && ['lobby', 'end'].includes(phase) ? '👑 ' : ''}${esc(t.name)}${answered ? ' ✓' : ''}</span>
       <span class="s">${t.score ?? '?'}</span></li>`;
   }).join('') || '<li class="muted">Ingen lag ennå</li>';
 

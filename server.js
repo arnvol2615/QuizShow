@@ -217,7 +217,8 @@ const state = {
   autoNextAt: 0,      // autopilot: når neste skjerm kommer (for nedtelling)
   waitingMedia: false,
   playlistInfo: '',   // status for spilleliste-/søkerunder
-  setup: { cats: null, perRound: 5, total: null },   // startskjerm: valgte kategorier, spørsmål per runde – eller totalt (fordeles jevnt)
+  setup: { cats: null, perRound: 5, total: null },
+  leader: null,        // autopilot: laget (👑) som kan velge kategorier og starte fra mobilen – i tillegg til TV-en   // startskjerm: valgte kategorier, spørsmål per runde – eller totalt (fordeles jevnt)
   building: false,
 };
 const cur = () => quiz.questions[state.qIndex];
@@ -350,6 +351,18 @@ function scoreQuestion() {
   }
 }
 
+// ---------- Spilleder (autopilot) ----------
+// Første tilkoblede lag er spilleder. Er det borte i mer enn LEADER_GRACE (mobilen sover, siden lastes på nytt),
+// går rollen til neste lag (i rekkefølgen de ble med).
+const LEADER_GRACE = 15000;
+function leaderId() {
+  const t = state.teams[state.leader];
+  if (t && (t.connected || Date.now() - (t.leftAt || 0) < LEADER_GRACE)) return t.id;
+  const next = Object.values(state.teams).filter(x => x.connected).sort((a, b) => Number(a.id) - Number(b.id))[0];
+  state.leader = next?.id || null;
+  return state.leader;
+}
+
 // ---------- Offentlig tilstand ----------
 function teamList(hide) {
   return Object.values(state.teams)
@@ -373,6 +386,7 @@ function publicState(forTv) {
     tv: state.tv,
     autopilot: !!quiz.auto, autoNextAt: state.autoNextAt, waitingMedia: state.waitingMedia, playlistInfo: state.playlistInfo,
     bankMode: BANK_MODE, categories: BANK_MODE ? categoriesCache : null, setup: state.setup, building: state.building,
+    leader: quiz.auto ? leaderId() : null,
     question: null,
   };
   if (q) {
@@ -545,6 +559,17 @@ function applySetup(s) {
   if (s.perRound != null) { state.setup.perRound = Math.max(3, Math.min(10, Number(s.perRound) || 5)); state.setup.total = null; }
   if (s.total != null) state.setup.total = Math.max(5, Math.min(100, Number(s.total) || 20));
   broadcast();
+}
+// Autopilot: start (eller spill igjen) – fra TV-en eller spilleder-mobilen
+async function autoStartGame() {
+  if (!quiz.auto || !['lobby', 'end'].includes(state.phase)) return;
+  if (BANK_MODE) return startBankGame();   // nytt, tilfeldig sett med spørsmål hver gang
+  if (state.phase === 'end') {
+    for (const x of Object.values(state.teams)) { x.score = 0; x.jokerRound = null; }
+    await expandPlaylists();   // nye tilfeldige låter i spilleliste-rundene
+  } else await expanding;     // vent hvis rundene fortsatt lages
+  if (!['lobby', 'end'].includes(state.phase)) return;
+  loadQuestion(0);
 }
 async function startBankGame() {
   if (!['lobby', 'end'].includes(state.phase)) return;
@@ -724,6 +749,9 @@ io.on('connection', (socket) => {
     socket.on('resolved', (map) => { Object.assign(state.resolved, map); broadcast(); });
     socket.on('ytChecked', (map) => { Object.assign(state.ytCheck, map); broadcast(); });
     socket.on('clipStarted', () => { if (state.waitingMedia) startDeadline(); });
+    // Autopilot: startskjermen på TV-en kan velge kategorier og starte quizen (med mus)
+    socket.on('setup', (s) => { if (quiz.auto) applySetup(s); });
+    socket.on('autoStart', () => { if (quiz.auto) autoStartGame(); });
     socket.on('playback', ({ playing }) => {
       if (state.playing !== !!playing) { state.playing = !!playing; broadcast(); }
     });
@@ -871,17 +899,12 @@ io.on('connection', (socket) => {
     autoMaybeAllAnswered();
   });
 
-  // Autopilot: hvilken som helst mobil kan starte quizen (og spille på nytt etter slutt)
-  socket.on('setup', (s) => { if (quiz.auto && mine()) applySetup(s); });
-  socket.on('autoStart', async () => {
-    if (!quiz.auto || !mine() || !['lobby', 'end'].includes(state.phase)) return;
-    if (BANK_MODE) return startBankGame();   // nytt, tilfeldig sett med spørsmål hver gang
-    if (state.phase === 'end') {
-      for (const x of Object.values(state.teams)) { x.score = 0; x.jokerRound = null; }
-      await expandPlaylists();   // nye tilfeldige låter i spilleliste-rundene
-    } else await expanding;     // vent hvis rundene fortsatt lages
-    if (!['lobby', 'end'].includes(state.phase)) return;
-    loadQuestion(0);
+  // Autopilot: spilleder-laget (👑) kan velge og starte fra mobilen; de andre ser bare valgene
+  const isLeader = () => quiz.auto && mine() && mine().id === leaderId();
+  socket.on('setup', (s) => { if (isLeader()) applySetup(s); });
+  socket.on('autoStart', () => { if (isLeader()) autoStartGame(); });
+  socket.on('giveLeader', (teamId) => {
+    if (isLeader() && state.teams[teamId]?.connected) { state.leader = String(teamId); broadcast(); }
   });
 
   socket.on('joker', (ack) => {
@@ -892,7 +915,11 @@ io.on('connection', (socket) => {
     broadcast();
   });
 
-  socket.on('disconnect', () => { const t = mine(); if (t) { t.connected = false; broadcast(); } });
+  socket.on('disconnect', () => {
+    const t = mine(); if (!t) return;
+    t.connected = false; t.leftAt = Date.now(); broadcast();
+    if (quiz.auto && state.leader === t.id) setTimeout(broadcast, LEADER_GRACE + 200);   // gi 👑 videre hvis laget ikke kommer tilbake
+  });
 });
 
 server.listen(PORT, () => {

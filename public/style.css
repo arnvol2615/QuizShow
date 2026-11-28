@@ -196,6 +196,14 @@ body.play { min-height: 100vh; display: flex; flex-direction: column; }
 .cat-chips { display: flex; flex-wrap: wrap; gap: .6vw; justify-content: center; margin: 1.5vw 0 .6vw; max-width: 90%; }
 .cat-chips span { padding: .4vw 1vw; border-radius: 999px; background: var(--panel); opacity: .35; font-size: 1.2vw; }
 .cat-chips span.on { opacity: 1; outline: 2px solid var(--accent, #7c5cff); }
+.cat-chips.edit span { cursor: pointer; user-select: none; opacity: .45; transition: opacity .15s, transform .15s; }
+.cat-chips.edit span.on { opacity: 1; }
+.cat-chips.edit span:hover { transform: scale(1.06); opacity: .85; }
+.tv-counts { display: flex; align-items: center; gap: .5vw; justify-content: center; margin: .6vw 0; font-size: 1.2vw; }
+.tv-counts button { font-size: 1.2vw; padding: .3vw .9vw; border-radius: .6vw; cursor: pointer; }
+.tv-counts button.on { background: var(--accent, #7c5cff); color: #fff; }
+.tv-start { margin-top: .8vw; font-size: 2vw; font-weight: 700; padding: .7vw 3vw; border-radius: 1vw; border: 0; background: #22c55e; color: #08130b; cursor: pointer; }
+.tv-start:disabled { opacity: .5; cursor: default; }
 /* Tidsmaskinen: hint-ikoner og overskrift */
 .hints { display: flex; gap: 1vw; justify-content: center; margin-bottom: 1vw; font-size: 2.2vw; }
 .hints span { opacity: .25; filter: grayscale(1); }
@@ -238,3 +246,7 @@ body.play { min-height: 100vh; display: flex; flex-direction: column; }
 .multi-wrap.over .hints { background: rgba(15,16,32,.75); border-radius: 999px; padding: .2vw 1vw; }
 .dyn:has(.multi-wrap.over) { position: static; }
 .multi-wrap.over { z-index: 3; }
+
+/* Spilleder (👑) på mobilen */
+.give-leader { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; justify-content: center; margin-top: .8rem; font-size: .9rem; }
+.give-leader button { padding: .3rem .7rem; font-size: .9rem; }

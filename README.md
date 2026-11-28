@@ -19,13 +19,13 @@ Musikk fra Spotify (Premium), video fra YouTube, bilder som avsløres gradvis, o
 | Kommando | Hva |
 |---|---|
 | `npm start` | **Spørsmålsbanken** med quizmaster – velg kategorier på startskjermen |
-| `npm run auto` | Spørsmålsbanken uten quizmaster (autopilot) – kategoriene velges på mobilen |
+| `npm run auto` | Spørsmålsbanken uten quizmaster (autopilot) – kategoriene velges på TV-en (med mus) eller av 👑-laget på mobilen |
 | `npm run fast` / `npm run fast-auto` | Fast quiz fra `quiz.json` / `quiz-auto.json` (som før) |
 
 ### Spørsmålsbanken og startskjermen
 
 I lobbyen huker du av hvilke **kategorier** som skal være med og hvor mange spørsmål per kategori (3–10) –
-hos quizmasteren, eller på mobilen i autopilot. Hver kategori blir én runde, og spørsmålene i runden **blandes på tvers
+hos quizmasteren, eller på TV-en / 👑-mobilen i autopilot. Velg antall per kategori, eller et totalt antall som fordeles jevnt. Hver kategori blir én runde, og spørsmålene i runden **blandes på tvers
 av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, legges bakerst i køen (historikk i
 `played.json`), og samme person/land/hendelse kommer aldri to ganger i samme spill.
 
@@ -137,7 +137,7 @@ npm run auto
 ```
 
 Starter `quiz-auto.json` (eller `node server.js minfil.json`). Alt går av seg selv:
-lagene blir med via QR, **en mobil trykker «Start quiz»**, og så går rundeintro → spørsmål → fasit → neste automatisk.
+lagene blir med via QR, **TV-en (med mus) eller spilleder-laget 👑 trykker «Start quiz»**. Første lag som blir med er 👑 spilleder; de andre ser bare valgene. Spilleder kan gi 👑 videre, og er laget borte i mer enn 15 sekunder, går rollen til neste lag, og så går rundeintro → spørsmål → fasit → neste automatisk.
 
 - Alle spørsmål er flervalg (4 alternativer). Ett svar per lag – det kan ikke endres.
 - **Fartspoeng:** riktig svar gir 100 p ved umiddelbart svar, ned mot 50 p når tiden er ute. Jokeren dobler.

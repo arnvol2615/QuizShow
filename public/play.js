@@ -65,6 +65,24 @@ function bindPicker() {
   document.querySelectorAll('[data-total]').forEach(b => b.onclick = () => socket.emit('setup', { total: Number(b.dataset.total) }));
 }
 
+// 👑 Spilleder kan gi rollen til et annet lag
+function leaderBox() {
+  const others = S.teams.filter(t => t.id !== me.teamId && t.connected !== false);
+  if (!others.length) return '';
+  return `<div class="give-leader"><span class="muted">Gi 👑 til:</span>${others.map(t => `<button data-give="${t.id}">${esc(t.name)}</button>`).join('')}</div>`;
+}
+function waitLeader(again = false) {
+  const l = S.teams.find(t => t.id === S.leader);
+  const count = !S.bankMode ? '' : S.setup.total ? `${S.setup.total} spørsmål totalt · ` : `${S.setup.perRound} spørsmål per kategori · `;
+  return `<p class="muted" style="text-align:center">${count}${again ? 'Ny runde startes' : 'Quizen startes'} på TV-en${l ? ` eller av 👑 ${esc(l.name)}` : ''}</p>`;
+}
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-give]');
+  if (!b) return;
+  const t = S.teams.find(x => x.id === b.dataset.give);
+  if (t && confirm(`Gi spillederrollen til ${t.name}?`)) socket.emit('giveLeader', t.id);
+});
+
 function send(value) {
   socket.emit('answer', value, (res) => {
     if (res?.error) { $('msg').textContent = res.error; return; }
@@ -95,7 +113,9 @@ function render() {
   } else tm.classList.add('hidden');
 
   const phase = S.phase, mode = q?.mode;
-  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia, S.setup, S.building, S.playlistInfo].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
+  const lead = !!S.autopilot && S.leader === me.teamId;   // 👑 spilleder: kan velge og starte fra mobilen
+  $('teamName').textContent = (lead ? '👑 ' : '') + me.name;
+  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia, S.setup, S.building, S.playlistInfo, S.leader, ['lobby', 'end'].includes(phase) ? S.teams.map(t => t.id + t.name + t.connected).join() : ''].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
   if (key === viewKey) return;     // ikke tegn på nytt (bevarer tekst man skriver)
   viewKey = key;
 
@@ -106,17 +126,17 @@ function render() {
 
   if ((phase === 'lobby' || !q) && S.bankMode) {
     // Startskjerm: kategorier fra spørsmålsbanken (velges her i autopilot, hos quizmaster ellers)
-    area.innerHTML = categoryPicker(S.autopilot) + (S.autopilot ? `
+    area.innerHTML = categoryPicker(lead) + (lead ? `
       <button class="primary start-btn" id="autoStart" ${S.building || !selectedCats().length ? 'disabled' : ''}>${S.building ? '⏳ Lager quiz …' : '▶ Start quiz'}</button>
-      <p class="muted" style="text-align:center;margin:0">${S.teams.length} lag med nå</p>` : '');
-    msg = S.autopilot ? 'Huk av kategoriene dere vil spille' : 'Quizmasteren velger kategorier og starter';
-    bindPicker();
+      <p class="muted" style="text-align:center;margin:0">${S.teams.length} lag med nå</p>${leaderBox()}` : S.autopilot ? waitLeader() : '');
+    msg = lead ? '👑 Dere er spilleder – velg kategorier og start' : S.autopilot ? 'Kategoriene velges på TV-en' : 'Quizmasteren velger kategorier og starter';
+    if (lead) bindPicker();
     $('autoStart')?.addEventListener('click', () => {
       if (S.teams.length > 1 || confirm('Bare ett lag er med. Starte likevel?')) socket.emit('autoStart');
     });
   } else if (phase === 'lobby' || !q) {
-    area.innerHTML = `<div class="big-note">⏳</div>${S.autopilot ? `<button class="primary start-btn" id="autoStart">▶ Start quiz</button>
-      <p class="muted">Trykk når alle lag er med (${S.teams.length} ${S.teams.length === 1 ? 'lag' : 'lag'} nå)</p>` : ''}`;
+    area.innerHTML = `<div class="big-note">⏳</div>${lead ? `<button class="primary start-btn" id="autoStart">▶ Start quiz</button>
+      <p class="muted">Trykk når alle lag er med (${S.teams.length} lag nå)</p>${leaderBox()}` : S.autopilot ? waitLeader() : ''}`;
     msg = S.autopilot ? 'Raske riktige svar gir mest poeng' : 'Venter på at quizen starter';
     $('autoStart')?.addEventListener('click', () => {
       if (S.teams.length > 1 || confirm('Bare ett lag er med. Starte likevel?')) socket.emit('autoStart');
@@ -132,10 +152,10 @@ function render() {
   } else if (phase === 'end') {
     const place = S.teams.findIndex(t => t.id === me.teamId) + 1;
     area.innerHTML = `<div class="big-note">${place === 1 ? '🏆' : place <= 3 ? '🥈' : '🎉'}<br><small>Plass ${place} av ${S.teams.length}</small></div>
-      ${S.autopilot && S.bankMode ? categoryPicker(true) : ''}
-      ${S.autopilot ? `<button class="primary start-btn" id="autoStart" ${S.building ? 'disabled' : ''}>${S.building ? '⏳ Lager quiz …' : '↻ Spill igjen'}</button>` : ''}`;
-    msg = S.autopilot && S.bankMode ? 'Nye spørsmål hver gang – velg kategorier og spill igjen' : 'Takk for i kveld!';
-    if (S.autopilot && S.bankMode) bindPicker();
+      ${S.autopilot && S.bankMode ? categoryPicker(lead) : ''}
+      ${lead ? `<button class="primary start-btn" id="autoStart" ${S.building ? 'disabled' : ''}>${S.building ? '⏳ Lager quiz …' : '↻ Spill igjen'}</button>${leaderBox()}` : S.autopilot ? waitLeader(true) : ''}`;
+    msg = lead && S.bankMode ? 'Nye spørsmål hver gang – velg kategorier og spill igjen' : 'Takk for i kveld!';
+    if (lead) bindPicker();
     $('autoStart')?.addEventListener('click', () => { if (confirm('Starte quizen på nytt? Poengene nullstilles.')) socket.emit('autoStart'); });
   } else if (phase === 'reveal') {
     const aw = q.awarded?.[me.teamId] || 0;

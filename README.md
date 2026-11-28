@@ -88,7 +88,7 @@ Du kan gå tilbake til landingssiden («⇄ Bytt spill» på TV-en) og bytte spi
 ### Spørsmålsbanken og startskjermen
 
 I lobbyen huker du av hvilke **kategorier** som skal være med og hvor mange spørsmål per kategori (3–10) –
-hos quizmasteren, eller på TV-en / 👑-mobilen i autopilot. Velg antall per kategori, eller et totalt antall som fordeles jevnt. Hver kategori blir én runde, og spørsmålene i runden **blandes på tvers
+hos quizmasteren, eller på TV-en / 👑-mobilen i autopilot. Velg antall per kategori, eller et totalt antall som fordeles jevnt. **🎲 Tilfeldige 5** velger fem tilfeldige kategorier. Hver kategori blir én runde, og spørsmålene i runden **blandes på tvers
 av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, legges bakerst i køen (historikk i
 `played.json`), og samme person/land/hendelse kommer aldri to ganger i samme spill.
 
@@ -98,7 +98,8 @@ av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, leg
 | 🎬 Musikkvideoer | Uten lyd · Hvem er artisten? · Bare lyd |
 | 🍿 Film og TV | Filmsitater · Film- og TV-kunnskap · Kjenningsmelodi |
 | 🤔 Emoji-rebus | Film · Sang · Uttrykk |
-| 🧠 Allmennkunnskap | Geografi · Natur og vitenskap · Sport · Mat og drikke · Verdensrommet · Kroppen · Norge · Teknologi |
+| 🧠 Allmennkunnskap | Geografi · Natur og vitenskap · Mat og drikke · Verdensrommet · Kroppen · Norge · Teknologi |
+| ⚽ Sport | Fotballklubber (hvilken by?) · Ishockeyklubber · Hvilken idrett? (lag i USA og Canada) · Klubben på kartet · Hjemmebanen · Hvilken idrett? (utøvere) · Sportsquiz |
 | 📏 Gjett tallet | Gjett tallet · Luftlinje mellom byer · Folketall · Sorter land etter folketall |
 | 🎨 Kunst | Hvilket maleri? (pikselert) · Hvem malte? · Detaljen (zoom) · Når ble det malt? |
 | 🗺️ Kjente steder | Bit for bit · Fra lufta (satellitt) · Hvor ligger det? (kartnål) · Hvor i verden? · Hvor i Norge? (kartnål, kart uten stedsnavn) · Hvilken by? |
@@ -114,7 +115,7 @@ Uten Spotify hoppes de Spotify-avhengige variantene over automatisk – Musikk f
 og *lyd* (nasjonalsanger og historiske opptak spilles direkte på TV-en).
 
 **Endre/utvide banken:** innholdet ligger i `tools/content/*.js` (tabeller med land, hendelser, personer, ord …).
-Steder til «Hvor i Norge?» ligger i `tools/content/norway.js` (navn, hint og koordinater). Omriss av land lages av `node tools/build-outlines.js` (laster ned Natural Earth én gang og skriver `public/outlines/*.svg`) – kjør den før `build-bank.js` hvis det kommer nye land.
+Klubber og utøvere ligger i `tools/content/sport.js` (by med koordinater, hjemmebane). Steder til «Hvor i Norge?» ligger i `tools/content/norway.js` (navn, hint og koordinater). Omriss av land lages av `node tools/build-outlines.js` (laster ned Natural Earth én gang og skriver `public/outlines/*.svg`) – kjør den før `build-bank.js` hvis det kommer nye land.
 
 Nye merker i `tools/content/brands.js`: kjør først `node tools/build-logos.js` (finner frie logoer på Wikimedia Commons; sjekk resultatet og legg feil i `badLogos`). Kjør så `node tools/build-bank.js` – den henter bilder fra Wikipedia og skriver `bank/*.json`.
 (`tools/build-countries.js` henter flagg og nasjonalsanger, `tools/check-videos.js` sjekker YouTube-id-er.)

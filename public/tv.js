@@ -664,6 +664,10 @@ function render() {
 
 // Startskjerm: kategorier og antall spørsmål. I autopilot kan de velges her med musa (og av 👑-laget på mobilen).
 const tvSelected = () => S.setup?.cats || (S.categories || []).map(c => c.id);
+// 🎲 Fem tilfeldige kategorier (bare når det finnes flere enn fem å velge mellom)
+const RANDOM_CATS = 5;
+const randomCats = () => (S.categories || []).filter(c => !c.needsSpotify).map(c => [Math.random(), c.id]).sort((a, b) => a[0] - b[0]).slice(0, RANDOM_CATS).map(x => x[1]);
+const canRandom = () => (S.categories || []).length > RANDOM_CATS;
 function tvSetup(again = false) {
   const leader = S.teams.find(t => t.id === S.leader);
   const who = leader ? ` – eller 👑 ${esc(leader.name)} på mobilen` : '';
@@ -681,19 +685,21 @@ function tvSetup(again = false) {
     <div class="tv-counts">
       <span class="muted">Per ${S.game?.unit || 'kategori'}:</span>${[3, 5, 8].map(n => btn('data-tvper', n, !S.setup.total && S.setup.perRound === n)).join('')}
       <span class="muted" style="margin-left:1.5vw">Totalt:</span>${[15, 20, 30, 40].map(n => btn('data-tvtotal', n, S.setup.total === n)).join('')}
+      ${canRandom() ? '<button data-tvrandom style="margin-left:1.5vw">🎲 Tilfeldige 5</button>' : ''}
     </div>
     <button class="tv-start" data-tvstart ${S.building || !sel.length ? 'disabled' : ''}>${S.building ? '⏳ Lager quiz …' : again ? '↻ Spill igjen' : '▶ Start quiz'}</button>
     <div class="auto-note">${S.teams.length ? `Velg og start her med musa${who}` : (S.game?.tagline || 'Ingen quizmaster – alle svarer på mobilen. Raske riktige svar gir mest poeng!')}</div>`;
 }
 // Klikk på startskjermen (innholdet tegnes på nytt ofte, så vi lytter på dokumentet)
 document.addEventListener('click', (e) => {
-  const el = e.target.closest('[data-tvcat],[data-tvper],[data-tvtotal],[data-tvstart]');
+  const el = e.target.closest('[data-tvcat],[data-tvper],[data-tvtotal],[data-tvstart],[data-tvrandom]');
   if (!el || el.disabled || !S?.autopilot) return;
   if (el.dataset.tvcat) {
     const set = new Set(tvSelected());
     set.has(el.dataset.tvcat) ? set.delete(el.dataset.tvcat) : set.add(el.dataset.tvcat);
     socket.emit('setup', { cats: S.categories.map(c => c.id).filter(id => set.has(id)) });
-  } else if (el.dataset.tvper) socket.emit('setup', { perRound: Number(el.dataset.tvper) });
+  } else if (el.hasAttribute('data-tvrandom')) socket.emit('setup', { cats: randomCats() });
+  else if (el.dataset.tvper) socket.emit('setup', { perRound: Number(el.dataset.tvper) });
   else if (el.dataset.tvtotal) socket.emit('setup', { total: Number(el.dataset.tvtotal) });
   else if (el.hasAttribute('data-tvstart')) {
     if (S.phase === 'end' ? confirm('Starte quizen på nytt? Poengene nullstilles.') : (S.teams.length > 1 || confirm(S.teams.length ? 'Bare ett lag er med. Starte likevel?' : 'Ingen lag er med ennå. Starte likevel?'))) socket.emit('autoStart');

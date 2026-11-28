@@ -1,0 +1,2689 @@
+{
+ "id": "sport",
+ "name": "Sport",
+ "icon": "⚽",
+ "order": 5.5,
+ "info": "Hvor hører klubben hjemme? Hjemmebaner, utøvere og sportskunnskap.",
+ "tables": {
+  "klubber": [
+   {
+    "name": "Rosenborg",
+    "sport": "fotball",
+    "city": "Trondheim",
+    "country": "Norge",
+    "lat": 63.431,
+    "lon": 10.395,
+    "stadium": "Lerkendal stadion",
+    "key": "Rosenborg/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Molde",
+    "sport": "fotball",
+    "city": "Molde",
+    "country": "Norge",
+    "lat": 62.737,
+    "lon": 7.16,
+    "stadium": "Aker stadion",
+    "key": "Molde/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Brann",
+    "sport": "fotball",
+    "city": "Bergen",
+    "country": "Norge",
+    "lat": 60.392,
+    "lon": 5.324,
+    "stadium": "Brann stadion",
+    "key": "Brann/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Vålerenga",
+    "sport": "fotball",
+    "city": "Oslo",
+    "country": "Norge",
+    "lat": 59.913,
+    "lon": 10.752,
+    "stadium": "Intility Arena",
+    "key": "Vålerenga/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Lyn",
+    "sport": "fotball",
+    "city": "Oslo",
+    "country": "Norge",
+    "lat": 59.913,
+    "lon": 10.752,
+    "key": "Lyn/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Viking",
+    "sport": "fotball",
+    "city": "Stavanger",
+    "country": "Norge",
+    "lat": 58.97,
+    "lon": 5.733,
+    "key": "Viking/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Bodø/Glimt",
+    "sport": "fotball",
+    "city": "Bodø",
+    "country": "Norge",
+    "lat": 67.28,
+    "lon": 14.405,
+    "stadium": "Aspmyra stadion",
+    "key": "Bodø/Glimt/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Lillestrøm",
+    "sport": "fotball",
+    "city": "Lillestrøm",
+    "country": "Norge",
+    "lat": 59.956,
+    "lon": 11.05,
+    "stadium": "Åråsen stadion",
+    "key": "Lillestrøm/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Tromsø IL",
+    "sport": "fotball",
+    "city": "Tromsø",
+    "country": "Norge",
+    "lat": 69.649,
+    "lon": 18.955,
+    "key": "Tromsø IL/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Odd",
+    "sport": "fotball",
+    "city": "Skien",
+    "country": "Norge",
+    "lat": 59.209,
+    "lon": 9.609,
+    "key": "Odd/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Strømsgodset",
+    "sport": "fotball",
+    "city": "Drammen",
+    "country": "Norge",
+    "lat": 59.744,
+    "lon": 10.204,
+    "stadium": "Marienlyst stadion",
+    "key": "Strømsgodset/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Sarpsborg 08",
+    "sport": "fotball",
+    "city": "Sarpsborg",
+    "country": "Norge",
+    "lat": 59.284,
+    "lon": 11.11,
+    "key": "Sarpsborg 08/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "FK Haugesund",
+    "sport": "fotball",
+    "city": "Haugesund",
+    "country": "Norge",
+    "lat": 59.414,
+    "lon": 5.268,
+    "key": "FK Haugesund/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "IK Start",
+    "sport": "fotball",
+    "city": "Kristiansand",
+    "country": "Norge",
+    "lat": 58.146,
+    "lon": 7.996,
+    "key": "IK Start/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Aalesund",
+    "sport": "fotball",
+    "city": "Ålesund",
+    "country": "Norge",
+    "lat": 62.472,
+    "lon": 6.149,
+    "key": "Aalesund/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "HamKam",
+    "sport": "fotball",
+    "city": "Hamar",
+    "country": "Norge",
+    "lat": 60.795,
+    "lon": 11.068,
+    "stadium": "Briskeby",
+    "key": "HamKam/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Fredrikstad FK",
+    "sport": "fotball",
+    "city": "Fredrikstad",
+    "country": "Norge",
+    "lat": 59.218,
+    "lon": 10.93,
+    "key": "Fredrikstad FK/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Kristiansund BK",
+    "sport": "fotball",
+    "city": "Kristiansund",
+    "country": "Norge",
+    "lat": 63.11,
+    "lon": 7.728,
+    "key": "Kristiansund BK/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Sandefjord Fotball",
+    "sport": "fotball",
+    "city": "Sandefjord",
+    "country": "Norge",
+    "lat": 59.131,
+    "lon": 10.217,
+    "key": "Sandefjord Fotball/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Stabæk",
+    "sport": "fotball",
+    "city": "Bærum",
+    "country": "Norge",
+    "lat": 59.9,
+    "lon": 10.62,
+    "key": "Stabæk/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Malmö FF",
+    "sport": "fotball",
+    "city": "Malmö",
+    "country": "Sverige",
+    "lat": 55.605,
+    "lon": 13.004,
+    "key": "Malmö FF/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "IFK Göteborg",
+    "sport": "fotball",
+    "city": "Göteborg",
+    "country": "Sverige",
+    "lat": 57.709,
+    "lon": 11.975,
+    "key": "IFK Göteborg/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Djurgården",
+    "sport": "fotball",
+    "city": "Stockholm",
+    "country": "Sverige",
+    "lat": 59.329,
+    "lon": 18.069,
+    "key": "Djurgården/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "FC København",
+    "sport": "fotball",
+    "city": "København",
+    "country": "Danmark",
+    "lat": 55.676,
+    "lon": 12.568,
+    "stadium": "Parken",
+    "key": "FC København/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Brøndby IF",
+    "sport": "fotball",
+    "city": "Brøndby",
+    "country": "Danmark",
+    "lat": 55.648,
+    "lon": 12.419,
+    "key": "Brøndby IF/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Manchester United",
+    "sport": "fotball",
+    "city": "Manchester",
+    "country": "England",
+    "lat": 53.481,
+    "lon": -2.243,
+    "stadium": "Old Trafford",
+    "key": "Manchester United/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Manchester City",
+    "sport": "fotball",
+    "city": "Manchester",
+    "country": "England",
+    "lat": 53.481,
+    "lon": -2.243,
+    "stadium": "Etihad Stadium",
+    "key": "Manchester City/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Liverpool",
+    "sport": "fotball",
+    "city": "Liverpool",
+    "country": "England",
+    "lat": 53.408,
+    "lon": -2.991,
+    "stadium": "Anfield",
+    "key": "Liverpool/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Everton",
+    "sport": "fotball",
+    "city": "Liverpool",
+    "country": "England",
+    "lat": 53.408,
+    "lon": -2.991,
+    "key": "Everton/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Arsenal",
+    "sport": "fotball",
+    "city": "London",
+    "country": "England",
+    "lat": 51.507,
+    "lon": -0.128,
+    "stadium": "Emirates Stadium",
+    "key": "Arsenal/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Chelsea",
+    "sport": "fotball",
+    "city": "London",
+    "country": "England",
+    "lat": 51.507,
+    "lon": -0.128,
+    "stadium": "Stamford Bridge",
+    "key": "Chelsea/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Tottenham Hotspur",
+    "sport": "fotball",
+    "city": "London",
+    "country": "England",
+    "lat": 51.507,
+    "lon": -0.128,
+    "stadium": "Tottenham Hotspur Stadium",
+    "key": "Tottenham Hotspur/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "West Ham United",
+    "sport": "fotball",
+    "city": "London",
+    "country": "England",
+    "lat": 51.507,
+    "lon": -0.128,
+    "stadium": "London Stadium",
+    "key": "West Ham United/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Newcastle United",
+    "sport": "fotball",
+    "city": "Newcastle",
+    "country": "England",
+    "lat": 54.978,
+    "lon": -1.617,
+    "stadium": "St James' Park",
+    "key": "Newcastle United/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Aston Villa",
+    "sport": "fotball",
+    "city": "Birmingham",
+    "country": "England",
+    "lat": 52.486,
+    "lon": -1.89,
+    "stadium": "Villa Park",
+    "key": "Aston Villa/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Leeds United",
+    "sport": "fotball",
+    "city": "Leeds",
+    "country": "England",
+    "lat": 53.8,
+    "lon": -1.549,
+    "stadium": "Elland Road",
+    "key": "Leeds United/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Leicester City",
+    "sport": "fotball",
+    "city": "Leicester",
+    "country": "England",
+    "lat": 52.637,
+    "lon": -1.14,
+    "stadium": "King Power Stadium",
+    "key": "Leicester City/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Celtic",
+    "sport": "fotball",
+    "city": "Glasgow",
+    "country": "Skottland",
+    "lat": 55.864,
+    "lon": -4.252,
+    "stadium": "Celtic Park",
+    "key": "Celtic/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Rangers",
+    "sport": "fotball",
+    "city": "Glasgow",
+    "country": "Skottland",
+    "lat": 55.864,
+    "lon": -4.252,
+    "stadium": "Ibrox",
+    "key": "Rangers/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Real Madrid",
+    "sport": "fotball",
+    "city": "Madrid",
+    "country": "Spania",
+    "lat": 40.417,
+    "lon": -3.704,
+    "stadium": "Santiago Bernabéu",
+    "key": "Real Madrid/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Atlético Madrid",
+    "sport": "fotball",
+    "city": "Madrid",
+    "country": "Spania",
+    "lat": 40.417,
+    "lon": -3.704,
+    "stadium": "Metropolitano",
+    "key": "Atlético Madrid/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "FC Barcelona",
+    "sport": "fotball",
+    "city": "Barcelona",
+    "country": "Spania",
+    "lat": 41.385,
+    "lon": 2.173,
+    "stadium": "Camp Nou",
+    "key": "FC Barcelona/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Sevilla FC",
+    "sport": "fotball",
+    "city": "Sevilla",
+    "country": "Spania",
+    "lat": 37.389,
+    "lon": -5.984,
+    "stadium": "Ramón Sánchez-Pizjuán",
+    "key": "Sevilla FC/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Valencia CF",
+    "sport": "fotball",
+    "city": "Valencia",
+    "country": "Spania",
+    "lat": 39.47,
+    "lon": -0.376,
+    "stadium": "Mestalla",
+    "key": "Valencia CF/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Athletic Bilbao",
+    "sport": "fotball",
+    "city": "Bilbao",
+    "country": "Spania",
+    "lat": 43.263,
+    "lon": -2.935,
+    "stadium": "San Mamés",
+    "key": "Athletic Bilbao/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Real Sociedad",
+    "sport": "fotball",
+    "city": "San Sebastián",
+    "country": "Spania",
+    "lat": 43.318,
+    "lon": -1.981,
+    "key": "Real Sociedad/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Juventus",
+    "sport": "fotball",
+    "city": "Torino",
+    "country": "Italia",
+    "lat": 45.07,
+    "lon": 7.687,
+    "stadium": "Allianz Stadium",
+    "key": "Juventus/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "AC Milan",
+    "sport": "fotball",
+    "city": "Milano",
+    "country": "Italia",
+    "lat": 45.464,
+    "lon": 9.19,
+    "stadium": "San Siro",
+    "key": "AC Milan/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Inter",
+    "sport": "fotball",
+    "city": "Milano",
+    "country": "Italia",
+    "lat": 45.464,
+    "lon": 9.19,
+    "key": "Inter/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "AS Roma",
+    "sport": "fotball",
+    "city": "Roma",
+    "country": "Italia",
+    "lat": 41.903,
+    "lon": 12.496,
+    "stadium": "Stadio Olimpico",
+    "key": "AS Roma/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Lazio",
+    "sport": "fotball",
+    "city": "Roma",
+    "country": "Italia",
+    "lat": 41.903,
+    "lon": 12.496,
+    "key": "Lazio/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Napoli",
+    "sport": "fotball",
+    "city": "Napoli",
+    "country": "Italia",
+    "lat": 40.852,
+    "lon": 14.268,
+    "stadium": "Stadio Diego Armando Maradona",
+    "key": "Napoli/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Fiorentina",
+    "sport": "fotball",
+    "city": "Firenze",
+    "country": "Italia",
+    "lat": 43.77,
+    "lon": 11.256,
+    "key": "Fiorentina/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Bayern München",
+    "sport": "fotball",
+    "city": "München",
+    "country": "Tyskland",
+    "lat": 48.137,
+    "lon": 11.576,
+    "stadium": "Allianz Arena",
+    "key": "Bayern München/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Borussia Dortmund",
+    "sport": "fotball",
+    "city": "Dortmund",
+    "country": "Tyskland",
+    "lat": 51.514,
+    "lon": 7.468,
+    "stadium": "Signal Iduna Park",
+    "key": "Borussia Dortmund/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Schalke 04",
+    "sport": "fotball",
+    "city": "Gelsenkirchen",
+    "country": "Tyskland",
+    "lat": 51.518,
+    "lon": 7.086,
+    "key": "Schalke 04/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Bayer Leverkusen",
+    "sport": "fotball",
+    "city": "Leverkusen",
+    "country": "Tyskland",
+    "lat": 51.046,
+    "lon": 7.019,
+    "stadium": "BayArena",
+    "key": "Bayer Leverkusen/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Hamburger SV",
+    "sport": "fotball",
+    "city": "Hamburg",
+    "country": "Tyskland",
+    "lat": 53.551,
+    "lon": 9.994,
+    "stadium": "Volksparkstadion",
+    "key": "Hamburger SV/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "RB Leipzig",
+    "sport": "fotball",
+    "city": "Leipzig",
+    "country": "Tyskland",
+    "lat": 51.34,
+    "lon": 12.375,
+    "key": "RB Leipzig/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Werder Bremen",
+    "sport": "fotball",
+    "city": "Bremen",
+    "country": "Tyskland",
+    "lat": 53.079,
+    "lon": 8.802,
+    "key": "Werder Bremen/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Paris Saint-Germain",
+    "sport": "fotball",
+    "city": "Paris",
+    "country": "Frankrike",
+    "lat": 48.857,
+    "lon": 2.352,
+    "stadium": "Parc des Princes",
+    "key": "Paris Saint-Germain/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Olympique de Marseille",
+    "sport": "fotball",
+    "city": "Marseille",
+    "country": "Frankrike",
+    "lat": 43.296,
+    "lon": 5.37,
+    "stadium": "Stade Vélodrome",
+    "key": "Olympique de Marseille/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Olympique Lyonnais",
+    "sport": "fotball",
+    "city": "Lyon",
+    "country": "Frankrike",
+    "lat": 45.764,
+    "lon": 4.836,
+    "key": "Olympique Lyonnais/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Ajax",
+    "sport": "fotball",
+    "city": "Amsterdam",
+    "country": "Nederland",
+    "lat": 52.37,
+    "lon": 4.895,
+    "stadium": "Johan Cruijff Arena",
+    "key": "Ajax/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "PSV",
+    "sport": "fotball",
+    "city": "Eindhoven",
+    "country": "Nederland",
+    "lat": 51.441,
+    "lon": 5.47,
+    "stadium": "Philips Stadion",
+    "key": "PSV/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Feyenoord",
+    "sport": "fotball",
+    "city": "Rotterdam",
+    "country": "Nederland",
+    "lat": 51.924,
+    "lon": 4.478,
+    "stadium": "De Kuip",
+    "key": "Feyenoord/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Benfica",
+    "sport": "fotball",
+    "city": "Lisboa",
+    "country": "Portugal",
+    "lat": 38.722,
+    "lon": -9.139,
+    "stadium": "Estádio da Luz",
+    "key": "Benfica/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Sporting CP",
+    "sport": "fotball",
+    "city": "Lisboa",
+    "country": "Portugal",
+    "lat": 38.722,
+    "lon": -9.139,
+    "key": "Sporting CP/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "FC Porto",
+    "sport": "fotball",
+    "city": "Porto",
+    "country": "Portugal",
+    "lat": 41.158,
+    "lon": -8.629,
+    "stadium": "Estádio do Dragão",
+    "key": "FC Porto/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Galatasaray",
+    "sport": "fotball",
+    "city": "Istanbul",
+    "country": "Tyrkia",
+    "lat": 41.008,
+    "lon": 28.978,
+    "key": "Galatasaray/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Fenerbahçe",
+    "sport": "fotball",
+    "city": "Istanbul",
+    "country": "Tyrkia",
+    "lat": 41.008,
+    "lon": 28.978,
+    "key": "Fenerbahçe/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Boca Juniors",
+    "sport": "fotball",
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "lat": -34.604,
+    "lon": -58.382,
+    "stadium": "La Bombonera",
+    "key": "Boca Juniors/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "River Plate",
+    "sport": "fotball",
+    "city": "Buenos Aires",
+    "country": "Argentina",
+    "lat": -34.604,
+    "lon": -58.382,
+    "key": "River Plate/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Flamengo",
+    "sport": "fotball",
+    "city": "Rio de Janeiro",
+    "country": "Brasil",
+    "lat": -22.907,
+    "lon": -43.173,
+    "stadium": "Maracanã",
+    "key": "Flamengo/fotball",
+    "guess": true,
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Santos FC",
+    "sport": "fotball",
+    "city": "Santos",
+    "country": "Brasil",
+    "lat": -23.961,
+    "lon": -46.333,
+    "key": "Santos FC/fotball",
+    "sportName": "Fotball",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Vålerenga Ishockey",
+    "sport": "ishockey",
+    "city": "Oslo",
+    "country": "Norge",
+    "lat": 59.913,
+    "lon": 10.752,
+    "stadium": "Jordal Amfi",
+    "key": "Vålerenga Ishockey/ishockey",
+    "guess": true,
+    "sportName": "Ishockey",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Storhamar",
+    "sport": "ishockey",
+    "city": "Hamar",
+    "country": "Norge",
+    "lat": 60.795,
+    "lon": 11.068,
+    "key": "Storhamar/ishockey",
+    "sportName": "Ishockey",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Stavanger Oilers",
+    "sport": "ishockey",
+    "city": "Stavanger",
+    "country": "Norge",
+    "lat": 58.97,
+    "lon": 5.733,
+    "key": "Stavanger Oilers/ishockey",
+    "sportName": "Ishockey",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Frisk Asker",
+    "sport": "ishockey",
+    "city": "Asker",
+    "country": "Norge",
+    "lat": 59.833,
+    "lon": 10.435,
+    "key": "Frisk Asker/ishockey",
+    "sportName": "Ishockey",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Sparta Sarpsborg",
+    "sport": "ishockey",
+    "city": "Sarpsborg",
+    "country": "Norge",
+    "lat": 59.284,
+    "lon": 11.11,
+    "key": "Sparta Sarpsborg/ishockey",
+    "sportName": "Ishockey",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Lillehammer IK",
+    "sport": "ishockey",
+    "city": "Lillehammer",
+    "country": "Norge",
+    "lat": 61.115,
+    "lon": 10.466,
+    "key": "Lillehammer IK/ishockey",
+    "sportName": "Ishockey",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Stjernen",
+    "sport": "ishockey",
+    "city": "Fredrikstad",
+    "country": "Norge",
+    "lat": 59.218,
+    "lon": 10.93,
+    "key": "Stjernen/ishockey",
+    "guess": true,
+    "sportName": "Ishockey",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Lørenskog IK",
+    "sport": "ishockey",
+    "city": "Lørenskog",
+    "country": "Norge",
+    "lat": 59.927,
+    "lon": 10.957,
+    "key": "Lørenskog IK/ishockey",
+    "sportName": "Ishockey",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Narvik IK",
+    "sport": "ishockey",
+    "city": "Narvik",
+    "country": "Norge",
+    "lat": 68.438,
+    "lon": 17.427,
+    "key": "Narvik IK/ishockey",
+    "sportName": "Ishockey",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Färjestad BK",
+    "sport": "ishockey",
+    "city": "Karlstad",
+    "country": "Sverige",
+    "lat": 59.403,
+    "lon": 13.512,
+    "key": "Färjestad BK/ishockey",
+    "guess": true,
+    "sportName": "Ishockey",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Frölunda HC",
+    "sport": "ishockey",
+    "city": "Göteborg",
+    "country": "Sverige",
+    "lat": 57.709,
+    "lon": 11.975,
+    "key": "Frölunda HC/ishockey",
+    "guess": true,
+    "sportName": "Ishockey",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Luleå HF",
+    "sport": "ishockey",
+    "city": "Luleå",
+    "country": "Sverige",
+    "lat": 65.584,
+    "lon": 22.155,
+    "key": "Luleå HF/ishockey",
+    "sportName": "Ishockey",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Skellefteå AIK",
+    "sport": "ishockey",
+    "city": "Skellefteå",
+    "country": "Sverige",
+    "lat": 64.75,
+    "lon": 20.951,
+    "key": "Skellefteå AIK/ishockey",
+    "sportName": "Ishockey",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Brynäs IF",
+    "sport": "ishockey",
+    "city": "Gävle",
+    "country": "Sverige",
+    "lat": 60.675,
+    "lon": 17.141,
+    "key": "Brynäs IF/ishockey",
+    "guess": true,
+    "sportName": "Ishockey",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "HV71",
+    "sport": "ishockey",
+    "city": "Jönköping",
+    "country": "Sverige",
+    "lat": 57.782,
+    "lon": 14.161,
+    "key": "HV71/ishockey",
+    "guess": true,
+    "sportName": "Ishockey",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Leksands IF",
+    "sport": "ishockey",
+    "city": "Leksand",
+    "country": "Sverige",
+    "lat": 60.731,
+    "lon": 14.997,
+    "key": "Leksands IF/ishockey",
+    "sportName": "Ishockey",
+    "region": "Europa/Sør-Amerika"
+   },
+   {
+    "name": "Toronto Maple Leafs",
+    "sport": "ishockey",
+    "city": "Toronto",
+    "country": "Canada",
+    "lat": 43.653,
+    "lon": -79.383,
+    "key": "Toronto Maple Leafs/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Montreal Canadiens",
+    "sport": "ishockey",
+    "city": "Montréal",
+    "country": "Canada",
+    "lat": 45.502,
+    "lon": -73.567,
+    "key": "Montreal Canadiens/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Boston Bruins",
+    "sport": "ishockey",
+    "city": "Boston",
+    "country": "USA",
+    "lat": 42.36,
+    "lon": -71.059,
+    "key": "Boston Bruins/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "New York Rangers",
+    "sport": "ishockey",
+    "city": "New York",
+    "country": "USA",
+    "lat": 40.713,
+    "lon": -74.006,
+    "stadium": "Madison Square Garden",
+    "key": "New York Rangers/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Chicago Blackhawks",
+    "sport": "ishockey",
+    "city": "Chicago",
+    "country": "USA",
+    "lat": 41.878,
+    "lon": -87.63,
+    "key": "Chicago Blackhawks/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Detroit Red Wings",
+    "sport": "ishockey",
+    "city": "Detroit",
+    "country": "USA",
+    "lat": 42.331,
+    "lon": -83.046,
+    "key": "Detroit Red Wings/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Edmonton Oilers",
+    "sport": "ishockey",
+    "city": "Edmonton",
+    "country": "Canada",
+    "lat": 53.546,
+    "lon": -113.494,
+    "key": "Edmonton Oilers/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Pittsburgh Penguins",
+    "sport": "ishockey",
+    "city": "Pittsburgh",
+    "country": "USA",
+    "lat": 40.441,
+    "lon": -79.996,
+    "key": "Pittsburgh Penguins/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Vancouver Canucks",
+    "sport": "ishockey",
+    "city": "Vancouver",
+    "country": "Canada",
+    "lat": 49.283,
+    "lon": -123.121,
+    "key": "Vancouver Canucks/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Calgary Flames",
+    "sport": "ishockey",
+    "city": "Calgary",
+    "country": "Canada",
+    "lat": 51.045,
+    "lon": -114.072,
+    "key": "Calgary Flames/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Colorado Avalanche",
+    "sport": "ishockey",
+    "city": "Denver",
+    "country": "USA",
+    "lat": 39.739,
+    "lon": -104.99,
+    "key": "Colorado Avalanche/ishockey",
+    "guess": true,
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Tampa Bay Lightning",
+    "sport": "ishockey",
+    "city": "Tampa",
+    "country": "USA",
+    "lat": 27.951,
+    "lon": -82.457,
+    "key": "Tampa Bay Lightning/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Vegas Golden Knights",
+    "sport": "ishockey",
+    "city": "Las Vegas",
+    "country": "USA",
+    "lat": 36.17,
+    "lon": -115.14,
+    "key": "Vegas Golden Knights/ishockey",
+    "guess": true,
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Philadelphia Flyers",
+    "sport": "ishockey",
+    "city": "Philadelphia",
+    "country": "USA",
+    "lat": 39.953,
+    "lon": -75.165,
+    "key": "Philadelphia Flyers/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Washington Capitals",
+    "sport": "ishockey",
+    "city": "Washington",
+    "country": "USA",
+    "lat": 38.907,
+    "lon": -77.037,
+    "key": "Washington Capitals/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Winnipeg Jets",
+    "sport": "ishockey",
+    "city": "Winnipeg",
+    "country": "Canada",
+    "lat": 49.895,
+    "lon": -97.138,
+    "key": "Winnipeg Jets/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Ottawa Senators",
+    "sport": "ishockey",
+    "city": "Ottawa",
+    "country": "Canada",
+    "lat": 45.422,
+    "lon": -75.697,
+    "key": "Ottawa Senators/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Dallas Stars",
+    "sport": "ishockey",
+    "city": "Dallas",
+    "country": "USA",
+    "lat": 32.777,
+    "lon": -96.797,
+    "key": "Dallas Stars/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Los Angeles Kings",
+    "sport": "ishockey",
+    "city": "Los Angeles",
+    "country": "USA",
+    "lat": 34.052,
+    "lon": -118.244,
+    "key": "Los Angeles Kings/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Minnesota Wild",
+    "sport": "ishockey",
+    "city": "Saint Paul",
+    "country": "USA",
+    "lat": 44.954,
+    "lon": -93.09,
+    "key": "Minnesota Wild/ishockey",
+    "guess": true,
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Seattle Kraken",
+    "sport": "ishockey",
+    "city": "Seattle",
+    "country": "USA",
+    "lat": 47.606,
+    "lon": -122.332,
+    "key": "Seattle Kraken/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Nashville Predators",
+    "sport": "ishockey",
+    "city": "Nashville",
+    "country": "USA",
+    "lat": 36.163,
+    "lon": -86.781,
+    "key": "Nashville Predators/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "St. Louis Blues",
+    "sport": "ishockey",
+    "city": "St. Louis",
+    "country": "USA",
+    "lat": 38.627,
+    "lon": -90.199,
+    "key": "St. Louis Blues/ishockey",
+    "sportName": "Ishockey",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Los Angeles Lakers",
+    "sport": "basketball",
+    "city": "Los Angeles",
+    "country": "USA",
+    "lat": 34.052,
+    "lon": -118.244,
+    "key": "Los Angeles Lakers/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Boston Celtics",
+    "sport": "basketball",
+    "city": "Boston",
+    "country": "USA",
+    "lat": 42.36,
+    "lon": -71.059,
+    "key": "Boston Celtics/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Chicago Bulls",
+    "sport": "basketball",
+    "city": "Chicago",
+    "country": "USA",
+    "lat": 41.878,
+    "lon": -87.63,
+    "key": "Chicago Bulls/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Golden State Warriors",
+    "sport": "basketball",
+    "city": "San Francisco",
+    "country": "USA",
+    "lat": 37.775,
+    "lon": -122.419,
+    "key": "Golden State Warriors/basketball",
+    "guess": true,
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Miami Heat",
+    "sport": "basketball",
+    "city": "Miami",
+    "country": "USA",
+    "lat": 25.762,
+    "lon": -80.192,
+    "key": "Miami Heat/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "New York Knicks",
+    "sport": "basketball",
+    "city": "New York",
+    "country": "USA",
+    "lat": 40.713,
+    "lon": -74.006,
+    "stadium": "Madison Square Garden",
+    "key": "New York Knicks/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "San Antonio Spurs",
+    "sport": "basketball",
+    "city": "San Antonio",
+    "country": "USA",
+    "lat": 29.424,
+    "lon": -98.494,
+    "key": "San Antonio Spurs/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Houston Rockets",
+    "sport": "basketball",
+    "city": "Houston",
+    "country": "USA",
+    "lat": 29.76,
+    "lon": -95.37,
+    "key": "Houston Rockets/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Dallas Mavericks",
+    "sport": "basketball",
+    "city": "Dallas",
+    "country": "USA",
+    "lat": 32.777,
+    "lon": -96.797,
+    "key": "Dallas Mavericks/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Denver Nuggets",
+    "sport": "basketball",
+    "city": "Denver",
+    "country": "USA",
+    "lat": 39.739,
+    "lon": -104.99,
+    "key": "Denver Nuggets/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Phoenix Suns",
+    "sport": "basketball",
+    "city": "Phoenix",
+    "country": "USA",
+    "lat": 33.448,
+    "lon": -112.074,
+    "key": "Phoenix Suns/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Milwaukee Bucks",
+    "sport": "basketball",
+    "city": "Milwaukee",
+    "country": "USA",
+    "lat": 43.039,
+    "lon": -87.906,
+    "key": "Milwaukee Bucks/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Philadelphia 76ers",
+    "sport": "basketball",
+    "city": "Philadelphia",
+    "country": "USA",
+    "lat": 39.953,
+    "lon": -75.165,
+    "key": "Philadelphia 76ers/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Toronto Raptors",
+    "sport": "basketball",
+    "city": "Toronto",
+    "country": "Canada",
+    "lat": 43.653,
+    "lon": -79.383,
+    "key": "Toronto Raptors/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Utah Jazz",
+    "sport": "basketball",
+    "city": "Salt Lake City",
+    "country": "USA",
+    "lat": 40.761,
+    "lon": -111.891,
+    "key": "Utah Jazz/basketball",
+    "guess": true,
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Oklahoma City Thunder",
+    "sport": "basketball",
+    "city": "Oklahoma City",
+    "country": "USA",
+    "lat": 35.468,
+    "lon": -97.516,
+    "key": "Oklahoma City Thunder/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Memphis Grizzlies",
+    "sport": "basketball",
+    "city": "Memphis",
+    "country": "USA",
+    "lat": 35.15,
+    "lon": -90.049,
+    "key": "Memphis Grizzlies/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Cleveland Cavaliers",
+    "sport": "basketball",
+    "city": "Cleveland",
+    "country": "USA",
+    "lat": 41.499,
+    "lon": -81.694,
+    "key": "Cleveland Cavaliers/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Detroit Pistons",
+    "sport": "basketball",
+    "city": "Detroit",
+    "country": "USA",
+    "lat": 42.331,
+    "lon": -83.046,
+    "key": "Detroit Pistons/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Atlanta Hawks",
+    "sport": "basketball",
+    "city": "Atlanta",
+    "country": "USA",
+    "lat": 33.749,
+    "lon": -84.388,
+    "key": "Atlanta Hawks/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Portland Trail Blazers",
+    "sport": "basketball",
+    "city": "Portland",
+    "country": "USA",
+    "lat": 45.515,
+    "lon": -122.679,
+    "key": "Portland Trail Blazers/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Minnesota Timberwolves",
+    "sport": "basketball",
+    "city": "Minneapolis",
+    "country": "USA",
+    "lat": 44.978,
+    "lon": -93.265,
+    "key": "Minnesota Timberwolves/basketball",
+    "guess": true,
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "New Orleans Pelicans",
+    "sport": "basketball",
+    "city": "New Orleans",
+    "country": "USA",
+    "lat": 29.951,
+    "lon": -90.072,
+    "key": "New Orleans Pelicans/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Sacramento Kings",
+    "sport": "basketball",
+    "city": "Sacramento",
+    "country": "USA",
+    "lat": 38.582,
+    "lon": -121.494,
+    "key": "Sacramento Kings/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Indiana Pacers",
+    "sport": "basketball",
+    "city": "Indianapolis",
+    "country": "USA",
+    "lat": 39.768,
+    "lon": -86.158,
+    "key": "Indiana Pacers/basketball",
+    "guess": true,
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Orlando Magic",
+    "sport": "basketball",
+    "city": "Orlando",
+    "country": "USA",
+    "lat": 28.538,
+    "lon": -81.379,
+    "key": "Orlando Magic/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Charlotte Hornets",
+    "sport": "basketball",
+    "city": "Charlotte",
+    "country": "USA",
+    "lat": 35.227,
+    "lon": -80.843,
+    "key": "Charlotte Hornets/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Washington Wizards",
+    "sport": "basketball",
+    "city": "Washington",
+    "country": "USA",
+    "lat": 38.907,
+    "lon": -77.037,
+    "key": "Washington Wizards/basketball",
+    "sportName": "Basketball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "New England Patriots",
+    "sport": "amerikansk fotball",
+    "city": "Boston",
+    "country": "USA",
+    "lat": 42.36,
+    "lon": -71.059,
+    "key": "New England Patriots/amerikansk fotball",
+    "guess": true,
+    "sportName": "Amerikansk fotball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Dallas Cowboys",
+    "sport": "amerikansk fotball",
+    "city": "Dallas",
+    "country": "USA",
+    "lat": 32.777,
+    "lon": -96.797,
+    "key": "Dallas Cowboys/amerikansk fotball",
+    "sportName": "Amerikansk fotball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Green Bay Packers",
+    "sport": "amerikansk fotball",
+    "city": "Green Bay",
+    "country": "USA",
+    "lat": 44.519,
+    "lon": -88.02,
+    "key": "Green Bay Packers/amerikansk fotball",
+    "sportName": "Amerikansk fotball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Kansas City Chiefs",
+    "sport": "amerikansk fotball",
+    "city": "Kansas City",
+    "country": "USA",
+    "lat": 39.1,
+    "lon": -94.578,
+    "key": "Kansas City Chiefs/amerikansk fotball",
+    "sportName": "Amerikansk fotball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "San Francisco 49ers",
+    "sport": "amerikansk fotball",
+    "city": "San Francisco",
+    "country": "USA",
+    "lat": 37.775,
+    "lon": -122.419,
+    "key": "San Francisco 49ers/amerikansk fotball",
+    "sportName": "Amerikansk fotball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Pittsburgh Steelers",
+    "sport": "amerikansk fotball",
+    "city": "Pittsburgh",
+    "country": "USA",
+    "lat": 40.441,
+    "lon": -79.996,
+    "key": "Pittsburgh Steelers/amerikansk fotball",
+    "sportName": "Amerikansk fotball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Seattle Seahawks",
+    "sport": "amerikansk fotball",
+    "city": "Seattle",
+    "country": "USA",
+    "lat": 47.606,
+    "lon": -122.332,
+    "key": "Seattle Seahawks/amerikansk fotball",
+    "sportName": "Amerikansk fotball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Baltimore Ravens",
+    "sport": "amerikansk fotball",
+    "city": "Baltimore",
+    "country": "USA",
+    "lat": 39.29,
+    "lon": -76.612,
+    "key": "Baltimore Ravens/amerikansk fotball",
+    "sportName": "Amerikansk fotball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "New York Yankees",
+    "sport": "baseball",
+    "city": "New York",
+    "country": "USA",
+    "lat": 40.713,
+    "lon": -74.006,
+    "stadium": "Yankee Stadium",
+    "key": "New York Yankees/baseball",
+    "sportName": "Baseball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Boston Red Sox",
+    "sport": "baseball",
+    "city": "Boston",
+    "country": "USA",
+    "lat": 42.36,
+    "lon": -71.059,
+    "stadium": "Fenway Park",
+    "key": "Boston Red Sox/baseball",
+    "sportName": "Baseball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Chicago Cubs",
+    "sport": "baseball",
+    "city": "Chicago",
+    "country": "USA",
+    "lat": 41.878,
+    "lon": -87.63,
+    "stadium": "Wrigley Field",
+    "key": "Chicago Cubs/baseball",
+    "sportName": "Baseball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Los Angeles Dodgers",
+    "sport": "baseball",
+    "city": "Los Angeles",
+    "country": "USA",
+    "lat": 34.052,
+    "lon": -118.244,
+    "key": "Los Angeles Dodgers/baseball",
+    "sportName": "Baseball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "San Francisco Giants",
+    "sport": "baseball",
+    "city": "San Francisco",
+    "country": "USA",
+    "lat": 37.775,
+    "lon": -122.419,
+    "key": "San Francisco Giants/baseball",
+    "sportName": "Baseball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Houston Astros",
+    "sport": "baseball",
+    "city": "Houston",
+    "country": "USA",
+    "lat": 29.76,
+    "lon": -95.37,
+    "key": "Houston Astros/baseball",
+    "sportName": "Baseball",
+    "region": "Nord-Amerika"
+   },
+   {
+    "name": "Toronto Blue Jays",
+    "sport": "baseball",
+    "city": "Toronto",
+    "country": "Canada",
+    "lat": 43.653,
+    "lon": -79.383,
+    "key": "Toronto Blue Jays/baseball",
+    "sportName": "Baseball",
+    "region": "Nord-Amerika"
+   }
+  ],
+  "utovere": [
+   {
+    "name": "Erling Braut Haaland",
+    "sport": "Fotball",
+    "group": "norsk",
+    "key": "Erling Braut Haaland"
+   },
+   {
+    "name": "Martin Ødegaard",
+    "sport": "Fotball",
+    "group": "norsk",
+    "key": "Martin Ødegaard"
+   },
+   {
+    "name": "Ada Hegerberg",
+    "sport": "Fotball",
+    "group": "norsk",
+    "key": "Ada Hegerberg"
+   },
+   {
+    "name": "Magnus Carlsen",
+    "sport": "Sjakk",
+    "group": "norsk",
+    "key": "Magnus Carlsen"
+   },
+   {
+    "name": "Karsten Warholm",
+    "sport": "Friidrett",
+    "group": "norsk",
+    "key": "Karsten Warholm"
+   },
+   {
+    "name": "Jakob Ingebrigtsen",
+    "sport": "Friidrett",
+    "group": "norsk",
+    "key": "Jakob Ingebrigtsen"
+   },
+   {
+    "name": "Grete Waitz",
+    "sport": "Friidrett",
+    "group": "norsk",
+    "key": "Grete Waitz"
+   },
+   {
+    "name": "Marit Bjørgen",
+    "sport": "Langrenn",
+    "group": "norsk",
+    "key": "Marit Bjørgen"
+   },
+   {
+    "name": "Johannes Høsflot Klæbo",
+    "sport": "Langrenn",
+    "group": "norsk",
+    "key": "Johannes Høsflot Klæbo"
+   },
+   {
+    "name": "Therese Johaug",
+    "sport": "Langrenn",
+    "group": "norsk",
+    "key": "Therese Johaug"
+   },
+   {
+    "name": "Petter Northug",
+    "sport": "Langrenn",
+    "group": "norsk",
+    "key": "Petter Northug"
+   },
+   {
+    "name": "Ole Einar Bjørndalen",
+    "sport": "Skiskyting",
+    "group": "norsk",
+    "key": "Ole Einar Bjørndalen"
+   },
+   {
+    "name": "Johannes Thingnes Bø",
+    "sport": "Skiskyting",
+    "group": "norsk",
+    "key": "Johannes Thingnes Bø"
+   },
+   {
+    "name": "Tora Berger",
+    "sport": "Skiskyting",
+    "group": "norsk",
+    "key": "Tora Berger"
+   },
+   {
+    "name": "Aksel Lund Svindal",
+    "sport": "Alpint",
+    "group": "norsk",
+    "key": "Aksel Lund Svindal"
+   },
+   {
+    "name": "Henrik Kristoffersen",
+    "sport": "Alpint",
+    "group": "norsk",
+    "key": "Henrik Kristoffersen"
+   },
+   {
+    "name": "Kjetil André Aamodt",
+    "sport": "Alpint",
+    "group": "norsk",
+    "key": "Kjetil André Aamodt"
+   },
+   {
+    "name": "Ragnhild Mowinckel",
+    "sport": "Alpint",
+    "group": "norsk",
+    "key": "Ragnhild Mowinckel"
+   },
+   {
+    "name": "Casper Ruud",
+    "sport": "Tennis",
+    "group": "norsk",
+    "key": "Casper Ruud"
+   },
+   {
+    "name": "Viktor Hovland",
+    "sport": "Golf",
+    "group": "norsk",
+    "key": "Viktor Hovland"
+   },
+   {
+    "name": "Mats Zuccarello",
+    "sport": "Ishockey",
+    "group": "norsk",
+    "key": "Mats Zuccarello"
+   },
+   {
+    "name": "Sander Sagosen",
+    "sport": "Håndball",
+    "group": "norsk",
+    "key": "Sander Sagosen"
+   },
+   {
+    "name": "Nora Mørk",
+    "sport": "Håndball",
+    "group": "norsk",
+    "key": "Nora Mørk"
+   },
+   {
+    "name": "Kristian Blummenfelt",
+    "sport": "Triatlon",
+    "group": "norsk",
+    "key": "Kristian Blummenfelt"
+   },
+   {
+    "name": "Alexander Kristoff",
+    "sport": "Sykkel",
+    "group": "norsk",
+    "key": "Alexander Kristoff"
+   },
+   {
+    "name": "Thor Hushovd",
+    "sport": "Sykkel",
+    "group": "norsk",
+    "key": "Thor Hushovd"
+   },
+   {
+    "name": "Sonja Henie",
+    "sport": "Kunstløp",
+    "group": "norsk",
+    "key": "Sonja Henie"
+   },
+   {
+    "name": "Maren Lundby",
+    "sport": "Skihopp",
+    "group": "norsk",
+    "key": "Maren Lundby"
+   },
+   {
+    "name": "Halvor Egner Granerud",
+    "sport": "Skihopp",
+    "group": "norsk",
+    "key": "Halvor Egner Granerud"
+   },
+   {
+    "name": "Anders Mol",
+    "sport": "Sandvolleyball",
+    "group": "norsk",
+    "key": "Anders Mol"
+   },
+   {
+    "name": "Usain Bolt",
+    "sport": "Friidrett",
+    "group": "verden",
+    "key": "Usain Bolt"
+   },
+   {
+    "name": "Armand Duplantis",
+    "sport": "Friidrett",
+    "group": "verden",
+    "key": "Armand Duplantis"
+   },
+   {
+    "name": "Michael Phelps",
+    "sport": "Svømming",
+    "group": "verden",
+    "key": "Michael Phelps"
+   },
+   {
+    "name": "Serena Williams",
+    "sport": "Tennis",
+    "group": "verden",
+    "key": "Serena Williams"
+   },
+   {
+    "name": "Roger Federer",
+    "sport": "Tennis",
+    "group": "verden",
+    "key": "Roger Federer"
+   },
+   {
+    "name": "Rafael Nadal",
+    "sport": "Tennis",
+    "group": "verden",
+    "key": "Rafael Nadal"
+   },
+   {
+    "name": "Novak Djokovic",
+    "sport": "Tennis",
+    "group": "verden",
+    "key": "Novak Djokovic"
+   },
+   {
+    "name": "LeBron James",
+    "sport": "Basketball",
+    "group": "verden",
+    "key": "LeBron James"
+   },
+   {
+    "name": "Michael Jordan",
+    "sport": "Basketball",
+    "group": "verden",
+    "key": "Michael Jordan"
+   },
+   {
+    "name": "Stephen Curry",
+    "sport": "Basketball",
+    "group": "verden",
+    "key": "Stephen Curry"
+   },
+   {
+    "name": "Wayne Gretzky",
+    "sport": "Ishockey",
+    "group": "verden",
+    "key": "Wayne Gretzky"
+   },
+   {
+    "name": "Sidney Crosby",
+    "sport": "Ishockey",
+    "group": "verden",
+    "key": "Sidney Crosby"
+   },
+   {
+    "name": "Tiger Woods",
+    "sport": "Golf",
+    "group": "verden",
+    "key": "Tiger Woods"
+   },
+   {
+    "name": "Lionel Messi",
+    "sport": "Fotball",
+    "group": "verden",
+    "key": "Lionel Messi"
+   },
+   {
+    "name": "Cristiano Ronaldo",
+    "sport": "Fotball",
+    "group": "verden",
+    "key": "Cristiano Ronaldo"
+   },
+   {
+    "name": "Kylian Mbappé",
+    "sport": "Fotball",
+    "group": "verden",
+    "key": "Kylian Mbappé"
+   },
+   {
+    "name": "Simone Biles",
+    "sport": "Turn",
+    "group": "verden",
+    "key": "Simone Biles"
+   },
+   {
+    "name": "Lewis Hamilton",
+    "sport": "Formel 1",
+    "group": "verden",
+    "key": "Lewis Hamilton"
+   },
+   {
+    "name": "Max Verstappen",
+    "sport": "Formel 1",
+    "group": "verden",
+    "key": "Max Verstappen"
+   },
+   {
+    "name": "Muhammad Ali",
+    "sport": "Boksing",
+    "group": "verden",
+    "key": "Muhammad Ali"
+   },
+   {
+    "name": "Tom Brady",
+    "sport": "Amerikansk fotball",
+    "group": "verden",
+    "key": "Tom Brady"
+   },
+   {
+    "name": "Shaun White",
+    "sport": "Snøbrett",
+    "group": "verden",
+    "key": "Shaun White"
+   },
+   {
+    "name": "Mikaela Shiffrin",
+    "sport": "Alpint",
+    "group": "verden",
+    "key": "Mikaela Shiffrin"
+   },
+   {
+    "name": "Marcel Hirscher",
+    "sport": "Alpint",
+    "group": "verden",
+    "key": "Marcel Hirscher"
+   },
+   {
+    "name": "Tadej Pogačar",
+    "sport": "Sykkel",
+    "group": "verden",
+    "key": "Tadej Pogačar"
+   },
+   {
+    "name": "Phil Taylor",
+    "sport": "Dart",
+    "group": "verden",
+    "key": "Phil Taylor"
+   },
+   {
+    "name": "Ronnie O'Sullivan",
+    "sport": "Snooker",
+    "group": "verden",
+    "key": "Ronnie O'Sullivan"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "fotball-by",
+   "name": "Fotballklubber",
+   "gen": "choice",
+   "table": "klubber",
+   "where": {
+    "sport": "fotball",
+    "guess": true
+   },
+   "text": "I hvilken by hører fotballklubben {name} hjemme?",
+   "answer": "city",
+   "groups": [
+    "country"
+   ],
+   "answerText": "{city} ({country})",
+   "weight": 2
+  },
+  {
+   "id": "hockey-by",
+   "name": "Ishockeyklubber",
+   "gen": "choice",
+   "table": "klubber",
+   "where": {
+    "sport": "ishockey",
+    "guess": true
+   },
+   "text": "I hvilken by hører ishockeylaget {name} hjemme?",
+   "answer": "city",
+   "groups": [
+    "country"
+   ],
+   "answerText": "{city} ({country})"
+  },
+  {
+   "id": "lag-idrett",
+   "name": "Hvilken idrett? (lag i USA og Canada)",
+   "gen": "choice",
+   "table": "klubber",
+   "where": {
+    "region": "Nord-Amerika"
+   },
+   "text": "Hvilken idrett spiller {name}?",
+   "answer": "sportName",
+   "answerText": "{sportName} – {city}"
+  },
+  {
+   "id": "klubb-kart",
+   "name": "Klubben på kartet",
+   "gen": "map",
+   "table": "klubber",
+   "text": "Sett nålen der {name} ({sport}) hører hjemme!",
+   "answerText": "{name} – {city}, {country}",
+   "mapTiles": "blank",
+   "mapView": {
+    "center": [
+     48,
+     -30
+    ],
+    "zoom": 2
+   }
+  },
+  {
+   "id": "stadion",
+   "name": "Hjemmebanen",
+   "gen": "choice",
+   "table": "klubber",
+   "requires": [
+    "stadium"
+   ],
+   "text": "Hva heter hjemmebanen til {name}?",
+   "answer": "stadium",
+   "groups": [
+    "country"
+   ],
+   "answerText": "{stadium} ({city})"
+  },
+  {
+   "id": "utover",
+   "name": "Hvilken idrett?",
+   "gen": "choice",
+   "table": "utovere",
+   "text": "Hvilken idrett er {name} kjent for?",
+   "answer": "sport",
+   "groups": [
+    "group"
+   ]
+  },
+  {
+   "id": "kunnskap",
+   "name": "Sportsquiz",
+   "gen": "static",
+   "questions": [
+    {
+     "text": "Hvor mange spillere har et fotballag på banen?",
+     "choices": [
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken nasjon har vunnet flest gull i vinter-OL totalt?",
+     "choices": [
+      "USA",
+      "Tyskland",
+      "Norge",
+      "Russland"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor langt er et maraton (avrundet)?",
+     "choices": [
+      "40 km",
+      "42 km",
+      "44 km",
+      "46 km"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor ble sommer-OL 2024 arrangert?",
+     "choices": [
+      "London",
+      "Tokyo",
+      "Paris",
+      "Los Angeles"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket land vant fotball-VM 2022?",
+     "choices": [
+      "Frankrike",
+      "Argentina",
+      "Brasil",
+      "Kroatia"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange ringer har det olympiske flagget?",
+     "choices": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken sport forbindes med Wimbledon?",
+     "choices": [
+      "Golf",
+      "Cricket",
+      "Tennis",
+      "Hesteveddeløp"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor mange poeng gir en touchdown i amerikansk fotball?",
+     "choices": [
+      "3",
+      "5",
+      "6",
+      "7"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken nordmann satte verdensrekord på 400 m hekk i Tokyo-OL?",
+     "choices": [
+      "Jakob Ingebrigtsen",
+      "Karsten Warholm",
+      "Andreas Thorkildsen",
+      "Vebjørn Rodal"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange minutter varer en ordinær fotballkamp?",
+     "choices": [
+      "80",
+      "90",
+      "100",
+      "120"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land har vunnet flest fotball-VM?",
+     "choices": [
+      "Tyskland",
+      "Italia",
+      "Brasil",
+      "Argentina"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor langt er et olympisk svømmebasseng?",
+     "choices": [
+      "25 m",
+      "50 m",
+      "75 m",
+      "100 m"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor ble vinter-OL 2018 arrangert?",
+     "choices": [
+      "Sotsji",
+      "Pyeongchang",
+      "Beijing",
+      "Vancouver"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange hull har en vanlig golfbane?",
+     "choices": [
+      "9",
+      "12",
+      "18",
+      "21"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor mange spillere har et ishockeylag på isen (med keeper)?",
+     "choices": [
+      "5",
+      "6",
+      "7",
+      "11"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "I hvilken idrett kan man få en «strike»?",
+     "choices": [
+      "Bowling",
+      "Curling",
+      "Golf",
+      "Badminton"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvor mange spillere har et håndballag på banen (med keeper)?",
+     "choices": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvem har vunnet flest OL-gull gjennom tidene?",
+     "choices": [
+      "Usain Bolt",
+      "Michael Phelps",
+      "Marit Bjørgen",
+      "Carl Lewis"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem har flest medaljer fra vinter-OL?",
+     "choices": [
+      "Ole Einar Bjørndalen",
+      "Marit Bjørgen",
+      "Bjørn Dæhlie",
+      "Johannes Thingnes Bø"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange sett må en mannlig spiller vinne for å vinne en Grand Slam-kamp i tennis?",
+     "choices": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land kommer judo fra?",
+     "choices": [
+      "Kina",
+      "Japan",
+      "Korea",
+      "Thailand"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor ofte arrangeres sommer-OL?",
+     "choices": [
+      "Hvert 2. år",
+      "Hvert 3. år",
+      "Hvert 4. år",
+      "Hvert 5. år"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken farge har trøya til sammenlagtlederen i Tour de France?",
+     "choices": [
+      "Grønn",
+      "Gul",
+      "Rosa",
+      "Hvit"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "I hvilken idrett bruker man fjærball?",
+     "choices": [
+      "Tennis",
+      "Badminton",
+      "Squash",
+      "Bordtennis"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange spillere har et basketballag på banen?",
+     "choices": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken nordmann ble verdensmester i sjakk i 2013?",
+     "choices": [
+      "Magnus Carlsen",
+      "Simen Agdestein",
+      "Aryan Tari",
+      "Jon Ludvig Hammer"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken fotballklubb har Anfield som hjemmebane?",
+     "choices": [
+      "Everton",
+      "Liverpool",
+      "Manchester United",
+      "Arsenal"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken klubb gikk Erling Braut Haaland til i 2022?",
+     "choices": [
+      "Real Madrid",
+      "Manchester City",
+      "Liverpool",
+      "Bayern München"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor ble de første moderne olympiske lekene holdt i 1896?",
+     "choices": [
+      "Paris",
+      "Athen",
+      "London",
+      "Roma"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem har verdensrekorden på 100 meter for menn?",
+     "choices": [
+      "Carl Lewis",
+      "Usain Bolt",
+      "Tyson Gay",
+      "Yohan Blake"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva kalles det når en spiller scorer tre mål i samme kamp?",
+     "choices": [
+      "Hattrick",
+      "Trippel",
+      "Grand slam",
+      "Treer"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken idrett spilles i NHL?",
+     "choices": [
+      "Basketball",
+      "Ishockey",
+      "Baseball",
+      "Amerikansk fotball"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor ble vinter-OL 1994 arrangert?",
+     "choices": [
+      "Oslo",
+      "Lillehammer",
+      "Trondheim",
+      "Calgary"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land vant fotball-VM for menn i 2018?",
+     "choices": [
+      "Kroatia",
+      "Frankrike",
+      "Tyskland",
+      "Brasil"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange ruter har et sjakkbrett?",
+     "choices": [
+      "36",
+      "49",
+      "64",
+      "81"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter det store etapperittet i sykkel i Italia?",
+     "choices": [
+      "Vuelta a España",
+      "Giro d'Italia",
+      "Tour de Suisse",
+      "Milano–Sanremo"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange poeng gir blinken helt i midten av en dartskive?",
+     "choices": [
+      "25",
+      "50",
+      "60",
+      "100"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken idrett er Jakob Ingebrigtsen kjent for?",
+     "choices": [
+      "Langrenn",
+      "Mellomdistanseløp",
+      "Skiskyting",
+      "Sykling"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange spillere har et volleyballag på banen?",
+     "choices": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Super Bowl er finalen i hvilken idrett?",
+     "choices": [
+      "Baseball",
+      "Basketball",
+      "Amerikansk fotball",
+      "Ishockey"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket land arrangerte fotball-VM for menn i 2014?",
+     "choices": [
+      "Russland",
+      "Brasil",
+      "Sør-Afrika",
+      "Tyskland"
+     ],
+     "correct": 1
+    }
+   ]
+  }
+ ]
+}

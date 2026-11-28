@@ -23,6 +23,11 @@ $('reload').onclick = () => send('reloadQuiz');
 $('resetGame').onclick = () => { if (confirm('Nullstille poeng og jokere og gå til lobbyen? Lagene beholdes.')) send('resetGame'); };
 
 // ----- Kategorivalg (spørsmålsbanken) -----
+// 🎲 Fem tilfeldige kategorier (bare når det finnes flere enn fem å velge mellom)
+const RANDOM_CATS = 5;
+const randomCats = () => (S.categories || []).filter(c => !c.needsSpotify).map(c => [Math.random(), c.id]).sort((a, b) => a[0] - b[0]).slice(0, RANDOM_CATS).map(x => x[1]);
+const canRandom = () => (S.categories || []).length > RANDOM_CATS;
+
 const selectedCats = () => S.setup.cats || S.categories.map(c => c.id);
 function categoryPicker() {
   const sel = selectedCats();
@@ -31,7 +36,7 @@ function categoryPicker() {
         <input type="checkbox" data-cat="${c.id}" ${sel.includes(c.id) ? 'checked' : ''}> ${c.icon} ${esc(c.name)}
         <small class="muted">${c.variants.length} varianter${c.needsSpotify ? ' · Spotify' : ''}</small></label>`).join('')}</div>
     <div class="row" style="margin-top:.5rem;gap:.4rem">
-      <button data-all="1">Alle</button><button data-all="0">Ingen</button>
+      <button data-all="1">Alle</button><button data-all="0">Ingen</button>${canRandom() ? '<button data-random>🎲 Tilfeldige 5</button>' : ''}
       <span class="muted" style="margin-left:.6rem">Spørsmål per kategori:</span>
       ${[3, 5, 8, 10].map(n => `<button data-per="${n}" class="${!S.setup.total && S.setup.perRound === n ? 'primary' : ''}">${n}</button>`).join('')}
     </div>
@@ -55,6 +60,7 @@ function bindPicker() {
     send('setup', { cats: S.categories.map(c => c.id).filter(id => sel.has(id)) });
   });
   document.querySelectorAll('[data-all]').forEach(b => b.onclick = () => send('setup', { cats: b.dataset.all === '1' ? S.categories.map(c => c.id) : [] }));
+  document.querySelectorAll('[data-random]').forEach(b => b.onclick = () => send('setup', { cats: randomCats() }));
   document.querySelectorAll('[data-per]').forEach(b => b.onclick = () => send('setup', { perRound: Number(b.dataset.per) }));
   document.querySelectorAll('[data-total]').forEach(b => b.onclick = () => send('setup', { total: Number(b.dataset.total) }));
 }

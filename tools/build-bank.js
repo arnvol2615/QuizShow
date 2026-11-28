@@ -18,6 +18,7 @@ const lang = require('./content/language');
 const S = require('./content/static');
 const K = require('./content/knowledge');
 const norway = require('./content/norway');
+const sport = require('./content/sport');
 const { brands, names: brandNames, badLogos } = require('./content/brands');
 const bluff = require('./content/bluff');
 const music = require('./content/music');
@@ -110,16 +111,31 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
 
   // ---------- Allmennkunnskap ----------
   write('kunnskap', {
-    id: 'kunnskap', name: 'Allmennkunnskap', icon: '🧠', order: 5, info: 'Geografi, natur, sport, mat, verdensrommet, kroppen, Norge og teknologi.',
+    id: 'kunnskap', name: 'Allmennkunnskap', icon: '🧠', order: 5, info: 'Geografi, natur, mat, verdensrommet, kroppen, Norge og teknologi.',
     variants: [
       { id: 'geografi', name: 'Geografi', gen: 'static', questions: [...S.geografi, ...K.geografi] },
       { id: 'vitenskap', name: 'Natur og vitenskap', gen: 'static', questions: [...S.vitenskap, ...K.vitenskap] },
-      { id: 'sport', name: 'Sport', gen: 'static', questions: [...S.sport, ...K.sport] },
       { id: 'mat', name: 'Mat og drikke', gen: 'static', questions: [...S.mat, ...K.mat] },
       { id: 'rommet', name: 'Verdensrommet', gen: 'static', questions: K.rommet },
       { id: 'kroppen', name: 'Kroppen', gen: 'static', questions: K.kroppen },
       { id: 'norge', name: 'Norge', gen: 'static', questions: K.norge },
       { id: 'teknologi', name: 'Teknologi', gen: 'static', questions: K.teknologi },
+    ],
+  });
+
+  // ---------- Sport ----------
+  write('sport', {
+    id: 'sport', name: 'Sport', icon: '⚽', order: 5.5, info: 'Hvor hører klubben hjemme? Hjemmebaner, utøvere og sportskunnskap.',
+    tables: { klubber: sport.clubs, utovere: sport.athletes },
+    variants: [
+      { id: 'fotball-by', name: 'Fotballklubber', gen: 'choice', table: 'klubber', where: { sport: 'fotball', guess: true }, text: 'I hvilken by hører fotballklubben {name} hjemme?', answer: 'city', groups: ['country'], answerText: '{city} ({country})', weight: 2 },
+      { id: 'hockey-by', name: 'Ishockeyklubber', gen: 'choice', table: 'klubber', where: { sport: 'ishockey', guess: true }, text: 'I hvilken by hører ishockeylaget {name} hjemme?', answer: 'city', groups: ['country'], answerText: '{city} ({country})' },
+      { id: 'lag-idrett', name: 'Hvilken idrett? (lag i USA og Canada)', gen: 'choice', table: 'klubber', where: { region: 'Nord-Amerika' }, text: 'Hvilken idrett spiller {name}?', answer: 'sportName', answerText: '{sportName} – {city}' },
+      // Kart uten stedsnavn – ellers står svaret på kartet
+      { id: 'klubb-kart', name: 'Klubben på kartet', gen: 'map', table: 'klubber', text: 'Sett nålen der {name} ({sport}) hører hjemme!', answerText: '{name} – {city}, {country}', mapTiles: 'blank', mapView: { center: [48, -30], zoom: 2 } },
+      { id: 'stadion', name: 'Hjemmebanen', gen: 'choice', table: 'klubber', requires: ['stadium'], text: 'Hva heter hjemmebanen til {name}?', answer: 'stadium', groups: ['country'], answerText: '{stadium} ({city})' },
+      { id: 'utover', name: 'Hvilken idrett?', gen: 'choice', table: 'utovere', text: 'Hvilken idrett er {name} kjent for?', answer: 'sport', groups: ['group'] },
+      { id: 'kunnskap', name: 'Sportsquiz', gen: 'static', questions: [...S.sport, ...K.sport] },
     ],
   });
 

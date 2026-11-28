@@ -94,7 +94,7 @@ av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, leg
 
 | Kategori | Varianter |
 |---|---|
-| 🎵 Musikk | Hvilken låt? · Hvem synger? · Når kom den? · Norske låter · Intro 1–3–5 (quizmaster) · Forkledd · 8-bit remix (Spotify) · Gjennom Google Translate · Hva handler låta om? (uten Spotify) |
+| 🎵 Musikk | Hvilken låt? · Hvem synger? · Når kom den? · Norske låter · Intro 1–3–5 (quizmaster) · Forkledd · 8-bit remix · Strange covers (Spotify) · Gjennom Google Translate · Hva handler låta om? (uten Spotify) |
 | 🎬 Musikkvideoer | Uten lyd · Hvem er artisten? · Bare lyd |
 | 🍿 Film og TV | Filmsitater · Film- og TV-kunnskap · Kjenningsmelodi |
 | 🤔 Emoji-rebus | Film · Sang · Uttrykk |

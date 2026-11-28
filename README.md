@@ -3,16 +3,69 @@
 Sosial quiz for ett rom: **storskjerm på TV-en**, **mobilen som buzzer/svarskjerm** og et **quizmasterpanel**.
 Musikk fra Spotify (Premium), video fra YouTube, bilder som avsløres gradvis, og vanlige spørsmål.
 
-## Engangsoppsett
+## Kom i gang på en ny PC (Windows)
 
-1. Installer [Node.js](https://nodejs.org) (versjon 18 eller nyere) og kjør `npm install` i denne mappen.
-2. Spotify: gå til <https://developer.spotify.com/dashboard> og lag en app.
-   - **Redirect URI:** `http://127.0.0.1:8080/tv` (nøyaktig slik – Spotify godtar ikke `localhost`)
-   - TV-siden selv åpnes på `http://localhost:8080/tv` (YouTube blokkerer mange videoer på IP-adresser).
-     Innloggingen går automatisk via 127.0.0.1 og lagres lokalt i `spotify-token.json` (bare tilgjengelig fra PC-en selv).
-   - Kryss av for **Web API** og **Web Playback SDK**
-   - Kopier **Client ID** – du limer den inn på TV-siden første gang.
-   - Uten Spotify: trykk «Fortsett uten Spotify» på TV-siden (YouTube, bilder og spørsmål virker fortsatt).
+Du trenger: en PC koblet til TV-en (HDMI), internett, og at PC-en og alle mobilene er på **samme wifi**.
+
+**1. Installer Node.js** (én gang)
+Last ned «LTS» fra <https://nodejs.org> og installer med standardvalgene.
+
+**2. Hent quizen**
+Gå til <https://github.com/arnvol2615/QuizShow>, trykk den grønne **Code**-knappen → **Download ZIP**.
+Pakk ut ZIP-fila, for eksempel til `Dokumenter\QuizShow`.
+(Har du git: `git clone https://github.com/arnvol2615/QuizShow.git`)
+
+**3. Åpne et terminalvindu i mappa**
+Åpne den utpakkede mappa i Filutforsker (den som inneholder `server.js`), høyreklikk på et tomt område
+og velg **Åpne i terminal**.
+
+**4. Installer og start** – skriv i terminalen:
+
+```
+npm install
+npm start
+```
+
+`npm install` trengs bare første gang (og etter oppdateringer). La terminalvinduet stå åpent mens dere spiller –
+lukker du det, stopper quizen. Stopp med **Ctrl+C**.
+
+**5. Tillat brannmuren**
+Første gang spør Windows om Node.js skal få tilgang til nettverket: kryss av for **Private nettverk** og trykk
+**Tillat**. Uten dette kommer ikke mobilene inn.
+
+**6. Åpne quizen**
+Åpne **<http://localhost:8080/>** i Chrome eller Edge på PC-en, velg spill og trykk **F11** for fullskjerm på TV-en.
+Første gang spør TV-siden om Spotify – trykk **«Fortsett uten Spotify»** hvis du ikke har satt det opp (se under).
+
+**7. Bli med**
+Lagene skanner QR-koden på TV-en med mobilkameraet og skriver et lagnavn. Ferdig! 🎉
+
+### Spotify (valgfritt – bare for musikkspørsmål)
+
+Krever Spotify **Premium**. Uten Spotify virker alt annet (YouTube, bilder, Bløff …) – musikkspørsmålene hoppes bare over.
+
+1. Gå til <https://developer.spotify.com/dashboard>, logg inn og trykk **Create app**.
+2. Under **Redirect URIs** legger du inn nøyaktig `http://127.0.0.1:8080/tv` (ikke `localhost` – det godtar ikke Spotify).
+3. Kryss av for **Web API** og **Web Playback SDK**, og lagre.
+4. Kopier **Client ID**, lim den inn på TV-siden og logg inn med Spotify.
+
+Innloggingen lagres på PC-en i `spotify-token.json` (den er privat og legges aldri ut på GitHub), så på en ny PC
+må du logge inn på nytt. Samme app og Client ID kan brukes på flere PC-er.
+
+### Hvis noe ikke virker
+
+| Problem | Løsning |
+|---|---|
+| `npm` er ukjent kommando | Node.js er ikke installert – eller terminalen ble åpnet før installasjonen. Lukk terminalen og åpne en ny. |
+| Mobilene får ikke opp siden | Sjekk at mobilene er på samme wifi som PC-en (ikke gjestenett eller mobildata). Tillat Node.js i brannmuren: Windows-søk → «Tillat en app gjennom Windows-brannmuren» → kryss av for Node.js under *Privat*. Sjekk at wifi-nettverket er satt til *Privat* i Windows. |
+| «Port 8080 er i bruk» / `EADDRINUSE` | Quizen kjører allerede i et annet terminalvindu – lukk det, eller bruk det som kjører. |
+| YouTube-videoer vil ikke spille | Åpne TV-siden via `http://localhost:8080/` (ikke IP-adressen). |
+| Ingen lyd fra musikk | Logg inn med Spotify Premium på TV-siden, og klikk én gang på TV-siden (nettleseren krever et klikk før lyd). |
+
+### Oppdatere til nyeste versjon
+
+Last ned ZIP-en på nytt (eller `git pull` hvis du brukte git), og kjør `npm install` igjen før `npm start`.
+Ta gjerne vare på `spotify-token.json` og `played.json` fra den gamle mappa (innlogging og hvilke spørsmål som er brukt).
 
 ## Kjøre quizen
 

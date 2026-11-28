@@ -1,7 +1,9 @@
 // Partyquiz – mobil (lagets buzzer og svarskjerm)
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
+const LETTERS = 'ABCDEFGHIJKL'.split('');
+// Bløff: vår løgn og vår stemme for spørsmålet som vises nå
+let bluffMine = { q: -1, lie: null, vote: null, draft: '' };
 const socket = io({ query: { role: 'player' } });
 let me = JSON.parse(localStorage.getItem('pq_team') || 'null');
 let S = null, clockOffset = 0;
@@ -115,7 +117,7 @@ function render() {
   const phase = S.phase, mode = q?.mode;
   const lead = !!S.autopilot && S.leader === me.teamId;   // 👑 spilleder: kan velge og starte fra mobilen
   $('teamName').textContent = (lead ? '👑 ' : '') + me.name;
-  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia, S.setup, S.building, S.playlistInfo, S.leader, ['lobby', 'end'].includes(phase) ? S.teams.map(t => t.id + t.name + t.connected).join() : ''].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
+  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia, S.setup, S.building, S.playlistInfo, S.leader, q?.bluff?.stage, q?.bluff?.options?.length, ['lobby', 'end'].includes(phase) ? S.teams.map(t => t.id + t.name + t.connected).join() : ''].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
   if (key === viewKey) return;     // ikke tegn på nytt (bevarer tekst man skriver)
   viewKey = key;
 
@@ -157,6 +159,15 @@ function render() {
     msg = lead && S.bankMode ? 'Nye spørsmål hver gang – velg kategorier og spill igjen' : 'Takk for i kveld!';
     if (lead) bindPicker();
     $('autoStart')?.addEventListener('click', () => { if (confirm('Starte quizen på nytt? Poengene nullstilles.')) socket.emit('autoStart'); });
+  } else if (phase === 'reveal' && mode === 'bluff') {
+    const aw = q.awarded?.[me.teamId] || 0;
+    const opts = q.bluff?.options || [];
+    const found = opts.some(o => o.truth && o.voters?.includes(me.teamId));
+    const fooled = opts.filter(o => o.by?.includes(me.teamId)).flatMap(o => o.voters || []).filter(id => id !== me.teamId);
+    area.innerHTML = `<div class="big-note">${aw > 0 ? '🎉' : '🤷'}<br><small>${aw > 0 ? '+' + aw + ' poeng' : 'Ingen poeng denne gangen'}</small></div>
+      <div class="reveal-answer">✅ ${esc(q.answer)}</div>
+      <p class="muted" style="text-align:center">${found ? 'Dere fant sannheten! ' : 'Dere ble lurt. '}${fooled.length ? `Løgnen deres lurte ${fooled.map(id => esc(S.teams.find(t => t.id === id)?.name || '?')).join(', ')} 😈` : bluffMine.lie ? 'Ingen gikk på løgnen deres.' : ''}</p>`;
+    msg = 'Se hvem som lurte hvem på TV-en';
   } else if (phase === 'reveal') {
     const aw = q.awarded?.[me.teamId] || 0;
     let verdict = aw > 0 ? '✅' : (myAnswer != null || mode === 'buzz') ? '❌' : '🤷';
@@ -185,7 +196,43 @@ function render() {
     const locked = S.autopilot && myAnswer != null;
     const open = phase === 'question' && !locked && !S.waitingMedia;
     if (q.text) area.insertAdjacentHTML('beforeend', `<div class="play-q">${esc(q.text)}</div>`);
-    if (mode === 'choice') {
+    if (mode === 'bluff') {
+      if (bluffMine.q !== S.qIndex) bluffMine = { q: S.qIndex, lie: null, vote: null, draft: '' };
+      const b = q.bluff || {};
+      if (b.stage === 'write') {
+        // 1) Skriv en løgn
+        const sent = bluffMine.lie != null || (b.written || []).includes(me.teamId);
+        const canWrite = phase === 'question' && !(S.autopilot && sent);
+        area.insertAdjacentHTML('beforeend', `
+          <textarea id="lie" class="bluff-input" rows="2" maxlength="70" placeholder="Skriv et troverdig, men falskt svar" ${canWrite ? '' : 'disabled'}>${esc(bluffMine.draft || bluffMine.lie || '')}</textarea>
+          <button class="primary" id="sendLie" style="font-size:1.2rem" ${canWrite ? '' : 'disabled'}>${sent ? 'Oppdater løgnen' : '🤥 Lever løgnen'}</button>`);
+        $('lie').oninput = (e) => { bluffMine.draft = e.target.value; };
+        $('sendLie').onclick = () => {
+          const v = $('lie').value.trim();
+          if (!v) return;
+          socket.emit('answer', v, (res) => {
+            if (res?.error) { $('msg').textContent = res.error; return; }
+            bluffMine.lie = v; bluffMine.draft = ''; navigator.vibrate?.(40); viewKey = ''; render();
+          });
+        };
+        msg = sent ? `✔ Løgn levert: «${bluffMine.lie ?? '…'}» – venter på de andre` : 'Lur de andre! Poeng for hvert lag som går på løgnen deres';
+      } else {
+        // 2) Stem på det dere tror er sant (ikke deres egen løgn)
+        const open = phase === 'question' && !(S.autopilot && bluffMine.vote != null);
+        const mine = (t) => bluffMine.lie != null && t.trim().toLowerCase() === bluffMine.lie.trim().toLowerCase();
+        area.insertAdjacentHTML('beforeend', `<div class="bluff-choices">${(b.options || []).map((o, i) => `
+          <button data-v="${i}" class="${mine(o.text) ? 'mine' : ''} ${bluffMine.vote === i ? 'picked' : ''}" ${open && !mine(o.text) ? '' : 'disabled'}>
+            <b>${LETTERS[i]}</b>${esc(o.text)}${mine(o.text) ? ' <small>(deres løgn)</small>' : ''}</button>`).join('')}</div>`);
+        area.querySelectorAll('[data-v]').forEach(btn => btn.onclick = () => {
+          const i = Number(btn.dataset.v);
+          socket.emit('answer', i, (res) => {
+            if (res?.error) { $('msg').textContent = res.error; return; }
+            bluffMine.vote = i; navigator.vibrate?.(40); viewKey = ''; render();
+          });
+        });
+        msg = bluffMine.vote != null ? `✔ Stemme: ${LETTERS[bluffMine.vote]} – venter på de andre` : !open ? '🔒 Stemmene er låst' : 'Hva er sant? Velg ett svar';
+      }
+    } else if (mode === 'choice') {
       area.insertAdjacentHTML('beforeend', `<div class="pchoices">${q.choices.map((c, i) => `
         <button class="pchoice c${i} ${myAnswer === i ? 'sel' : ''} ${myAnswer != null && myAnswer !== i ? 'unsel' : ''}" data-i="${i}" ${open ? '' : 'disabled'}>
           <b>${LETTERS[i]}</b> ${esc(c)}</button>`).join('')}</div>`);

@@ -16,7 +16,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<'
 const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 const SCOPES = 'streaming user-read-email user-read-private user-modify-playback-state user-read-playback-state playlist-read-private playlist-read-collaborative';
 const VOLUME = 0.8;
-const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
+const LETTERS = 'ABCDEFGHIJKL'.split('');
 
 // I innloggingsmodus skal siden ikke registrere seg som TV hos serveren
 const socket = LOGIN_MODE ? { on() {}, emit() {} } : io({ query: { role: 'tv' } });
@@ -650,7 +650,7 @@ function render() {
   if (q?.media?.audioOnly && phase !== 'reveal' && kind === 'youtube') $('ytCurtain').classList.remove('hidden');
   renderResults(q, mapResults);
   const noVisual = kind === 'none' || kind === 'spotify' || kind === 'audio' || (kind === 'multi' && !multiImg && !multiSat);
-  $('stage').classList.toggle('compact', inQuestion && noVisual && !showAnswerGrid && !mapResults && q?.mode !== 'order');
+  $('stage').classList.toggle('compact', inQuestion && noVisual && !showAnswerGrid && !mapResults && q?.mode !== 'order' && !(q?.mode === 'bluff' && q.bluff?.stage === 'vote'));
 
   // Bygg innholdet i midlertidige strenger og bytt bare ut det som faktisk endres
   // (ellers starter animasjoner på nytt ved hver oppdatering)
@@ -740,6 +740,8 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
       dyn.innerHTML = answerGrid(q);
     } else if (q.mode === 'order') {
       dyn.innerHTML = orderView(q, phase);
+    } else if (q.mode === 'bluff') {
+      dyn.innerHTML = bluffView(q, phase);
     } else if (kind === 'multi' && phase !== 'reveal') {
       const text = [...parts].reverse().find(p => p.kind === 'text');
       const hasVisual = parts.some(p => p.kind === 'image' || p.kind === 'satellite');
@@ -755,8 +757,8 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
     if (phase === 'reveal') {
       const r = q.resolved;
       const cover = kind === 'spotify' && r?.image ? `<img class="cover" src="${esc(r.image)}" alt="">` : '';
-      if (!showAnswerGrid && q.mode !== 'order' && kind !== 'youtube' && kind !== 'image') dyn.innerHTML = cover;
-      foot.innerHTML = `<div class="answer">${q.mode === 'order' ? 'Riktig rekkefølge' : esc(q.answer)}</div>
+      if (!showAnswerGrid && q.mode !== 'order' && q.mode !== 'bluff' && kind !== 'youtube' && kind !== 'image') dyn.innerHTML = cover;
+      foot.innerHTML = `<div class="answer">${q.mode === 'order' ? 'Riktig rekkefølge' : q.mode === 'bluff' ? '✅ ' + esc(q.answer) : esc(q.answer)}</div>
         ${kind === 'spotify' && r && q.mode !== 'number' ? `<div class="muted" style="font-size:1.4vw">${esc(r.artist)} – ${esc(r.name)} (${esc(r.year)})</div>` : ''}
         ${q.mode === 'order' ? orderChips(q) : (showAnswerGrid && visual) || q.mode === 'map' ? resultChips(q) : awardLine(q)}
         ${S.autoNextAt ? `<div class="auto-count">${S.qIndex + 1 < S.qCount ? 'Neste spørsmål' : 'Resultat'} om <span data-countdown></span> s</div>` : ''}`;
@@ -768,6 +770,11 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
     } else if (q.mode === 'choice' && phase !== 'answers') {
       foot.innerHTML = `<div class="choices">${q.choices.map((c, i) => `<div class="choice c${i}"><b>${LETTERS[i]}</b> ${esc(c)}</div>`).join('')}</div>
         <div class="answered">${S.answeredBy.length} av ${S.teams.length} lag har svart</div>`;
+    } else if (q.mode === 'bluff') {
+      const b = q.bluff || {};
+      foot.innerHTML = `<div class="answered">${b.stage === 'write'
+        ? `✍️ Skriv et troverdig – men falskt – svar på mobilen · ${(b.written || []).length} av ${S.teams.length} lag har levert`
+        : `${phase === 'closed' ? '🔒 Stemmene er låst' : '🗳️ Hva er sant? Stem på mobilen'} · ${S.answeredBy.length} av ${S.teams.length} lag har stemt`}</div>`;
     } else if (q.mode === 'order' && phase !== 'answers') {
       foot.innerHTML = `<div class="answered">${phase === 'closed' ? '🔒 Svarene er låst' : '📱 Trykk i riktig rekkefølge på mobilen'} · ${S.answeredBy.length} av ${S.teams.length} lag har svart</div>`;
     } else if (q.mode === 'text' || q.mode === 'number' || q.mode === 'map') {
@@ -822,6 +829,17 @@ function answerGrid(q) {
     if (S.phase === 'reveal') cls = q.mode === 'number' ? ((q.winners || []).includes(id) ? 'right' : 'wrong') : (a.correct ? 'right' : 'wrong');
     return `<div class="acard ${cls}"><div class="aname">${esc(teamName(id))}</div><div class="aval">${esc(fmtAnswer(q, a.value))}</div></div>`;
   }).join('')}</div>`;
+}
+// Bløff: alternativene (alle løgnene + sannheten). Ved fasit: hvem skrev hva, og hvem ble lurt.
+function bluffView(q, phase) {
+  const b = q.bluff || {};
+  if (b.stage === 'write') return `<div class="bluff-write">🤥<div>Finn på et svar som får de andre til å tro det er sant!</div>
+    <small>Poeng for å finne sannheten – og for hvert lag dere lurer</small></div>`;
+  const rev = phase === 'reveal';
+  return `<ol class="bluff-opts ${rev ? 'revealed' : ''}">${(b.options || []).map((o, i) => `
+    <li class="${rev ? (o.truth ? 'truth' : 'lie') : ''}"><b>${LETTERS[i]}</b><span>${esc(o.text)}</span>
+      ${rev ? `<em>${o.truth ? '✅ SANT' : o.by?.length ? '🤥 ' + o.by.map(id => esc(teamName(id))).join(' + ') : '🏠 huset'}</em>
+        ${o.voters?.length ? `<i>${o.voters.map(id => esc(teamName(id))).join(', ')}</i>` : ''}` : ''}</li>`).join('')}</ol>`;
 }
 // Sortering: liste over hendelsene (riktig rekkefølge med årstall ved fasit)
 function orderView(q, phase) {

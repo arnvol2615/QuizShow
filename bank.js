@@ -64,7 +64,7 @@ async function makeSource(cat, v, ctx) {
   const base = (r) => ({ text: fill(v.text ?? '', r), ...(v.media ? { media: fill(v.media, r) } : {}), ...(v.timer ? { timer: v.timer } : {}) });
 
   if (v.gen === 'static') {
-    const ok = (v.questions || []).filter(q => !ctx.auto || q.choices || ['number', 'map', 'order'].includes(q.mode));
+    const ok = (v.questions || []).filter(q => !ctx.auto || q.choices || ['number', 'map', 'order', 'bluff'].includes(q.mode));
     const key = (q) => `${cat.id}/${v.id}/${q.id ?? normKey((q.text || '') + '|' + (q.answer ?? q.choices?.[q.correct] ?? ''))}`;
     const list = freshFirst(ok, key);
     return { size: list.length, next: () => { const q = list.shift(); return q ? { ...structuredClone(q), _keys: [key(q)] } : null; } };

@@ -114,8 +114,8 @@ const asArray = (p, fallback) => Array.isArray(p) ? p.map(Number) : (p != null ?
 function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
   const media = { kind: 'none', ...(q.media || {}) };
   let steps = [];
-  const autoFree = auto && ['number', 'map', 'order'].includes(q.mode || (q.items ? 'order' : ''));   // fritt svar i autopilot
-  const autoTimer = auto ? (Number(q.timer) || (autoFree ? Math.max(30, auto.timer) : auto.timer)) : 0;
+  const autoFree = auto && ['number', 'map', 'order', 'bluff'].includes(q.mode || (q.items ? 'order' : ''));   // fritt svar i autopilot
+  const autoTimer = auto ? (Number(q.timer) || (q.mode === 'bluff' ? 60 : autoFree ? Math.max(30, auto.timer) : auto.timer)) : 0;
   if (media.kind === 'spotify') steps = asArray(media.steps, [auto ? autoTimer : 10]);
   else if (media.kind === 'youtube') {
     const len = media.end ? Math.max(1, media.end - (media.start || 0)) : 15;
@@ -158,7 +158,9 @@ function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
     unit: q.unit || '',
     points: auto ? [auto.maxPoints] : asArray(q.points, mode === 'buzz' && steps.length > 1 ? Array.from({ length: nPts }, (_, i) => nPts - i) : mode === 'order' ? [3] : [2]),
     speedBonus: q.speedBonus ?? (mode === 'choice'),
-    timer: auto ? autoTimer : (Number(q.timer) || (mode === 'choice' ? 20 : mode === 'text' || mode === 'number' || mode === 'order' ? 40 : mode === 'map' ? 45 : 0)),
+    timer: auto ? autoTimer : (Number(q.timer) || (mode === 'choice' ? 20 : mode === 'text' || mode === 'number' || mode === 'order' ? 40 : mode === 'map' ? 45 : mode === 'bluff' ? 60 : 0)),
+    voteTimer: Number(q.voteTimer) || 25,   // bløff: tid til å stemme
+    fakes: q.fakes || [],                   // bløff: husets egne løgner, fyller opp når det er få lag
     location,                           // [lat, lon] for kartspørsmål
     mapView: q.mapView || null,         // startvisning på mobilkartet: { center: [lat, lon], zoom }
     hint: q.hint || '',
@@ -220,6 +222,7 @@ const state = {
   setup: { cats: null, perRound: 5, total: null },
   leader: null,        // autopilot: laget (👑) som kan velge kategorier og starte fra mobilen – i tillegg til TV-en   // startskjerm: valgte kategorier, spørsmål per runde – eller totalt (fordeles jevnt)
   building: false,
+  bluff: null,        // bløff: { stage: 'write'|'vote', lies: {teamId: tekst}, options: [{ text, truth, by: [teamId], house }] }
 };
 const cur = () => quiz.questions[state.qIndex];
 const youtubeIds = () => quiz.questions.map((q, i) => q.media.kind === 'youtube' ? { i, id: q.media.id } : null).filter(Boolean);
@@ -310,6 +313,18 @@ function scoreQuestion() {
   const q = cur();
   if (!q) return;
   const base = q.points[0] ?? 1;
+  if (q.mode === 'bluff') {
+    // Fant sannheten: fullt. Hvert lag dere lurte med løgnen deres: halvparten.
+    const opts = state.bluff?.options || [];
+    const fool = quiz.auto ? Math.round(base / 2) : 1;
+    for (const [id, a] of Object.entries(state.answers)) {
+      const o = opts[a.value];
+      if (!o) continue;
+      if (o.truth) award(id, base);
+      else for (const owner of o.by) if (owner !== id) award(owner, fool);
+    }
+    return;
+  }
   if (quiz.auto && q.mode === 'choice') {
     // Fartspoeng: fullt ved øyeblikkelig svar, halvparten når tiden er nesten ute
     const T = (q.timer || 20) * 1000;
@@ -408,7 +423,17 @@ function publicState(forTv) {
       }])) : null,
       winners: state.phase === 'reveal' && isMeasured(q) ? numberWinners(q) : null,
       awarded: state.phase === 'reveal' ? state.awarded : null,
+      bluff: q.mode === 'bluff' && state.bluff ? {
+        stage: state.bluff.stage,
+        written: Object.keys(state.bluff.lies),
+        // Hvem som skrev hva og hvem som stemte hva vises først ved fasit
+        options: (state.bluff.options || []).map((o, i) => ({
+          text: o.text,
+          ...(state.phase === 'reveal' ? { truth: o.truth, by: o.by, house: o.house, voters: Object.keys(state.answers).filter(id => state.answers[id].value === i) } : {}),
+        })),
+      } : null,
     };
+    if (q.mode === 'bluff' && state.bluff?.stage === 'vote') s.question.timer = q.voteTimer;
     if (forTv) {
       s.question.media = q.media;
       s.question.resolved = state.resolved[state.qIndex] || null;
@@ -424,6 +449,7 @@ function hostState() {
     rounds: quiz.rounds,
     questions: quiz.questions.map((x, i) => ({ ...x, display: displayAnswer(x, i), resolved: state.resolved[i] || null, ytCheck: x.media.kind === 'youtube' ? (state.ytCheck[x.media.id] || null) : null })),
     current: q ? { ...q, display: displayAnswer(q), resolved: state.resolved[state.qIndex] || null, ytCheck: q.media.kind === 'youtube' ? (state.ytCheck[q.media.id] || null) : null } : null,
+    bluffHost: state.bluff,   // quizmasteren ser løgnene mens de kommer inn
     hostAnswers: Object.fromEntries(Object.entries(state.answers).map(([id, a]) => [id, {
       value: a.value, at: a.at - state.openedAt, override: a.override ?? null, auto: q ? isCorrect(q, { ...a, override: null }) : null,
       dist: q && isMeasured(q) ? distanceOf(q, a.value) : null,
@@ -621,11 +647,13 @@ function startDeadline() {
   const q = cur();
   if (!q || state.phase !== 'question' || state.deadline) return;
   state.waitingMedia = false;
-  const secs = q.timer || 20;
+  const voting = q.mode === 'bluff' && state.bluff?.stage === 'vote';
+  const secs = voting ? q.voteTimer : (q.timer || 20);
   state.openedAt = Date.now();
   state.deadline = state.openedAt + secs * 1000;
   clearTimeout(deadlineTimer);
-  deadlineTimer = setTimeout(() => { state.deadline = 0; reveal(); }, secs * 1000);
+  // Bløff: skrivetiden ute -> avstemning; ellers -> fasit
+  deadlineTimer = setTimeout(() => { state.deadline = 0; q.mode === 'bluff' && !voting ? bluffVote() : reveal(); }, secs * 1000);
   // Bilder avsløres gradvis mens tiden går
   if (['image', 'satellite', 'multi'].includes(q.media.kind) && q.steps.length > 1) {
     for (let k = 1; k < q.steps.length; k++) after(secs * k / q.steps.length, () => {
@@ -658,7 +686,33 @@ function autoAfterLoad() {
 function autoMaybeAllAnswered() {
   if (!quiz.auto || state.phase !== 'question') return;
   const active = Object.values(state.teams).filter(t => t.connected);
-  if (active.length && active.every(t => state.answers[t.id])) after(1, reveal);
+  if (!active.length) return;
+  if (cur()?.mode === 'bluff' && state.bluff?.stage === 'write') {
+    if (active.every(t => state.bluff.lies[t.id])) after(1, bluffVote);
+    return;
+  }
+  if (active.every(t => state.answers[t.id])) after(1, reveal);
+}
+
+// ---------- Bløff ----------
+// 1) Lagene skriver en troverdig løgn  2) alle løgnene + sannheten vises, lagene stemmer  3) fasit
+function bluffVote() {
+  const q = cur();
+  if (!q || q.mode !== 'bluff' || state.phase !== 'question' || state.bluff?.stage !== 'write') return;
+  clearDeadline(); clearAuto();
+  const opts = [{ text: displayAnswer(q), truth: true, by: [], house: false }];
+  const find = (t) => opts.find(o => norm(o.text) === norm(t));
+  for (const [id, lie] of Object.entries(state.bluff.lies)) {
+    const same = find(lie);
+    if (same) { if (!same.truth) same.by.push(id); }   // to lag skrev det samme: de deler løgnen
+    else opts.push({ text: lie, truth: false, by: [id], house: false });
+  }
+  // Få lag: fyll opp med husets løgner så det blir minst 4 alternativer
+  for (const f of shuffle(q.fakes)) { if (opts.length >= 4) break; if (!find(f)) opts.push({ text: f, truth: false, by: [], house: true }); }
+  state.bluff.options = shuffle(opts);
+  state.bluff.stage = 'vote';
+  state.answers = {};
+  if (quiz.auto) startDeadline(); else broadcast();
 }
 
 function loadQuestion(i, skipIntro = false) {
@@ -682,6 +736,7 @@ function loadQuestion(i, skipIntro = false) {
   state.lockedOut = [];
   state.answers = {};
   state.awarded = {};
+  state.bluff = q.mode === 'bluff' ? { stage: 'write', lies: {}, options: null } : null;
   state.openedAt = Date.now();
   clearAuto();
   tvCmd({ type: 'load', qIndex: i });
@@ -698,6 +753,7 @@ function startRound() {
 }
 function closeAnswers() {
   if (state.phase !== 'question') return;
+  if (cur()?.mode === 'bluff' && state.bluff?.stage === 'write') return bluffVote();   // skrivetiden ute -> stem
   clearDeadline();
   state.phase = cur()?.mode === 'buzz' || cur()?.mode === 'oral' ? 'question' : 'closed';
   broadcast();
@@ -786,13 +842,14 @@ io.on('connection', (socket) => {
     socket.on('startTimer', () => {
       const q = cur();
       if (!q || state.phase !== 'question') return;
-      const secs = q.timer || 30;
+      const secs = q.mode === 'bluff' && state.bluff?.stage === 'vote' ? q.voteTimer : (q.timer || 30);
       clearTimeout(deadlineTimer);
       state.deadline = Date.now() + secs * 1000;
       deadlineTimer = setTimeout(() => { state.deadline = 0; closeAnswers(); }, secs * 1000);
       broadcast();
     });
     socket.on('closeAnswers', closeAnswers);
+    socket.on('bluffVote', bluffVote);
     socket.on('showAnswers', showAnswers);
     socket.on('reveal', reveal);
     socket.on('override', ({ teamId, value }) => {
@@ -873,8 +930,27 @@ io.on('connection', (socket) => {
 
   socket.on('answer', (value, ack) => {
     const t = mine(); const q = cur();
-    if (!t || !q || state.phase !== 'question' || !['choice', 'text', 'number', 'map', 'order'].includes(q.mode)) return ack?.({ error: 'Svar er stengt' });
+    if (!t || !q || state.phase !== 'question' || !['choice', 'text', 'number', 'map', 'order', 'bluff'].includes(q.mode)) return ack?.({ error: 'Svar er stengt' });
     let v = value;
+    if (q.mode === 'bluff' && state.bluff?.stage === 'write') {
+      // Løgnen: ikke tom, ikke for lang – og ikke sannheten
+      const lie = String(value ?? '').replace(/\s+/g, ' ').trim().slice(0, 70);
+      if (!lie) return ack?.({ error: 'Skriv en løgn først' });
+      if (autoCorrectText(q, lie) || norm(lie) === norm(displayAnswer(q))) return ack?.({ error: 'Det er jo sant! 😅 Skriv en løgn i stedet' });
+      if (quiz.auto && state.bluff.lies[t.id]) return ack?.({ error: 'Dere har allerede levert' });
+      state.bluff.lies[t.id] = lie;
+      ack?.({ ok: true });
+      broadcast();
+      autoMaybeAllAnswered();
+      return;
+    }
+    if (q.mode === 'bluff') {
+      // Stemme: et alternativ – men ikke deres egen løgn
+      const i = Number(value), o = state.bluff?.options?.[i];
+      if (!o) return ack?.({ error: 'Velg et alternativ' });
+      if (o.by.includes(t.id)) return ack?.({ error: 'Dere kan ikke stemme på deres egen løgn!' });
+      v = i;
+    }
     if (q.mode === 'choice') { v = Number(value); if (!(v >= 0 && v < (q.choices?.length || 0))) return; }
     if (q.mode === 'text') v = String(value ?? '').trim().slice(0, 80);
     if (q.mode === 'number') { v = Number(String(value).replace(',', '.').replace(/\s/g, '')); if (!Number.isFinite(v)) return ack?.({ error: 'Skriv et tall' }); }

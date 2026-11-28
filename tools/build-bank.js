@@ -17,6 +17,7 @@ const { landmarks, cities } = require('./content/places');
 const lang = require('./content/language');
 const S = require('./content/static');
 const { brands, names: brandNames, badLogos } = require('./content/brands');
+const bluff = require('./content/bluff');
 const audioClips = (() => { try { return require('./content/audio'); } catch { return { speeches: [], oldPhotos: [] }; } })();
 
 const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:1990-1999', 'year:2000-2009', 'year:2010-2019', 'year:2020-2025'];
@@ -243,6 +244,17 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
       { id: 'aar', name: 'Når ble det grunnlagt?', gen: 'number', table: 'merker', requires: ['logo', 'year'], text: 'Hvilket år ble {name} grunnlagt?', media: LOGO(null), answer: 'year', unit: '', answerText: '{name}: {year}' },
       { id: 'tidslinje', name: 'Eldst først', gen: 'order', table: 'merker', requires: ['year'], text: 'Sorter merkene – eldst først!', label: '{name}', value: 'year', count: 4, minRatio: 1.004 },
       { id: 'navn', name: 'Hva betyr navnet?', gen: 'choice', table: 'navn', text: 'Hva betyr – eller står – navnet «{name}» for?', answer: 'meaning', answerText: '{name}: {meaning}' },
+    ],
+  });
+
+  // ---------- Bløff (skriv en løgn, finn sannheten) ----------
+  const bq = (text, [, answer, accept, fakes]) => ({ text, mode: 'bluff', answer, accept, fakes });
+  write('bloff', {
+    id: 'bloff', name: 'Bløff', icon: '🤥', order: 14,
+    info: 'Skriv en troverdig løgn på mobilen – og finn sannheten blant de andres løgner! Poeng for å finne sannheten og for hvert lag dere lurer.',
+    variants: [
+      { id: 'fakta', name: 'Rare fakta', gen: 'static', weight: 2, questions: bluff.facts.map(f => bq(f[0], f)) },
+      { id: 'ord', name: 'Hva betyr ordet?', gen: 'static', questions: bluff.words.map(w => bq(`Hva betyr «${w[0]}»?`, w)) },
     ],
   });
 

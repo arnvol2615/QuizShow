@@ -2,7 +2,7 @@
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LETTERS = ['A', 'B', 'C', 'D', 'E', 'F'];
-const MODE_NAME = { buzz: 'buzzer', choice: 'flervalg', text: 'fritekst', number: 'tall', map: 'kartnål', order: 'sortering', oral: 'muntlig/papir' };
+const MODE_NAME = { buzz: 'buzzer', choice: 'flervalg', text: 'fritekst', number: 'tall', map: 'kartnål', order: 'sortering', bluff: 'bløff', oral: 'muntlig/papir' };
 const MEDIA_ICON = { spotify: '🎵', youtube: '🎬', image: '🖼️', satellite: '🛰️', audio: '🔊', multi: '⏳', none: '❓' };
 const socket = io({ query: { role: 'host' } });
 let S = null, clockOffset = 0;
@@ -124,7 +124,14 @@ function render() {
     const answerMode = ['choice', 'text', 'number', 'map', 'order'].includes(q.mode);
     const timeLeft = S.deadline ? Math.max(0, Math.ceil((S.deadline - (Date.now() + clockOffset)) / 1000)) : 0;
     const flow = [];
-    if (answerMode) {
+    const bl = S.bluffHost;
+    if (q.mode === 'bluff') {
+      // Bløff: skriv løgner -> avstemning -> fasit
+      if (phase === 'question') flow.push(btn('timer', S.deadline ? `⏱ ${timeLeft}s` : `⏱ Start nedtelling (${bl?.stage === 'vote' ? q.voteTimer : q.timer}s)`, 'gold', !!S.deadline));
+      if (phase === 'question' && bl?.stage === 'write') flow.push(btn('vote', '🗳️ Til avstemning', 'primary'));
+      if (phase === 'question' && bl?.stage === 'vote') flow.push(btn('close', '🔒 Lås stemmer'));
+      if (bl?.stage === 'vote' && phase !== 'reveal') flow.push(btn('reveal', '✅ Fasit og poeng', 'primary'));
+    } else if (answerMode) {
       if (phase === 'question') {
         flow.push(btn('timer', S.deadline ? `⏱ ${timeLeft}s` : `⏱ Start nedtelling (${q.timer}s)`, 'gold', !!S.deadline));
         flow.push(btn('close', '🔒 Lås svar'));
@@ -149,6 +156,7 @@ function render() {
     const on = (id, fn) => { const el = $(id); if (el) el.onclick = fn; };
     on('pause', () => send('pause')); on('resume', () => send('resume')); on('full', () => send('playFull'));
     on('timer', () => send('startTimer')); on('close', () => send('closeAnswers')); on('show', () => send('showAnswers'));
+    on('vote', () => send('bluffVote'));
     on('reveal', () => send('reveal')); on('next', () => send('next')); on('prev', () => send('prev')); on('skip', () => send('next'));
   }
 
@@ -197,15 +205,29 @@ function statusLine(q) {
     return (S.step < 0 ? 'Ingen klipp spilt ennå – buzzerne er låst.' : `Riktig nå gir ${q.points[Math.min(S.step, q.points.length - 1)]} p.`) + locked;
   }
   if (q.mode === 'oral') return 'Muntlig/papir: vis fasit og gi poeng manuelt med + / −.';
+  if (q.mode === 'bluff') return S.bluffHost?.stage === 'write'
+    ? `${Object.keys(S.bluffHost.lies).length} av ${S.teams.length} lag har levert en løgn. Trykk «Til avstemning» når alle er klare.`
+    : `${Object.keys(S.hostAnswers).length} av ${S.teams.length} lag har stemt. Riktig = ${q.points[0]} p, hvert lag dere lurer = 1 p.`;
   const n = Object.keys(S.hostAnswers).length;
   return `${n} av ${S.teams.length} lag har svart.` + (p === 'closed' ? ' Svarene er låst.' : p === 'answers' ? ' Svarene vises på TV-en.' : '');
 }
 
 function renderAnswers(q) {
   const panel = $('ansPanel');
-  const show = q && ['choice', 'text', 'number', 'map', 'order'].includes(q.mode) && !['lobby', 'roundIntro', 'end'].includes(S.phase);
+  const show = q && ['choice', 'text', 'number', 'map', 'order', 'bluff'].includes(q.mode) && !['lobby', 'roundIntro', 'end'].includes(S.phase);
   panel.classList.toggle('hidden', !show);
   if (!show) return;
+  if (q.mode === 'bluff') {
+    // Løgnene (skrivefasen) eller stemmene (avstemningen)
+    const bl = S.bluffHost || {}, opts = bl.options || [];
+    $('answers').innerHTML = S.teams.map(t => {
+      const lie = bl.lies?.[t.id], vote = S.hostAnswers[t.id];
+      const o = vote ? opts[vote.value] : null;
+      return `<div class="team-row"><span><b>${esc(t.name)}</b><br>${lie ? '🤥 ' + esc(lie) : '<span class="muted">ingen løgn ennå</span>'}</span>
+        <span>${o ? `<span class="badge ${o.truth ? 'ok' : 'bad'}">🗳️ ${esc(o.text)}</span>` : ''}</span></div>`;
+    }).join('');
+    return;
+  }
   const A = S.hostAnswers;
   const rows = S.teams.map(t => {
     const a = A[t.id];

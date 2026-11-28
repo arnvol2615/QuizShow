@@ -250,3 +250,25 @@ body.play { min-height: 100vh; display: flex; flex-direction: column; }
 /* Spilleder (👑) på mobilen */
 .give-leader { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; justify-content: center; margin-top: .8rem; font-size: .9rem; }
 .give-leader button { padding: .3rem .7rem; font-size: .9rem; }
+
+/* Bløff */
+.bluff-write { font-size: 6vw; text-align: center; line-height: 1.2; }
+.bluff-write div { font-size: 2.2vw; font-weight: 700; margin-top: 1vw; }
+.bluff-write small { display: block; font-size: 1.4vw; color: var(--muted, #9aa0c8); margin-top: .6vw; }
+.bluff-opts { list-style: none; padding: 0; margin: 0 auto; width: min(90%, 70vw); display: flex; flex-direction: column; gap: .7vw; }
+.bluff-opts li { display: flex; align-items: center; flex-wrap: wrap; gap: 1.2vw; background: var(--panel); border-radius: 14px; padding: .8vw 1.4vw; font-size: 1.9vw; }
+.bluff-opts li b { background: #3a3f78; border-radius: 8px; padding: .1vw .8vw; }
+.bluff-opts li span { flex: 1; text-align: left; }
+.bluff-opts li em { font-style: normal; font-weight: 800; font-size: 1.4vw; color: #ffd23f; }
+.bluff-opts li i { flex-basis: 100%; font-style: normal; font-size: 1.2vw; color: var(--muted, #9aa0c8); padding-left: 3.2vw; }
+.bluff-opts li i::before { content: '🗳️ '; }
+.bluff-opts.revealed li { animation: pop .4s ease both; }
+.bluff-opts li.truth { outline: 3px solid #22c55e; background: #173a26; }
+.bluff-opts li.lie { opacity: .85; }
+/* Bløff på mobilen */
+.bluff-input { width: 100%; font-size: 1.2rem; padding: .8rem; border-radius: 12px; border: 2px solid #3a3f78; background: #14162b; color: inherit; resize: none; }
+.bluff-choices { display: flex; flex-direction: column; gap: .5rem; }
+.bluff-choices button { text-align: left; padding: .8rem 1rem; font-size: 1.05rem; border-radius: 12px; }
+.bluff-choices button b { margin-right: .5rem; }
+.bluff-choices button.mine { opacity: .45; }
+.bluff-choices button.picked { outline: 3px solid #ffd23f; }

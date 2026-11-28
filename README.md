@@ -44,10 +44,11 @@ av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, leg
 | 🏳️ Flagg og nasjonalsanger | Hvilket land? · Flagget bit for bit · Hovedstaden · Hvor ligger landet? · Nasjonalsang (70 land) |
 | 🕵️ Kjente ansikter | Pikselert · Bit for bit · Uskarpt |
 | ™️ Logoer og merker | Pikselert logo · Logo-detaljen · Uskarp logo · Slagordet · Hvor kommer merket fra? · Når ble det grunnlagt? · Eldst først · Hva betyr navnet? |
+| 🤥 Bløff | Rare fakta · Hva betyr ordet? – lagene skriver en troverdig løgn på mobilen, så stemmer alle på det de tror er sant |
 
 Uten Spotify hoppes de Spotify-avhengige variantene over automatisk (Musikk-kategorien faller bort, resten virker).
 
-**Nye svartyper:** *sortering* (trykk alternativene i riktig rekkefølge på mobilen – poeng for hvert par som står riktig)
+**Nye svartyper:** *bløff* (`"mode": "bluff"`, `answer`, `accept`, `fakes`: hvert lag skriver en løgn, så stemmer alle blant løgnene + sannheten. Poeng for å finne sannheten og for hvert lag man lurer; `fakes` fyller opp når det er få lag), *sortering* (trykk alternativene i riktig rekkefølge på mobilen – poeng for hvert par som står riktig)
 og *lyd* (nasjonalsanger og historiske opptak spilles direkte på TV-en).
 
 **Endre/utvide banken:** innholdet ligger i `tools/content/*.js` (tabeller med land, hendelser, personer, ord …).

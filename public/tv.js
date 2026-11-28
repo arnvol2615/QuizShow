@@ -670,7 +670,7 @@ function tvSetup(again = false) {
   if (!S.bankMode || !S.categories) {
     if (!S.autopilot) return '';
     return `<button class="tv-start" data-tvstart>${again ? '↻ Spill igjen' : '▶ Start quiz'}</button>
-      <div class="auto-note">${S.teams.length ? `Klikk når alle lag er med${who}` : 'Ingen quizmaster – alle svarer på mobilen. Raske riktige svar gir mest poeng!'}</div>`;
+      <div class="auto-note">${S.teams.length ? `Klikk når alle lag er med${who}` : (S.game?.tagline || 'Ingen quizmaster – alle svarer på mobilen. Raske riktige svar gir mest poeng!')}</div>`;
   }
   const sel = tvSelected(), edit = S.autopilot;
   const chips = `<div class="cat-chips ${edit ? 'edit' : ''}">${S.categories.map(c => `<span class="${sel.includes(c.id) ? 'on' : ''}" ${edit ? `data-tvcat="${c.id}"` : ''}>${c.icon} ${esc(c.name)}</span>`).join('')}</div>`;
@@ -679,11 +679,11 @@ function tvSetup(again = false) {
   const btn = (attr, n, on) => `<button ${attr}="${n}" class="${on ? 'on' : ''}">${n}</button>`;
   return chips + `
     <div class="tv-counts">
-      <span class="muted">Per kategori:</span>${[3, 5, 8].map(n => btn('data-tvper', n, !S.setup.total && S.setup.perRound === n)).join('')}
+      <span class="muted">Per ${S.game?.unit || 'kategori'}:</span>${[3, 5, 8].map(n => btn('data-tvper', n, !S.setup.total && S.setup.perRound === n)).join('')}
       <span class="muted" style="margin-left:1.5vw">Totalt:</span>${[15, 20, 30, 40].map(n => btn('data-tvtotal', n, S.setup.total === n)).join('')}
     </div>
     <button class="tv-start" data-tvstart ${S.building || !sel.length ? 'disabled' : ''}>${S.building ? '⏳ Lager quiz …' : again ? '↻ Spill igjen' : '▶ Start quiz'}</button>
-    <div class="auto-note">${S.teams.length ? `Velg og start her med musa${who}` : 'Ingen quizmaster – alle svarer på mobilen. Raske riktige svar gir mest poeng!'}</div>`;
+    <div class="auto-note">${S.teams.length ? `Velg og start her med musa${who}` : (S.game?.tagline || 'Ingen quizmaster – alle svarer på mobilen. Raske riktige svar gir mest poeng!')}</div>`;
 }
 // Klikk på startskjermen (innholdet tegnes på nytt ofte, så vi lytter på dokumentet)
 document.addEventListener('click', (e) => {
@@ -704,11 +704,13 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
 
   if (phase === 'lobby' || !q) {
     dyn.innerHTML = `
-      <h1 class="tv-title">${esc(S.title)}</h1>
+      <h1 class="tv-title">${S.game ? S.game.icon + ' ' : ''}${esc(S.title)}</h1>
+      ${S.game ? `<div class="game-line">${S.game.name !== S.title ? esc(S.game.name) + ' · ' : ''}<a href="/">⇄ Bytt spill</a></div>` : ''}
       <img class="qr" src="${S.joinQr}" alt="QR-kode">
       <div class="join-url">${esc(S.joinUrl)}</div>
       <p class="muted" style="font-size:1.4vw">Skann koden og skriv lagnavn – én mobil per lag</p>
       ${tvSetup()}
+      ${S.bankMode && !S.autopilot ? `<div class="auto-note">🎤 Quizmaster: åpne <b>${esc(S.hostUrl)}</b> på mobil eller PC</div>` : ''}
       ${S.playlistInfo ? `<div class="playlist-info">${esc(S.playlistInfo)}</div>` : ''}`;
   } else if (phase === 'roundIntro') {
     const jokers = S.teams.filter(t => t.jokerRound === q.roundIndex);

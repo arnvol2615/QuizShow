@@ -54,7 +54,7 @@ function categoryPicker(editable) {
   const sel = selectedCats();
   return `<div class="pcats">${(S.categories || []).map(c => `
       <label class="${sel.includes(c.id) ? '' : 'off'}"><input type="checkbox" data-cat="${c.id}" ${sel.includes(c.id) ? 'checked' : ''} ${editable ? '' : 'disabled'}>${c.icon} ${esc(c.name)}</label>`).join('')}</div>
-    ${editable ? `<div class="perround"><span class="muted">Spørsmål per kategori:</span>${[3, 5, 8].map(n => `<button data-per="${n}" class="${!S.setup.total && S.setup.perRound === n ? 'on' : ''}">${n}</button>`).join('')}</div>
+    ${editable ? `<div class="perround"><span class="muted">Spørsmål per ${S.game?.unit || 'kategori'}:</span>${[3, 5, 8].map(n => `<button data-per="${n}" class="${!S.setup.total && S.setup.perRound === n ? 'on' : ''}">${n}</button>`).join('')}</div>
     <div class="perround"><span class="muted">…eller totalt:</span>${[15, 20, 30, 40].map(n => `<button data-total="${n}" class="${S.setup.total === n ? 'on' : ''}">${n}</button>`).join('')}</div>` : ''}`;
 }
 function bindPicker() {
@@ -117,7 +117,7 @@ function render() {
   const phase = S.phase, mode = q?.mode;
   const lead = !!S.autopilot && S.leader === me.teamId;   // 👑 spilleder: kan velge og starte fra mobilen
   $('teamName').textContent = (lead ? '👑 ' : '') + me.name;
-  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia, S.setup, S.building, S.playlistInfo, S.leader, q?.bluff?.stage, q?.bluff?.options?.length, ['lobby', 'end'].includes(phase) ? S.teams.map(t => t.id + t.name + t.connected).join() : ''].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
+  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia, S.setup, S.building, S.playlistInfo, S.leader, S.game?.id, q?.bluff?.stage, q?.bluff?.options?.length, ['lobby', 'end'].includes(phase) ? S.teams.map(t => t.id + t.name + t.connected).join() : ''].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
   if (key === viewKey) return;     // ikke tegn på nytt (bevarer tekst man skriver)
   viewKey = key;
 
@@ -139,7 +139,7 @@ function render() {
   } else if (phase === 'lobby' || !q) {
     area.innerHTML = `<div class="big-note">⏳</div>${lead ? `<button class="primary start-btn" id="autoStart">▶ Start quiz</button>
       <p class="muted">Trykk når alle lag er med (${S.teams.length} lag nå)</p>${leaderBox()}` : S.autopilot ? waitLeader() : ''}`;
-    msg = S.autopilot ? 'Raske riktige svar gir mest poeng' : 'Venter på at quizen starter';
+    msg = S.autopilot ? (S.game?.tagline || 'Raske riktige svar gir mest poeng') : 'Venter på at quizen starter';
     $('autoStart')?.addEventListener('click', () => {
       if (S.teams.length > 1 || confirm('Bare ett lag er med. Starte likevel?')) socket.emit('autoStart');
     });

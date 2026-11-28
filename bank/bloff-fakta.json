@@ -1,0 +1,805 @@
+{
+ "id": "bloff-fakta",
+ "game": "bloff",
+ "name": "Rare fakta",
+ "icon": "🤯",
+ "order": 1,
+ "info": "Sant eller oppspinn? Skriv en troverdig løgn – og finn sannheten blant de andres!",
+ "variants": [
+  {
+   "id": "fakta",
+   "name": "Rare fakta",
+   "gen": "static",
+   "questions": [
+    {
+     "text": "Hva brukte romerne urin til?",
+     "mode": "bluff",
+     "answer": "Å vaske klær",
+     "accept": [
+      "vaske klær",
+      "klesvask",
+      "vask av klær"
+     ],
+     "fakes": [
+      "Å herde sverd",
+      "Å farge glass",
+      "Å lage parfyme"
+     ]
+    },
+    {
+     "text": "Verdens første webkamera (1991) filmet noe på Cambridge-universitetet. Hva?",
+     "mode": "bluff",
+     "answer": "En kaffetrakter",
+     "accept": [
+      "kaffetrakter",
+      "kaffemaskin",
+      "en kaffemaskin",
+      "kaffekanne"
+     ],
+     "fakes": [
+      "Et akvarium",
+      "Et fuglebrett",
+      "En parkeringsplass"
+     ]
+    },
+    {
+     "text": "Hvilket dyr har firkantet bæsj?",
+     "mode": "bluff",
+     "answer": "Vombat",
+     "accept": [
+      "vombaten",
+      "wombat"
+     ],
+     "fakes": [
+      "Dovendyr",
+      "Flodhest",
+      "Pingvin"
+     ]
+    },
+    {
+     "text": "Hva ble ketchup solgt som i USA på 1830-tallet?",
+     "mode": "bluff",
+     "answer": "Medisin",
+     "accept": [
+      "som medisin",
+      "legemiddel"
+     ],
+     "fakes": [
+      "Hårfarge",
+      "Møbelpuss",
+      "Rottegift"
+     ]
+    },
+    {
+     "text": "Hva var den aller første varen som ble skannet med strekkode (1974)?",
+     "mode": "bluff",
+     "answer": "En pakke tyggegummi",
+     "accept": [
+      "tyggegummi",
+      "pakke tyggis",
+      "tyggis"
+     ],
+     "fakes": [
+      "En boks tomatsuppe",
+      "En pakke sigaretter",
+      "En eske cornflakes"
+     ]
+    },
+    {
+     "text": "Den korteste krigen i historien var mellom Storbritannia og Zanzibar i 1896. Hvor lenge varte den?",
+     "mode": "bluff",
+     "answer": "Under en time",
+     "accept": [
+      "38 minutter",
+      "rundt 40 minutter",
+      "40 minutter",
+      "under 1 time"
+     ],
+     "fakes": [
+      "Tre dager",
+      "Elleve timer",
+      "Én uke"
+     ]
+    },
+    {
+     "text": "Hva kalles en flokk flamingoer på engelsk?",
+     "mode": "bluff",
+     "answer": "A flamboyance",
+     "accept": [
+      "flamboyance"
+     ],
+     "fakes": [
+      "A parade",
+      "A blush",
+      "A ballet"
+     ]
+    },
+    {
+     "text": "Hva var det siste ønsket til mannen som designet Pringles-boksen?",
+     "mode": "bluff",
+     "answer": "Å bli gravlagt i en Pringles-boks",
+     "accept": [
+      "gravlagt i en pringles boks",
+      "begravet i en pringlesboks",
+      "urnen i en pringles boks"
+     ],
+     "fakes": [
+      "Å få ansiktet sitt på boksen",
+      "At en chips-smak skulle oppkalles etter ham",
+      "Gratis Pringles livet ut"
+     ]
+    },
+    {
+     "text": "Hva er Skottlands nasjonaldyr?",
+     "mode": "bluff",
+     "answer": "Enhjørning",
+     "accept": [
+      "enhjørningen",
+      "unicorn"
+     ],
+     "fakes": [
+      "Kongeørn",
+      "Highland-ku",
+      "Villkatt"
+     ]
+    },
+    {
+     "text": "I 1932 tapte Australias hær en «krig». Mot hvem?",
+     "mode": "bluff",
+     "answer": "Emuer",
+     "accept": [
+      "emu",
+      "emuene"
+     ],
+     "fakes": [
+      "Kaniner",
+      "Kenguruer",
+      "Kameler"
+     ]
+    },
+    {
+     "text": "Hvor mange hjerter har en blekksprut (åttearmet)?",
+     "mode": "bluff",
+     "answer": "Tre",
+     "accept": [
+      "3",
+      "tre hjerter"
+     ],
+     "fakes": [
+      "To",
+      "Fem",
+      "Åtte – ett i hver arm"
+     ]
+    },
+    {
+     "text": "Hvilke levende vesener var de første som reiste rundt månen (1968)?",
+     "mode": "bluff",
+     "answer": "To skilpadder",
+     "accept": [
+      "skilpadder",
+      "skilpadde"
+     ],
+     "fakes": [
+      "To mus",
+      "En sjimpanse",
+      "En katt"
+     ]
+    },
+    {
+     "text": "Hva foreslo Alexander Graham Bell at man skulle si når man tok telefonen?",
+     "mode": "bluff",
+     "answer": "Ahoy",
+     "accept": [
+      "ahoy hoy",
+      "ohoi",
+      "ahoi"
+     ],
+     "fakes": [
+      "Klar!",
+      "Hvem der?",
+      "Hallo der ute"
+     ]
+    },
+    {
+     "text": "Napoleon måtte en gang flykte da han ble «angrepet» av hvilke dyr?",
+     "mode": "bluff",
+     "answer": "Kaniner",
+     "accept": [
+      "kanin",
+      "harer"
+     ],
+     "fakes": [
+      "Gjess",
+      "Bier",
+      "Villsvin"
+     ]
+    },
+    {
+     "text": "Arkeologer har funnet over 3000 år gammel mat i egyptiske graver som fortsatt var spiselig. Hva?",
+     "mode": "bluff",
+     "answer": "Honning",
+     "accept": [
+      "honning"
+     ],
+     "fakes": [
+      "Oliven",
+      "Saltet fisk",
+      "Dadler"
+     ]
+    },
+    {
+     "text": "Hvilken farge hadde de fleste gulrøtter før 1600-tallet?",
+     "mode": "bluff",
+     "answer": "Lilla",
+     "accept": [
+      "lilla",
+      "fiolett",
+      "purpur"
+     ],
+     "fakes": [
+      "Blå",
+      "Svarte",
+      "Grønne"
+     ]
+    },
+    {
+     "text": "Hva brukte man til å viske ut blyant før viskelæret kom?",
+     "mode": "bluff",
+     "answer": "Brød",
+     "accept": [
+      "brødsmuler",
+      "brødsmule",
+      "gammelt brød"
+     ],
+     "fakes": [
+      "Eggehvite",
+      "Ull",
+      "Saltvann"
+     ]
+    },
+    {
+     "text": "Hva sender Oslo kommune til London hvert år siden 1947?",
+     "mode": "bluff",
+     "answer": "Et juletre",
+     "accept": [
+      "juletre",
+      "et grantre",
+      "gran"
+     ],
+     "fakes": [
+      "En tønne tran",
+      "En laks til kongen",
+      "En snøskulptur"
+     ]
+    },
+    {
+     "text": "Hva ble de første fotballene laget av?",
+     "mode": "bluff",
+     "answer": "Oppblåste griseblærer",
+     "accept": [
+      "griseblære",
+      "grisblære",
+      "blære fra gris",
+      "dyreblærer"
+     ],
+     "fakes": [
+      "Kokosnøtter",
+      "Lær fylt med sand",
+      "Sammenpresset høy"
+     ]
+    },
+    {
+     "text": "Hva var bobleplast opprinnelig ment å være?",
+     "mode": "bluff",
+     "answer": "Tapet",
+     "accept": [
+      "tapet",
+      "veggtapet"
+     ],
+     "fakes": [
+      "Badematte",
+      "Regnfrakk",
+      "Madrass"
+     ]
+    },
+    {
+     "text": "Hva var Play-Doh-leire opprinnelig?",
+     "mode": "bluff",
+     "answer": "Tapetrens",
+     "accept": [
+      "rengjøring av tapet",
+      "tapetvask",
+      "rengjøringsmiddel for tapet"
+     ],
+     "fakes": [
+      "Tannkrem",
+      "Vinduskitt",
+      "Tetning til båter"
+     ]
+    },
+    {
+     "text": "Hva het Google før det het Google?",
+     "mode": "bluff",
+     "answer": "BackRub",
+     "accept": [
+      "back rub",
+      "backrub"
+     ],
+     "fakes": [
+      "Searchy",
+      "PageFinder",
+      "Googol Labs"
+     ]
+    },
+    {
+     "text": "Hva het Amazon da det startet?",
+     "mode": "bluff",
+     "answer": "Cadabra",
+     "accept": [
+      "cadabra"
+     ],
+     "fakes": [
+      "Bookworm",
+      "Relentless Books",
+      "Everything Store"
+     ]
+    },
+    {
+     "text": "Hva lagde Nintendo da selskapet startet i 1889?",
+     "mode": "bluff",
+     "answer": "Spillkort",
+     "accept": [
+      "kortstokker",
+      "kort",
+      "kortspill"
+     ],
+     "fakes": [
+      "Origamipapir",
+      "Kalligrafipensler",
+      "Tepper"
+     ]
+    },
+    {
+     "text": "Hva lagde Nokia da selskapet startet i 1865?",
+     "mode": "bluff",
+     "answer": "Papir",
+     "accept": [
+      "papirmasse",
+      "tremasse",
+      "papp"
+     ],
+     "fakes": [
+      "Fiskegarn",
+      "Ski",
+      "Fyrstikker"
+     ]
+    },
+    {
+     "text": "Hva heter plastbiten på enden av en skolisse (på engelsk)?",
+     "mode": "bluff",
+     "answer": "Aglet",
+     "accept": [
+      "aglett",
+      "aiglet"
+     ],
+     "fakes": [
+      "Ferrule",
+      "Lacetip",
+      "Tagger"
+     ]
+    },
+    {
+     "text": "Hva heter prikken over en «i» på engelsk?",
+     "mode": "bluff",
+     "answer": "Tittle",
+     "accept": [
+      "tittel"
+     ],
+     "fakes": [
+      "Pip",
+      "Dotlet",
+      "Jot"
+     ]
+    },
+    {
+     "text": "Hva er det offisielle navnet på tegnet # på engelsk?",
+     "mode": "bluff",
+     "answer": "Octothorpe",
+     "accept": [
+      "octothorp",
+      "oktotorp"
+     ],
+     "fakes": [
+      "Gridline",
+      "Crosshatch-sign",
+      "Quadrabar"
+     ]
+    },
+    {
+     "text": "Hva var påbudt for gondolene i Venezia fra 1562?",
+     "mode": "bluff",
+     "answer": "At de skulle være svarte",
+     "accept": [
+      "svarte",
+      "svart farge",
+      "være svarte"
+     ],
+     "fakes": [
+      "At de skulle ha bjelle",
+      "At de skulle være røde",
+      "At gondolieren skulle synge"
+     ]
+    },
+    {
+     "text": "Hvilket dyr har fingeravtrykk som nesten ikke kan skilles fra menneskers?",
+     "mode": "bluff",
+     "answer": "Koala",
+     "accept": [
+      "koalaen",
+      "koalabjørn"
+     ],
+     "fakes": [
+      "Vaskebjørn",
+      "Oter",
+      "Lemur"
+     ]
+    },
+    {
+     "text": "Hvor mange øyne har en honningbie?",
+     "mode": "bluff",
+     "answer": "Fem",
+     "accept": [
+      "5",
+      "fem øyne"
+     ],
+     "fakes": [
+      "To",
+      "Åtte",
+      "Tolv"
+     ]
+    },
+    {
+     "text": "Hva er en banan, botanisk sett?",
+     "mode": "bluff",
+     "answer": "Et bær",
+     "accept": [
+      "bær"
+     ],
+     "fakes": [
+      "En nøtt",
+      "En steinfrukt",
+      "En sitrusfrukt"
+     ]
+    },
+    {
+     "text": "Kleopatra levde nærmere i tid månelandingen enn byggingen av …?",
+     "mode": "bluff",
+     "answer": "Den store pyramiden i Giza",
+     "accept": [
+      "pyramidene",
+      "cheopspyramiden",
+      "kheopspyramiden",
+      "pyramiden i giza",
+      "den store pyramiden"
+     ],
+     "fakes": [
+      "Colosseum i Roma",
+      "Den kinesiske mur",
+      "Akropolis i Athen"
+     ]
+    },
+    {
+     "text": "Viagra ble opprinnelig utviklet for å behandle …?",
+     "mode": "bluff",
+     "answer": "Brystsmerter fra hjertet",
+     "accept": [
+      "hjertesykdom",
+      "angina",
+      "hjerte",
+      "høyt blodtrykk",
+      "brystsmerter"
+     ],
+     "fakes": [
+      "Hårtap",
+      "Migrene",
+      "Sjøsyke"
+     ]
+    },
+    {
+     "text": "Hva skulle brettspillet som ble til Monopol egentlig vise?",
+     "mode": "bluff",
+     "answer": "Hvor ille monopoler er",
+     "accept": [
+      "at monopol er dårlig",
+      "hvor urettferdig monopol er",
+      "farene ved monopol"
+     ],
+     "fakes": [
+      "Hvordan man blir rik",
+      "Hvordan banker fungerer",
+      "Hvordan man bygger en by"
+     ]
+    },
+    {
+     "text": "Hva er den eneste bokstaven som ikke finnes i noen amerikansk delstats navn?",
+     "mode": "bluff",
+     "answer": "Q",
+     "accept": [
+      "bokstaven q"
+     ],
+     "fakes": [
+      "Z",
+      "J",
+      "X"
+     ]
+    },
+    {
+     "text": "Hvilket dyr er flodhestens nærmeste nålevende slektning?",
+     "mode": "bluff",
+     "answer": "Hvalen",
+     "accept": [
+      "hval",
+      "hvaler"
+     ],
+     "fakes": [
+      "Elefanten",
+      "Grisen",
+      "Neshornet"
+     ]
+    },
+    {
+     "text": "Hvilke nålevende dyr er nærmest i slekt med T. rex?",
+     "mode": "bluff",
+     "answer": "Fugler",
+     "accept": [
+      "høns",
+      "kylling",
+      "fuglene",
+      "høne"
+     ],
+     "fakes": [
+      "Krokodiller",
+      "Øgler",
+      "Skilpadder"
+     ]
+    },
+    {
+     "text": "Hva oppfant nordmannen Erik Rotheim i 1926?",
+     "mode": "bluff",
+     "answer": "Sprayboksen",
+     "accept": [
+      "spray",
+      "sprayflaske",
+      "aerosolboks",
+      "spraybokser"
+     ],
+     "fakes": [
+      "Glidelåsen",
+      "Tannkremtuben",
+      "Termosen"
+     ]
+    },
+    {
+     "text": "Hva var det første som ble solgt på eBay (1995)?",
+     "mode": "bluff",
+     "answer": "En ødelagt laserpeker",
+     "accept": [
+      "laserpeker",
+      "en laserpenn",
+      "ødelagt laserpenn"
+     ],
+     "fakes": [
+      "En Pez-automat",
+      "En brukt tannbørste",
+      "En signert Star Wars-plakat"
+     ]
+    },
+    {
+     "text": "Hva handler den aller første YouTube-videoen om?",
+     "mode": "bluff",
+     "answer": "Elefantene i dyreparken",
+     "accept": [
+      "elefanter",
+      "elefanter i zoo",
+      "en tur i dyreparken",
+      "dyrehagen"
+     ],
+     "fakes": [
+      "En katt som spiller piano",
+      "Grunnleggerens bursdag",
+      "Et skateboardtriks"
+     ]
+    },
+    {
+     "text": "Hva skjedde med Albert Einsteins hjerne etter at han døde?",
+     "mode": "bluff",
+     "answer": "Legen som obduserte ham tok den med seg hjem",
+     "accept": [
+      "den ble stjålet",
+      "stjålet",
+      "legen tok den",
+      "patologen stjal den"
+     ],
+     "fakes": [
+      "Den ble gravlagt i Israel",
+      "Den ble frosset ned i Sveits",
+      "Den ble lagt i et museum i Berlin"
+     ]
+    },
+    {
+     "text": "Hvem foreslo navnet Pluto på dvergplaneten?",
+     "mode": "bluff",
+     "answer": "En 11 år gammel skolejente",
+     "accept": [
+      "en jente",
+      "en skolejente",
+      "et barn",
+      "en 11 år gammel jente"
+     ],
+     "fakes": [
+      "Astronomens kone",
+      "En avis-avstemning",
+      "Walt Disney"
+     ]
+    },
+    {
+     "text": "Mozart hadde et kjæledyr som kunne synge en melodi fra en av konsertene hans. Hvilket dyr?",
+     "mode": "bluff",
+     "answer": "En stær",
+     "accept": [
+      "stær",
+      "stæren"
+     ],
+     "fakes": [
+      "En papegøye",
+      "En kanarifugl",
+      "En ravn"
+     ]
+    },
+    {
+     "text": "VM-pokalen i fotball ble stjålet i 1966 – og funnet av en hund. Hva het hunden?",
+     "mode": "bluff",
+     "answer": "Pickles",
+     "accept": [
+      "pickles"
+     ],
+     "fakes": [
+      "Rover",
+      "Buster",
+      "Lucky"
+     ]
+    },
+    {
+     "text": "Hva het kong Haakon VII før han ble Norges konge?",
+     "mode": "bluff",
+     "answer": "Carl",
+     "accept": [
+      "prins carl",
+      "karl"
+     ],
+     "fakes": [
+      "Frederik",
+      "Christian",
+      "Valdemar"
+     ]
+    },
+    {
+     "text": "Pingvinen Nils Olav i Edinburgh Zoo har en høy rang i …?",
+     "mode": "bluff",
+     "answer": "Kongens Garde",
+     "accept": [
+      "hans majestet kongens garde",
+      "garden",
+      "den norske garde"
+     ],
+     "fakes": [
+      "Sjøforsvaret",
+      "Hurtigruten",
+      "Norges Skiforbund"
+     ]
+    },
+    {
+     "text": "Det blå blodet fra hvilket dyr brukes til å teste medisiner og vaksiner?",
+     "mode": "bluff",
+     "answer": "Hesteskokrabbe",
+     "accept": [
+      "hesteskokrabber",
+      "hestesko krabbe"
+     ],
+     "fakes": [
+      "Manet",
+      "Sjøstjerne",
+      "Kråkebolle"
+     ]
+    },
+    {
+     "text": "Hva er vanlig å spise på julaften i Japan?",
+     "mode": "bluff",
+     "answer": "KFC",
+     "accept": [
+      "kentucky fried chicken",
+      "kylling fra kfc",
+      "stekt kylling"
+     ],
+     "fakes": [
+      "Sushi med gull",
+      "Tunfisk-kake",
+      "Pizza med jordbær"
+     ]
+    },
+    {
+     "text": "Under en årlig festival i Haro i Spania kaster folk … på hverandre?",
+     "mode": "bluff",
+     "answer": "Rødvin",
+     "accept": [
+      "vin"
+     ],
+     "fakes": [
+      "Appelsiner",
+      "Mel",
+      "Ost"
+     ]
+    },
+    {
+     "text": "I Lopburi i Thailand dekkes det hvert år et festmåltid for …?",
+     "mode": "bluff",
+     "answer": "Aper",
+     "accept": [
+      "apene",
+      "ape"
+     ],
+     "fakes": [
+      "Elefanter",
+      "Tigre",
+      "Krokodiller"
+     ]
+    },
+    {
+     "text": "Hvorfor ble Fanta laget i Tyskland i 1940?",
+     "mode": "bluff",
+     "answer": "Coca-Cola-sirup kunne ikke importeres",
+     "accept": [
+      "de fikk ikke tak i coca cola",
+      "mangel på cola",
+      "krigen stoppet coca cola"
+     ],
+     "fakes": [
+      "Hitler likte ikke cola",
+      "For å bruke opp gamle appelsiner",
+      "Som medisin til soldater"
+     ]
+    },
+    {
+     "text": "Coca-Cola-flaskens form skulle egentlig ligne på …?",
+     "mode": "bluff",
+     "answer": "En kakaobønne",
+     "accept": [
+      "kakaobønne",
+      "kakao",
+      "kakaofrukt"
+     ],
+     "fakes": [
+      "En kvinnekropp",
+      "En colanøtt",
+      "En vinflaske"
+     ]
+    },
+    {
+     "text": "Oxford-universitetet er eldre enn …?",
+     "mode": "bluff",
+     "answer": "Aztekerriket",
+     "accept": [
+      "aztekerne",
+      "aztekisk",
+      "aztekernes rike"
+     ],
+     "fakes": [
+      "Kristendommen i Norge",
+      "Vikingtiden",
+      "Romerriket"
+     ]
+    }
+   ]
+  }
+ ]
+}

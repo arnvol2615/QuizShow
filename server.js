@@ -13,9 +13,10 @@ const { Server } = require('socket.io');
 // 8080: Windows-brannmuren på denne PC-en slipper allerede Node.js gjennom på 8080–8082 (private nettverk)
 const PORT = Number(process.env.PORT) || 8080;
 // Modus:
-//   node server.js            – spørsmålsbanken (bank/*.json), kategorier velges på startskjermen, med quizmaster
-//   node server.js --auto     – samme, men autopilot (ingen quizmaster)
-//   node server.js quiz.json  – fast quizfil (som før)
+//   node server.js            – spørsmålsbanken (bank/*.json). Spillvarianten velges på landingssiden (http://localhost:8080/)
+//   node server.js --auto     – samme, men starter med «Quiz uten quizmaster» valgt
+//   node server.js --bloff    – samme, men starter med «Bløff» valgt
+//   node server.js quiz.json  – fast quizfil (som før, uten landingsside)
 const ARGS = process.argv.slice(2);
 const FILE_ARG = ARGS.find(a => a.endsWith('.json')) || process.env.QUIZ || null;
 const BANK_MODE = !FILE_ARG;
@@ -23,11 +24,26 @@ const AUTO_FLAG = ARGS.includes('--auto');
 const QUIZ_FILE = FILE_ARG ? path.resolve(__dirname, FILE_ARG) : null;
 const bank = require('./bank');
 
+// ---------- Spillvarianter (velges på landingssiden) ----------
+// bank = hvilke kategorier i bank/*.json som hører til varianten ("game"-feltet, standard "quiz")
+const GAMES = [
+  { id: 'host', name: 'Quiz med quizmaster', icon: '🎤', auto: false, bank: 'quiz', title: 'Partyquiz',
+    desc: 'En quizmaster styrer fra mobil eller PC: spiller klipp, avslører hint og deler ut poeng. Lagene buzzer og svarer på mobilen.' },
+  { id: 'auto', name: 'Quiz uten quizmaster', icon: '🤖', auto: true, bank: 'quiz', title: 'Partyquiz', unit: 'kategori',
+    tagline: 'Ingen quizmaster – alle svarer på mobilen. Raske riktige svar gir mest poeng!',
+    desc: 'Alt går av seg selv. Fire svaralternativer – jo raskere riktig svar, jo flere poeng. Alle spiller.' },
+  { id: 'bloff', name: 'Bløff', icon: '🤥', auto: true, bank: 'bloff', title: 'Bløff', unit: 'tema',
+    tagline: 'Skriv en troverdig løgn på mobilen – og finn sannheten blant de andres!',
+    desc: 'Skriv en troverdig løgn på mobilen, og finn sannheten blant de andres løgner. Poeng for å finne sannheten – og for hvert lag dere lurer.' },
+];
+let gameId = ARGS.includes('--bloff') ? 'bloff' : AUTO_FLAG ? 'auto' : 'host';
+const game = () => GAMES.find(g => g.id === gameId) || GAMES[0];
+
 const app = express();
 const server = http.createServer(app);
 const io = new Server(server);
 
-app.use(express.static(path.join(__dirname, 'public')));
+app.use(express.static(path.join(__dirname, 'public'), { index: false }));   // / = landingssiden (route under)
 // Leaflet (kart) serveres lokalt fra node_modules
 app.use('/leaflet', express.static(path.join(__dirname, 'node_modules', 'leaflet', 'dist')));
 
@@ -89,7 +105,13 @@ app.delete('/api/spotify', (req, res) => {
   try { fs.unlinkSync(TOKEN_FILE); } catch { /* ok */ }
   res.json({ ok: true });
 });
-app.get('/', (req, res) => res.redirect('/host'));
+// Landingssiden: velg spillvariant (bare med spørsmålsbanken – en fast quizfil går rett til quizmasteren)
+app.get('/', (req, res) => BANK_MODE ? res.sendFile(path.join(__dirname, 'public', 'index.html')) : res.redirect('/host'));
+app.get('/api/games', (req, res) => res.json({ games: GAMES.map(({ id, name, icon, desc }) => ({ id, name, icon, desc })), current: gameId, busy: !['lobby', 'end'].includes(state.phase), port: PORT, hostUrl: `http://${lanAddress()}:${PORT}/host` }));
+app.post('/api/game', express.json(), (req, res) => {
+  const r = switchGame(String(req.body?.id || ''), !!req.body?.force);
+  res.status(r.ok ? 200 : 409).json(r);
+});
 for (const p of ['tv', 'host', 'play']) {
   app.get('/' + p, (req, res) => res.sendFile(path.join(__dirname, 'public', p + '.html')));
 }
@@ -175,8 +197,8 @@ let quizRaw = null;
 let playlistGen = {};   // runde-indeks i fila -> genererte spørsmål
 function loadQuiz() {
   if (BANK_MODE) {
-    quizRaw = { title: 'Partyquiz', autopilot: AUTO_FLAG || null, rounds: [] };   // rundene lages når spillet startes
-    categoriesCache = bank.categoryList(AUTO_FLAG);
+    quizRaw = { title: game().title, autopilot: game().auto || null, rounds: [] };   // rundene lages når spillet startes
+    categoriesCache = bank.categoryList(game().auto, game().bank);
   } else {
     quizRaw = JSON.parse(fs.readFileSync(QUIZ_FILE, 'utf8'));
     if (AUTO_FLAG && !quizRaw.autopilot) quizRaw.autopilot = true;
@@ -400,7 +422,9 @@ function publicState(forTv) {
     answeredBy: Object.keys(state.answers),
     tv: state.tv,
     autopilot: !!quiz.auto, autoNextAt: state.autoNextAt, waitingMedia: state.waitingMedia, playlistInfo: state.playlistInfo,
-    bankMode: BANK_MODE, categories: BANK_MODE ? categoriesCache : null, setup: state.setup, building: state.building,
+    bankMode: BANK_MODE, categories: BANK_MODE ? categoriesCache : null,
+    game: BANK_MODE ? { id: game().id, name: game().name, icon: game().icon, tagline: game().tagline || '', unit: game().unit || 'kategori' } : null,
+    hostUrl: `http://${lanAddress()}:${PORT}/host`, setup: state.setup, building: state.building,
     leader: quiz.auto ? leaderId() : null,
     question: null,
   };
@@ -586,6 +610,25 @@ function applySetup(s) {
   if (s.total != null) state.setup.total = Math.max(5, Math.min(100, Number(s.total) || 20));
   broadcast();
 }
+// Bytt spillvariant (fra landingssiden). Bare mellom spill – med force avbrytes et spill som pågår.
+function switchGame(id, force) {
+  if (!BANK_MODE) return { ok: false, error: 'Kjører med fast quizfil' };
+  if (!GAMES.some(g => g.id === id)) return { ok: false, error: 'Ukjent spill' };
+  if (!force && !['lobby', 'end'].includes(state.phase)) return { ok: false, busy: true, error: 'Et spill pågår' };
+  clearAuto(); clearDeadline();
+  gameId = id;
+  quiz = loadQuiz();
+  Object.assign(state, { qIndex: -1, phase: 'lobby', step: -1, buzz: null, lockedOut: [], answers: {}, awarded: {}, bluff: null, playlistInfo: '', resolved: {} });
+  state.setup = { cats: null, perRound: 5, total: null };
+  for (const t of Object.values(state.teams)) { t.score = 0; t.jokerRound = null; }
+  tvCmd({ type: 'pause' });
+  io.to('tv').emit('youtubeIds', youtubeIds());
+  io.to('tv').emit('spotifyTracks', spotifyTrackList());
+  broadcast();
+  console.log(`  Spill valgt: ${game().name}`);
+  return { ok: true };
+}
+
 // Autopilot: start (eller spill igjen) – fra TV-en eller spilleder-mobilen
 async function autoStartGame() {
   if (!quiz.auto || !['lobby', 'end'].includes(state.phase)) return;
@@ -1000,7 +1043,8 @@ io.on('connection', (socket) => {
 
 server.listen(PORT, () => {
   expandPlaylists();
-  console.log(`\n  Partyquiz kjører! (${BANK_MODE ? `spørsmålsbank, ${categoriesCache.length} kategorier` : path.basename(QUIZ_FILE)}${quiz.auto ? ' – autopilot, ingen quizmaster' : ''})\n`);
+  console.log(`\n  Partyquiz kjører! (${BANK_MODE ? `spørsmålsbank – ${game().name}` : path.basename(QUIZ_FILE)}${!BANK_MODE && quiz.auto ? ' – autopilot, ingen quizmaster' : ''})\n`);
+  if (BANK_MODE) console.log(`  Start her (velg spill, på PC-en):  http://localhost:${PORT}/`);
   console.log(`  TV (åpne på PC-en, koble til TV):  http://localhost:${PORT}/tv`);
   console.log(`  Quizmaster (PC eller mobil):       http://${lanAddress()}:${PORT}/host`);
   console.log(`  Deltakere (QR-kode vises på TV):   ${JOIN_URL}\n`);

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Partyquiz – velg spill</title>
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    body { min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 6vh 4vw; }
+    h1 { font-size: clamp(2.2rem, 5vw, 4rem); margin: 0 0 .3em; letter-spacing: .02em; }
+    .lead { color: var(--muted); font-size: 1.15rem; margin: 0 0 2.5rem; text-align: center; }
+    .games { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.4rem; width: min(1100px, 100%); }
+    .game { position: relative; background: var(--panel); border-radius: 20px; padding: 1.8rem 1.6rem 1.5rem; display: flex; flex-direction: column; gap: .7rem;
+      border: 3px solid transparent; cursor: pointer; transition: transform .15s, border-color .15s; text-align: left; color: inherit; font: inherit; }
+    .game:hover { transform: translateY(-4px); border-color: var(--panel2); filter: none; }
+    .game.current { border-color: var(--accent); }
+    .game .icon { font-size: 3.4rem; line-height: 1; }
+    .game h2 { margin: 0; font-size: 1.5rem; }
+    .game p { margin: 0; color: var(--muted); line-height: 1.45; flex: 1; }
+    .game .go { margin-top: .6rem; align-self: flex-start; background: var(--accent); color: #062b13; font-weight: 700; border-radius: 10px; padding: .6em 1.1em; }
+    .game .tag { position: absolute; top: 1rem; right: 1.2rem; font-size: .8rem; color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+    .foot { margin-top: 2.5rem; color: var(--muted); font-size: .95rem; text-align: center; line-height: 1.7; }
+    .foot a { color: var(--text); }
+    #msg { margin-top: 1.2rem; min-height: 1.4em; color: var(--gold); text-align: center; }
+    #busy { margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>🎉 Partyquiz</h1>
+  <p class="lead">Velg hva dere vil spille. TV-skjermen åpnes på denne PC-en – lagene blir med ved å skanne QR-koden.</p>
+  <div class="games" id="games"></div>
+  <div id="msg"></div>
+  <div id="busy" class="hidden"><button class="danger" id="force">Avbryt spillet og bytt</button></div>
+  <div class="foot">
+    Quizmaster-panel (mobil eller PC): <a id="hostLink" href="/host">/host</a> · Deltakere: skann QR-koden på TV-en<br>
+    Du kan komme tilbake hit når som helst for å bytte spill.
+  </div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+let pending = null;
+
+// TV-siden må kjøre på «localhost» (YouTube blokkerer mange videoer på IP-adresser)
+const tvUrl = () => `${location.protocol}//localhost:${location.port || 80}/tv`;
+
+async function load() {
+  const r = await fetch('/api/games').then(r => r.json());
+  $('hostLink').href = r.hostUrl; $('hostLink').textContent = r.hostUrl;
+  $('games').innerHTML = r.games.map(g => `
+    <button class="game ${g.id === r.current ? 'current' : ''}" data-id="${g.id}">
+      ${g.id === r.current ? '<span class="tag">Valgt nå</span>' : ''}
+      <div class="icon">${g.icon}</div>
+      <h2>${esc(g.name)}</h2>
+      <p>${esc(g.desc)}</p>
+      <span class="go">Start – åpne TV ▶</span>
+    </button>`).join('');
+  document.querySelectorAll('[data-id]').forEach(b => b.onclick = () => choose(b.dataset.id));
+}
+
+async function choose(id, force = false) {
+  pending = id;
+  const r = await fetch('/api/game', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ id, force }) }).then(r => r.json());
+  if (r.ok) { location.href = tvUrl(); return; }
+  $('msg').textContent = r.busy ? '⚠ Et spill pågår akkurat nå. Vil du avbryte det og bytte?' : '⚠ ' + (r.error || 'Kunne ikke bytte spill');
+  $('busy').classList.toggle('hidden', !r.busy);
+}
+$('force').onclick = () => { if (pending && confirm('Avbryte spillet som pågår? Poengene nullstilles.')) choose(pending, true); };
+load();
+</script>
+</body>
+</html>

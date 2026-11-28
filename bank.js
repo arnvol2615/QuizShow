@@ -247,9 +247,9 @@ async function makeRounds(setup, ctx) {
   return { rounds, notes };
 }
 
-// Kort oversikt til startskjermen
-function categoryList(auto) {
-  return loadBank().map(c => {
+// Kort oversikt til startskjermen. game = spillvarianten kategoriene hører til ("quiz" eller f.eks. "bloff")
+function categoryList(auto, game = 'quiz') {
+  return loadBank().filter(c => (c.game || 'quiz') === game).map(c => {
     const vs = (c.variants || []).filter(v => auto ? v.auto !== false : v.host !== false);
     return { id: c.id, name: c.name, icon: c.icon || '', info: c.info || '', needsSpotify: vs.length > 0 && vs.every(v => v.gen === 'spotify' || v.spotify), variants: vs.map(v => v.name || v.id) };
   }).filter(c => c.variants.length);

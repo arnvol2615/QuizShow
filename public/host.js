@@ -80,7 +80,8 @@ function render() {
 
   if (S.bankMode && (phase === 'lobby' || phase === 'end')) {
     // Startskjerm: velg kategorier fra spørsmålsbanken
-    cur.innerHTML = `${phase === 'end' ? '<p>🏆 Resultatet vises på TV-en. Velg kategorier for en ny runde:</p>' : `<p class="muted">Lobby – TV-en viser QR-koden. ${S.teams.length} lag påmeldt.</p>`}
+    cur.innerHTML = `${S.game ? `<p style="margin-top:0"><b>${S.game.icon} ${esc(S.game.name)}</b> · <a href="/" style="color:inherit">⇄ Bytt spill</a></p>` : ''}
+      ${phase === 'end' ? '<p>🏆 Resultatet vises på TV-en. Velg kategorier for en ny runde:</p>' : `<p class="muted">Lobby – TV-en viser QR-koden. ${S.teams.length} lag påmeldt.</p>`}
       ${categoryPicker()}
       <div class="row" style="margin-top:.8rem">${btn('startGame', S.building ? '⏳ Lager quiz …' : '▶ Start quiz', 'primary', S.building || !selectedCats().length)}
       ${S.qIndex >= 0 && phase === 'lobby' ? btn('continueQuiz', '▶ Fortsett forrige quiz') : ''}</div>

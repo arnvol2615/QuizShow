@@ -249,13 +249,16 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
 
   // ---------- Bløff (skriv en løgn, finn sannheten) ----------
   const bq = (text, [, answer, accept, fakes]) => ({ text, mode: 'bluff', answer, accept, fakes });
-  write('bloff', {
-    id: 'bloff', name: 'Bløff', icon: '🤥', order: 14,
-    info: 'Skriv en troverdig løgn på mobilen – og finn sannheten blant de andres løgner! Poeng for å finne sannheten og for hvert lag dere lurer.',
-    variants: [
-      { id: 'fakta', name: 'Rare fakta', gen: 'static', weight: 2, questions: bluff.facts.map(f => bq(f[0], f)) },
-      { id: 'ord', name: 'Hva betyr ordet?', gen: 'static', questions: bluff.words.map(w => bq(`Hva betyr «${w[0]}»?`, w)) },
-    ],
+  // Bløff er en egen spillvariant (velges på landingssiden): kategoriene har game: 'bloff'
+  write('bloff-fakta', {
+    id: 'bloff-fakta', game: 'bloff', name: 'Rare fakta', icon: '🤯', order: 1,
+    info: 'Sant eller oppspinn? Skriv en troverdig løgn – og finn sannheten blant de andres!',
+    variants: [{ id: 'fakta', name: 'Rare fakta', gen: 'static', questions: bluff.facts.map(f => bq(f[0], f)) }],
+  });
+  write('bloff-ord', {
+    id: 'bloff-ord', game: 'bloff', name: 'Rare ord', icon: '📖', order: 2,
+    info: 'Hva betyr ordet? Finn på en forklaring som høres ekte ut!',
+    variants: [{ id: 'ord', name: 'Hva betyr ordet?', gen: 'static', questions: bluff.words.map(w => bq(`Hva betyr «${w[0]}»?`, w)) }],
   });
 
   const n = (t) => t.length;

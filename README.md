@@ -16,10 +16,20 @@ Musikk fra Spotify (Premium), video fra YouTube, bilder som avsløres gradvis, o
 
 ## Kjøre quizen
 
+Kjør `npm start` og åpne **http://localhost:8080/** på PC-en. Der velger du spillvariant, og TV-skjermen åpnes:
+
+| Spill | Hva |
+|---|---|
+| 🎤 **Quiz med quizmaster** | En quizmaster styrer fra `/host` (mobil eller PC) og velger kategorier |
+| 🤖 **Quiz uten quizmaster** | Autopilot: fire alternativer, raske svar gir mest poeng. Kategoriene velges på TV-en (med mus) eller av 👑-laget på mobilen |
+| 🤥 **Bløff** | Lagene skriver troverdige løgner, og alle stemmer på det de tror er sant. Velg tema (Rare fakta / Rare ord) |
+
+Du kan gå tilbake til landingssiden («⇄ Bytt spill» på TV-en) og bytte spill når som helst mellom to spill.
+
 | Kommando | Hva |
 |---|---|
-| `npm start` | **Spørsmålsbanken** med quizmaster – velg kategorier på startskjermen |
-| `npm run auto` | Spørsmålsbanken uten quizmaster (autopilot) – kategoriene velges på TV-en (med mus) eller av 👑-laget på mobilen |
+| `npm start` | Spørsmålsbanken – landingssiden har «Quiz med quizmaster» valgt |
+| `npm run auto` / `npm run bloff` | Samme, men starter med «Quiz uten quizmaster» / «Bløff» valgt |
 | `npm run fast` / `npm run fast-auto` | Fast quiz fra `quiz.json` / `quiz-auto.json` (som før) |
 
 ### Spørsmålsbanken og startskjermen
@@ -44,7 +54,6 @@ av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, leg
 | 🏳️ Flagg og nasjonalsanger | Hvilket land? · Flagget bit for bit · Hovedstaden · Hvor ligger landet? · Nasjonalsang (70 land) |
 | 🕵️ Kjente ansikter | Pikselert · Bit for bit · Uskarpt |
 | ™️ Logoer og merker | Pikselert logo · Logo-detaljen · Uskarp logo · Slagordet · Hvor kommer merket fra? · Når ble det grunnlagt? · Eldst først · Hva betyr navnet? |
-| 🤥 Bløff | Rare fakta · Hva betyr ordet? – lagene skriver en troverdig løgn på mobilen, så stemmer alle på det de tror er sant |
 
 Uten Spotify hoppes de Spotify-avhengige variantene over automatisk (Musikk-kategorien faller bort, resten virker).
 

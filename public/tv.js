@@ -145,6 +145,8 @@ function initSpotify() {
       });
       player.addListener('player_state_changed', (s) => {
         spPlaying = !!s && !s.paused;
+        // Vakt: låta skal bare forberedes – hvis Spotify starter den for sent (etter at vi ga opp å vente), pause den
+        if (spPlaying && spSilent && !spPreparing) player.pause().catch(() => {});
         reportPlaying();
         if (spPlaying) {
           // Bare vekk ventere som venter på akkurat denne låta (eller hvilken som helst låt)
@@ -165,6 +167,8 @@ function initSpotify() {
 }
 
 let spPlaying = false, spPrepared = null, spTimer = null;
+// spSilent: ingen låt skal høres nå (bare forberedelse). spPreparing: spPrepare venter selv på at låta starter.
+let spSilent = false, spPreparing = false;
 const spWaiters = [];
 const spWaitPlaying = (ms = 4000, uri = null) => new Promise((res) => {
   const w = { uri, fn: (s) => { clearTimeout(t); res(s); } };
@@ -181,27 +185,40 @@ async function spPrepare(uri, startSec) {
   if (!uri) { status('Fant ikke låta i Spotify – sjekk quiz.json'); return; }
   clearTimeout(spTimer);
   spPrepared = null;
+  spSilent = true;
   await player.setVolume(0);                      // stille mens låta lastes
   if (spPlaying) await player.pause().catch(() => {});   // stopp forrige låt (den spiller videre etter fasit)
   // Vent til akkurat den nye låta spiller – ikke bare "noe" spiller
-  const started = spWaitPlaying(5000, uri);
-  await api('PUT', `/me/player/play?device_id=${deviceId}`, { uris: [uri], position_ms: Math.round(startSec * 1000) });
-  if (!(await started)) { if (spPlaying) await player.pause().catch(() => {}); await player.setVolume(VOLUME); status('Spotify startet ikke låta – prøv igjen'); return; }
+  const started = spWaitPlaying(8000, uri);
+  spPreparing = true;
+  try {
+    await api('PUT', `/me/player/play?device_id=${deviceId}`, { uris: [uri], position_ms: Math.round(startSec * 1000) });
+    if (!(await started)) {
+      // Kom ikke i gang i tide (typisk første låt på en «kald» spiller). Pause uansett og la volumet stå av –
+      // vakta i player_state_changed pauser låta hvis den starter senere, og spPlay skrur opp lyden.
+      await player.pause().catch(() => {});
+      status('Spotify brukte lang tid – låta lastes på nytt når klippet starter');
+      return;
+    }
+  } finally { spPreparing = false; }
   await player.pause();
   await player.seek(Math.round(startSec * 1000));
   await sleep(250);
   const st = await player.getCurrentState();
   if (st && !st.paused) await player.pause();     // sikkerhetsnett
-  await player.setVolume(VOLUME);
-  spPrepared = uri;
+  spPrepared = uri;                               // volumet skrus opp først når klippet spilles (spPlay/spResume)
 }
 async function spPlay(uri, startSec, duration) {
   if (!spOk() || !uri) return;
   // Sjekk at låta faktisk fortsatt er lastet i spilleren – Spotify kan ha sluppet den
-  if (spPrepared !== uri || !(await spHasTrack(uri))) await spPrepare(uri, startSec);
+  // Låta kan ligge klar i spilleren selv om forberedelsen ga opp (Spotify startet den for sent og vakta pauset den)
+  if (!(await spHasTrack(uri))) await spPrepare(uri, startSec);
+  else spPrepared = uri;
   if (spPrepared !== uri) return;   // klarte ikke å laste låta
   clearTimeout(spTimer);
   await player.seek(Math.round(startSec * 1000));
+  spSilent = false;
+  await player.setVolume(VOLUME);
   const playing = spWaitPlaying(2500);
   await player.resume();
   await playing;                               // tidtaking starter når lyden faktisk spiller
@@ -221,7 +238,7 @@ function spResume() {
   if (!spOk() || !spPrepared || spPlaying) return;
   const uri = spPrepared;
   spQueue(async () => {
-    if (await spHasTrack(uri)) await player.resume().catch(() => {});
+    if (await spHasTrack(uri)) { spSilent = false; await player.setVolume(VOLUME); await player.resume().catch(() => {}); }
     else await spPlay(uri, S?.question?.media?.start || 0, null);   // låta var sluppet – last og spill på nytt
   });
 }

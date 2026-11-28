@@ -94,7 +94,7 @@ av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, leg
 
 | Kategori | Varianter |
 |---|---|
-| 🎵 Musikk | Hvilken låt? · Hvem synger? · Når kom den? · Norske låter · Intro 1–3–5 (quizmaster) · Forkledd (Spotify) · Gjennom Google Translate · Hva handler låta om? (uten Spotify) |
+| 🎵 Musikk | Hvilken låt? · Hvem synger? · Når kom den? · Norske låter · Intro 1–3–5 (quizmaster) · Forkledd · 8-bit remix (Spotify) · Gjennom Google Translate · Hva handler låta om? (uten Spotify) |
 | 🎬 Musikkvideoer | Uten lyd · Hvem er artisten? · Bare lyd |
 | 🍿 Film og TV | Filmsitater · Film- og TV-kunnskap · Kjenningsmelodi |
 | 🤔 Emoji-rebus | Film · Sang · Uttrykk |
@@ -115,6 +115,8 @@ Uten Spotify hoppes de Spotify-avhengige variantene over automatisk – Musikk f
 og *lyd* (nasjonalsanger og historiske opptak spilles direkte på TV-en).
 
 **Endre/utvide banken:** innholdet ligger i `tools/content/*.js` (tabeller med land, hendelser, personer, ord …).
+8-bit-låtene finnes med `node tools/find-8bit.js` (søker opp 8-bit-versjoner av låtene i `tools/content/music.js` med Spotify-innloggingen og skriver `tools/content/8bit.json`). Spotify slipper ikke appen inn i spillelister som andre eier – derfor en fast liste.
+
 Klubber og utøvere ligger i `tools/content/sport.js` (by med koordinater, hjemmebane). Steder til «Hvor i Norge?» ligger i `tools/content/norway.js` (navn, hint og koordinater). Omriss av land lages av `node tools/build-outlines.js` (laster ned Natural Earth én gang og skriver `public/outlines/*.svg`) – kjør den før `build-bank.js` hvis det kommer nye land.
 
 Nye merker i `tools/content/brands.js`: kjør først `node tools/build-logos.js` (finner frie logoer på Wikimedia Commons; sjekk resultatet og legg feil i `badLogos`). Kjør så `node tools/build-bank.js` – den henter bilder fra Wikipedia og skriver `bank/*.json`.

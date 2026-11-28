@@ -1660,6 +1660,1088 @@
     "answer": "Easy On Me – Adele",
     "key": "handling-Easy On Me"
    }
+  ],
+  "atteBit": [
+   {
+    "uri": "spotify:track:7n9eU1lBu6HqoT6zNb2Wri",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Bohemian Rhapsody"
+   },
+   {
+    "uri": "spotify:track:5CVCqj3EtrFDMhZylxpqhf",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "decade": 1990,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Smells Like Teen Spirit"
+   },
+   {
+    "uri": "spotify:track:11xRQxErlFTz82iiCU11I6",
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "decade": 1970,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Hotel California"
+   },
+   {
+    "uri": "spotify:track:4ckFn0Nhap9sCPIF4IJori",
+    "title": "Stairway to Heaven",
+    "artist": "Led Zeppelin",
+    "decade": 1970,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Stairway to Heaven"
+   },
+   {
+    "uri": "spotify:track:5LGmHV0AYRuK53C9cJxCya",
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Billie Jean"
+   },
+   {
+    "uri": "spotify:track:2IUG3FrlDoVgDvZfzfhuGa",
+    "title": "Sweet Child O' Mine",
+    "artist": "Guns N' Roses",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Sweet Child O' Mine"
+   },
+   {
+    "uri": "spotify:track:4YLqiArSaUaJED8dRVZ5j6",
+    "title": "Like a Rolling Stone",
+    "artist": "Bob Dylan",
+    "decade": 1960,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Like a Rolling Stone"
+   },
+   {
+    "uri": "spotify:track:3uWQFUgCUzjoXvgNpimqoS",
+    "title": "Don't Stop Me Now",
+    "artist": "Queen",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Don't Stop Me Now"
+   },
+   {
+    "uri": "spotify:track:5Fz984EScbr6FxTBxJtqwC",
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "decade": 1990,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Wonderwall"
+   },
+   {
+    "uri": "spotify:track:4TGzJVHSYZywqc0gN4vr5P",
+    "title": "I Will Always Love You",
+    "artist": "Whitney Houston",
+    "decade": 1990,
+    "remix": "8 Bit Universe",
+    "key": "8bit-I Will Always Love You"
+   },
+   {
+    "uri": "spotify:track:3bgbZBHaSj1QNvITdSr6Sd",
+    "title": "Livin' on a Prayer",
+    "artist": "Bon Jovi",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Livin' on a Prayer"
+   },
+   {
+    "uri": "spotify:track:0MTApNyJY2Ax7eCTV8q1yn",
+    "title": "Purple Rain",
+    "artist": "Prince",
+    "decade": 1980,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Purple Rain"
+   },
+   {
+    "uri": "spotify:track:4ZnhjZ4YxaVv9SDxdlPLeg",
+    "title": "Bad Romance",
+    "artist": "Lady Gaga",
+    "decade": 2000,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Bad Romance"
+   },
+   {
+    "uri": "spotify:track:1GpQrif5JerjPKH3Vhzu9A",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "decade": 2010,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Shape of You"
+   },
+   {
+    "uri": "spotify:track:3LQWRLkRapuK9wBR5jOhcX",
+    "title": "Uptown Funk",
+    "artist": "Mark Ronson og Bruno Mars",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Uptown Funk"
+   },
+   {
+    "uri": "spotify:track:2eNpx7PPvIZROsKpQnrzu7",
+    "title": "Toxic",
+    "artist": "Britney Spears",
+    "decade": 2000,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Toxic"
+   },
+   {
+    "uri": "spotify:track:6i6zQvmm7ILSrubUbNT9OB",
+    "title": "Hey Jude",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Hey Jude"
+   },
+   {
+    "uri": "spotify:track:7uXvuBwKztJQCQG5dahks6",
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Let It Be"
+   },
+   {
+    "uri": "spotify:track:6x7fQi9KcswysElDV1i1RK",
+    "title": "Yesterday",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Yesterday"
+   },
+   {
+    "uri": "spotify:track:5IoGtb3PnhVAa1v3JDlpyy",
+    "title": "Born to Run",
+    "artist": "Bruce Springsteen",
+    "decade": 1970,
+    "remix": "Jose Valladares",
+    "key": "8bit-Born to Run"
+   },
+   {
+    "uri": "spotify:track:3NNEpykrYtKYdJ8RuHrZ7W",
+    "title": "Highway to Hell",
+    "artist": "AC/DC",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Highway to Hell"
+   },
+   {
+    "uri": "spotify:track:6elc0sOLeAeNzu2NF64QuM",
+    "title": "Back in Black",
+    "artist": "AC/DC",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Back in Black"
+   },
+   {
+    "uri": "spotify:track:004LAGWM3yFgzMHmRhb9mm",
+    "title": "Another Brick in the Wall",
+    "artist": "Pink Floyd",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Another Brick in the Wall"
+   },
+   {
+    "uri": "spotify:track:4eZ0rCbd0906pHKT9s9Pw4",
+    "title": "Eye of the Tiger",
+    "artist": "Survivor",
+    "decade": 1980,
+    "remix": "Retro Replay",
+    "key": "8bit-Eye of the Tiger"
+   },
+   {
+    "uri": "spotify:track:2xdeSjJNCFbKWbyoETSMj8",
+    "title": "Every Breath You Take",
+    "artist": "The Police",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Every Breath You Take"
+   },
+   {
+    "uri": "spotify:track:2fQDNCKJVFI89InaTwH3jl",
+    "title": "Girls Just Want to Have Fun",
+    "artist": "Cyndi Lauper",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Girls Just Want to Have Fun"
+   },
+   {
+    "uri": "spotify:track:7lCc9YLodZCpEJiKy0fSnU",
+    "title": "Wake Me Up Before You Go-Go",
+    "artist": "Wham!",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Wake Me Up Before You Go-Go"
+   },
+   {
+    "uri": "spotify:track:1LcLE4noRQ77TskdDQKYDs",
+    "title": "Take On Me",
+    "artist": "a-ha",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Take On Me"
+   },
+   {
+    "uri": "spotify:track:4VIKkLAgfcgMHjVTzCOOuq",
+    "title": "Dancing Queen",
+    "artist": "ABBA",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Dancing Queen"
+   },
+   {
+    "uri": "spotify:track:5wSMpy2Ok5nrghQG33S1eY",
+    "title": "...Baby One More Time",
+    "artist": "Britney Spears",
+    "decade": 1990,
+    "remix": "8 Bit Universe",
+    "key": "8bit-...Baby One More Time"
+   },
+   {
+    "uri": "spotify:track:2j7oxIUqDeSXHq4iG55t7k",
+    "title": "Gangnam Style",
+    "artist": "PSY",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Gangnam Style"
+   },
+   {
+    "uri": "spotify:track:6gs5421LvsZwb5dZtsCZLQ",
+    "title": "(I Can’t Get No) Satisfaction",
+    "artist": "The Rolling Stones",
+    "decade": 1960,
+    "remix": "8 bit Multiverse",
+    "key": "8bit-(I Can’t Get No) Satisfaction"
+   },
+   {
+    "uri": "spotify:track:6S7FGd46wEx7Gz9fZ7aQXh",
+    "title": "Under Pressure",
+    "artist": "Queen og David Bowie",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Under Pressure"
+   },
+   {
+    "uri": "spotify:track:3mQt0dcCWSEVj89p8boJtI",
+    "title": "We Are the Champions",
+    "artist": "Queen",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-We Are the Champions"
+   },
+   {
+    "uri": "spotify:track:5Xf7Zlb5jzW0hzp4KtTmBC",
+    "title": "Losing My Religion",
+    "artist": "R.E.M.",
+    "decade": 1990,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Losing My Religion"
+   },
+   {
+    "uri": "spotify:track:4zZWrUGo34nC1eT5dbRavt",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Blinding Lights"
+   },
+   {
+    "uri": "spotify:track:70OF84RkZcbbFFG1OOc3uR",
+    "title": "Bad Guy",
+    "artist": "Billie Eilish",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Bad Guy"
+   },
+   {
+    "uri": "spotify:track:4UJdJhPZPscqRwResav6Yg",
+    "title": "Rocket Man",
+    "artist": "Elton John",
+    "decade": 1970,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Rocket Man"
+   },
+   {
+    "uri": "spotify:track:6psPSFkzufqIC8ifv04mEx",
+    "title": "Hips Don't Lie",
+    "artist": "Shakira",
+    "decade": 2000,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Hips Don't Lie"
+   },
+   {
+    "uri": "spotify:track:61e6SAuHyZ2Ccb9OVR84t8",
+    "title": "Walk This Way",
+    "artist": "Aerosmith",
+    "decade": 1970,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Walk This Way"
+   },
+   {
+    "uri": "spotify:track:4ZiTUfgixAX1p4911mwRaB",
+    "title": "Space Oddity",
+    "artist": "David Bowie",
+    "decade": 1960,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Space Oddity"
+   },
+   {
+    "uri": "spotify:track:6GAsxhWctGQK3DEWSHCSF3",
+    "title": "Viva la Vida",
+    "artist": "Coldplay",
+    "decade": 2000,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Viva la Vida"
+   },
+   {
+    "uri": "spotify:track:1gN6TDFQ1J8K5YXcsN6L04",
+    "title": "Hound Dog",
+    "artist": "Elvis Presley",
+    "decade": 1950,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Hound Dog"
+   },
+   {
+    "uri": "spotify:track:4zxsQVwtq4CiSW60plxNNe",
+    "title": "Jailhouse Rock",
+    "artist": "Elvis Presley",
+    "decade": 1950,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Jailhouse Rock"
+   },
+   {
+    "uri": "spotify:track:5RS9X8RSRwlrIen6JOOfz6",
+    "title": "Johnny B. Goode",
+    "artist": "Chuck Berry",
+    "decade": 1950,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Johnny B. Goode"
+   },
+   {
+    "uri": "spotify:track:3jsQpCSwQ9BnERRQEhMP0x",
+    "title": "Yellow Submarine",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "remix": "Music Legends",
+    "key": "8bit-Yellow Submarine"
+   },
+   {
+    "uri": "spotify:track:4tVQrPiAK20oCx9tdBMLz8",
+    "title": "Here Comes the Sun",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Here Comes the Sun"
+   },
+   {
+    "uri": "spotify:track:5MwcJ1qEe7ztU6G4muVp7R",
+    "title": "Paint It Black",
+    "artist": "The Rolling Stones",
+    "decade": 1960,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Paint It Black"
+   },
+   {
+    "uri": "spotify:track:4tMFX340oZ8Zrm1PQ9mNKN",
+    "title": "House of the Rising Sun",
+    "artist": "The Animals",
+    "decade": 1960,
+    "remix": "8 bit Multiverse",
+    "key": "8bit-House of the Rising Sun"
+   },
+   {
+    "uri": "spotify:track:3Qq3EbxHiSfY7cDqdCkY3A",
+    "title": "Good Vibrations",
+    "artist": "The Beach Boys",
+    "decade": 1960,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Good Vibrations"
+   },
+   {
+    "uri": "spotify:track:5DzrAMtgSKDC9Ju4nGsVga",
+    "title": "What a Wonderful World",
+    "artist": "Louis Armstrong",
+    "decade": 1960,
+    "remix": "8 Bit Universe",
+    "key": "8bit-What a Wonderful World"
+   },
+   {
+    "uri": "spotify:track:3WWEcjYkT40fSUd2QAgWnm",
+    "title": "Sweet Caroline",
+    "artist": "Neil Diamond",
+    "decade": 1960,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Sweet Caroline"
+   },
+   {
+    "uri": "spotify:track:6oFH3R4c4VJXvRJfSisb9O",
+    "title": "Smoke on the Water",
+    "artist": "Deep Purple",
+    "decade": 1970,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Smoke on the Water"
+   },
+   {
+    "uri": "spotify:track:0MrKiyBW2eFuR4pnEQi7YM",
+    "title": "Bridge over Troubled Water",
+    "artist": "Simon & Garfunkel",
+    "decade": 1970,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Bridge over Troubled Water"
+   },
+   {
+    "uri": "spotify:track:0VaLOoOWpGWT2dZwLiBzoh",
+    "title": "Video Killed the Radio Star",
+    "artist": "The Buggles",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Video Killed the Radio Star"
+   },
+   {
+    "uri": "spotify:track:5kYD2TxRSv7GwIpNXqeOqO",
+    "title": "Somebody to Love",
+    "artist": "Queen",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Somebody to Love"
+   },
+   {
+    "uri": "spotify:track:3mojeznSuf7vVcXyey0l08",
+    "title": "Take a Chance on Me",
+    "artist": "ABBA",
+    "decade": 1970,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Take a Chance on Me"
+   },
+   {
+    "uri": "spotify:track:4Li0GKXOOEfgBgHTRv9r2a",
+    "title": "Stayin' Alive",
+    "artist": "Bee Gees",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Stayin' Alive"
+   },
+   {
+    "uri": "spotify:track:6zWGdzSEIbZtgXtKybQiFE",
+    "title": "I Will Survive",
+    "artist": "Gloria Gaynor",
+    "decade": 1970,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-I Will Survive"
+   },
+   {
+    "uri": "spotify:track:4MqyucOvq44DuuYTicT27W",
+    "title": "Thriller",
+    "artist": "Michael Jackson",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Thriller"
+   },
+   {
+    "uri": "spotify:track:1JqKF0aNyA554VaBMZOdXi",
+    "title": "Smooth Criminal",
+    "artist": "Michael Jackson",
+    "decade": 1980,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Smooth Criminal"
+   },
+   {
+    "uri": "spotify:track:5rBnuC9em7orGQCqGctXLx",
+    "title": "Material Girl",
+    "artist": "Madonna",
+    "decade": 1980,
+    "remix": "Hi-Speed",
+    "key": "8bit-Material Girl"
+   },
+   {
+    "uri": "spotify:track:2ffnGk9MM8nCaIcZddG3fY",
+    "title": "Sweet Dreams (Are Made of This)",
+    "artist": "Eurythmics",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Sweet Dreams (Are Made of This)"
+   },
+   {
+    "uri": "spotify:track:2IOYouf93JbalTigVADBey",
+    "title": "I Want to Break Free",
+    "artist": "Queen",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-I Want to Break Free"
+   },
+   {
+    "uri": "spotify:track:4HhxQQmPwceSGfnaynOV9c",
+    "title": "Hungry Like the Wolf",
+    "artist": "Duran Duran",
+    "decade": 1980,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Hungry Like the Wolf"
+   },
+   {
+    "uri": "spotify:track:7xtL27HbmNUno0DfJIxAYM",
+    "title": "Don't Stop Believin'",
+    "artist": "Journey",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Don't Stop Believin'"
+   },
+   {
+    "uri": "spotify:track:6vczPWUmpVXXcSg1W19cKa",
+    "title": "Should I Stay or Should I Go",
+    "artist": "The Clash",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Should I Stay or Should I Go"
+   },
+   {
+    "uri": "spotify:track:5R8FMaB74PDio0fJwlpmEQ",
+    "title": "Jump",
+    "artist": "Van Halen",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Jump"
+   },
+   {
+    "uri": "spotify:track:1OooTT91oe6C2CLpYgzaRM",
+    "title": "Thunderstruck",
+    "artist": "AC/DC",
+    "decade": 1990,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Thunderstruck"
+   },
+   {
+    "uri": "spotify:track:5AInxxGUidJ7daIkWh5kuu",
+    "title": "Enter Sandman",
+    "artist": "Metallica",
+    "decade": 1990,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Enter Sandman"
+   },
+   {
+    "uri": "spotify:track:7bTSVRXwpB2tqtJE3jQFgA",
+    "title": "Don't Look Back in Anger",
+    "artist": "Oasis",
+    "decade": 1990,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Don't Look Back in Anger"
+   },
+   {
+    "uri": "spotify:track:1IitPkHo8dupvwovajtUPY",
+    "title": "Torn",
+    "artist": "Natalie Imbruglia",
+    "decade": 1990,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Torn"
+   },
+   {
+    "uri": "spotify:track:2YZB50ZK4VA2cLLG6mBzqF",
+    "title": "Zombie",
+    "artist": "The Cranberries",
+    "decade": 1990,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Zombie"
+   },
+   {
+    "uri": "spotify:track:2TKXqkhrMnHbtkWKbVB9tv",
+    "title": "My Heart Will Go On",
+    "artist": "Céline Dion",
+    "decade": 1990,
+    "remix": "Music Legends",
+    "key": "8bit-My Heart Will Go On"
+   },
+   {
+    "uri": "spotify:track:42bmFWcWjZmJRMWZT47MyI",
+    "title": "I Want It That Way",
+    "artist": "Backstreet Boys",
+    "decade": 1990,
+    "remix": "8 Bit Universe",
+    "key": "8bit-I Want It That Way"
+   },
+   {
+    "uri": "spotify:track:7q0eUyGSVhH1ZQwWeDxsyw",
+    "title": "Wannabe",
+    "artist": "Spice Girls",
+    "decade": 1990,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Wannabe"
+   },
+   {
+    "uri": "spotify:track:5a186afywbW5Bask6c54VA",
+    "title": "Mr. Brightside",
+    "artist": "The Killers",
+    "decade": 2000,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Mr. Brightside"
+   },
+   {
+    "uri": "spotify:track:1ySW6QuwXa6hywlK5ERFaf",
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "decade": 2000,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Fix You"
+   },
+   {
+    "uri": "spotify:track:2a37Qr1gIH8lYq8nybze9Q",
+    "title": "Seven Nation Army",
+    "artist": "The White Stripes",
+    "decade": 2000,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Seven Nation Army"
+   },
+   {
+    "uri": "spotify:track:7b3uIaa3LGm2yqZeedNcrt",
+    "title": "Poker Face",
+    "artist": "Lady Gaga",
+    "decade": 2000,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Poker Face"
+   },
+   {
+    "uri": "spotify:track:5X8cF7SUtoUtVbOhgIJmrT",
+    "title": "Halo",
+    "artist": "Beyoncé",
+    "decade": 2000,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Halo"
+   },
+   {
+    "uri": "spotify:track:4kidjsVzxjgECz7z42cHEH",
+    "title": "Firework",
+    "artist": "Katy Perry",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Firework"
+   },
+   {
+    "uri": "spotify:track:2EbySg2Ym64PC73EoIeHqI",
+    "title": "Roar",
+    "artist": "Katy Perry",
+    "decade": 2010,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Roar"
+   },
+   {
+    "uri": "spotify:track:0OmsStXoNRb7XkVeu8So40",
+    "title": "Happy",
+    "artist": "Pharrell Williams",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Happy"
+   },
+   {
+    "uri": "spotify:track:7k2QlBpKVSqnxIbcIEjxKi",
+    "title": "Get Lucky",
+    "artist": "Daft Punk",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Get Lucky"
+   },
+   {
+    "uri": "spotify:track:5WZ2xHhBrWuRix2UsJe7VP",
+    "title": "Despacito",
+    "artist": "Luis Fonsi og Daddy Yankee",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Despacito"
+   },
+   {
+    "uri": "spotify:track:6SGKOA0LzHTtZBue2RfaqF",
+    "title": "Shake It Off",
+    "artist": "Taylor Swift",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Shake It Off"
+   },
+   {
+    "uri": "spotify:track:6I3ISBkAPL6V7ZtRnbaNJe",
+    "title": "Hello",
+    "artist": "Adele",
+    "decade": 2010,
+    "remix": "8 Bit Beats",
+    "key": "8bit-Hello"
+   },
+   {
+    "uri": "spotify:track:2z3XxSjiPHwLfsDmVo7Bsm",
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "decade": 2010,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Someone Like You"
+   },
+   {
+    "uri": "spotify:track:2cc6SlFKgHVhSGTeEe5bbK",
+    "title": "Old Town Road",
+    "artist": "Lil Nas X",
+    "decade": 2010,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Old Town Road"
+   },
+   {
+    "uri": "spotify:track:00HXuTuIZInRWttsktluvU",
+    "title": "Let It Go",
+    "artist": "Idina Menzel",
+    "decade": 2010,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Let It Go"
+   },
+   {
+    "uri": "spotify:track:0ndKGO9BTeZBf2EbDioOzv",
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "decade": 2020,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Levitating"
+   },
+   {
+    "uri": "spotify:track:54uIAacFLl10ZyWlPGdqMV",
+    "title": "Flowers",
+    "artist": "Miley Cyrus",
+    "decade": 2020,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Flowers"
+   },
+   {
+    "uri": "spotify:track:4HqAzSyW6qLJjKYDTRvnQL",
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "decade": 2020,
+    "remix": "8 Bit Universe",
+    "key": "8bit-As It Was"
+   },
+   {
+    "uri": "spotify:track:4CC1pINaJ1jHUlRwJU2C4s",
+    "title": "drivers license",
+    "artist": "Olivia Rodrigo",
+    "decade": 2020,
+    "remix": "8 Bit Universe",
+    "key": "8bit-drivers license"
+   },
+   {
+    "uri": "spotify:track:5kxfcWfVA12U7xftSwZZsr",
+    "title": "Save Your Tears",
+    "artist": "The Weeknd",
+    "decade": 2020,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Save Your Tears"
+   },
+   {
+    "uri": "spotify:track:4Z2ZlZXxcJUvZwDs2irMk9",
+    "title": "Running Up That Hill",
+    "artist": "Kate Bush",
+    "decade": 1980,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Running Up That Hill"
+   },
+   {
+    "uri": "spotify:track:4H6K80edZvt5S2nYTUCJxk",
+    "title": "Jolene",
+    "artist": "Dolly Parton",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Jolene"
+   },
+   {
+    "uri": "spotify:track:1TJkNyhcBDUzyI4eTyWNfc",
+    "title": "The Fox",
+    "artist": "Ylvis",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-The Fox"
+   },
+   {
+    "uri": "spotify:track:5iBk7xEvnaKDchOhWJPkSw",
+    "title": "Somebody That I Used to Know",
+    "artist": "Gotye",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Somebody That I Used to Know"
+   },
+   {
+    "uri": "spotify:track:0nE7tNiKkdbrJWH191dfr4",
+    "title": "Stan",
+    "artist": "Eminem",
+    "decade": 2000,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Stan"
+   },
+   {
+    "uri": "spotify:track:5awk6Rzgdb4onYlU89jwZL",
+    "title": "Tom's Diner",
+    "artist": "Suzanne Vega",
+    "decade": 1980,
+    "remix": "Music Legends",
+    "key": "8bit-Tom's Diner"
+   },
+   {
+    "uri": "spotify:track:6oi1ll51vRfR1DNN2AbEy0",
+    "title": "Eleanor Rigby",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "remix": "8 Bit Weapon",
+    "key": "8bit-Eleanor Rigby"
+   },
+   {
+    "uri": "spotify:track:3CcKrzfV2JYPNgJ5xTXZiN",
+    "title": "Mamma Mia",
+    "artist": "ABBA",
+    "decade": 1970,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Mamma Mia"
+   },
+   {
+    "uri": "spotify:track:6UWno4rF0Tk5DPOVL0eNBt",
+    "title": "Cotton Eye Joe",
+    "artist": "Rednex",
+    "decade": 1990,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Cotton Eye Joe"
+   },
+   {
+    "uri": "spotify:track:1tZ2oZYFTqBbmowiQfmY2P",
+    "title": "Barbie Girl",
+    "artist": "Aqua",
+    "decade": 1990,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Barbie Girl"
+   },
+   {
+    "uri": "spotify:track:0coCRzHOOojU4knCxCQzPb",
+    "title": "Fairytale",
+    "artist": "Alexander Rybak",
+    "decade": 2000,
+    "remix": "8Bite",
+    "key": "8bit-Fairytale"
+   },
+   {
+    "uri": "spotify:track:4tIhdx0rSXV2WT7Y9nNQ8N",
+    "title": "Waterloo",
+    "artist": "ABBA",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Waterloo"
+   },
+   {
+    "uri": "spotify:track:0TtbLXi7zzkHqIYhjp8Xzs",
+    "title": "Blank Space",
+    "artist": "Taylor Swift",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Blank Space"
+   },
+   {
+    "uri": "spotify:track:4QfnCUJaRlajtQIfxGWVos",
+    "title": "Fast Car",
+    "artist": "Tracy Chapman",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Fast Car"
+   },
+   {
+    "uri": "spotify:track:4K3ncjrytxflnnlZzgCWJ8",
+    "title": "Blue Suede Shoes",
+    "artist": "Carl Perkins",
+    "decade": 1950,
+    "remix": "8 bit Multiverse",
+    "key": "8bit-Blue Suede Shoes"
+   },
+   {
+    "uri": "spotify:track:1rQKuJOAGUImSnZYUzMKtc",
+    "title": "Folsom Prison Blues",
+    "artist": "Johnny Cash",
+    "decade": 1950,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Folsom Prison Blues"
+   },
+   {
+    "uri": "spotify:track:0LX7ER2bCLzIEAWYufUZoy",
+    "title": "Ring of Fire",
+    "artist": "Johnny Cash",
+    "decade": 1960,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Ring of Fire"
+   },
+   {
+    "uri": "spotify:track:5ypYXivWrn7GvxFZbOhrI7",
+    "title": "Ob-La-Di, Ob-La-Da",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Ob-La-Di, Ob-La-Da"
+   },
+   {
+    "uri": "spotify:track:1dDg6oYJWEMu8cfZaXgyOl",
+    "title": "The Gambler",
+    "artist": "Kenny Rogers",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-The Gambler"
+   },
+   {
+    "uri": "spotify:track:1uV8V0MCyvUs5Lhm7Mqphn",
+    "title": "Fernando",
+    "artist": "ABBA",
+    "decade": 1970,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Fernando"
+   },
+   {
+    "uri": "spotify:track:2DQ9fMVSA5mgVvaODbQYWf",
+    "title": "Rasputin",
+    "artist": "Boney M.",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Rasputin"
+   },
+   {
+    "uri": "spotify:track:6muRIN40yqGfcUra4IIzcV",
+    "title": "Wuthering Heights",
+    "artist": "Kate Bush",
+    "decade": 1970,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Wuthering Heights"
+   },
+   {
+    "uri": "spotify:track:1ryvDBGSh2LSbprPdYbIC2",
+    "title": "We Didn't Start the Fire",
+    "artist": "Billy Joel",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-We Didn't Start the Fire"
+   },
+   {
+    "uri": "spotify:track:6rS2NZULxWXAlDrFZlLdSZ",
+    "title": "Africa",
+    "artist": "Toto",
+    "decade": 1980,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Africa"
+   },
+   {
+    "uri": "spotify:track:6UW5AHMPomK1OhDdiO1jHH",
+    "title": "Ghostbusters",
+    "artist": "Ray Parker Jr.",
+    "decade": 1980,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Ghostbusters"
+   },
+   {
+    "uri": "spotify:track:1T0NWq1CXbHKNnumRXziDa",
+    "title": "The Final Countdown",
+    "artist": "Europe",
+    "decade": 1980,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-The Final Countdown"
+   },
+   {
+    "uri": "spotify:track:5a3boFdQLd7TiXU6ynlWju",
+    "title": "Gangsta's Paradise",
+    "artist": "Coolio",
+    "decade": 1990,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Gangsta's Paradise"
+   },
+   {
+    "uri": "spotify:track:1gTpriCOjS8McLKkINqbL6",
+    "title": "Macarena",
+    "artist": "Los del Río",
+    "decade": 1990,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Macarena"
+   },
+   {
+    "uri": "spotify:track:3wND9eUu5M8KOl9Vp6093u",
+    "title": "Rehab",
+    "artist": "Amy Winehouse",
+    "decade": 2000,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Rehab"
+   },
+   {
+    "uri": "spotify:track:1RLzkiBBLsSbRApt89EyW0",
+    "title": "Hot n Cold",
+    "artist": "Katy Perry",
+    "decade": 2000,
+    "remix": "Chiptune Radio",
+    "key": "8bit-Hot n Cold"
+   },
+   {
+    "uri": "spotify:track:7bnSDtPLyqZ3oFtoOGu4LY",
+    "title": "Gold Digger",
+    "artist": "Kanye West",
+    "decade": 2000,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Gold Digger"
+   },
+   {
+    "uri": "spotify:track:7aFTkxhoNeXfL4sDA1MXqq",
+    "title": "I Kissed a Girl",
+    "artist": "Katy Perry",
+    "decade": 2000,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-I Kissed a Girl"
+   },
+   {
+    "uri": "spotify:track:4zHsmnCU5Pz9BaZyDvV6LN",
+    "title": "Love Story",
+    "artist": "Taylor Swift",
+    "decade": 2000,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Love Story"
+   },
+   {
+    "uri": "spotify:track:2BLq3tH92svTBsl3OJ48vX",
+    "title": "Call Me Maybe",
+    "artist": "Carly Rae Jepsen",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Call Me Maybe"
+   },
+   {
+    "uri": "spotify:track:0r5KFXHRKdZezw6YmDdcEq",
+    "title": "Royals",
+    "artist": "Lorde",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Royals"
+   },
+   {
+    "uri": "spotify:track:5kkh33w5esih4SwK7ZT3fA",
+    "title": "See You Again",
+    "artist": "Wiz Khalifa og Charlie Puth",
+    "decade": 2010,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-See You Again"
+   },
+   {
+    "uri": "spotify:track:0HkO8nCdjXI61a873HDhLn",
+    "title": "7 Years",
+    "artist": "Lukas Graham",
+    "decade": 2010,
+    "remix": "8 Bit Hype",
+    "key": "8bit-7 Years"
+   },
+   {
+    "uri": "spotify:track:6A3oA6dDxZnmrmn4I3EaUM",
+    "title": "Anti-Hero",
+    "artist": "Taylor Swift",
+    "decade": 2020,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Anti-Hero"
+   },
+   {
+    "uri": "spotify:track:50mNWtKrZU4jzVghdnkx6K",
+    "title": "Easy On Me",
+    "artist": "Adele",
+    "decade": 2020,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Easy On Me"
+   }
   ]
  },
  "variants": [
@@ -1748,6 +2830,24 @@
    "start": 30
   },
   {
+   "id": "8bit",
+   "name": "8-bit remix",
+   "gen": "choice",
+   "table": "atteBit",
+   "spotify": true,
+   "text": "Hvilken låt er dette – i 8-bit-versjon?",
+   "media": {
+    "kind": "spotify",
+    "track": "{uri}",
+    "start": 30
+   },
+   "answer": "title",
+   "groups": [
+    "decade"
+   ],
+   "answerText": "{title} – {artist}"
+  },
+  {
    "id": "intro",
    "name": "Intro 1–3–5",
    "gen": "spotify",
@@ -1790,12 +2890,12 @@
       "start": 20
      },
      "choices": [
-      "Smells Like Teen Spirit",
-      "Heart-Shaped Box",
       "Lithium",
-      "Come as You Are"
+      "Come as You Are",
+      "Heart-Shaped Box",
+      "Smells Like Teen Spirit"
      ],
-     "correct": 0,
+     "correct": 3,
      "answer": "Smells Like Teen Spirit"
     },
     {
@@ -1806,12 +2906,12 @@
       "start": 20
      },
      "choices": [
-      "Bohemian Rhapsody",
       "Don't Stop Me Now",
+      "Bohemian Rhapsody",
       "Somebody to Love",
       "We Are the Champions"
      ],
-     "correct": 0,
+     "correct": 1,
      "answer": "Bohemian Rhapsody"
     },
     {
@@ -1822,12 +2922,12 @@
       "start": 20
      },
      "choices": [
-      "Thrift Shop",
-      "Can’t Hold Us",
       "Uptown Funk",
-      "Happy"
+      "Can’t Hold Us",
+      "Happy",
+      "Thrift Shop"
      ],
-     "correct": 0,
+     "correct": 3,
      "answer": "Thrift Shop"
     },
     {
@@ -1838,12 +2938,12 @@
       "start": 20
      },
      "choices": [
-      "All About That Bass",
-      "Shake It Off",
+      "Royals",
       "Call Me Maybe",
-      "Royals"
+      "Shake It Off",
+      "All About That Bass"
      ],
-     "correct": 0,
+     "correct": 3,
      "answer": "All About That Bass"
     },
     {
@@ -1854,12 +2954,12 @@
       "start": 20
      },
      "choices": [
+      "Creep",
       "Karma Police",
       "Zombie",
-      "Wonderwall",
-      "Creep"
+      "Wonderwall"
      ],
-     "correct": 3,
+     "correct": 0,
      "answer": "Creep"
     },
     {
@@ -1870,12 +2970,12 @@
       "start": 20
      },
      "choices": [
-      "Back in Black",
-      "Highway to Hell",
+      "Thunderstruck",
       "T.N.T.",
-      "Thunderstruck"
+      "Back in Black",
+      "Highway to Hell"
      ],
-     "correct": 1,
+     "correct": 3,
      "answer": "Highway to Hell"
     },
     {
@@ -1886,9 +2986,9 @@
       "start": 20
      },
      "choices": [
-      "Sweet Child O’ Mine",
       "Stairway to Heaven",
       "Hotel California",
+      "Sweet Child O’ Mine",
       "Bohemian Rhapsody"
      ],
      "correct": 3,
@@ -1902,12 +3002,12 @@
       "start": 20
      },
      "choices": [
-      "Fix You",
-      "Clocks",
       "Viva la Vida",
-      "Yellow"
+      "Clocks",
+      "Yellow",
+      "Fix You"
      ],
-     "correct": 2,
+     "correct": 0,
      "answer": "Viva la Vida"
     },
     {
@@ -1935,9 +3035,9 @@
      },
      "choices": [
       "Take On Me",
-      "Summer of ’69",
       "Hunting High and Low",
-      "The Sun Always Shines on T.V."
+      "The Sun Always Shines on T.V.",
+      "Summer of ’69"
      ],
      "correct": 0,
      "answer": "Take On Me"

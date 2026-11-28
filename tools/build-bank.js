@@ -19,6 +19,7 @@ const S = require('./content/static');
 const K = require('./content/knowledge');
 const norway = require('./content/norway');
 const sport = require('./content/sport');
+const read8bit = () => { try { return require('./content/8bit.json'); } catch { return []; } };
 const { brands, names: brandNames, badLogos } = require('./content/brands');
 const bluff = require('./content/bluff');
 const music = require('./content/music');
@@ -55,7 +56,7 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
   write('musikk', {
     id: 'musikk', name: 'Musikk', icon: '🎵', order: 1, info: 'Låter fra Spotify, forvridde titler og hva låta handler om. Gjett tittel, artist eller år.',
     // Uten Spotify: forvridde titler og handlingen i låta (egne formuleringer, ingen sangtekst)
-    tables: { oversatt: music.mangled, handling: music.plots },
+    tables: { oversatt: music.mangled, handling: music.plots, atteBit: read8bit() },
     variants: [
       { id: 'oversatt', name: 'Gjennom Google Translate', gen: 'choice', table: 'oversatt', text: '«{text}» – hvilken låt er dette, oversatt fram og tilbake?', answer: 'title', answerText: '{title} – {artist}', groups: ['decade'] },
       { id: 'handling', name: 'Hva handler låta om?', gen: 'choice', table: 'handling', text: '{text}', answer: 'answer', groups: ['decade'] },
@@ -63,6 +64,8 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
       { id: 'artist', name: 'Hvem synger?', gen: 'spotify', search: DECADES, ask: 'artist', start: 40 },
       { id: 'aar', name: 'Når kom den?', gen: 'spotify', search: DECADES, ask: 'year', start: 30 },
       { id: 'norsk', name: 'Norske låter', gen: 'spotify', search: ['genre:"norwegian pop"', 'genre:"norwegian rock"', 'genre:"norwegian hip hop"'], ask: 'mix', start: 30 },
+      // Kjente låter som 8-bit-remiks – funnet med tools/find-8bit.js (eksakte Spotify-spor)
+      { id: '8bit', name: '8-bit remix', gen: 'choice', table: 'atteBit', spotify: true, text: 'Hvilken låt er dette – i 8-bit-versjon?', media: { kind: 'spotify', track: '{uri}', start: 30 }, answer: 'title', groups: ['decade'], answerText: '{title} – {artist}' },
       { id: 'intro', name: 'Intro 1–3–5', gen: 'spotify', search: DECADES, ask: 'title', start: 0, mode: 'buzz', steps: [1, 3, 5], points: [3, 2, 1], auto: false, text: 'Kjenner dere igjen introen?' },
       { id: 'forkledd', name: 'Forkledd', gen: 'static', spotify: true, questions: [
         ['Rockabye Baby Smells Like Teen Spirit', 'Smells Like Teen Spirit', ['Come as You Are', 'Lithium', 'Heart-Shaped Box']],

@@ -122,7 +122,7 @@ async function makeSource(cat, v, ctx) {
       size: list.length,
       next: () => {
         const r = list.shift(); if (!r) return null;
-        return { ...base(r), mode: 'map', location: [Number(r.lat), Number(r.lon)], answer: fill(v.answerText || '{name}', r), ...(v.mapView ? { mapView: v.mapView } : {}), _keys: [key(r)] };
+        return { ...base(r), mode: 'map', location: [Number(r.lat), Number(r.lon)], answer: fill(v.answerText || '{name}', r), ...(v.mapView ? { mapView: v.mapView } : {}), ...(v.mapTiles ? { mapTiles: v.mapTiles } : {}), _keys: [key(r)] };
       },
     };
   }

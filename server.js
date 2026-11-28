@@ -185,6 +185,7 @@ function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
     fakes: q.fakes || [],                   // bløff: husets egne løgner, fyller opp når det er få lag
     location,                           // [lat, lon] for kartspørsmål
     mapView: q.mapView || null,         // startvisning på mobilkartet: { center: [lat, lon], zoom }
+    mapTiles: q.mapTiles || null,       // kartbakgrunn på mobilen: 'osm' (standard) eller 'blank' (uten stedsnavn)
     hint: q.hint || '',
     items: q.items || null,             // sortering: [{ text, value }]
     answerText: q.answerText || '',     // fasit-tekst for tall (f.eks. «1989 – Berlinmuren faller»)
@@ -435,6 +436,7 @@ function publicState(forTv) {
       text: q.text, mode: q.mode, choices: q.choices, steps: q.steps, points: q.points, unit: q.unit, timer: q.timer,
       mediaKind: q.media.kind,
       mapView: q.mode === 'map' ? q.mapView : null,
+      mapTiles: q.mode === 'map' ? q.mapTiles : null,
       variant: q.variant, roundIcon: quiz.rounds[q.roundIndex]?.icon || '',
       items: q.items ? q.items.map(x => ({ text: x.text, value: state.phase === 'reveal' ? x.value : null })) : null,
       location: state.phase === 'reveal' ? q.location : null,

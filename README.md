@@ -101,10 +101,10 @@ av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, leg
 | 🧠 Allmennkunnskap | Geografi · Natur og vitenskap · Sport · Mat og drikke · Verdensrommet · Kroppen · Norge · Teknologi |
 | 📏 Gjett tallet | Gjett tallet · Luftlinje mellom byer · Folketall · Sorter land etter folketall |
 | 🎨 Kunst | Hvilket maleri? (pikselert) · Hvem malte? · Detaljen (zoom) · Når ble det malt? |
-| 🗺️ Kjente steder | Bit for bit · Fra lufta (satellitt) · Hvor ligger det? (kartnål) · Hvor i verden? · Hvilken by? |
+| 🗺️ Kjente steder | Bit for bit · Fra lufta (satellitt) · Hvor ligger det? (kartnål) · Hvor i verden? · Hvor i Norge? (kartnål, kart uten stedsnavn) · Hvilken by? |
 | 📜 Historie | Tidslinja (sortering) · **Tidsmaskinen** (låt → bilde → avisoverskrift: gjett året) · Hvilket år? · Hvor skjedde det? · Hva skjedde her? · Hør historien / Hva hører vi? (ekte opptak) · Før og nå · Sant eller usant · Avisforsiden |
 | 💬 Språk og ordtak | Hva betyr ordet? · Fullfør ordtaket · Hva betyr uttrykket? · «Takk» på mange språk · Lånord · Svenske/danske falske venner |
-| 🏳️ Flagg og nasjonalsanger | Hvilket land? · Flagget bit for bit · Hovedstaden · Hvor ligger landet? · Nasjonalsang (70 land) |
+| 🏳️ Flagg og nasjonalsanger | Hvilket land? · Flagget bit for bit · Omriss av land · Hovedstaden · Hvor ligger landet? · Nasjonalsang (70 land) |
 | 🕵️ Kjente ansikter | Pikselert · Bit for bit · Uskarpt |
 | ™️ Logoer og merker | Pikselert logo · Logo-detaljen · Uskarp logo · Slagordet · Hvor kommer merket fra? · Når ble det grunnlagt? · Eldst først · Hva betyr navnet? |
 
@@ -114,6 +114,8 @@ Uten Spotify hoppes de Spotify-avhengige variantene over automatisk – Musikk f
 og *lyd* (nasjonalsanger og historiske opptak spilles direkte på TV-en).
 
 **Endre/utvide banken:** innholdet ligger i `tools/content/*.js` (tabeller med land, hendelser, personer, ord …).
+Steder til «Hvor i Norge?» ligger i `tools/content/norway.js` (navn, hint og koordinater). Omriss av land lages av `node tools/build-outlines.js` (laster ned Natural Earth én gang og skriver `public/outlines/*.svg`) – kjør den før `build-bank.js` hvis det kommer nye land.
+
 Nye merker i `tools/content/brands.js`: kjør først `node tools/build-logos.js` (finner frie logoer på Wikimedia Commons; sjekk resultatet og legg feil i `badLogos`). Kjør så `node tools/build-bank.js` – den henter bilder fra Wikipedia og skriver `bank/*.json`.
 (`tools/build-countries.js` henter flagg og nasjonalsanger, `tools/check-videos.js` sjekker YouTube-id-er.)
 Man kan også redigere `bank/*.json` direkte – se kommentaren øverst i `bank.js` for formatet.

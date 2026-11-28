@@ -266,7 +266,7 @@ function render() {
       area.insertAdjacentHTML('beforeend', `<div id="pmap" class="pmap"></div>
         <button class="primary" id="sendPin" style="font-size:1.2rem">📍 ${myAnswer != null && !locked ? 'Flytt nålen og send på nytt' : 'Send svar'}</button>`);
       const mv = q.mapView || { center: [30, 10], zoom: 1 };
-      pmap = makeMap('pmap', 'osm', true);
+      pmap = makeMap('pmap', MAP_TILES[q.mapTiles] ? q.mapTiles : 'osm', true);
       pmap.setView(mv.center, mv.zoom);
       let marker = null;
       const place = (ll) => { if (marker) marker.setLatLng(ll); else marker = L.marker(ll, { icon: pinIcon('', '#ff4d6d') }).addTo(pmap); };

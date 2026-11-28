@@ -17,6 +17,7 @@ const { landmarks, cities } = require('./content/places');
 const lang = require('./content/language');
 const S = require('./content/static');
 const K = require('./content/knowledge');
+const norway = require('./content/norway');
 const { brands, names: brandNames, badLogos } = require('./content/brands');
 const bluff = require('./content/bluff');
 const music = require('./content/music');
@@ -162,12 +163,14 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
   const lmRows = landmarks.map(l => ({ ...l, key: l.wiki, image: img(l.wiki) }));
   write('steder', {
     id: 'steder', name: 'Kjente steder', icon: '🗺️', order: 8, info: 'Landemerker fra bakken og fra lufta – og hvor i all verden er vi?',
-    tables: { landemerker: lmRows, byer: cities.map(c => ({ ...c, key: c.name })) },
+    tables: { landemerker: lmRows, byer: cities.map(c => ({ ...c, key: c.name })), norge: norway },
     variants: [
       { id: 'bilde', name: 'Bit for bit', gen: 'choice', table: 'landemerker', requires: ['image'], text: 'Hvilket landemerke?', media: { kind: 'image', src: '{image}', reveal: 'blocks', levels: 5 }, answer: 'name', groups: ['group'], answerText: '{name}, {city}' },
       { id: 'lufta', name: 'Fra lufta', gen: 'choice', table: 'landemerker', text: 'Vi zoomer inn – hva er det?', media: { kind: 'satellite', lat: '{lat}', lon: '{lon}', zoomFrom: 11, zoomTo: 17, levels: 5 }, answer: 'name', groups: ['group'], answerText: '{name}, {city}' },
       { id: 'hvor', name: 'Hvor ligger det?', gen: 'map', table: 'landemerker', requires: ['image'], text: 'Hvor i verden ligger dette?', media: { kind: 'image', src: '{image}' }, answerText: '{name}, {city}' },
       { id: 'verden', name: 'Hvor i verden?', gen: 'map', table: 'byer', text: 'Hvor i verden er vi?', media: { kind: 'satellite', lat: '{lat}', lon: '{lon}', zoomFrom: 15, zoomTo: 11, levels: 3 }, answerText: '{name}, {country}' },
+      // Kart uten stedsnavn – ellers står svaret på kartet
+      { id: 'norge', name: 'Hvor i Norge?', gen: 'map', table: 'norge', text: 'Hvor i Norge ligger {label}?', answerText: '{name}', mapView: { center: [65, 17.5], zoom: 4 }, mapTiles: 'blank', weight: 2 },
       { id: 'by', name: 'Hvilken by?', gen: 'choice', table: 'byer', text: 'Hvilken by ser vi ovenfra?', media: { kind: 'satellite', lat: '{lat}', lon: '{lon}', zoomFrom: 16, zoomTo: 12, levels: 4 }, answer: 'name', answerText: '{name}, {country}' },
     ],
   });
@@ -213,13 +216,15 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
   });
 
   // ---------- Flagg og nasjonalsanger ----------
-  const countries = read('countries.json', []).map(c => ({ key: c.en, name: c.name, region: c.region, look: c.look, capital: c.capital, lat: c.lat, lon: c.lon, flag: c.flag, anthem: c.anthem }));
+  const outlines = read('outlines.json', {});   // fra tools/build-outlines.js
+  const countries = read('countries.json', []).map(c => ({ key: c.en, name: c.name, region: c.region, look: c.look, capital: c.capital, lat: c.lat, lon: c.lon, flag: c.flag, anthem: c.anthem, outline: outlines[c.en] }));
   write('flagg', {
-    id: 'flagg', name: 'Flagg og nasjonalsanger', icon: '🏳️', order: 11, info: 'Kjenn igjen flagg, hovedsteder – og nasjonalsanger!',
+    id: 'flagg', name: 'Flagg og nasjonalsanger', icon: '🏳️', order: 11, info: 'Kjenn igjen flagg, omriss av land, hovedsteder – og nasjonalsanger!',
     tables: { land: countries },
     variants: [
       { id: 'flagg', name: 'Hvilket land?', gen: 'choice', table: 'land', requires: ['flag'], text: 'Hvilket land har dette flagget?', media: { kind: 'image', src: '{flag}' }, answer: 'name', groups: ['look', 'region'], weight: 2 },
       { id: 'flagg-bit', name: 'Flagget bit for bit', gen: 'choice', table: 'land', requires: ['flag'], text: 'Flagget avsløres bit for bit – hvilket land?', media: { kind: 'image', src: '{flag}', reveal: 'blocks', levels: 4 }, answer: 'name', groups: ['look', 'region'] },
+      { id: 'omriss', name: 'Omriss av land', gen: 'choice', table: 'land', requires: ['outline'], text: 'Hvilket land har denne formen?', media: { kind: 'image', src: '{outline}' }, answer: 'name', groups: ['region'], weight: 2 },
       { id: 'hovedstad', name: 'Hovedstaden', gen: 'choice', table: 'land', requires: ['flag'], text: 'Hva er hovedstaden i {name}?', media: { kind: 'image', src: '{flag}' }, answer: 'capital', groups: ['region'] },
       { id: 'kart', name: 'Hvor ligger landet?', gen: 'map', table: 'land', requires: ['flag'], text: 'Sett nålen i landet med dette flagget!', media: { kind: 'image', src: '{flag}' }, answerText: '{name} (hovedstad {capital})' },
       { id: 'sang', name: 'Nasjonalsang', gen: 'choice', table: 'land', requires: ['anthem'], text: 'Hvilket lands nasjonalsang er dette?', media: { kind: 'audio', src: '{anthem}', start: 0, steps: [25] }, answer: 'name', groups: ['region'], weight: 2 },

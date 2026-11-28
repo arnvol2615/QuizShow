@@ -1,7 +1,9 @@
 // Felles karthjelpere (Leaflet) for TV og mobil.
-// Gratis kilder uten nøkkel: OpenStreetMap (kart) og Esri World Imagery (satellitt). Kildehenvisning vises i hjørnet.
+// Gratis kilder uten nøkkel: OpenStreetMap (kart), Esri terreng (kart uten navn) og Esri World Imagery (satellitt). Kildehenvisning vises i hjørnet.
 const MAP_TILES = {
   osm: { url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png', opts: { maxZoom: 19, attribution: '© OpenStreetMap-bidragsytere' } },
+  // Uten stedsnavn – når navnene på kartet ville avslørt svaret (f.eks. «Hvor i Norge?»)
+  blank: { url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Terrain_Base/MapServer/tile/{z}/{y}/{x}', opts: { maxZoom: 13, attribution: 'Kart © Esri' } },
   sat: { url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', opts: { maxZoom: 19, attribution: 'Bilder © Esri, Maxar, Earthstar Geographics' } },
 };
 const TEAM_COLORS = ['#ff4d6d', '#3fa7ff', '#ffc233', '#2ecc71', '#b06cff', '#ff8a3d', '#1ad1c4', '#f06bd0'];

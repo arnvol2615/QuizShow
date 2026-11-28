@@ -690,6 +690,608 @@
     "lon": -157.8374,
     "key": "Honolulu"
    }
+  ],
+  "norge": [
+   {
+    "name": "Oslo",
+    "desc": "",
+    "lat": 59.913,
+    "lon": 10.752,
+    "key": "norge-Oslo",
+    "label": "Oslo"
+   },
+   {
+    "name": "Bergen",
+    "desc": "",
+    "lat": 60.392,
+    "lon": 5.324,
+    "key": "norge-Bergen",
+    "label": "Bergen"
+   },
+   {
+    "name": "Trondheim",
+    "desc": "",
+    "lat": 63.431,
+    "lon": 10.395,
+    "key": "norge-Trondheim",
+    "label": "Trondheim"
+   },
+   {
+    "name": "Stavanger",
+    "desc": "",
+    "lat": 58.97,
+    "lon": 5.733,
+    "key": "norge-Stavanger",
+    "label": "Stavanger"
+   },
+   {
+    "name": "Tromsø",
+    "desc": "",
+    "lat": 69.649,
+    "lon": 18.955,
+    "key": "norge-Tromsø",
+    "label": "Tromsø"
+   },
+   {
+    "name": "Kristiansand",
+    "desc": "",
+    "lat": 58.146,
+    "lon": 7.996,
+    "key": "norge-Kristiansand",
+    "label": "Kristiansand"
+   },
+   {
+    "name": "Bodø",
+    "desc": "",
+    "lat": 67.28,
+    "lon": 14.405,
+    "key": "norge-Bodø",
+    "label": "Bodø"
+   },
+   {
+    "name": "Ålesund",
+    "desc": "",
+    "lat": 62.472,
+    "lon": 6.149,
+    "key": "norge-Ålesund",
+    "label": "Ålesund"
+   },
+   {
+    "name": "Drammen",
+    "desc": "",
+    "lat": 59.744,
+    "lon": 10.204,
+    "key": "norge-Drammen",
+    "label": "Drammen"
+   },
+   {
+    "name": "Fredrikstad",
+    "desc": "",
+    "lat": 59.218,
+    "lon": 10.93,
+    "key": "norge-Fredrikstad",
+    "label": "Fredrikstad"
+   },
+   {
+    "name": "Hamar",
+    "desc": "",
+    "lat": 60.795,
+    "lon": 11.068,
+    "key": "norge-Hamar",
+    "label": "Hamar"
+   },
+   {
+    "name": "Lillehammer",
+    "desc": "",
+    "lat": 61.115,
+    "lon": 10.466,
+    "key": "norge-Lillehammer",
+    "label": "Lillehammer"
+   },
+   {
+    "name": "Molde",
+    "desc": "",
+    "lat": 62.737,
+    "lon": 7.16,
+    "key": "norge-Molde",
+    "label": "Molde"
+   },
+   {
+    "name": "Kristiansund",
+    "desc": "",
+    "lat": 63.11,
+    "lon": 7.728,
+    "key": "norge-Kristiansund",
+    "label": "Kristiansund"
+   },
+   {
+    "name": "Narvik",
+    "desc": "",
+    "lat": 68.438,
+    "lon": 17.427,
+    "key": "norge-Narvik",
+    "label": "Narvik"
+   },
+   {
+    "name": "Alta",
+    "desc": "",
+    "lat": 69.969,
+    "lon": 23.272,
+    "key": "norge-Alta",
+    "label": "Alta"
+   },
+   {
+    "name": "Hammerfest",
+    "desc": "",
+    "lat": 70.663,
+    "lon": 23.682,
+    "key": "norge-Hammerfest",
+    "label": "Hammerfest"
+   },
+   {
+    "name": "Kirkenes",
+    "desc": "",
+    "lat": 69.727,
+    "lon": 30.045,
+    "key": "norge-Kirkenes",
+    "label": "Kirkenes"
+   },
+   {
+    "name": "Vardø",
+    "desc": "Norges østligste by",
+    "lat": 70.37,
+    "lon": 31.11,
+    "key": "norge-Vardø",
+    "label": "Vardø (Norges østligste by)"
+   },
+   {
+    "name": "Vadsø",
+    "desc": "",
+    "lat": 70.074,
+    "lon": 29.749,
+    "key": "norge-Vadsø",
+    "label": "Vadsø"
+   },
+   {
+    "name": "Harstad",
+    "desc": "",
+    "lat": 68.799,
+    "lon": 16.541,
+    "key": "norge-Harstad",
+    "label": "Harstad"
+   },
+   {
+    "name": "Mo i Rana",
+    "desc": "",
+    "lat": 66.313,
+    "lon": 14.142,
+    "key": "norge-Mo i Rana",
+    "label": "Mo i Rana"
+   },
+   {
+    "name": "Mosjøen",
+    "desc": "",
+    "lat": 65.837,
+    "lon": 13.19,
+    "key": "norge-Mosjøen",
+    "label": "Mosjøen"
+   },
+   {
+    "name": "Steinkjer",
+    "desc": "",
+    "lat": 64.015,
+    "lon": 11.495,
+    "key": "norge-Steinkjer",
+    "label": "Steinkjer"
+   },
+   {
+    "name": "Namsos",
+    "desc": "",
+    "lat": 64.467,
+    "lon": 11.495,
+    "key": "norge-Namsos",
+    "label": "Namsos"
+   },
+   {
+    "name": "Levanger",
+    "desc": "",
+    "lat": 63.746,
+    "lon": 11.3,
+    "key": "norge-Levanger",
+    "label": "Levanger"
+   },
+   {
+    "name": "Haugesund",
+    "desc": "",
+    "lat": 59.414,
+    "lon": 5.268,
+    "key": "norge-Haugesund",
+    "label": "Haugesund"
+   },
+   {
+    "name": "Arendal",
+    "desc": "",
+    "lat": 58.461,
+    "lon": 8.772,
+    "key": "norge-Arendal",
+    "label": "Arendal"
+   },
+   {
+    "name": "Mandal",
+    "desc": "Norges sørligste by",
+    "lat": 58.029,
+    "lon": 7.461,
+    "key": "norge-Mandal",
+    "label": "Mandal (Norges sørligste by)"
+   },
+   {
+    "name": "Flekkefjord",
+    "desc": "",
+    "lat": 58.297,
+    "lon": 6.66,
+    "key": "norge-Flekkefjord",
+    "label": "Flekkefjord"
+   },
+   {
+    "name": "Egersund",
+    "desc": "",
+    "lat": 58.451,
+    "lon": 6.002,
+    "key": "norge-Egersund",
+    "label": "Egersund"
+   },
+   {
+    "name": "Larvik",
+    "desc": "",
+    "lat": 59.054,
+    "lon": 10.027,
+    "key": "norge-Larvik",
+    "label": "Larvik"
+   },
+   {
+    "name": "Skien",
+    "desc": "",
+    "lat": 59.209,
+    "lon": 9.609,
+    "key": "norge-Skien",
+    "label": "Skien"
+   },
+   {
+    "name": "Tønsberg",
+    "desc": "",
+    "lat": 59.267,
+    "lon": 10.408,
+    "key": "norge-Tønsberg",
+    "label": "Tønsberg"
+   },
+   {
+    "name": "Gjøvik",
+    "desc": "",
+    "lat": 60.795,
+    "lon": 10.692,
+    "key": "norge-Gjøvik",
+    "label": "Gjøvik"
+   },
+   {
+    "name": "Elverum",
+    "desc": "",
+    "lat": 60.881,
+    "lon": 11.564,
+    "key": "norge-Elverum",
+    "label": "Elverum"
+   },
+   {
+    "name": "Kongsvinger",
+    "desc": "",
+    "lat": 60.19,
+    "lon": 12,
+    "key": "norge-Kongsvinger",
+    "label": "Kongsvinger"
+   },
+   {
+    "name": "Kongsberg",
+    "desc": "",
+    "lat": 59.668,
+    "lon": 9.65,
+    "key": "norge-Kongsberg",
+    "label": "Kongsberg"
+   },
+   {
+    "name": "Halden",
+    "desc": "",
+    "lat": 59.124,
+    "lon": 11.388,
+    "key": "norge-Halden",
+    "label": "Halden"
+   },
+   {
+    "name": "Sarpsborg",
+    "desc": "",
+    "lat": 59.284,
+    "lon": 11.11,
+    "key": "norge-Sarpsborg",
+    "label": "Sarpsborg"
+   },
+   {
+    "name": "Røros",
+    "desc": "bergstaden",
+    "lat": 62.574,
+    "lon": 11.384,
+    "key": "norge-Røros",
+    "label": "Røros (bergstaden)"
+   },
+   {
+    "name": "Oppdal",
+    "desc": "",
+    "lat": 62.594,
+    "lon": 9.691,
+    "key": "norge-Oppdal",
+    "label": "Oppdal"
+   },
+   {
+    "name": "Geilo",
+    "desc": "",
+    "lat": 60.534,
+    "lon": 8.206,
+    "key": "norge-Geilo",
+    "label": "Geilo"
+   },
+   {
+    "name": "Rjukan",
+    "desc": "",
+    "lat": 59.878,
+    "lon": 8.594,
+    "key": "norge-Rjukan",
+    "label": "Rjukan"
+   },
+   {
+    "name": "Florø",
+    "desc": "Norges vestligste by",
+    "lat": 61.6,
+    "lon": 5.033,
+    "key": "norge-Florø",
+    "label": "Florø (Norges vestligste by)"
+   },
+   {
+    "name": "Førde",
+    "desc": "",
+    "lat": 61.452,
+    "lon": 5.857,
+    "key": "norge-Førde",
+    "label": "Førde"
+   },
+   {
+    "name": "Svolvær",
+    "desc": "",
+    "lat": 68.234,
+    "lon": 14.568,
+    "key": "norge-Svolvær",
+    "label": "Svolvær"
+   },
+   {
+    "name": "Kautokeino",
+    "desc": "",
+    "lat": 69.012,
+    "lon": 23.041,
+    "key": "norge-Kautokeino",
+    "label": "Kautokeino"
+   },
+   {
+    "name": "Karasjok",
+    "desc": "",
+    "lat": 69.472,
+    "lon": 25.511,
+    "key": "norge-Karasjok",
+    "label": "Karasjok"
+   },
+   {
+    "name": "Reine",
+    "desc": "i Lofoten",
+    "lat": 67.932,
+    "lon": 13.089,
+    "key": "norge-Reine",
+    "label": "Reine (i Lofoten)"
+   },
+   {
+    "name": "Galdhøpiggen",
+    "desc": "Norges høyeste fjell",
+    "lat": 61.636,
+    "lon": 8.312,
+    "key": "norge-Galdhøpiggen",
+    "label": "Galdhøpiggen (Norges høyeste fjell)"
+   },
+   {
+    "name": "Snøhetta",
+    "desc": "fjell på Dovrefjell",
+    "lat": 62.32,
+    "lon": 9.268,
+    "key": "norge-Snøhetta",
+    "label": "Snøhetta (fjell på Dovrefjell)"
+   },
+   {
+    "name": "Nordkapp",
+    "desc": "",
+    "lat": 71.169,
+    "lon": 25.783,
+    "key": "norge-Nordkapp",
+    "label": "Nordkapp"
+   },
+   {
+    "name": "Kinnarodden",
+    "desc": "fastlandets nordligste punkt",
+    "lat": 71.134,
+    "lon": 27.656,
+    "key": "norge-Kinnarodden",
+    "label": "Kinnarodden (fastlandets nordligste punkt)"
+   },
+   {
+    "name": "Lindesnes fyr",
+    "desc": "fastlandets sørligste punkt",
+    "lat": 57.982,
+    "lon": 7.048,
+    "key": "norge-Lindesnes fyr",
+    "label": "Lindesnes fyr (fastlandets sørligste punkt)"
+   },
+   {
+    "name": "Preikestolen",
+    "desc": "",
+    "lat": 58.986,
+    "lon": 6.19,
+    "key": "norge-Preikestolen",
+    "label": "Preikestolen"
+   },
+   {
+    "name": "Kjeragbolten",
+    "desc": "",
+    "lat": 59.034,
+    "lon": 6.578,
+    "key": "norge-Kjeragbolten",
+    "label": "Kjeragbolten"
+   },
+   {
+    "name": "Trolltunga",
+    "desc": "",
+    "lat": 60.124,
+    "lon": 6.74,
+    "key": "norge-Trolltunga",
+    "label": "Trolltunga"
+   },
+   {
+    "name": "Geiranger",
+    "desc": "innerst i Geirangerfjorden",
+    "lat": 62.101,
+    "lon": 7.206,
+    "key": "norge-Geiranger",
+    "label": "Geiranger (innerst i Geirangerfjorden)"
+   },
+   {
+    "name": "Trollstigen",
+    "desc": "",
+    "lat": 62.457,
+    "lon": 7.666,
+    "key": "norge-Trollstigen",
+    "label": "Trollstigen"
+   },
+   {
+    "name": "Atlanterhavsveien",
+    "desc": "",
+    "lat": 63.017,
+    "lon": 7.355,
+    "key": "norge-Atlanterhavsveien",
+    "label": "Atlanterhavsveien"
+   },
+   {
+    "name": "Vøringsfossen",
+    "desc": "",
+    "lat": 60.426,
+    "lon": 7.252,
+    "key": "norge-Vøringsfossen",
+    "label": "Vøringsfossen"
+   },
+   {
+    "name": "Besseggen",
+    "desc": "",
+    "lat": 61.505,
+    "lon": 8.733,
+    "key": "norge-Besseggen",
+    "label": "Besseggen"
+   },
+   {
+    "name": "Saltstraumen",
+    "desc": "verdens sterkeste tidevannsstrøm",
+    "lat": 67.234,
+    "lon": 14.622,
+    "key": "norge-Saltstraumen",
+    "label": "Saltstraumen (verdens sterkeste tidevannsstrøm)"
+   },
+   {
+    "name": "Holmenkollbakken",
+    "desc": "",
+    "lat": 59.964,
+    "lon": 10.668,
+    "key": "norge-Holmenkollbakken",
+    "label": "Holmenkollbakken"
+   },
+   {
+    "name": "Urnes stavkirke",
+    "desc": "",
+    "lat": 61.298,
+    "lon": 7.322,
+    "key": "norge-Urnes stavkirke",
+    "label": "Urnes stavkirke"
+   },
+   {
+    "name": "Heddal stavkirke",
+    "desc": "Norges største stavkirke",
+    "lat": 59.579,
+    "lon": 9.176,
+    "key": "norge-Heddal stavkirke",
+    "label": "Heddal stavkirke (Norges største stavkirke)"
+   },
+   {
+    "name": "Lærdal",
+    "desc": "der verdens lengste veitunnel starter",
+    "lat": 61.1,
+    "lon": 7.48,
+    "key": "norge-Lærdal",
+    "label": "Lærdal (der verdens lengste veitunnel starter)"
+   },
+   {
+    "name": "Hunderfossen familiepark",
+    "desc": "",
+    "lat": 61.222,
+    "lon": 10.43,
+    "key": "norge-Hunderfossen familiepark",
+    "label": "Hunderfossen familiepark"
+   },
+   {
+    "name": "Mjøsa",
+    "desc": "Norges største innsjø – sett nålen midt i",
+    "lat": 60.7,
+    "lon": 10.95,
+    "key": "norge-Mjøsa",
+    "label": "Mjøsa (Norges største innsjø – sett nålen midt i)"
+   },
+   {
+    "name": "Femunden",
+    "desc": "innsjø",
+    "lat": 62.1,
+    "lon": 11.85,
+    "key": "norge-Femunden",
+    "label": "Femunden (innsjø)"
+   },
+   {
+    "name": "Jostedalsbreen",
+    "desc": "fastlands-Europas største isbre",
+    "lat": 61.7,
+    "lon": 7,
+    "key": "norge-Jostedalsbreen",
+    "label": "Jostedalsbreen (fastlands-Europas største isbre)"
+   },
+   {
+    "name": "Svartisen",
+    "desc": "isbre",
+    "lat": 66.6,
+    "lon": 13.9,
+    "key": "norge-Svartisen",
+    "label": "Svartisen (isbre)"
+   },
+   {
+    "name": "Hardangervidda",
+    "desc": "midt på vidda",
+    "lat": 60.15,
+    "lon": 7.5,
+    "key": "norge-Hardangervidda",
+    "label": "Hardangervidda (midt på vidda)"
+   },
+   {
+    "name": "Rondane",
+    "desc": "nasjonalpark",
+    "lat": 61.9,
+    "lon": 9.8,
+    "key": "norge-Rondane",
+    "label": "Rondane (nasjonalpark)"
+   }
   ]
  },
  "variants": [
@@ -764,6 +1366,23 @@
     "levels": 3
    },
    "answerText": "{name}, {country}"
+  },
+  {
+   "id": "norge",
+   "name": "Hvor i Norge?",
+   "gen": "map",
+   "table": "norge",
+   "text": "Hvor i Norge ligger {label}?",
+   "answerText": "{name}",
+   "mapView": {
+    "center": [
+     65,
+     17.5
+    ],
+    "zoom": 4
+   },
+   "mapTiles": "blank",
+   "weight": 2
   },
   {
    "id": "by",

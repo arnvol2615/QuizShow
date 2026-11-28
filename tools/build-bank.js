@@ -20,6 +20,8 @@ const K = require('./content/knowledge');
 const norway = require('./content/norway');
 const sport = require('./content/sport');
 const covers = require('./content/covers');
+const { genres } = require('./content/genres');
+const genreRows = (() => { try { return require('./content/genres.json'); } catch { return []; } })();   // fra tools/find-genres.js
 const read8bit = () => { try { return require('./content/8bit.json'); } catch { return []; } };
 const { brands, names: brandNames, badLogos } = require('./content/brands');
 const bluff = require('./content/bluff');
@@ -57,7 +59,7 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
   write('musikk', {
     id: 'musikk', name: 'Musikk', icon: '🎵', order: 1, info: 'Låter fra Spotify, forvridde titler og hva låta handler om. Gjett tittel, artist eller år.',
     // Uten Spotify: forvridde titler og handlingen i låta (egne formuleringer, ingen sangtekst)
-    tables: { oversatt: music.mangled, handling: music.plots, atteBit: read8bit(), covers },
+    tables: { oversatt: music.mangled, handling: music.plots, atteBit: read8bit(), covers, sjangre: genreRows },
     variants: [
       { id: 'oversatt', name: 'Gjennom Google Translate', gen: 'choice', table: 'oversatt', text: '«{text}» – hvilken låt er dette, oversatt fram og tilbake?', answer: 'title', answerText: '{title} – {artist}', groups: ['decade'] },
       { id: 'handling', name: 'Hva handler låta om?', gen: 'choice', table: 'handling', text: '{text}', answer: 'answer', groups: ['decade'] },
@@ -69,6 +71,8 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
       { id: '8bit', name: '8-bit remix', gen: 'choice', table: 'atteBit', spotify: true, text: 'Hvilken låt er dette – i 8-bit-versjon?', media: { kind: 'spotify', track: '{uri}', start: 30 }, answer: 'title', groups: ['decade'], answerText: '{title} – {artist}' },
       // Rare coverversjoner (fra spillelista «Strange Covers») – fasiten viser originalen og hvem som coverer
       { id: 'covers', name: 'Strange covers', gen: 'choice', table: 'covers', spotify: true, text: 'Hvilken låt er dette – i en litt rar coverversjon?', media: { kind: 'spotify', track: '{uri}', start: 30 }, answer: 'title', groups: ['decade'], answerText: '{title} – {artist} (cover: {cover})' },
+      // Sjangre utenom mainstream-pop – kjente låter slått opp på Spotify (tools/find-genres.js)
+      ...genres.filter(g => genreRows.some(r => r.genre === g.id)).map(g => ({ id: g.id, name: g.name, gen: 'choice', table: 'sjangre', where: { genre: g.id }, spotify: true, text: `${g.name}: hvilken låt er dette?`, media: { kind: 'spotify', track: '{uri}', start: g.start }, answer: 'answer' })),
       { id: 'intro', name: 'Intro 1–3–5', gen: 'spotify', search: DECADES, ask: 'title', start: 0, mode: 'buzz', steps: [1, 3, 5], points: [3, 2, 1], auto: false, text: 'Kjenner dere igjen introen?' },
       { id: 'forkledd', name: 'Forkledd', gen: 'static', spotify: true, questions: [
         ['Rockabye Baby Smells Like Teen Spirit', 'Smells Like Teen Spirit', ['Come as You Are', 'Lithium', 'Heart-Shaped Box']],

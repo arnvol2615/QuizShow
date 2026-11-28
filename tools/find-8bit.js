@@ -21,7 +21,12 @@ const sleep = (ms) => new Promise(r => setTimeout(r, ms));
 async function search(q) {
   for (let tries = 0; tries < 3; tries++) {
     const r = await fetch('https://api.spotify.com/v1/search?' + new URLSearchParams({ q, type: 'track', limit: '10' }), { headers: { Authorization: 'Bearer ' + token.access } });
-    if (r.status === 429) { await sleep((Number(r.headers.get('retry-after')) || 2) * 1000); continue; }
+    if (r.status === 429) {
+      // Spotify begrenser kall per app. Kort pause er ok – ved lang pause avbryter vi (ellers blir TV-avspillingen også sperret lenger)
+      const wait = Number(r.headers.get('retry-after')) || 2;
+      if (wait > 30) throw new Error(`Spotify ber om pause i ${Math.round(wait / 60)} min – prøv igjen senere`);
+      await sleep(wait * 1000); continue;
+    }
     if (!r.ok) throw new Error('Spotify ' + r.status);
     return (await r.json()).tracks?.items || [];
   }
@@ -37,7 +42,7 @@ async function search(q) {
       && !t.artists.some(a => norm(a.name) === norm(s.artist)));   // ikke originalartisten
     if (hit) found.push({ uri: hit.uri, title: s.title, artist: s.artist, decade: s.decade, remix: hit.artists[0].name, key: '8bit-' + s.title });
     else missing.push(s.title);
-    await sleep(120);
+    await sleep(400);   // skånsomt – Spotify sperrer appen ved for mange kall
   }
   fs.writeFileSync(path.join(__dirname, 'content', '8bit.json'), JSON.stringify(found, null, 1) + '\n');
   console.log(`8-bit: fant ${found.length} av ${songs.size}. Uten treff: ${missing.join(', ')}`);

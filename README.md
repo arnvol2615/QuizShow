@@ -94,8 +94,8 @@ av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, leg
 
 | Kategori | Varianter |
 |---|---|
-| 🎵 Musikk | Hvilken låt? · Hvem synger? · Når kom den? · Norske låter · Intro 1–3–5 (quizmaster) · Forkledd · 8-bit remix · Strange covers (Spotify) · Gjennom Google Translate · Hva handler låta om? (uten Spotify) |
-| 🎬 Musikkvideoer | Uten lyd · Hvem er artisten? · Bare lyd |
+| 🎵 Musikk | Hvilken låt? · Hvem synger? · Når kom den? · Norske låter · Intro 1–3–5 (quizmaster) · Forkledd · 8-bit remix · Strange covers · Techno og elektronisk · Heavy metal · Svenske viser · Norske viser · Irske viser og folk · Country · Punk (Spotify) · Gjennom Google Translate · Hva handler låta om? (uten Spotify) |
+| 🎬 Musikkvideoer | Uten lyd · Hvem er artisten? · Bare lyd (115 videoer fra 60-tallet til i dag) |
 | 🍿 Film og TV | Filmsitater · Film- og TV-kunnskap · Kjenningsmelodi |
 | 🤔 Emoji-rebus | Film · Sang · Uttrykk |
 | 🧠 Allmennkunnskap | Geografi · Natur og vitenskap · Mat og drikke · Verdensrommet · Kroppen · Norge · Teknologi |
@@ -115,7 +115,9 @@ Uten Spotify hoppes de Spotify-avhengige variantene over automatisk – Musikk f
 og *lyd* (nasjonalsanger og historiske opptak spilles direkte på TV-en).
 
 **Endre/utvide banken:** innholdet ligger i `tools/content/*.js` (tabeller med land, hendelser, personer, ord …).
-8-bit-låtene finnes med `node tools/find-8bit.js` (søker opp 8-bit-versjoner av låtene i `tools/content/music.js` med Spotify-innloggingen og skriver `tools/content/8bit.json`). Spotify slipper ikke appen inn i spillelister som andre eier – derfor en fast liste.
+8-bit-låtene finnes med `node tools/find-8bit.js` (søker opp 8-bit-versjoner av låtene i `tools/content/music.js` med Spotify-innloggingen og skriver `tools/content/8bit.json`). Spotify slipper ikke appen inn i spillelister som andre eier – derfor en fast liste. Sjangerlåtene står i `tools/content/genres.js` og slås opp med `node tools/find-genres.js` (skriver `genres.json`).
+
+**Obs:** Spotify sperrer appen i flere timer ved for mange kall – og da virker heller ikke avspillingen på TV-en. Kjør oppslagsverktøyene sjelden, og ikke rett før en quizkveld. Nye musikkvideoer legges i `tools/content/videos.js` og sjekkes med `node tools/check-videos.js`.
 
 Klubber og utøvere ligger i `tools/content/sport.js` (by med koordinater, hjemmebane). Steder til «Hvor i Norge?» ligger i `tools/content/norway.js` (navn, hint og koordinater). Omriss av land lages av `node tools/build-outlines.js` (laster ned Natural Earth én gang og skriver `public/outlines/*.svg`) – kjør den før `build-bank.js` hvis det kommer nye land.
 

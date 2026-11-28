@@ -1,0 +1,968 @@
+{
+ "id": "flagg",
+ "name": "Flagg og nasjonalsanger",
+ "icon": "🏳️",
+ "order": 11,
+ "info": "Kjenn igjen flagg, hovedsteder – og nasjonalsanger!",
+ "tables": {
+  "land": [
+   {
+    "key": "Norway",
+    "name": "Norge",
+    "region": "Norden",
+    "look": "nordisk",
+    "capital": "Oslo",
+    "lat": 59.913,
+    "lon": 10.752,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Flag_of_Norway.svg/960px-Flag_of_Norway.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/3/31/Ja%2C_vi_elsker_dette_landet_%28anthem%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Sweden",
+    "name": "Sverige",
+    "region": "Norden",
+    "look": "nordisk",
+    "capital": "Stockholm",
+    "lat": 59.329,
+    "lon": 18.069,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Sweden.svg/960px-Flag_of_Sweden.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/0/02/United_States_Navy_Band_-_Sweden.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Denmark",
+    "name": "Danmark",
+    "region": "Norden",
+    "look": "nordisk",
+    "capital": "København",
+    "lat": 55.676,
+    "lon": 12.568,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Denmark.svg/960px-Flag_of_Denmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": null
+   },
+   {
+    "key": "Finland",
+    "name": "Finland",
+    "region": "Norden",
+    "look": "nordisk",
+    "capital": "Helsingfors",
+    "lat": 60.17,
+    "lon": 24.938,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/960px-Flag_of_Finland.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/6/61/United_States_Navy_Band_-_Maamme.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Iceland",
+    "name": "Island",
+    "region": "Norden",
+    "look": "nordisk",
+    "capital": "Reykjavík",
+    "lat": 64.147,
+    "lon": -21.942,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Iceland.svg/960px-Flag_of_Iceland.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Lofs%C3%B6ngur.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Germany",
+    "name": "Tyskland",
+    "region": "Europa",
+    "look": "tre-vannrett",
+    "capital": "Berlin",
+    "lat": 52.52,
+    "lon": 13.405,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Flag_of_Germany.svg/960px-Flag_of_Germany.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/a/a6/German_national_anthem_performed_by_the_US_Navy_Band.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "France",
+    "name": "Frankrike",
+    "region": "Europa",
+    "look": "tre-loddrett",
+    "capital": "Paris",
+    "lat": 48.857,
+    "lon": 2.352,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Flag_of_France.svg/960px-Flag_of_France.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/3/30/La_Marseillaise.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "the United Kingdom",
+    "name": "Storbritannia",
+    "region": "Europa",
+    "look": null,
+    "capital": "London",
+    "lat": 51.507,
+    "lon": -0.128,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Flag_of_the_United_Kingdom_%283-5%29.svg/960px-Flag_of_the_United_Kingdom_%283-5%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": null
+   },
+   {
+    "key": "Ireland",
+    "name": "Irland",
+    "region": "Europa",
+    "look": "tre-loddrett",
+    "capital": "Dublin",
+    "lat": 53.35,
+    "lon": -6.26,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Flag_of_Ireland.svg/960px-Flag_of_Ireland.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/7/7c/United_States_Navy_Band_-_Amhr%C3%A1n_na_bhFiann.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "the Netherlands",
+    "name": "Nederland",
+    "region": "Europa",
+    "look": "rod-hvit-bla",
+    "capital": "Amsterdam",
+    "lat": 52.37,
+    "lon": 4.895,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Flag_of_the_Netherlands.svg/960px-Flag_of_the_Netherlands.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": null
+   },
+   {
+    "key": "Belgium",
+    "name": "Belgia",
+    "region": "Europa",
+    "look": "tre-loddrett",
+    "capital": "Brussel",
+    "lat": 50.85,
+    "lon": 4.352,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Flag_of_Belgium.svg/960px-Flag_of_Belgium.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/e/e8/La_Braban%C3%A7onne.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Luxembourg",
+    "name": "Luxembourg",
+    "region": "Europa",
+    "look": "rod-hvit-bla",
+    "capital": "Luxembourg",
+    "lat": 49.611,
+    "lon": 6.13,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Flag_of_Luxembourg.svg/960px-Flag_of_Luxembourg.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Ons_Heemecht.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Switzerland",
+    "name": "Sveits",
+    "region": "Europa",
+    "look": "kors",
+    "capital": "Bern",
+    "lat": 46.948,
+    "lon": 7.447,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Switzerland.svg/960px-Flag_of_Switzerland.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Swiss_Psalm_%28official_instrumental%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Austria",
+    "name": "Østerrike",
+    "region": "Europa",
+    "look": "rod-hvit",
+    "capital": "Wien",
+    "lat": 48.208,
+    "lon": 16.373,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_Austria.svg/960px-Flag_of_Austria.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Land_der_Berge_Land_am_Strome_instrumental.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Italy",
+    "name": "Italia",
+    "region": "Europa",
+    "look": "tre-loddrett",
+    "capital": "Roma",
+    "lat": 41.903,
+    "lon": 12.496,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Flag_of_Italy.svg/960px-Flag_of_Italy.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Inno_di_Mameli_instrumental.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Spain",
+    "name": "Spania",
+    "region": "Europa",
+    "look": null,
+    "capital": "Madrid",
+    "lat": 40.417,
+    "lon": -3.704,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Spain.svg/960px-Flag_of_Spain.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Marcha_Real-Royal_March_by_US_Navy_Band.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Portugal",
+    "name": "Portugal",
+    "region": "Europa",
+    "look": null,
+    "capital": "Lisboa",
+    "lat": 38.722,
+    "lon": -9.139,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Portugal.svg/960px-Flag_of_Portugal.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/5/58/A_Portuguesa.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Greece",
+    "name": "Hellas",
+    "region": "Europa",
+    "look": "kors",
+    "capital": "Athen",
+    "lat": 37.984,
+    "lon": 23.728,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Flag_of_Greece.svg/960px-Flag_of_Greece.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/d/db/Hymn_to_liberty_instrumental.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Malta",
+    "name": "Malta",
+    "region": "Europa",
+    "look": "rod-hvit",
+    "capital": "Valletta",
+    "lat": 35.899,
+    "lon": 14.514,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Malta.svg/960px-Flag_of_Malta.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/8/80/Malta_anthem_%28instrumental%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Monaco",
+    "name": "Monaco",
+    "region": "Europa",
+    "look": "rod-hvit",
+    "capital": "Monaco",
+    "lat": 43.738,
+    "lon": 7.425,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Flag_of_Monaco.svg/960px-Flag_of_Monaco.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Monaco_National_Anthem.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Poland",
+    "name": "Polen",
+    "region": "Europa",
+    "look": "rod-hvit",
+    "capital": "Warszawa",
+    "lat": 52.23,
+    "lon": 21.012,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Flag_of_Poland.svg/960px-Flag_of_Poland.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/5/52/Mazurek_D%C4%85browskiego_%28official_instrumental%29.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "the Czech Republic",
+    "name": "Tsjekkia",
+    "region": "Europa",
+    "look": "slavisk",
+    "capital": "Praha",
+    "lat": 50.076,
+    "lon": 14.438,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Flag_of_the_Czech_Republic.svg/960px-Flag_of_the_Czech_Republic.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": null
+   },
+   {
+    "key": "Slovakia",
+    "name": "Slovakia",
+    "region": "Europa",
+    "look": "slavisk",
+    "capital": "Bratislava",
+    "lat": 48.149,
+    "lon": 17.107,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Flag_of_Slovakia.svg/960px-Flag_of_Slovakia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Lightning_over_the_Tatras.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Slovenia",
+    "name": "Slovenia",
+    "region": "Europa",
+    "look": "slavisk",
+    "capital": "Ljubljana",
+    "lat": 46.057,
+    "lon": 14.506,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Flag_of_Slovenia.svg/960px-Flag_of_Slovenia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/3/30/Slovenia%27s_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Russia",
+    "name": "Russland",
+    "region": "Europa",
+    "look": "slavisk",
+    "capital": "Moskva",
+    "lat": 55.756,
+    "lon": 37.617,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Flag_of_Russia.svg/960px-Flag_of_Russia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/4/41/National_Anthem_of_Russia_%282000%29%2C_instrumental%2C_one_verse.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Serbia",
+    "name": "Serbia",
+    "region": "Europa",
+    "look": "slavisk",
+    "capital": "Beograd",
+    "lat": 44.787,
+    "lon": 20.457,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Flag_of_Serbia.svg/960px-Flag_of_Serbia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/d/dd/National_anthem_of_Serbia%2C_performed_by_the_United_States_Navy_Band.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Croatia",
+    "name": "Kroatia",
+    "region": "Europa",
+    "look": "slavisk",
+    "capital": "Zagreb",
+    "lat": 45.815,
+    "lon": 15.982,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Croatia.svg/960px-Flag_of_Croatia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/d/df/Lijepa_nasa_domovino_instrumental.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Hungary",
+    "name": "Ungarn",
+    "region": "Europa",
+    "look": "tre-vannrett",
+    "capital": "Budapest",
+    "lat": 47.498,
+    "lon": 19.04,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Flag_of_Hungary.svg/960px-Flag_of_Hungary.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/7/79/Hungarian_national_anthem%2C_performed_by_the_United_States_Navy_Band_%281997_arrangement%29.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Romania",
+    "name": "Romania",
+    "region": "Europa",
+    "look": "bla-gul-rod",
+    "capital": "București",
+    "lat": 44.426,
+    "lon": 26.103,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Flag_of_Romania.svg/960px-Flag_of_Romania.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/7/77/Desteapta-te%2C_romane%21.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Bulgaria",
+    "name": "Bulgaria",
+    "region": "Europa",
+    "look": "tre-vannrett",
+    "capital": "Sofia",
+    "lat": 42.698,
+    "lon": 23.322,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Flag_of_Bulgaria.svg/960px-Flag_of_Bulgaria.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Mila_Rodino_instrumental.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Ukraine",
+    "name": "Ukraina",
+    "region": "Europa",
+    "look": null,
+    "capital": "Kyiv",
+    "lat": 50.45,
+    "lon": 30.523,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Ukraine.svg/960px-Flag_of_Ukraine.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/6/6d/National_anthem_of_Ukraine%2C_instrumental.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Estonia",
+    "name": "Estland",
+    "region": "Europa",
+    "look": "baltisk",
+    "capital": "Tallinn",
+    "lat": 59.437,
+    "lon": 24.754,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Flag_of_Estonia.svg/960px-Flag_of_Estonia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/5/55/Estonian_National_Anthem_%28first_instrumental_recording%29.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Latvia",
+    "name": "Latvia",
+    "region": "Europa",
+    "look": "baltisk",
+    "capital": "Riga",
+    "lat": 56.95,
+    "lon": 24.106,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Flag_of_Latvia.svg/960px-Flag_of_Latvia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/5/55/Latvian_National_Anthem.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Lithuania",
+    "name": "Litauen",
+    "region": "Europa",
+    "look": "baltisk",
+    "capital": "Vilnius",
+    "lat": 54.687,
+    "lon": 25.28,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Flag_of_Lithuania.svg/960px-Flag_of_Lithuania.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Tauti%C5%A1ka_giesme_instrumental.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Albania",
+    "name": "Albania",
+    "region": "Europa",
+    "look": null,
+    "capital": "Tirana",
+    "lat": 41.328,
+    "lon": 19.818,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Flag_of_Albania.svg/960px-Flag_of_Albania.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/5/52/Hymni_i_Flamurit_instrumental.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Turkey",
+    "name": "Tyrkia",
+    "region": "Midtøsten",
+    "look": "halvmane",
+    "capital": "Ankara",
+    "lat": 39.934,
+    "lon": 32.86,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Flag_of_Turkey.svg/960px-Flag_of_Turkey.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ali_Rifat_Istiklal_Marche.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "the United States",
+    "name": "USA",
+    "region": "Amerika",
+    "look": "striper-stjerner",
+    "capital": "Washington, D.C.",
+    "lat": 38.907,
+    "lon": -77.037,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Flag_of_the_United_States.svg/960px-Flag_of_the_United_States.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/6/65/Star_Spangled_Banner_instrumental.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Canada",
+    "name": "Canada",
+    "region": "Amerika",
+    "look": null,
+    "capital": "Ottawa",
+    "lat": 45.421,
+    "lon": -75.697,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Canada.svg/960px-Flag_of_Canada.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%22O_Canada%22-%C2%AB%C3%94_Canada%C2%BB%2C_performed_by_the_National_Band_of_the_Naval_Reserve.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Mexico",
+    "name": "Mexico",
+    "region": "Amerika",
+    "look": "tre-loddrett",
+    "capital": "Mexico by",
+    "lat": 19.433,
+    "lon": -99.133,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/960px-Flag_of_Mexico.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Himno_Nacional_Mexicano_-_Banda_de_Artiller%C3%ADa_de_la_SEDENA.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Brazil",
+    "name": "Brasil",
+    "region": "Amerika",
+    "look": null,
+    "capital": "Brasília",
+    "lat": -15.794,
+    "lon": -47.882,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/960px-Flag_of_Brazil.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Hino-Nacional-Brasil-instrumental-mec.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Argentina",
+    "name": "Argentina",
+    "region": "Amerika",
+    "look": "lyseblaa",
+    "capital": "Buenos Aires",
+    "lat": -34.604,
+    "lon": -58.382,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/960px-Flag_of_Argentina.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Himno_Nacional_Argentino_instrumental.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Chile",
+    "name": "Chile",
+    "region": "Amerika",
+    "look": "striper-stjerner",
+    "capital": "Santiago",
+    "lat": -33.449,
+    "lon": -70.669,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Flag_of_Chile.svg/960px-Flag_of_Chile.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/6/6e/United_States_Navy_Band_-_National_Anthem_of_Chile.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Colombia",
+    "name": "Colombia",
+    "region": "Amerika",
+    "look": "gul-bla-rod",
+    "capital": "Bogotá",
+    "lat": 4.711,
+    "lon": -74.072,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/960px-Flag_of_Colombia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/5/55/United_States_Navy_Band_-_%C2%A1Oh%2C_gloria_inmarcesible%21.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Ecuador",
+    "name": "Ecuador",
+    "region": "Amerika",
+    "look": "gul-bla-rod",
+    "capital": "Quito",
+    "lat": -0.18,
+    "lon": -78.467,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Flag_of_Ecuador.svg/960px-Flag_of_Ecuador.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Anthem_of_Ecuador.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Venezuela",
+    "name": "Venezuela",
+    "region": "Amerika",
+    "look": "gul-bla-rod",
+    "capital": "Caracas",
+    "lat": 10.481,
+    "lon": -66.904,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Flag_of_Venezuela.svg/960px-Flag_of_Venezuela.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/f/f0/United_States_Navy_Band_-_Gloria_al_Bravo_Pueblo.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Peru",
+    "name": "Peru",
+    "region": "Amerika",
+    "look": "rod-hvit",
+    "capital": "Lima",
+    "lat": -12.046,
+    "lon": -77.043,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Flag_of_Peru.svg/960px-Flag_of_Peru.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/c/cc/United_States_Navy_Band_-_Marcha_Nacional_del_Per%C3%BA.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Uruguay",
+    "name": "Uruguay",
+    "region": "Amerika",
+    "look": "lyseblaa",
+    "capital": "Montevideo",
+    "lat": -34.901,
+    "lon": -56.164,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Uruguay.svg/960px-Flag_of_Uruguay.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/2/2b/United_States_Navy_Band_-_National_Anthem_of_Uruguay_%28complete%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Cuba",
+    "name": "Cuba",
+    "region": "Amerika",
+    "look": "striper-stjerner",
+    "capital": "Havanna",
+    "lat": 23.113,
+    "lon": -82.366,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Flag_of_Cuba.svg/960px-Flag_of_Cuba.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Cuba_National_Anthem_Instrumental.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Jamaica",
+    "name": "Jamaica",
+    "region": "Amerika",
+    "look": null,
+    "capital": "Kingston",
+    "lat": 18.018,
+    "lon": -76.81,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Flag_of_Jamaica.svg/960px-Flag_of_Jamaica.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/7/7a/%22Jamaica%2C_Land_We_Love%22%2C_performed_by_the_United_States_Navy_Band.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Japan",
+    "name": "Japan",
+    "region": "Asia",
+    "look": "sirkel",
+    "capital": "Tokyo",
+    "lat": 35.676,
+    "lon": 139.65,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Flag_of_Japan.svg/960px-Flag_of_Japan.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Kimi_ga_Yo_instrumental.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "the People's Republic of China",
+    "name": "Kina",
+    "region": "Asia",
+    "look": "stjerner-rod",
+    "capital": "Beijing",
+    "lat": 39.904,
+    "lon": 116.407,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Flag_of_the_People%27s_Republic_of_China.svg/960px-Flag_of_the_People%27s_Republic_of_China.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": null
+   },
+   {
+    "key": "Vietnam",
+    "name": "Vietnam",
+    "region": "Asia",
+    "look": "stjerner-rod",
+    "capital": "Hanoi",
+    "lat": 21.028,
+    "lon": 105.854,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Vietnam.svg/960px-Flag_of_Vietnam.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Quoc_ca_Viet_Nam.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "South Korea",
+    "name": "Sør-Korea",
+    "region": "Asia",
+    "look": null,
+    "capital": "Seoul",
+    "lat": 37.567,
+    "lon": 126.978,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Flag_of_South_Korea.svg/960px-Flag_of_South_Korea.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/5/5e/National_Anthem_of_Republic_of_Korea_2018_Orchestral_%281_Verse_Version%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "India",
+    "name": "India",
+    "region": "Asia",
+    "look": "tre-vannrett",
+    "capital": "New Delhi",
+    "lat": 28.614,
+    "lon": 77.209,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Flag_of_India.svg/960px-Flag_of_India.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/9/94/Jana_Gana_Mana_instrumental.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Pakistan",
+    "name": "Pakistan",
+    "region": "Asia",
+    "look": "halvmane",
+    "capital": "Islamabad",
+    "lat": 33.684,
+    "lon": 73.048,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Flag_of_Pakistan.svg/960px-Flag_of_Pakistan.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/7/77/National_anthem_of_Pakistan%2C_instrumental.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Nepal",
+    "name": "Nepal",
+    "region": "Asia",
+    "look": null,
+    "capital": "Kathmandu",
+    "lat": 27.717,
+    "lon": 85.324,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Flag_of_Nepal.svg/960px-Flag_of_Nepal.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Sayaun_Thunga_Phool_Ka_%28instrumental%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Thailand",
+    "name": "Thailand",
+    "region": "Asia",
+    "look": null,
+    "capital": "Bangkok",
+    "lat": 13.756,
+    "lon": 100.502,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Flag_of_Thailand.svg/960px-Flag_of_Thailand.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/2/20/Phleng_Chat_Thai_%28FAD_Orchestra%29_-_Rabbit_Gramophone_record_N.123_%28Short_version%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Indonesia",
+    "name": "Indonesia",
+    "region": "Asia",
+    "look": "rod-hvit",
+    "capital": "Jakarta",
+    "lat": -6.208,
+    "lon": 106.846,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/960px-Flag_of_Indonesia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Indonesia_Raya_instrumental.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "the Philippines",
+    "name": "Filippinene",
+    "region": "Asia",
+    "look": null,
+    "capital": "Manila",
+    "lat": 14.6,
+    "lon": 120.984,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Flag_of_the_Philippines.svg/960px-Flag_of_the_Philippines.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": null
+   },
+   {
+    "key": "Singapore",
+    "name": "Singapore",
+    "region": "Asia",
+    "look": "halvmane",
+    "capital": "Singapore",
+    "lat": 1.29,
+    "lon": 103.852,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Flag_of_Singapore.svg/960px-Flag_of_Singapore.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/7/74/Majulah_Singapura.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Mongolia",
+    "name": "Mongolia",
+    "region": "Asia",
+    "look": null,
+    "capital": "Ulan Bator",
+    "lat": 47.886,
+    "lon": 106.906,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Flag_of_Mongolia.svg/960px-Flag_of_Mongolia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": null
+   },
+   {
+    "key": "Australia",
+    "name": "Australia",
+    "region": "Oseania",
+    "look": "sorkors",
+    "capital": "Canberra",
+    "lat": -35.281,
+    "lon": 149.13,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Flag_of_Australia.svg/960px-Flag_of_Australia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/a/a6/U.S._Navy_Band%2C_Advance_Australia_Fair_%28instrumental%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "New Zealand",
+    "name": "New Zealand",
+    "region": "Oseania",
+    "look": "sorkors",
+    "capital": "Wellington",
+    "lat": -41.287,
+    "lon": 174.776,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Flag_of_New_Zealand.svg/960px-Flag_of_New_Zealand.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": null
+   },
+   {
+    "key": "Saudi Arabia",
+    "name": "Saudi-Arabia",
+    "region": "Midtøsten",
+    "look": null,
+    "capital": "Riyadh",
+    "lat": 24.713,
+    "lon": 46.675,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Flag_of_Saudi_Arabia.svg/960px-Flag_of_Saudi_Arabia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Aash_Al_Maleek_instrumental.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Iran",
+    "name": "Iran",
+    "region": "Midtøsten",
+    "look": "tre-vannrett",
+    "capital": "Teheran",
+    "lat": 35.689,
+    "lon": 51.389,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Flag_of_Iran.svg/960px-Flag_of_Iran.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Sorud-e_Mell%C3%AD-e_Yomhur%C3%AD-e_Eslam%C3%AD-e_Ir%C3%A1n_%28instrumental%29.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Egypt",
+    "name": "Egypt",
+    "region": "Afrika",
+    "look": "tre-vannrett",
+    "capital": "Kairo",
+    "lat": 30.044,
+    "lon": 31.236,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Egypt.svg/960px-Flag_of_Egypt.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bilady%2C_Bilady%2C_Bilady.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Morocco",
+    "name": "Marokko",
+    "region": "Afrika",
+    "look": null,
+    "capital": "Rabat",
+    "lat": 34.02,
+    "lon": -6.841,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Morocco.svg/960px-Flag_of_Morocco.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/3/3f/National_Anthem_of_Morocco.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Algeria",
+    "name": "Algerie",
+    "region": "Afrika",
+    "look": "halvmane",
+    "capital": "Alger",
+    "lat": 36.754,
+    "lon": 3.059,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Flag_of_Algeria.svg/960px-Flag_of_Algeria.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/4/48/Kassaman_instrumental.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Tunisia",
+    "name": "Tunisia",
+    "region": "Afrika",
+    "look": "halvmane",
+    "capital": "Tunis",
+    "lat": 36.806,
+    "lon": 10.182,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Flag_of_Tunisia.svg/960px-Flag_of_Tunisia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/2/23/Humat_al-Hima.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "South Africa",
+    "name": "Sør-Afrika",
+    "region": "Afrika",
+    "look": null,
+    "capital": "Pretoria",
+    "lat": -25.747,
+    "lon": 28.229,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Flag_of_South_Africa.svg/960px-Flag_of_South_Africa.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/4/4c/National_Anthem_of_South_Africa.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Kenya",
+    "name": "Kenya",
+    "region": "Afrika",
+    "look": null,
+    "capital": "Nairobi",
+    "lat": -1.292,
+    "lon": 36.822,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Flag_of_Kenya.svg/960px-Flag_of_Kenya.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/2/29/National_anthem_of_Kenya%2C_performed_by_the_United_States_Navy_Band.wav?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Nigeria",
+    "name": "Nigeria",
+    "region": "Afrika",
+    "look": "tre-loddrett",
+    "capital": "Abuja",
+    "lat": 9.077,
+    "lon": 7.399,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Flag_of_Nigeria.svg/960px-Flag_of_Nigeria.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Nigeria%2C_We_Hail_Thee_-_Banda_do_Batalh%C3%A3o_da_Guarda_Presidencial%2C_2025.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Ghana",
+    "name": "Ghana",
+    "region": "Afrika",
+    "look": "panafrika",
+    "capital": "Accra",
+    "lat": 5.604,
+    "lon": -0.187,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Flag_of_Ghana.svg/960px-Flag_of_Ghana.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/4/43/National_Anthem_of_Ghana.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Senegal",
+    "name": "Senegal",
+    "region": "Afrika",
+    "look": "panafrika",
+    "capital": "Dakar",
+    "lat": 14.716,
+    "lon": -17.467,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Flag_of_Senegal.svg/960px-Flag_of_Senegal.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/8/8c/National_Anthem_of_Senegal.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Ethiopia",
+    "name": "Etiopia",
+    "region": "Afrika",
+    "look": "panafrika",
+    "capital": "Addis Abeba",
+    "lat": 9.03,
+    "lon": 38.74,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Flag_of_Ethiopia.svg/960px-Flag_of_Ethiopia.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/8/83/Wedefit_Gesgeshi_Widd_Innat_Ittyoppya.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Chad",
+    "name": "Tsjad",
+    "region": "Afrika",
+    "look": "bla-gul-rod",
+    "capital": "N'Djamena",
+    "lat": 12.134,
+    "lon": 15.056,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Flag_of_Chad.svg/960px-Flag_of_Chad.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/8/8d/La_Tchadienne_%28instrumental%29.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Côte d'Ivoire",
+    "name": "Elfenbenskysten",
+    "region": "Afrika",
+    "look": "tre-loddrett",
+    "capital": "Yamoussoukro",
+    "lat": 6.828,
+    "lon": -5.29,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_C%C3%B4te_d%27Ivoire.svg/960px-Flag_of_C%C3%B4te_d%27Ivoire.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/6/67/United_States_Navy_Band_-_National_Anthem_of_C%C3%B4te_D%27Ivoire_%22L%27Abidjanaise%22.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "key": "Tanzania",
+    "name": "Tanzania",
+    "region": "Afrika",
+    "look": null,
+    "capital": "Dodoma",
+    "lat": -6.163,
+    "lon": 35.752,
+    "flag": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Flag_of_Tanzania.svg/960px-Flag_of_Tanzania.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "anthem": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Tanzanian_national_anthem%2C_performed_by_the_United_States_Navy_Band.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "flagg",
+   "name": "Hvilket land?",
+   "gen": "choice",
+   "table": "land",
+   "requires": [
+    "flag"
+   ],
+   "text": "Hvilket land har dette flagget?",
+   "media": {
+    "kind": "image",
+    "src": "{flag}"
+   },
+   "answer": "name",
+   "groups": [
+    "look",
+    "region"
+   ],
+   "weight": 2
+  },
+  {
+   "id": "flagg-bit",
+   "name": "Flagget bit for bit",
+   "gen": "choice",
+   "table": "land",
+   "requires": [
+    "flag"
+   ],
+   "text": "Flagget avsløres bit for bit – hvilket land?",
+   "media": {
+    "kind": "image",
+    "src": "{flag}",
+    "reveal": "blocks",
+    "levels": 4
+   },
+   "answer": "name",
+   "groups": [
+    "look",
+    "region"
+   ]
+  },
+  {
+   "id": "hovedstad",
+   "name": "Hovedstaden",
+   "gen": "choice",
+   "table": "land",
+   "requires": [
+    "flag"
+   ],
+   "text": "Hva er hovedstaden i {name}?",
+   "media": {
+    "kind": "image",
+    "src": "{flag}"
+   },
+   "answer": "capital",
+   "groups": [
+    "region"
+   ]
+  },
+  {
+   "id": "kart",
+   "name": "Hvor ligger landet?",
+   "gen": "map",
+   "table": "land",
+   "requires": [
+    "flag"
+   ],
+   "text": "Sett nålen i landet med dette flagget!",
+   "media": {
+    "kind": "image",
+    "src": "{flag}"
+   },
+   "answerText": "{name} (hovedstad {capital})"
+  },
+  {
+   "id": "sang",
+   "name": "Nasjonalsang",
+   "gen": "choice",
+   "table": "land",
+   "requires": [
+    "anthem"
+   ],
+   "text": "Hvilket lands nasjonalsang er dette?",
+   "media": {
+    "kind": "audio",
+    "src": "{anthem}",
+    "start": 0,
+    "steps": [
+     25
+    ]
+   },
+   "answer": "name",
+   "groups": [
+    "region"
+   ],
+   "weight": 2
+  }
+ ]
+}

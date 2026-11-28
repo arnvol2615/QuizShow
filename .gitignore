@@ -1,3 +1,5 @@
 node_modules/
 # Spotify-innlogging lagret lokalt – skal ikke deles
 spotify-token.json
+played.json
+tools/out/

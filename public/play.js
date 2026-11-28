@@ -9,7 +9,8 @@ let myAnswer = null;          // eget svar på gjeldende spørsmål
 let answerQ = -1;             // hvilket spørsmål myAnswer gjelder
 let viewKey = '';
 let pmap = null;              // Leaflet-kart for kartspørsmål
-let pendingPin = null;        // { q, lat, lon } – nål satt, men ikke sendt
+let pendingPin = null;
+let orderPick = { q: -1, seq: [], editing: false };   // sortering: rekkefølgen laget har trykket        // { q, lat, lon } – nål satt, men ikke sendt
 
 function showGame(on) {
   $('join').classList.toggle('hidden', on);
@@ -45,6 +46,23 @@ socket.on('state', (s) => {
   render();
 });
 
+// ----- Kategorivalg (spørsmålsbanken) -----
+const selectedCats = () => S.setup?.cats || (S.categories || []).map(c => c.id);
+function categoryPicker(editable) {
+  const sel = selectedCats();
+  return `<div class="pcats">${(S.categories || []).map(c => `
+      <label class="${sel.includes(c.id) ? '' : 'off'}"><input type="checkbox" data-cat="${c.id}" ${sel.includes(c.id) ? 'checked' : ''} ${editable ? '' : 'disabled'}>${c.icon} ${esc(c.name)}</label>`).join('')}</div>
+    ${editable ? `<div class="perround"><span class="muted">Spørsmål per kategori:</span>${[3, 5, 8].map(n => `<button data-per="${n}" class="${S.setup.perRound === n ? 'on' : ''}">${n}</button>`).join('')}</div>` : ''}`;
+}
+function bindPicker() {
+  document.querySelectorAll('[data-cat]').forEach(cb => cb.onchange = () => {
+    const set = new Set(selectedCats());
+    cb.checked ? set.add(cb.dataset.cat) : set.delete(cb.dataset.cat);
+    socket.emit('setup', { cats: S.categories.map(c => c.id).filter(id => set.has(id)) });
+  });
+  document.querySelectorAll('[data-per]').forEach(b => b.onclick = () => socket.emit('setup', { perRound: Number(b.dataset.per) }));
+}
+
 function send(value) {
   socket.emit('answer', value, (res) => {
     if (res?.error) { $('msg').textContent = res.error; return; }
@@ -75,7 +93,7 @@ function render() {
   } else tm.classList.add('hidden');
 
   const phase = S.phase, mode = q?.mode;
-  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
+  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia, S.setup, S.building, S.playlistInfo].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
   if (key === viewKey) return;     // ikke tegn på nytt (bevarer tekst man skriver)
   viewKey = key;
 
@@ -84,7 +102,17 @@ function render() {
   if (pmap) { pmap.remove(); pmap = null; }
   area.innerHTML = '';
 
-  if (phase === 'lobby' || !q) {
+  if ((phase === 'lobby' || !q) && S.bankMode) {
+    // Startskjerm: kategorier fra spørsmålsbanken (velges her i autopilot, hos quizmaster ellers)
+    area.innerHTML = categoryPicker(S.autopilot) + (S.autopilot ? `
+      <button class="primary start-btn" id="autoStart" ${S.building || !selectedCats().length ? 'disabled' : ''}>${S.building ? '⏳ Lager quiz …' : '▶ Start quiz'}</button>
+      <p class="muted" style="text-align:center;margin:0">${S.teams.length} lag med nå</p>` : '');
+    msg = S.autopilot ? 'Huk av kategoriene dere vil spille' : 'Quizmasteren velger kategorier og starter';
+    bindPicker();
+    $('autoStart')?.addEventListener('click', () => {
+      if (S.teams.length > 1 || confirm('Bare ett lag er med. Starte likevel?')) socket.emit('autoStart');
+    });
+  } else if (phase === 'lobby' || !q) {
     area.innerHTML = `<div class="big-note">⏳</div>${S.autopilot ? `<button class="primary start-btn" id="autoStart">▶ Start quiz</button>
       <p class="muted">Trykk når alle lag er med (${S.teams.length} ${S.teams.length === 1 ? 'lag' : 'lag'} nå)</p>` : ''}`;
     msg = S.autopilot ? 'Raske riktige svar gir mest poeng' : 'Venter på at quizen starter';
@@ -102,8 +130,10 @@ function render() {
   } else if (phase === 'end') {
     const place = S.teams.findIndex(t => t.id === me.teamId) + 1;
     area.innerHTML = `<div class="big-note">${place === 1 ? '🏆' : place <= 3 ? '🥈' : '🎉'}<br><small>Plass ${place} av ${S.teams.length}</small></div>
-      ${S.autopilot ? `<button class="primary start-btn" id="autoStart">↻ Spill igjen</button>` : ''}`;
-    msg = 'Takk for i kveld!';
+      ${S.autopilot && S.bankMode ? categoryPicker(true) : ''}
+      ${S.autopilot ? `<button class="primary start-btn" id="autoStart" ${S.building ? 'disabled' : ''}>${S.building ? '⏳ Lager quiz …' : '↻ Spill igjen'}</button>` : ''}`;
+    msg = S.autopilot && S.bankMode ? 'Nye spørsmål hver gang – velg kategorier og spill igjen' : 'Takk for i kveld!';
+    if (S.autopilot && S.bankMode) bindPicker();
     $('autoStart')?.addEventListener('click', () => { if (confirm('Starte quizen på nytt? Poengene nullstilles.')) socket.emit('autoStart'); });
   } else if (phase === 'reveal') {
     const aw = q.awarded?.[me.teamId] || 0;
@@ -112,6 +142,7 @@ function render() {
     const dist = q.answers?.[me.teamId]?.dist;
     area.innerHTML = `<div class="big-note">${verdict}<br><small>${aw > 0 ? '+' + aw + ' poeng' : ''}</small></div>
       <div class="reveal-answer">${esc(q.answer)}</div>
+      ${mode === 'order' && q.answers?.[me.teamId]?.frac != null ? `<p class="muted" style="text-align:center">${Math.round(q.answers[me.teamId].frac * 100)} % av parene stod riktig</p>` : ''}
       ${mode === 'map' && dist != null ? `<p class="muted" style="text-align:center">Dere bommet med ${fmtKm(dist)}</p>` : ''}`;
     msg = 'Fasit vises på TV-en';
   } else if (mode === 'buzz') {
@@ -139,6 +170,28 @@ function render() {
       area.querySelectorAll('[data-i]').forEach(b => b.onclick = () => send(Number(b.dataset.i)));
       msg = locked ? `✔ Svar sendt: ${LETTERS[myAnswer]} – venter på de andre` : S.waitingMedia ? '🎵 Gjør deg klar …' : !open ? '🔒 Svarene er låst'
         : myAnswer != null ? 'Svar sendt – du kan endre til tiden går ut' : S.autopilot ? 'Velg raskt – jo fortere, jo mer poeng!' : 'Velg et svar';
+    } else if (mode === 'order') {
+      // Sortering: trykk alternativene i riktig rekkefølge, så «Send»
+      const n = q.items?.length || 0;
+      if (orderPick.q !== S.qIndex) orderPick = { q: S.qIndex, seq: [], editing: false };
+      const sent = Array.isArray(myAnswer) ? myAnswer : null;
+      const editing = open && (!sent || orderPick.editing);
+      const seq = editing ? orderPick.seq : (sent || orderPick.seq);
+      area.insertAdjacentHTML('beforeend', `<div class="porder">${(q.items || []).map((it, i) => {
+        const pos = seq.indexOf(i);
+        return `<button data-o="${i}" class="${pos >= 0 ? 'picked' : ''}" ${editing && pos < 0 ? '' : 'disabled'}><span class="num">${pos >= 0 ? pos + 1 : '·'}</span>${esc(it.text)}</button>`;
+      }).join('')}</div>
+        <div class="row" style="gap:.5rem;justify-content:center">
+          ${editing ? `<button id="oReset" ${seq.length ? '' : 'disabled'}>↺ Start på nytt</button>
+            <button class="primary" id="oSend" ${seq.length === n ? '' : 'disabled'}>Send rekkefølge</button>`
+            : sent && open ? '<button id="oEdit">✎ Endre</button>' : ''}
+        </div>`);
+      area.querySelectorAll('[data-o]').forEach(b => b.onclick = () => { orderPick.seq.push(Number(b.dataset.o)); viewKey = ''; render(); });
+      if ($('oReset')) $('oReset').onclick = () => { orderPick.seq = []; viewKey = ''; render(); };
+      if ($('oEdit')) $('oEdit').onclick = () => { orderPick.seq = []; orderPick.editing = true; viewKey = ''; render(); };
+      if ($('oSend')) $('oSend').onclick = () => { const v = [...orderPick.seq]; orderPick.editing = false; send(v); };
+      msg = locked ? '✔ Rekkefølge sendt – venter på de andre' : !open ? '🔒 Svarene er låst'
+        : editing ? (seq.length < n ? `Trykk nr. ${seq.length + 1} av ${n}` : 'Klar – send rekkefølgen!') : 'Sendt – du kan endre til tiden går ut';
     } else if (mode === 'map') {
       // Kartnål: trykk på kartet, så «Send». Kartet kan zoomes og dras.
       area.insertAdjacentHTML('beforeend', `<div id="pmap" class="pmap"></div>

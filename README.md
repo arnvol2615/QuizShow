@@ -16,9 +16,43 @@ Musikk fra Spotify (Premium), video fra YouTube, bilder som avsløres gradvis, o
 
 ## Kjøre quizen
 
-```powershell
-npm start
-```
+| Kommando | Hva |
+|---|---|
+| `npm start` | **Spørsmålsbanken** med quizmaster – velg kategorier på startskjermen |
+| `npm run auto` | Spørsmålsbanken uten quizmaster (autopilot) – kategoriene velges på mobilen |
+| `npm run fast` / `npm run fast-auto` | Fast quiz fra `quiz.json` / `quiz-auto.json` (som før) |
+
+### Spørsmålsbanken og startskjermen
+
+I lobbyen huker du av hvilke **kategorier** som skal være med og hvor mange spørsmål per kategori (3–10) –
+hos quizmasteren, eller på mobilen i autopilot. Hver kategori blir én runde, og spørsmålene i runden **blandes på tvers
+av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, legges bakerst i køen (historikk i
+`played.json`), og samme person/land/hendelse kommer aldri to ganger i samme spill.
+
+| Kategori | Varianter |
+|---|---|
+| 🎵 Musikk (Spotify) | Hvilken låt? · Hvem synger? · Når kom den? · Norske låter · Intro 1–3–5 (quizmaster) · Forkledd |
+| 🎬 Musikkvideoer | Uten lyd · Hvem er artisten? · Bare lyd |
+| 🍿 Film og TV | Filmsitater · Film- og TV-kunnskap · Kjenningsmelodi |
+| 🤔 Emoji-rebus | Film · Sang · Uttrykk |
+| 🧠 Allmennkunnskap | Geografi · Natur og vitenskap · Sport · Mat og drikke |
+| 📏 Gjett tallet | Gjett tallet · Luftlinje mellom byer · Folketall · Sorter land etter folketall |
+| 🎨 Kunst | Hvilket maleri? (pikselert) · Hvem malte? · Detaljen (zoom) · Når ble det malt? |
+| 🗺️ Kjente steder | Bit for bit · Fra lufta (satellitt) · Hvor ligger det? (kartnål) · Hvor i verden? · Hvilken by? |
+| 📜 Historie | Tidslinja (sortering) · **Tidsmaskinen** (låt → bilde → avisoverskrift: gjett året) · Hvilket år? · Hvor skjedde det? · Hva skjedde her? · Hør historien / Hva hører vi? (ekte opptak) · Før og nå · Sant eller usant · Avisforsiden |
+| 💬 Språk og ordtak | Hva betyr ordet? · Fullfør ordtaket · Hva betyr uttrykket? · «Takk» på mange språk · Lånord · Svenske/danske falske venner |
+| 🏳️ Flagg og nasjonalsanger | Hvilket land? · Flagget bit for bit · Hovedstaden · Hvor ligger landet? · Nasjonalsang (70 land) |
+| 🕵️ Kjente ansikter | Pikselert · Bit for bit · Uskarpt |
+
+Uten Spotify hoppes de Spotify-avhengige variantene over automatisk (Musikk-kategorien faller bort, resten virker).
+
+**Nye svartyper:** *sortering* (trykk alternativene i riktig rekkefølge på mobilen – poeng for hvert par som står riktig)
+og *lyd* (nasjonalsanger og historiske opptak spilles direkte på TV-en).
+
+**Endre/utvide banken:** innholdet ligger i `tools/content/*.js` (tabeller med land, hendelser, personer, ord …).
+Kjør så `node tools/build-bank.js` – den henter bilder fra Wikipedia og skriver `bank/*.json`.
+(`tools/build-countries.js` henter flagg og nasjonalsanger, `tools/check-videos.js` sjekker YouTube-id-er.)
+Man kan også redigere `bank/*.json` direkte – se kommentaren øverst i `bank.js` for formatet.
 
 | Side | Hvor | Adresse |
 |---|---|---|

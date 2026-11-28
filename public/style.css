@@ -191,3 +191,50 @@ body.play { min-height: 100vh; display: flex; flex-direction: column; }
 /* Lagenes etiketter til venstre for nålen, fasit til høyre – så de ikke dekker hverandre */
 .pin:not(.truth) .pin-label { left: auto; right: 14px; }
 .playlist-info { margin-top: 1vw; font-size: 1.1vw; color: var(--muted); max-width: 80%; text-align: center; }
+
+/* Spørsmålsbank: kategorier i lobbyen */
+.cat-chips { display: flex; flex-wrap: wrap; gap: .6vw; justify-content: center; margin: 1.5vw 0 .6vw; max-width: 90%; }
+.cat-chips span { padding: .4vw 1vw; border-radius: 999px; background: var(--panel); opacity: .35; font-size: 1.2vw; }
+.cat-chips span.on { opacity: 1; outline: 2px solid var(--accent, #7c5cff); }
+/* Tidsmaskinen: hint-ikoner og overskrift */
+.hints { display: flex; gap: 1vw; justify-content: center; margin-bottom: 1vw; font-size: 2.2vw; }
+.hints span { opacity: .25; filter: grayscale(1); }
+.hints span.on { opacity: 1; filter: none; }
+.headline { font-family: Georgia, 'Times New Roman', serif; font-weight: 700; font-size: 3.2vw; line-height: 1.15; text-align: center;
+  background: #f4efe3; color: #111; padding: 1.2vw 2vw; border-radius: 6px; box-shadow: 0 8px 30px rgba(0,0,0,.5); max-width: 85%; margin-top: 1vw; }
+/* Sortering */
+.order-list { list-style: none; padding: 0; margin: 0 auto; width: min(80%, 60vw); display: flex; flex-direction: column; gap: .8vw; }
+.order-list li { display: flex; align-items: center; gap: 1.2vw; background: var(--panel); border-radius: 14px; padding: .9vw 1.4vw; font-size: 2vw; }
+.order-list li b { background: #3a3f78; border-radius: 8px; padding: .1vw .8vw; }
+.order-list li span { flex: 1; }
+.order-list li em { font-style: normal; font-weight: 800; color: #ffd23f; }
+.order-list.revealed li { animation: pop .4s ease both; }
+.order-list.revealed li:nth-child(2) { animation-delay: .25s; } .order-list.revealed li:nth-child(3) { animation-delay: .5s; }
+.order-list.revealed li:nth-child(4) { animation-delay: .75s; } .order-list.revealed li:nth-child(5) { animation-delay: 1s; }
+@keyframes pop { from { transform: scale(.9); opacity: 0; } to { transform: none; opacity: 1; } }
+/* Mobil: sortering og kategorivalg */
+.porder { display: flex; flex-direction: column; gap: .6rem; }
+.porder button { display: flex; align-items: center; gap: .7rem; text-align: left; font-size: 1.1rem; padding: .9rem 1rem; }
+.porder button .num { min-width: 2rem; height: 2rem; border-radius: 50%; background: #2a2d55; display: inline-flex; align-items: center; justify-content: center; font-weight: 800; }
+.porder button.picked .num { background: #ffd23f; color: #111; }
+.porder button.picked { opacity: .75; }
+.pcats { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+.pcats label { display: flex; gap: .5rem; align-items: center; background: #1c1f3d; border-radius: 10px; padding: .6rem .7rem; font-size: .95rem; }
+.pcats label input { width: auto; margin: 0; }
+.pcats label.off { opacity: .5; }
+.perround { display: flex; gap: .4rem; justify-content: center; align-items: center; flex-wrap: wrap; }
+.perround button.on { background: #7c5cff; color: #fff; }
+
+/* Quizmaster: kategorivalg */
+.cat-picker { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: .5rem; }
+.cat-picker label { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; background: #1c1f3d; border-radius: 10px; padding: .5rem .7rem; cursor: pointer; }
+.cat-picker label input { width: auto; margin: 0; }
+.cat-picker label small { width: 100%; font-size: .75rem; }
+.cat-picker label.off { opacity: .5; }
+
+/* Tidsmaskinen: ikoner øverst, overskrift nederst når et bilde vises */
+.multi-wrap { display: flex; flex-direction: column; align-items: center; gap: 1vw; }
+.multi-wrap.over { position: absolute; inset: 0; justify-content: space-between; padding: .6vw 0 1.2vw; pointer-events: none; }
+.multi-wrap.over .hints { background: rgba(15,16,32,.75); border-radius: 999px; padding: .2vw 1vw; }
+.dyn:has(.multi-wrap.over) { position: static; }
+.multi-wrap.over { z-index: 3; }

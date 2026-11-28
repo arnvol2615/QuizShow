@@ -1,0 +1,4189 @@
+{
+ "id": "gjett",
+ "name": "Gjett tallet",
+ "icon": "📏",
+ "order": 6,
+ "info": "Lengde, høyde, avstand og folketall. Nærmest får mest!",
+ "tables": {
+  "tall": [
+   {
+    "text": "Hvor høy er Galdhøpiggen?",
+    "answer": 2469,
+    "unit": "moh.",
+    "key": "Hvor høy er Galdhøpiggen?"
+   },
+   {
+    "text": "Hvor høyt er Eiffeltårnet (med antenne)?",
+    "answer": 330,
+    "unit": "meter",
+    "key": "Hvor høyt er Eiffeltårnet (med antenne)?"
+   },
+   {
+    "text": "Hvor mye veier en standard gullbarre?",
+    "answer": 12.4,
+    "unit": "kg",
+    "key": "Hvor mye veier en standard gullbarre?"
+   },
+   {
+    "text": "Hvor mange knokler har et voksent menneske?",
+    "answer": 206,
+    "unit": "knokler",
+    "key": "Hvor mange knokler har et voksent menneske?"
+   },
+   {
+    "text": "Hvor langt er det i snitt fra jorda til månen?",
+    "answer": 384400,
+    "unit": "km",
+    "key": "Hvor langt er det i snitt fra jorda til månen?"
+   },
+   {
+    "text": "Hvor høy er Mount Everest?",
+    "answer": 8849,
+    "unit": "moh.",
+    "key": "Hvor høy er Mount Everest?"
+   },
+   {
+    "text": "Hvor høy er Burj Khalifa?",
+    "answer": 828,
+    "unit": "meter",
+    "key": "Hvor høy er Burj Khalifa?"
+   },
+   {
+    "text": "Hvor mange medlemsland har FN?",
+    "answer": 193,
+    "unit": "land",
+    "key": "Hvor mange medlemsland har FN?"
+   },
+   {
+    "text": "Hvor mange tangenter har et vanlig piano?",
+    "answer": 88,
+    "unit": "tangenter",
+    "key": "Hvor mange tangenter har et vanlig piano?"
+   },
+   {
+    "text": "Hvor mange felt er det på et sjakkbrett?",
+    "answer": 64,
+    "unit": "felt",
+    "key": "Hvor mange felt er det på et sjakkbrett?"
+   },
+   {
+    "text": "Hvor mange minutter bruker sollyset til jorda (ca.)?",
+    "answer": 8,
+    "unit": "minutter",
+    "key": "Hvor mange minutter bruker sollyset til jorda (ca.)?"
+   },
+   {
+    "text": "Hvor mange liter blod har et voksent menneske (ca.)?",
+    "answer": 5,
+    "unit": "liter",
+    "key": "Hvor mange liter blod har et voksent menneske (ca.)?"
+   },
+   {
+    "text": "Hvor lang er Den kinesiske mur med alle deler (målt 2012)?",
+    "answer": 21196,
+    "unit": "km",
+    "key": "Hvor lang er Den kinesiske mur med alle deler (målt 2012)?"
+   },
+   {
+    "text": "Hvor høy er Frihetsgudinnen fra bakken til fakkelen?",
+    "answer": 93,
+    "unit": "meter",
+    "key": "Hvor høy er Frihetsgudinnen fra bakken til fakkelen?"
+   },
+   {
+    "text": "Hvor mange døgn bruker Mars på én runde rundt sola?",
+    "answer": 687,
+    "unit": "døgn",
+    "key": "Hvor mange døgn bruker Mars på én runde rundt sola?"
+   },
+   {
+    "text": "Hvor gammel ble dronning Elizabeth II?",
+    "answer": 96,
+    "unit": "år",
+    "key": "Hvor gammel ble dronning Elizabeth II?"
+   },
+   {
+    "text": "Hvor dyp er Marianergropen (ca.)?",
+    "answer": 10994,
+    "unit": "meter",
+    "key": "Hvor dyp er Marianergropen (ca.)?"
+   },
+   {
+    "text": "Hvor mange mennesker har gått på månen?",
+    "answer": 12,
+    "unit": "personer",
+    "key": "Hvor mange mennesker har gått på månen?"
+   },
+   {
+    "text": "Hvor fort går lyden i luft (ca.)?",
+    "answer": 343,
+    "unit": "m/s",
+    "key": "Hvor fort går lyden i luft (ca.)?"
+   },
+   {
+    "text": "Hvor fort går lyset?",
+    "answer": 299792,
+    "unit": "km/s",
+    "key": "Hvor fort går lyset?"
+   },
+   {
+    "text": "Hvor mange kommuner har Norge (2024)?",
+    "answer": 357,
+    "unit": "kommuner",
+    "key": "Hvor mange kommuner har Norge (2024)?"
+   },
+   {
+    "text": "Hvor mange representanter har Stortinget?",
+    "answer": 169,
+    "unit": "representanter",
+    "key": "Hvor mange representanter har Stortinget?"
+   },
+   {
+    "text": "Hvor mange OL-gull vant Marit Bjørgen?",
+    "answer": 8,
+    "unit": "gull",
+    "key": "Hvor mange OL-gull vant Marit Bjørgen?"
+   },
+   {
+    "text": "Hvor langt er hovedspennet på Golden Gate Bridge?",
+    "answer": 1280,
+    "unit": "meter",
+    "key": "Hvor langt er hovedspennet på Golden Gate Bridge?"
+   },
+   {
+    "text": "Hvor høyt over Lysefjorden ligger Preikestolen?",
+    "answer": 604,
+    "unit": "meter",
+    "key": "Hvor høyt over Lysefjorden ligger Preikestolen?"
+   },
+   {
+    "text": "Hvor mange år varte hundreårskrigen?",
+    "answer": 116,
+    "unit": "år",
+    "key": "Hvor mange år varte hundreårskrigen?"
+   },
+   {
+    "text": "Hvor mange stjerner er det i EU-flagget?",
+    "answer": 12,
+    "unit": "stjerner",
+    "key": "Hvor mange stjerner er det i EU-flagget?"
+   },
+   {
+    "text": "Hvor mange bokstaver har det norske alfabetet?",
+    "answer": 29,
+    "unit": "bokstaver",
+    "key": "Hvor mange bokstaver har det norske alfabetet?"
+   },
+   {
+    "text": "Hvor mange tegn kunne en tweet ha før 2017?",
+    "answer": 140,
+    "unit": "tegn",
+    "key": "Hvor mange tegn kunne en tweet ha før 2017?"
+   },
+   {
+    "text": "Hvor mange sekunder er det i et døgn?",
+    "answer": 86400,
+    "unit": "sekunder",
+    "key": "Hvor mange sekunder er det i et døgn?"
+   },
+   {
+    "text": "Hvor mange land grenser til Tyskland?",
+    "answer": 9,
+    "unit": "land",
+    "key": "Hvor mange land grenser til Tyskland?"
+   },
+   {
+    "text": "Hvor mange øyne har en vanlig edderkopp (de fleste arter)?",
+    "answer": 8,
+    "unit": "øyne",
+    "key": "Hvor mange øyne har en vanlig edderkopp (de fleste arter)?"
+   }
+  ],
+  "avstand": [
+   {
+    "key": "Venezia|Amsterdam",
+    "a": "Venezia",
+    "b": "Amsterdam",
+    "km": 940
+   },
+   {
+    "key": "Venezia|Paris",
+    "a": "Venezia",
+    "b": "Paris",
+    "km": 840
+   },
+   {
+    "key": "Venezia|Roma",
+    "a": "Venezia",
+    "b": "Roma",
+    "km": 390
+   },
+   {
+    "key": "Venezia|Barcelona",
+    "a": "Venezia",
+    "b": "Barcelona",
+    "km": 940
+   },
+   {
+    "key": "Venezia|London",
+    "a": "Venezia",
+    "b": "London",
+    "km": 1140
+   },
+   {
+    "key": "Venezia|København",
+    "a": "Venezia",
+    "b": "København",
+    "km": 1140
+   },
+   {
+    "key": "Venezia|Stockholm",
+    "a": "Venezia",
+    "b": "Stockholm",
+    "km": 1590
+   },
+   {
+    "key": "Venezia|Bergen",
+    "a": "Venezia",
+    "b": "Bergen",
+    "km": 1730
+   },
+   {
+    "key": "Venezia|Tromsø",
+    "a": "Venezia",
+    "b": "Tromsø",
+    "km": 2720
+   },
+   {
+    "key": "Venezia|Trondheim",
+    "a": "Venezia",
+    "b": "Trondheim",
+    "km": 2000
+   },
+   {
+    "key": "Venezia|Stavanger",
+    "a": "Venezia",
+    "b": "Stavanger",
+    "km": 1570
+   },
+   {
+    "key": "Venezia|Ålesund",
+    "a": "Venezia",
+    "b": "Ålesund",
+    "km": 1930
+   },
+   {
+    "key": "Venezia|Longyearbyen",
+    "a": "Venezia",
+    "b": "Longyearbyen",
+    "km": 3650
+   },
+   {
+    "key": "Venezia|Reine",
+    "a": "Venezia",
+    "b": "Reine",
+    "km": 2500
+   },
+   {
+    "key": "Venezia|Reykjavík",
+    "a": "Venezia",
+    "b": "Reykjavík",
+    "km": 2960
+   },
+   {
+    "key": "Venezia|Dubrovnik",
+    "a": "Venezia",
+    "b": "Dubrovnik",
+    "km": 560
+   },
+   {
+    "key": "Venezia|Santorini (Oia)",
+    "a": "Venezia",
+    "b": "Santorini (Oia)",
+    "km": 1480
+   },
+   {
+    "key": "Venezia|Istanbul",
+    "a": "Venezia",
+    "b": "Istanbul",
+    "km": 1430
+   },
+   {
+    "key": "Venezia|Kairo",
+    "a": "Venezia",
+    "b": "Kairo",
+    "km": 2370
+   },
+   {
+    "key": "Venezia|Cape Town",
+    "a": "Venezia",
+    "b": "Cape Town",
+    "km": 8850
+   },
+   {
+    "key": "Venezia|Marrakech",
+    "a": "Venezia",
+    "b": "Marrakech",
+    "km": 2330
+   },
+   {
+    "key": "Venezia|Dubai",
+    "a": "Venezia",
+    "b": "Dubai",
+    "km": 4430
+   },
+   {
+    "key": "Venezia|Mumbai",
+    "a": "Venezia",
+    "b": "Mumbai",
+    "km": 6230
+   },
+   {
+    "key": "Venezia|Tokyo",
+    "a": "Venezia",
+    "b": "Tokyo",
+    "km": 9570
+   },
+   {
+    "key": "Venezia|Hongkong",
+    "a": "Venezia",
+    "b": "Hongkong",
+    "km": 9130
+   },
+   {
+    "key": "Venezia|Singapore",
+    "a": "Venezia",
+    "b": "Singapore",
+    "km": 10020
+   },
+   {
+    "key": "Venezia|Sydney",
+    "a": "Venezia",
+    "b": "Sydney",
+    "km": 16310
+   },
+   {
+    "key": "Venezia|New York (Manhattan)",
+    "a": "Venezia",
+    "b": "New York (Manhattan)",
+    "km": 6680
+   },
+   {
+    "key": "Venezia|San Francisco",
+    "a": "Venezia",
+    "b": "San Francisco",
+    "km": 9710
+   },
+   {
+    "key": "Venezia|Las Vegas",
+    "a": "Venezia",
+    "b": "Las Vegas",
+    "km": 9530
+   },
+   {
+    "key": "Venezia|Rio de Janeiro",
+    "a": "Venezia",
+    "b": "Rio de Janeiro",
+    "km": 9450
+   },
+   {
+    "key": "Venezia|Havanna",
+    "a": "Venezia",
+    "b": "Havanna",
+    "km": 8550
+   },
+   {
+    "key": "Venezia|Mexico by",
+    "a": "Venezia",
+    "b": "Mexico by",
+    "km": 10040
+   },
+   {
+    "key": "Venezia|Honolulu",
+    "a": "Venezia",
+    "b": "Honolulu",
+    "km": 12530
+   },
+   {
+    "key": "Amsterdam|Paris",
+    "a": "Amsterdam",
+    "b": "Paris",
+    "km": 430
+   },
+   {
+    "key": "Amsterdam|Roma",
+    "a": "Amsterdam",
+    "b": "Roma",
+    "km": 1300
+   },
+   {
+    "key": "Amsterdam|Barcelona",
+    "a": "Amsterdam",
+    "b": "Barcelona",
+    "km": 1240
+   },
+   {
+    "key": "Amsterdam|London",
+    "a": "Amsterdam",
+    "b": "London",
+    "km": 360
+   },
+   {
+    "key": "Amsterdam|København",
+    "a": "Amsterdam",
+    "b": "København",
+    "km": 620
+   },
+   {
+    "key": "Amsterdam|Stockholm",
+    "a": "Amsterdam",
+    "b": "Stockholm",
+    "km": 1130
+   },
+   {
+    "key": "Amsterdam|Bergen",
+    "a": "Amsterdam",
+    "b": "Bergen",
+    "km": 890
+   },
+   {
+    "key": "Amsterdam|Tromsø",
+    "a": "Amsterdam",
+    "b": "Tromsø",
+    "km": 2050
+   },
+   {
+    "key": "Amsterdam|Trondheim",
+    "a": "Amsterdam",
+    "b": "Trondheim",
+    "km": 1270
+   },
+   {
+    "key": "Amsterdam|Stavanger",
+    "a": "Amsterdam",
+    "b": "Stavanger",
+    "km": 740
+   },
+   {
+    "key": "Amsterdam|Ålesund",
+    "a": "Amsterdam",
+    "b": "Ålesund",
+    "km": 1130
+   },
+   {
+    "key": "Amsterdam|Longyearbyen",
+    "a": "Amsterdam",
+    "b": "Longyearbyen",
+    "km": 2910
+   },
+   {
+    "key": "Amsterdam|Reine",
+    "a": "Amsterdam",
+    "b": "Reine",
+    "km": 1780
+   },
+   {
+    "key": "Amsterdam|Reykjavík",
+    "a": "Amsterdam",
+    "b": "Reykjavík",
+    "km": 2020
+   },
+   {
+    "key": "Amsterdam|Dubrovnik",
+    "a": "Amsterdam",
+    "b": "Dubrovnik",
+    "km": 1460
+   },
+   {
+    "key": "Amsterdam|Santorini (Oia)",
+    "a": "Amsterdam",
+    "b": "Santorini (Oia)",
+    "km": 2390
+   },
+   {
+    "key": "Amsterdam|Istanbul",
+    "a": "Amsterdam",
+    "b": "Istanbul",
+    "km": 2210
+   },
+   {
+    "key": "Amsterdam|Kairo",
+    "a": "Amsterdam",
+    "b": "Kairo",
+    "km": 3280
+   },
+   {
+    "key": "Amsterdam|Cape Town",
+    "a": "Amsterdam",
+    "b": "Cape Town",
+    "km": 9690
+   },
+   {
+    "key": "Amsterdam|Marrakech",
+    "a": "Amsterdam",
+    "b": "Marrakech",
+    "km": 2530
+   },
+   {
+    "key": "Amsterdam|Dubai",
+    "a": "Amsterdam",
+    "b": "Dubai",
+    "km": 5160
+   },
+   {
+    "key": "Amsterdam|Mumbai",
+    "a": "Amsterdam",
+    "b": "Mumbai",
+    "km": 6850
+   },
+   {
+    "key": "Amsterdam|Tokyo",
+    "a": "Amsterdam",
+    "b": "Tokyo",
+    "km": 9290
+   },
+   {
+    "key": "Amsterdam|Hongkong",
+    "a": "Amsterdam",
+    "b": "Hongkong",
+    "km": 9280
+   },
+   {
+    "key": "Amsterdam|Singapore",
+    "a": "Amsterdam",
+    "b": "Singapore",
+    "km": 10500
+   },
+   {
+    "key": "Amsterdam|Sydney",
+    "a": "Amsterdam",
+    "b": "Sydney",
+    "km": 16640
+   },
+   {
+    "key": "Amsterdam|New York (Manhattan)",
+    "a": "Amsterdam",
+    "b": "New York (Manhattan)",
+    "km": 5860
+   },
+   {
+    "key": "Amsterdam|San Francisco",
+    "a": "Amsterdam",
+    "b": "San Francisco",
+    "km": 8770
+   },
+   {
+    "key": "Amsterdam|Las Vegas",
+    "a": "Amsterdam",
+    "b": "Las Vegas",
+    "km": 8600
+   },
+   {
+    "key": "Amsterdam|Rio de Janeiro",
+    "a": "Amsterdam",
+    "b": "Rio de Janeiro",
+    "km": 9580
+   },
+   {
+    "key": "Amsterdam|Havanna",
+    "a": "Amsterdam",
+    "b": "Havanna",
+    "km": 7810
+   },
+   {
+    "key": "Amsterdam|Mexico by",
+    "a": "Amsterdam",
+    "b": "Mexico by",
+    "km": 9220
+   },
+   {
+    "key": "Amsterdam|Honolulu",
+    "a": "Amsterdam",
+    "b": "Honolulu",
+    "km": 11660
+   },
+   {
+    "key": "Paris|Roma",
+    "a": "Paris",
+    "b": "Roma",
+    "km": 1100
+   },
+   {
+    "key": "Paris|Barcelona",
+    "a": "Paris",
+    "b": "Barcelona",
+    "km": 830
+   },
+   {
+    "key": "Paris|London",
+    "a": "Paris",
+    "b": "London",
+    "km": 340
+   },
+   {
+    "key": "Paris|København",
+    "a": "Paris",
+    "b": "København",
+    "km": 1030
+   },
+   {
+    "key": "Paris|Stockholm",
+    "a": "Paris",
+    "b": "Stockholm",
+    "km": 1540
+   },
+   {
+    "key": "Paris|Bergen",
+    "a": "Paris",
+    "b": "Bergen",
+    "km": 1300
+   },
+   {
+    "key": "Paris|Tromsø",
+    "a": "Paris",
+    "b": "Tromsø",
+    "km": 2480
+   },
+   {
+    "key": "Paris|Trondheim",
+    "a": "Paris",
+    "b": "Trondheim",
+    "km": 1690
+   },
+   {
+    "key": "Paris|Stavanger",
+    "a": "Paris",
+    "b": "Stavanger",
+    "km": 1150
+   },
+   {
+    "key": "Paris|Ålesund",
+    "a": "Paris",
+    "b": "Ålesund",
+    "km": 1530
+   },
+   {
+    "key": "Paris|Longyearbyen",
+    "a": "Paris",
+    "b": "Longyearbyen",
+    "km": 3310
+   },
+   {
+    "key": "Paris|Reine",
+    "a": "Paris",
+    "b": "Reine",
+    "km": 2200
+   },
+   {
+    "key": "Paris|Reykjavík",
+    "a": "Paris",
+    "b": "Reykjavík",
+    "km": 2230
+   },
+   {
+    "key": "Paris|Dubrovnik",
+    "a": "Paris",
+    "b": "Dubrovnik",
+    "km": 1400
+   },
+   {
+    "key": "Paris|Santorini (Oia)",
+    "a": "Paris",
+    "b": "Santorini (Oia)",
+    "km": 2320
+   },
+   {
+    "key": "Paris|Istanbul",
+    "a": "Paris",
+    "b": "Istanbul",
+    "km": 2260
+   },
+   {
+    "key": "Paris|Kairo",
+    "a": "Paris",
+    "b": "Kairo",
+    "km": 3210
+   },
+   {
+    "key": "Paris|Cape Town",
+    "a": "Paris",
+    "b": "Cape Town",
+    "km": 9340
+   },
+   {
+    "key": "Paris|Marrakech",
+    "a": "Paris",
+    "b": "Marrakech",
+    "km": 2100
+   },
+   {
+    "key": "Paris|Dubai",
+    "a": "Paris",
+    "b": "Dubai",
+    "km": 5250
+   },
+   {
+    "key": "Paris|Mumbai",
+    "a": "Paris",
+    "b": "Mumbai",
+    "km": 7010
+   },
+   {
+    "key": "Paris|Tokyo",
+    "a": "Paris",
+    "b": "Tokyo",
+    "km": 9720
+   },
+   {
+    "key": "Paris|Hongkong",
+    "a": "Paris",
+    "b": "Hongkong",
+    "km": 9630
+   },
+   {
+    "key": "Paris|Singapore",
+    "a": "Paris",
+    "b": "Singapore",
+    "km": 10740
+   },
+   {
+    "key": "Paris|Sydney",
+    "a": "Paris",
+    "b": "Sydney",
+    "km": 16960
+   },
+   {
+    "key": "Paris|New York (Manhattan)",
+    "a": "Paris",
+    "b": "New York (Manhattan)",
+    "km": 5830
+   },
+   {
+    "key": "Paris|San Francisco",
+    "a": "Paris",
+    "b": "San Francisco",
+    "km": 8950
+   },
+   {
+    "key": "Paris|Las Vegas",
+    "a": "Paris",
+    "b": "Las Vegas",
+    "km": 8740
+   },
+   {
+    "key": "Paris|Rio de Janeiro",
+    "a": "Paris",
+    "b": "Rio de Janeiro",
+    "km": 9170
+   },
+   {
+    "key": "Paris|Havanna",
+    "a": "Paris",
+    "b": "Havanna",
+    "km": 7720
+   },
+   {
+    "key": "Paris|Mexico by",
+    "a": "Paris",
+    "b": "Mexico by",
+    "km": 9200
+   },
+   {
+    "key": "Paris|Honolulu",
+    "a": "Paris",
+    "b": "Honolulu",
+    "km": 11970
+   },
+   {
+    "key": "Roma|Barcelona",
+    "a": "Roma",
+    "b": "Barcelona",
+    "km": 860
+   },
+   {
+    "key": "Roma|London",
+    "a": "Roma",
+    "b": "London",
+    "km": 1430
+   },
+   {
+    "key": "Roma|København",
+    "a": "Roma",
+    "b": "København",
+    "km": 1530
+   },
+   {
+    "key": "Roma|Stockholm",
+    "a": "Roma",
+    "b": "Stockholm",
+    "km": 1980
+   },
+   {
+    "key": "Roma|Bergen",
+    "a": "Roma",
+    "b": "Bergen",
+    "km": 2110
+   },
+   {
+    "key": "Roma|Tromsø",
+    "a": "Roma",
+    "b": "Tromsø",
+    "km": 3110
+   },
+   {
+    "key": "Roma|Trondheim",
+    "a": "Roma",
+    "b": "Trondheim",
+    "km": 2400
+   },
+   {
+    "key": "Roma|Stavanger",
+    "a": "Roma",
+    "b": "Stavanger",
+    "km": 1960
+   },
+   {
+    "key": "Roma|Ålesund",
+    "a": "Roma",
+    "b": "Ålesund",
+    "km": 2330
+   },
+   {
+    "key": "Roma|Longyearbyen",
+    "a": "Roma",
+    "b": "Longyearbyen",
+    "km": 4040
+   },
+   {
+    "key": "Roma|Reine",
+    "a": "Roma",
+    "b": "Reine",
+    "km": 2900
+   },
+   {
+    "key": "Roma|Reykjavík",
+    "a": "Roma",
+    "b": "Reykjavík",
+    "km": 3300
+   },
+   {
+    "key": "Roma|Dubrovnik",
+    "a": "Roma",
+    "b": "Dubrovnik",
+    "km": 470
+   },
+   {
+    "key": "Roma|Santorini (Oia)",
+    "a": "Roma",
+    "b": "Santorini (Oia)",
+    "km": 1260
+   },
+   {
+    "key": "Roma|Istanbul",
+    "a": "Roma",
+    "b": "Istanbul",
+    "km": 1380
+   },
+   {
+    "key": "Roma|Kairo",
+    "a": "Roma",
+    "b": "Kairo",
+    "km": 2130
+   },
+   {
+    "key": "Roma|Cape Town",
+    "a": "Roma",
+    "b": "Cape Town",
+    "km": 8450
+   },
+   {
+    "key": "Roma|Marrakech",
+    "a": "Roma",
+    "b": "Marrakech",
+    "km": 2140
+   },
+   {
+    "key": "Roma|Dubai",
+    "a": "Roma",
+    "b": "Dubai",
+    "km": 4320
+   },
+   {
+    "key": "Roma|Mumbai",
+    "a": "Roma",
+    "b": "Mumbai",
+    "km": 6180
+   },
+   {
+    "key": "Roma|Tokyo",
+    "a": "Roma",
+    "b": "Tokyo",
+    "km": 9860
+   },
+   {
+    "key": "Roma|Hongkong",
+    "a": "Roma",
+    "b": "Hongkong",
+    "km": 9280
+   },
+   {
+    "key": "Roma|Singapore",
+    "a": "Roma",
+    "b": "Singapore",
+    "km": 10030
+   },
+   {
+    "key": "Roma|Sydney",
+    "a": "Roma",
+    "b": "Sydney",
+    "km": 16320
+   },
+   {
+    "key": "Roma|New York (Manhattan)",
+    "a": "Roma",
+    "b": "New York (Manhattan)",
+    "km": 6880
+   },
+   {
+    "key": "Roma|San Francisco",
+    "a": "Roma",
+    "b": "San Francisco",
+    "km": 10050
+   },
+   {
+    "key": "Roma|Las Vegas",
+    "a": "Roma",
+    "b": "Las Vegas",
+    "km": 9840
+   },
+   {
+    "key": "Roma|Rio de Janeiro",
+    "a": "Roma",
+    "b": "Rio de Janeiro",
+    "km": 9200
+   },
+   {
+    "key": "Roma|Havanna",
+    "a": "Roma",
+    "b": "Havanna",
+    "km": 8690
+   },
+   {
+    "key": "Roma|Mexico by",
+    "a": "Roma",
+    "b": "Mexico by",
+    "km": 10240
+   },
+   {
+    "key": "Roma|Honolulu",
+    "a": "Roma",
+    "b": "Honolulu",
+    "km": 12920
+   },
+   {
+    "key": "Barcelona|London",
+    "a": "Barcelona",
+    "b": "London",
+    "km": 1140
+   },
+   {
+    "key": "Barcelona|København",
+    "a": "Barcelona",
+    "b": "København",
+    "km": 1760
+   },
+   {
+    "key": "Barcelona|Stockholm",
+    "a": "Barcelona",
+    "b": "Stockholm",
+    "km": 2280
+   },
+   {
+    "key": "Barcelona|Bergen",
+    "a": "Barcelona",
+    "b": "Bergen",
+    "km": 2120
+   },
+   {
+    "key": "Barcelona|Tromsø",
+    "a": "Barcelona",
+    "b": "Tromsø",
+    "km": 3290
+   },
+   {
+    "key": "Barcelona|Trondheim",
+    "a": "Barcelona",
+    "b": "Trondheim",
+    "km": 2510
+   },
+   {
+    "key": "Barcelona|Stavanger",
+    "a": "Barcelona",
+    "b": "Stavanger",
+    "km": 1970
+   },
+   {
+    "key": "Barcelona|Ålesund",
+    "a": "Barcelona",
+    "b": "Ålesund",
+    "km": 2360
+   },
+   {
+    "key": "Barcelona|Longyearbyen",
+    "a": "Barcelona",
+    "b": "Longyearbyen",
+    "km": 4140
+   },
+   {
+    "key": "Barcelona|Reine",
+    "a": "Barcelona",
+    "b": "Reine",
+    "km": 3020
+   },
+   {
+    "key": "Barcelona|Reykjavík",
+    "a": "Barcelona",
+    "b": "Reykjavík",
+    "km": 2970
+   },
+   {
+    "key": "Barcelona|Dubrovnik",
+    "a": "Barcelona",
+    "b": "Dubrovnik",
+    "km": 1320
+   },
+   {
+    "key": "Barcelona|Santorini (Oia)",
+    "a": "Barcelona",
+    "b": "Santorini (Oia)",
+    "km": 2070
+   },
+   {
+    "key": "Barcelona|Istanbul",
+    "a": "Barcelona",
+    "b": "Istanbul",
+    "km": 2230
+   },
+   {
+    "key": "Barcelona|Kairo",
+    "a": "Barcelona",
+    "b": "Kairo",
+    "km": 2890
+   },
+   {
+    "key": "Barcelona|Cape Town",
+    "a": "Barcelona",
+    "b": "Cape Town",
+    "km": 8540
+   },
+   {
+    "key": "Barcelona|Marrakech",
+    "a": "Barcelona",
+    "b": "Marrakech",
+    "km": 1410
+   },
+   {
+    "key": "Barcelona|Dubai",
+    "a": "Barcelona",
+    "b": "Dubai",
+    "km": 5160
+   },
+   {
+    "key": "Barcelona|Mumbai",
+    "a": "Barcelona",
+    "b": "Mumbai",
+    "km": 7030
+   },
+   {
+    "key": "Barcelona|Tokyo",
+    "a": "Barcelona",
+    "b": "Tokyo",
+    "km": 10420
+   },
+   {
+    "key": "Barcelona|Hongkong",
+    "a": "Barcelona",
+    "b": "Hongkong",
+    "km": 10070
+   },
+   {
+    "key": "Barcelona|Singapore",
+    "a": "Barcelona",
+    "b": "Singapore",
+    "km": 10880
+   },
+   {
+    "key": "Barcelona|Sydney",
+    "a": "Barcelona",
+    "b": "Sydney",
+    "km": 17180
+   },
+   {
+    "key": "Barcelona|New York (Manhattan)",
+    "a": "Barcelona",
+    "b": "New York (Manhattan)",
+    "km": 6160
+   },
+   {
+    "key": "Barcelona|San Francisco",
+    "a": "Barcelona",
+    "b": "San Francisco",
+    "km": 9570
+   },
+   {
+    "key": "Barcelona|Las Vegas",
+    "a": "Barcelona",
+    "b": "Las Vegas",
+    "km": 9300
+   },
+   {
+    "key": "Barcelona|Rio de Janeiro",
+    "a": "Barcelona",
+    "b": "Rio de Janeiro",
+    "km": 8550
+   },
+   {
+    "key": "Barcelona|Havanna",
+    "a": "Barcelona",
+    "b": "Havanna",
+    "km": 7890
+   },
+   {
+    "key": "Barcelona|Mexico by",
+    "a": "Barcelona",
+    "b": "Mexico by",
+    "km": 9490
+   },
+   {
+    "key": "Barcelona|Honolulu",
+    "a": "Barcelona",
+    "b": "Honolulu",
+    "km": 12750
+   },
+   {
+    "key": "London|København",
+    "a": "London",
+    "b": "København",
+    "km": 960
+   },
+   {
+    "key": "London|Stockholm",
+    "a": "London",
+    "b": "Stockholm",
+    "km": 1430
+   },
+   {
+    "key": "London|Bergen",
+    "a": "London",
+    "b": "Bergen",
+    "km": 1040
+   },
+   {
+    "key": "London|Tromsø",
+    "a": "London",
+    "b": "Tromsø",
+    "km": 2250
+   },
+   {
+    "key": "London|Trondheim",
+    "a": "London",
+    "b": "Trondheim",
+    "km": 1460
+   },
+   {
+    "key": "London|Stavanger",
+    "a": "London",
+    "b": "Stavanger",
+    "km": 910
+   },
+   {
+    "key": "London|Ålesund",
+    "a": "London",
+    "b": "Ålesund",
+    "km": 1280
+   },
+   {
+    "key": "London|Longyearbyen",
+    "a": "London",
+    "b": "Longyearbyen",
+    "km": 3040
+   },
+   {
+    "key": "London|Reine",
+    "a": "London",
+    "b": "Reine",
+    "km": 1960
+   },
+   {
+    "key": "London|Reykjavík",
+    "a": "London",
+    "b": "Reykjavík",
+    "km": 1890
+   },
+   {
+    "key": "London|Dubrovnik",
+    "a": "London",
+    "b": "Dubrovnik",
+    "km": 1690
+   },
+   {
+    "key": "London|Santorini (Oia)",
+    "a": "London",
+    "b": "Santorini (Oia)",
+    "km": 2610
+   },
+   {
+    "key": "London|Istanbul",
+    "a": "London",
+    "b": "Istanbul",
+    "km": 2500
+   },
+   {
+    "key": "London|Kairo",
+    "a": "London",
+    "b": "Kairo",
+    "km": 3510
+   },
+   {
+    "key": "London|Cape Town",
+    "a": "London",
+    "b": "Cape Town",
+    "km": 9670
+   },
+   {
+    "key": "London|Marrakech",
+    "a": "London",
+    "b": "Marrakech",
+    "km": 2300
+   },
+   {
+    "key": "London|Dubai",
+    "a": "London",
+    "b": "Dubai",
+    "km": 5470
+   },
+   {
+    "key": "London|Mumbai",
+    "a": "London",
+    "b": "Mumbai",
+    "km": 7190
+   },
+   {
+    "key": "London|Tokyo",
+    "a": "London",
+    "b": "Tokyo",
+    "km": 9560
+   },
+   {
+    "key": "London|Hongkong",
+    "a": "London",
+    "b": "Hongkong",
+    "km": 9630
+   },
+   {
+    "key": "London|Singapore",
+    "a": "London",
+    "b": "Singapore",
+    "km": 10860
+   },
+   {
+    "key": "London|Sydney",
+    "a": "London",
+    "b": "Sydney",
+    "km": 16990
+   },
+   {
+    "key": "London|New York (Manhattan)",
+    "a": "London",
+    "b": "New York (Manhattan)",
+    "km": 5570
+   },
+   {
+    "key": "London|San Francisco",
+    "a": "London",
+    "b": "San Francisco",
+    "km": 8620
+   },
+   {
+    "key": "London|Las Vegas",
+    "a": "London",
+    "b": "Las Vegas",
+    "km": 8410
+   },
+   {
+    "key": "London|Rio de Janeiro",
+    "a": "London",
+    "b": "Rio de Janeiro",
+    "km": 9280
+   },
+   {
+    "key": "London|Havanna",
+    "a": "London",
+    "b": "Havanna",
+    "km": 7490
+   },
+   {
+    "key": "London|Mexico by",
+    "a": "London",
+    "b": "Mexico by",
+    "km": 8930
+   },
+   {
+    "key": "London|Honolulu",
+    "a": "London",
+    "b": "Honolulu",
+    "km": 11630
+   },
+   {
+    "key": "København|Stockholm",
+    "a": "København",
+    "b": "Stockholm",
+    "km": 520
+   },
+   {
+    "key": "København|Bergen",
+    "a": "København",
+    "b": "Bergen",
+    "km": 680
+   },
+   {
+    "key": "København|Tromsø",
+    "a": "København",
+    "b": "Tromsø",
+    "km": 1590
+   },
+   {
+    "key": "København|Trondheim",
+    "a": "København",
+    "b": "Trondheim",
+    "km": 870
+   },
+   {
+    "key": "København|Stavanger",
+    "a": "København",
+    "b": "Stavanger",
+    "km": 550
+   },
+   {
+    "key": "København|Ålesund",
+    "a": "København",
+    "b": "Ålesund",
+    "km": 840
+   },
+   {
+    "key": "København|Longyearbyen",
+    "a": "København",
+    "b": "Longyearbyen",
+    "km": 2510
+   },
+   {
+    "key": "København|Reine",
+    "a": "København",
+    "b": "Reine",
+    "km": 1360
+   },
+   {
+    "key": "København|Reykjavík",
+    "a": "København",
+    "b": "Reykjavík",
+    "km": 2110
+   },
+   {
+    "key": "København|Dubrovnik",
+    "a": "København",
+    "b": "Dubrovnik",
+    "km": 1500
+   },
+   {
+    "key": "København|Santorini (Oia)",
+    "a": "København",
+    "b": "Santorini (Oia)",
+    "km": 2350
+   },
+   {
+    "key": "København|Istanbul",
+    "a": "København",
+    "b": "Istanbul",
+    "km": 2020
+   },
+   {
+    "key": "København|Kairo",
+    "a": "København",
+    "b": "Kairo",
+    "km": 3210
+   },
+   {
+    "key": "København|Cape Town",
+    "a": "København",
+    "b": "Cape Town",
+    "km": 9980
+   },
+   {
+    "key": "København|Marrakech",
+    "a": "København",
+    "b": "Marrakech",
+    "km": 3120
+   },
+   {
+    "key": "København|Dubai",
+    "a": "København",
+    "b": "Dubai",
+    "km": 4830
+   },
+   {
+    "key": "København|Mumbai",
+    "a": "København",
+    "b": "Mumbai",
+    "km": 6420
+   },
+   {
+    "key": "København|Tokyo",
+    "a": "København",
+    "b": "Tokyo",
+    "km": 8690
+   },
+   {
+    "key": "København|Hongkong",
+    "a": "København",
+    "b": "Hongkong",
+    "km": 8670
+   },
+   {
+    "key": "København|Singapore",
+    "a": "København",
+    "b": "Singapore",
+    "km": 9970
+   },
+   {
+    "key": "København|Sydney",
+    "a": "København",
+    "b": "Sydney",
+    "km": 16040
+   },
+   {
+    "key": "København|New York (Manhattan)",
+    "a": "København",
+    "b": "New York (Manhattan)",
+    "km": 6180
+   },
+   {
+    "key": "København|San Francisco",
+    "a": "København",
+    "b": "San Francisco",
+    "km": 8780
+   },
+   {
+    "key": "København|Las Vegas",
+    "a": "København",
+    "b": "Las Vegas",
+    "km": 8670
+   },
+   {
+    "key": "København|Rio de Janeiro",
+    "a": "København",
+    "b": "Rio de Janeiro",
+    "km": 10200
+   },
+   {
+    "key": "København|Havanna",
+    "a": "København",
+    "b": "Havanna",
+    "km": 8200
+   },
+   {
+    "key": "København|Mexico by",
+    "a": "København",
+    "b": "Mexico by",
+    "km": 9510
+   },
+   {
+    "key": "København|Honolulu",
+    "a": "København",
+    "b": "Honolulu",
+    "km": 11410
+   },
+   {
+    "key": "Stockholm|Bergen",
+    "a": "Stockholm",
+    "b": "Bergen",
+    "km": 720
+   },
+   {
+    "key": "Stockholm|Tromsø",
+    "a": "Stockholm",
+    "b": "Tromsø",
+    "km": 1150
+   },
+   {
+    "key": "Stockholm|Trondheim",
+    "a": "Stockholm",
+    "b": "Trondheim",
+    "km": 610
+   },
+   {
+    "key": "Stockholm|Stavanger",
+    "a": "Stockholm",
+    "b": "Stavanger",
+    "km": 700
+   },
+   {
+    "key": "Stockholm|Ålesund",
+    "a": "Stockholm",
+    "b": "Ålesund",
+    "km": 730
+   },
+   {
+    "key": "Stockholm|Longyearbyen",
+    "a": "Stockholm",
+    "b": "Longyearbyen",
+    "km": 2100
+   },
+   {
+    "key": "Stockholm|Reine",
+    "a": "Stockholm",
+    "b": "Reine",
+    "km": 990
+   },
+   {
+    "key": "Stockholm|Reykjavík",
+    "a": "Stockholm",
+    "b": "Reykjavík",
+    "km": 2130
+   },
+   {
+    "key": "Stockholm|Dubrovnik",
+    "a": "Stockholm",
+    "b": "Dubrovnik",
+    "km": 1860
+   },
+   {
+    "key": "Stockholm|Santorini (Oia)",
+    "a": "Stockholm",
+    "b": "Santorini (Oia)",
+    "km": 2600
+   },
+   {
+    "key": "Stockholm|Istanbul",
+    "a": "Stockholm",
+    "b": "Istanbul",
+    "km": 2170
+   },
+   {
+    "key": "Stockholm|Kairo",
+    "a": "Stockholm",
+    "b": "Kairo",
+    "km": 3400
+   },
+   {
+    "key": "Stockholm|Cape Town",
+    "a": "Stockholm",
+    "b": "Cape Town",
+    "km": 10370
+   },
+   {
+    "key": "Stockholm|Marrakech",
+    "a": "Stockholm",
+    "b": "Marrakech",
+    "km": 3640
+   },
+   {
+    "key": "Stockholm|Dubai",
+    "a": "Stockholm",
+    "b": "Dubai",
+    "km": 4760
+   },
+   {
+    "key": "Stockholm|Mumbai",
+    "a": "Stockholm",
+    "b": "Mumbai",
+    "km": 6230
+   },
+   {
+    "key": "Stockholm|Tokyo",
+    "a": "Stockholm",
+    "b": "Tokyo",
+    "km": 8170
+   },
+   {
+    "key": "Stockholm|Hongkong",
+    "a": "Stockholm",
+    "b": "Hongkong",
+    "km": 8230
+   },
+   {
+    "key": "Stockholm|Singapore",
+    "a": "Stockholm",
+    "b": "Singapore",
+    "km": 9650
+   },
+   {
+    "key": "Stockholm|Sydney",
+    "a": "Stockholm",
+    "b": "Sydney",
+    "km": 15600
+   },
+   {
+    "key": "Stockholm|New York (Manhattan)",
+    "a": "Stockholm",
+    "b": "New York (Manhattan)",
+    "km": 6320
+   },
+   {
+    "key": "Stockholm|San Francisco",
+    "a": "Stockholm",
+    "b": "San Francisco",
+    "km": 8620
+   },
+   {
+    "key": "Stockholm|Las Vegas",
+    "a": "Stockholm",
+    "b": "Las Vegas",
+    "km": 8560
+   },
+   {
+    "key": "Stockholm|Rio de Janeiro",
+    "a": "Stockholm",
+    "b": "Rio de Janeiro",
+    "km": 10710
+   },
+   {
+    "key": "Stockholm|Havanna",
+    "a": "Stockholm",
+    "b": "Havanna",
+    "km": 8380
+   },
+   {
+    "key": "Stockholm|Mexico by",
+    "a": "Stockholm",
+    "b": "Mexico by",
+    "km": 9590
+   },
+   {
+    "key": "Stockholm|Honolulu",
+    "a": "Stockholm",
+    "b": "Honolulu",
+    "km": 11040
+   },
+   {
+    "key": "Bergen|Tromsø",
+    "a": "Bergen",
+    "b": "Tromsø",
+    "km": 1210
+   },
+   {
+    "key": "Bergen|Trondheim",
+    "a": "Bergen",
+    "b": "Trondheim",
+    "km": 430
+   },
+   {
+    "key": "Bergen|Stavanger",
+    "a": "Bergen",
+    "b": "Stavanger",
+    "km": 160
+   },
+   {
+    "key": "Bergen|Ålesund",
+    "a": "Bergen",
+    "b": "Ålesund",
+    "km": 240
+   },
+   {
+    "key": "Bergen|Longyearbyen",
+    "a": "Bergen",
+    "b": "Longyearbyen",
+    "km": 2020
+   },
+   {
+    "key": "Bergen|Reine",
+    "a": "Bergen",
+    "b": "Reine",
+    "km": 920
+   },
+   {
+    "key": "Bergen|Reykjavík",
+    "a": "Bergen",
+    "b": "Reykjavík",
+    "km": 1460
+   },
+   {
+    "key": "Bergen|Dubrovnik",
+    "a": "Bergen",
+    "b": "Dubrovnik",
+    "km": 2150
+   },
+   {
+    "key": "Bergen|Santorini (Oia)",
+    "a": "Bergen",
+    "b": "Santorini (Oia)",
+    "km": 3020
+   },
+   {
+    "key": "Bergen|Istanbul",
+    "a": "Bergen",
+    "b": "Istanbul",
+    "km": 2690
+   },
+   {
+    "key": "Bergen|Kairo",
+    "a": "Bergen",
+    "b": "Kairo",
+    "km": 3880
+   },
+   {
+    "key": "Bergen|Cape Town",
+    "a": "Bergen",
+    "b": "Cape Town",
+    "km": 10560
+   },
+   {
+    "key": "Bergen|Marrakech",
+    "a": "Bergen",
+    "b": "Marrakech",
+    "km": 3340
+   },
+   {
+    "key": "Bergen|Dubai",
+    "a": "Bergen",
+    "b": "Dubai",
+    "km": 5430
+   },
+   {
+    "key": "Bergen|Mumbai",
+    "a": "Bergen",
+    "b": "Mumbai",
+    "km": 6940
+   },
+   {
+    "key": "Bergen|Tokyo",
+    "a": "Bergen",
+    "b": "Tokyo",
+    "km": 8550
+   },
+   {
+    "key": "Bergen|Hongkong",
+    "a": "Bergen",
+    "b": "Hongkong",
+    "km": 8840
+   },
+   {
+    "key": "Bergen|Singapore",
+    "a": "Bergen",
+    "b": "Singapore",
+    "km": 10350
+   },
+   {
+    "key": "Bergen|Sydney",
+    "a": "Bergen",
+    "b": "Sydney",
+    "km": 16180
+   },
+   {
+    "key": "Bergen|New York (Manhattan)",
+    "a": "Bergen",
+    "b": "New York (Manhattan)",
+    "km": 5610
+   },
+   {
+    "key": "Bergen|San Francisco",
+    "a": "Bergen",
+    "b": "San Francisco",
+    "km": 8110
+   },
+   {
+    "key": "Bergen|Las Vegas",
+    "a": "Bergen",
+    "b": "Las Vegas",
+    "km": 8000
+   },
+   {
+    "key": "Bergen|Rio de Janeiro",
+    "a": "Bergen",
+    "b": "Rio de Janeiro",
+    "km": 10250
+   },
+   {
+    "key": "Bergen|Havanna",
+    "a": "Bergen",
+    "b": "Havanna",
+    "km": 7660
+   },
+   {
+    "key": "Bergen|Mexico by",
+    "a": "Bergen",
+    "b": "Mexico by",
+    "km": 8900
+   },
+   {
+    "key": "Bergen|Honolulu",
+    "a": "Bergen",
+    "b": "Honolulu",
+    "km": 10810
+   },
+   {
+    "key": "Tromsø|Trondheim",
+    "a": "Tromsø",
+    "b": "Trondheim",
+    "km": 790
+   },
+   {
+    "key": "Tromsø|Stavanger",
+    "a": "Tromsø",
+    "b": "Stavanger",
+    "km": 1340
+   },
+   {
+    "key": "Tromsø|Ålesund",
+    "a": "Tromsø",
+    "b": "Ålesund",
+    "km": 980
+   },
+   {
+    "key": "Tromsø|Longyearbyen",
+    "a": "Tromsø",
+    "b": "Longyearbyen",
+    "km": 960
+   },
+   {
+    "key": "Tromsø|Reine",
+    "a": "Tromsø",
+    "b": "Reine",
+    "km": 300
+   },
+   {
+    "key": "Tromsø|Reykjavík",
+    "a": "Tromsø",
+    "b": "Reykjavík",
+    "km": 1840
+   },
+   {
+    "key": "Tromsø|Dubrovnik",
+    "a": "Tromsø",
+    "b": "Dubrovnik",
+    "km": 3000
+   },
+   {
+    "key": "Tromsø|Santorini (Oia)",
+    "a": "Tromsø",
+    "b": "Santorini (Oia)",
+    "km": 3710
+   },
+   {
+    "key": "Tromsø|Istanbul",
+    "a": "Tromsø",
+    "b": "Istanbul",
+    "km": 3240
+   },
+   {
+    "key": "Tromsø|Kairo",
+    "a": "Tromsø",
+    "b": "Kairo",
+    "km": 4470
+   },
+   {
+    "key": "Tromsø|Cape Town",
+    "a": "Tromsø",
+    "b": "Cape Town",
+    "km": 11520
+   },
+   {
+    "key": "Tromsø|Marrakech",
+    "a": "Tromsø",
+    "b": "Marrakech",
+    "km": 4550
+   },
+   {
+    "key": "Tromsø|Dubai",
+    "a": "Tromsø",
+    "b": "Dubai",
+    "km": 5480
+   },
+   {
+    "key": "Tromsø|Mumbai",
+    "a": "Tromsø",
+    "b": "Mumbai",
+    "km": 6670
+   },
+   {
+    "key": "Tromsø|Tokyo",
+    "a": "Tromsø",
+    "b": "Tokyo",
+    "km": 7370
+   },
+   {
+    "key": "Tromsø|Hongkong",
+    "a": "Tromsø",
+    "b": "Hongkong",
+    "km": 7890
+   },
+   {
+    "key": "Tromsø|Singapore",
+    "a": "Tromsø",
+    "b": "Singapore",
+    "km": 9680
+   },
+   {
+    "key": "Tromsø|Sydney",
+    "a": "Tromsø",
+    "b": "Sydney",
+    "km": 15100
+   },
+   {
+    "key": "Tromsø|New York (Manhattan)",
+    "a": "Tromsø",
+    "b": "New York (Manhattan)",
+    "km": 5920
+   },
+   {
+    "key": "Tromsø|San Francisco",
+    "a": "Tromsø",
+    "b": "San Francisco",
+    "km": 7660
+   },
+   {
+    "key": "Tromsø|Las Vegas",
+    "a": "Tromsø",
+    "b": "Las Vegas",
+    "km": 7680
+   },
+   {
+    "key": "Tromsø|Rio de Janeiro",
+    "a": "Tromsø",
+    "b": "Rio de Janeiro",
+    "km": 11400
+   },
+   {
+    "key": "Tromsø|Havanna",
+    "a": "Tromsø",
+    "b": "Havanna",
+    "km": 8030
+   },
+   {
+    "key": "Tromsø|Mexico by",
+    "a": "Tromsø",
+    "b": "Mexico by",
+    "km": 9000
+   },
+   {
+    "key": "Tromsø|Honolulu",
+    "a": "Tromsø",
+    "b": "Honolulu",
+    "km": 9900
+   },
+   {
+    "key": "Trondheim|Stavanger",
+    "a": "Trondheim",
+    "b": "Stavanger",
+    "km": 550
+   },
+   {
+    "key": "Trondheim|Ålesund",
+    "a": "Trondheim",
+    "b": "Ålesund",
+    "km": 240
+   },
+   {
+    "key": "Trondheim|Longyearbyen",
+    "a": "Trondheim",
+    "b": "Longyearbyen",
+    "km": 1650
+   },
+   {
+    "key": "Trondheim|Reine",
+    "a": "Trondheim",
+    "b": "Reine",
+    "km": 520
+   },
+   {
+    "key": "Trondheim|Reykjavík",
+    "a": "Trondheim",
+    "b": "Reykjavík",
+    "km": 1570
+   },
+   {
+    "key": "Trondheim|Dubrovnik",
+    "a": "Trondheim",
+    "b": "Dubrovnik",
+    "km": 2360
+   },
+   {
+    "key": "Trondheim|Santorini (Oia)",
+    "a": "Trondheim",
+    "b": "Santorini (Oia)",
+    "km": 3170
+   },
+   {
+    "key": "Trondheim|Istanbul",
+    "a": "Trondheim",
+    "b": "Istanbul",
+    "km": 2770
+   },
+   {
+    "key": "Trondheim|Kairo",
+    "a": "Trondheim",
+    "b": "Kairo",
+    "km": 4000
+   },
+   {
+    "key": "Trondheim|Cape Town",
+    "a": "Trondheim",
+    "b": "Cape Town",
+    "km": 10850
+   },
+   {
+    "key": "Trondheim|Marrakech",
+    "a": "Trondheim",
+    "b": "Marrakech",
+    "km": 3760
+   },
+   {
+    "key": "Trondheim|Dubai",
+    "a": "Trondheim",
+    "b": "Dubai",
+    "km": 5350
+   },
+   {
+    "key": "Trondheim|Mumbai",
+    "a": "Trondheim",
+    "b": "Mumbai",
+    "km": 6760
+   },
+   {
+    "key": "Trondheim|Tokyo",
+    "a": "Trondheim",
+    "b": "Tokyo",
+    "km": 8130
+   },
+   {
+    "key": "Trondheim|Hongkong",
+    "a": "Trondheim",
+    "b": "Hongkong",
+    "km": 8460
+   },
+   {
+    "key": "Trondheim|Singapore",
+    "a": "Trondheim",
+    "b": "Singapore",
+    "km": 10050
+   },
+   {
+    "key": "Trondheim|Sydney",
+    "a": "Trondheim",
+    "b": "Sydney",
+    "km": 15770
+   },
+   {
+    "key": "Trondheim|New York (Manhattan)",
+    "a": "Trondheim",
+    "b": "New York (Manhattan)",
+    "km": 5770
+   },
+   {
+    "key": "Trondheim|San Francisco",
+    "a": "Trondheim",
+    "b": "San Francisco",
+    "km": 8020
+   },
+   {
+    "key": "Trondheim|Las Vegas",
+    "a": "Trondheim",
+    "b": "Las Vegas",
+    "km": 7950
+   },
+   {
+    "key": "Trondheim|Rio de Janeiro",
+    "a": "Trondheim",
+    "b": "Rio de Janeiro",
+    "km": 10670
+   },
+   {
+    "key": "Trondheim|Havanna",
+    "a": "Trondheim",
+    "b": "Havanna",
+    "km": 7850
+   },
+   {
+    "key": "Trondheim|Mexico by",
+    "a": "Trondheim",
+    "b": "Mexico by",
+    "km": 9010
+   },
+   {
+    "key": "Trondheim|Honolulu",
+    "a": "Trondheim",
+    "b": "Honolulu",
+    "km": 10540
+   },
+   {
+    "key": "Stavanger|Ålesund",
+    "a": "Stavanger",
+    "b": "Ålesund",
+    "km": 390
+   },
+   {
+    "key": "Stavanger|Longyearbyen",
+    "a": "Stavanger",
+    "b": "Longyearbyen",
+    "km": 2170
+   },
+   {
+    "key": "Stavanger|Reine",
+    "a": "Stavanger",
+    "b": "Reine",
+    "km": 1060
+   },
+   {
+    "key": "Stavanger|Reykjavík",
+    "a": "Stavanger",
+    "b": "Reykjavík",
+    "km": 1560
+   },
+   {
+    "key": "Stavanger|Dubrovnik",
+    "a": "Stavanger",
+    "b": "Dubrovnik",
+    "km": 2010
+   },
+   {
+    "key": "Stavanger|Santorini (Oia)",
+    "a": "Stavanger",
+    "b": "Santorini (Oia)",
+    "km": 2880
+   },
+   {
+    "key": "Stavanger|Istanbul",
+    "a": "Stavanger",
+    "b": "Istanbul",
+    "km": 2570
+   },
+   {
+    "key": "Stavanger|Kairo",
+    "a": "Stavanger",
+    "b": "Kairo",
+    "km": 3750
+   },
+   {
+    "key": "Stavanger|Cape Town",
+    "a": "Stavanger",
+    "b": "Cape Town",
+    "km": 10400
+   },
+   {
+    "key": "Stavanger|Marrakech",
+    "a": "Stavanger",
+    "b": "Marrakech",
+    "km": 3210
+   },
+   {
+    "key": "Stavanger|Dubai",
+    "a": "Stavanger",
+    "b": "Dubai",
+    "km": 5350
+   },
+   {
+    "key": "Stavanger|Mumbai",
+    "a": "Stavanger",
+    "b": "Mumbai",
+    "km": 6900
+   },
+   {
+    "key": "Stavanger|Tokyo",
+    "a": "Stavanger",
+    "b": "Tokyo",
+    "km": 8670
+   },
+   {
+    "key": "Stavanger|Hongkong",
+    "a": "Stavanger",
+    "b": "Hongkong",
+    "km": 8890
+   },
+   {
+    "key": "Stavanger|Singapore",
+    "a": "Stavanger",
+    "b": "Singapore",
+    "km": 10350
+   },
+   {
+    "key": "Stavanger|Sydney",
+    "a": "Stavanger",
+    "b": "Sydney",
+    "km": 16250
+   },
+   {
+    "key": "Stavanger|New York (Manhattan)",
+    "a": "Stavanger",
+    "b": "New York (Manhattan)",
+    "km": 5670
+   },
+   {
+    "key": "Stavanger|San Francisco",
+    "a": "Stavanger",
+    "b": "San Francisco",
+    "km": 8240
+   },
+   {
+    "key": "Stavanger|Las Vegas",
+    "a": "Stavanger",
+    "b": "Las Vegas",
+    "km": 8130
+   },
+   {
+    "key": "Stavanger|Rio de Janeiro",
+    "a": "Stavanger",
+    "b": "Rio de Janeiro",
+    "km": 10150
+   },
+   {
+    "key": "Stavanger|Havanna",
+    "a": "Stavanger",
+    "b": "Havanna",
+    "km": 7710
+   },
+   {
+    "key": "Stavanger|Mexico by",
+    "a": "Stavanger",
+    "b": "Mexico by",
+    "km": 8980
+   },
+   {
+    "key": "Stavanger|Honolulu",
+    "a": "Stavanger",
+    "b": "Honolulu",
+    "km": 10970
+   },
+   {
+    "key": "Ålesund|Longyearbyen",
+    "a": "Ålesund",
+    "b": "Longyearbyen",
+    "km": 1780
+   },
+   {
+    "key": "Ålesund|Reine",
+    "a": "Ålesund",
+    "b": "Reine",
+    "km": 690
+   },
+   {
+    "key": "Ålesund|Reykjavík",
+    "a": "Ålesund",
+    "b": "Reykjavík",
+    "km": 1400
+   },
+   {
+    "key": "Ålesund|Dubrovnik",
+    "a": "Ålesund",
+    "b": "Dubrovnik",
+    "km": 2340
+   },
+   {
+    "key": "Ålesund|Santorini (Oia)",
+    "a": "Ålesund",
+    "b": "Santorini (Oia)",
+    "km": 3180
+   },
+   {
+    "key": "Ålesund|Istanbul",
+    "a": "Ålesund",
+    "b": "Istanbul",
+    "km": 2820
+   },
+   {
+    "key": "Ålesund|Kairo",
+    "a": "Ålesund",
+    "b": "Kairo",
+    "km": 4030
+   },
+   {
+    "key": "Ålesund|Cape Town",
+    "a": "Ålesund",
+    "b": "Cape Town",
+    "km": 10780
+   },
+   {
+    "key": "Ålesund|Marrakech",
+    "a": "Ålesund",
+    "b": "Marrakech",
+    "km": 3570
+   },
+   {
+    "key": "Ålesund|Dubai",
+    "a": "Ålesund",
+    "b": "Dubai",
+    "km": 5490
+   },
+   {
+    "key": "Ålesund|Mumbai",
+    "a": "Ålesund",
+    "b": "Mumbai",
+    "km": 6950
+   },
+   {
+    "key": "Ålesund|Tokyo",
+    "a": "Ålesund",
+    "b": "Tokyo",
+    "km": 8340
+   },
+   {
+    "key": "Ålesund|Hongkong",
+    "a": "Ålesund",
+    "b": "Hongkong",
+    "km": 8700
+   },
+   {
+    "key": "Ålesund|Singapore",
+    "a": "Ålesund",
+    "b": "Singapore",
+    "km": 10280
+   },
+   {
+    "key": "Ålesund|Sydney",
+    "a": "Ålesund",
+    "b": "Sydney",
+    "km": 16010
+   },
+   {
+    "key": "Ålesund|New York (Manhattan)",
+    "a": "Ålesund",
+    "b": "New York (Manhattan)",
+    "km": 5590
+   },
+   {
+    "key": "Ålesund|San Francisco",
+    "a": "Ålesund",
+    "b": "San Francisco",
+    "km": 7960
+   },
+   {
+    "key": "Ålesund|Las Vegas",
+    "a": "Ålesund",
+    "b": "Las Vegas",
+    "km": 7870
+   },
+   {
+    "key": "Ålesund|Rio de Janeiro",
+    "a": "Ålesund",
+    "b": "Rio de Janeiro",
+    "km": 10450
+   },
+   {
+    "key": "Ålesund|Havanna",
+    "a": "Ålesund",
+    "b": "Havanna",
+    "km": 7660
+   },
+   {
+    "key": "Ålesund|Mexico by",
+    "a": "Ålesund",
+    "b": "Mexico by",
+    "km": 8850
+   },
+   {
+    "key": "Ålesund|Honolulu",
+    "a": "Ålesund",
+    "b": "Honolulu",
+    "km": 10600
+   },
+   {
+    "key": "Longyearbyen|Reine",
+    "a": "Longyearbyen",
+    "b": "Reine",
+    "km": 1150
+   },
+   {
+    "key": "Longyearbyen|Reykjavík",
+    "a": "Longyearbyen",
+    "b": "Reykjavík",
+    "km": 1990
+   },
+   {
+    "key": "Longyearbyen|Dubrovnik",
+    "a": "Longyearbyen",
+    "b": "Dubrovnik",
+    "km": 3960
+   },
+   {
+    "key": "Longyearbyen|Santorini (Oia)",
+    "a": "Longyearbyen",
+    "b": "Santorini (Oia)",
+    "km": 4670
+   },
+   {
+    "key": "Longyearbyen|Istanbul",
+    "a": "Longyearbyen",
+    "b": "Istanbul",
+    "km": 4180
+   },
+   {
+    "key": "Longyearbyen|Kairo",
+    "a": "Longyearbyen",
+    "b": "Kairo",
+    "km": 5410
+   },
+   {
+    "key": "Longyearbyen|Cape Town",
+    "a": "Longyearbyen",
+    "b": "Cape Town",
+    "km": 12470
+   },
+   {
+    "key": "Longyearbyen|Marrakech",
+    "a": "Longyearbyen",
+    "b": "Marrakech",
+    "km": 5310
+   },
+   {
+    "key": "Longyearbyen|Dubai",
+    "a": "Longyearbyen",
+    "b": "Dubai",
+    "km": 6230
+   },
+   {
+    "key": "Longyearbyen|Mumbai",
+    "a": "Longyearbyen",
+    "b": "Mumbai",
+    "km": 7220
+   },
+   {
+    "key": "Longyearbyen|Tokyo",
+    "a": "Longyearbyen",
+    "b": "Tokyo",
+    "km": 6830
+   },
+   {
+    "key": "Longyearbyen|Hongkong",
+    "a": "Longyearbyen",
+    "b": "Hongkong",
+    "km": 7780
+   },
+   {
+    "key": "Longyearbyen|Singapore",
+    "a": "Longyearbyen",
+    "b": "Singapore",
+    "km": 9830
+   },
+   {
+    "key": "Longyearbyen|Sydney",
+    "a": "Longyearbyen",
+    "b": "Sydney",
+    "km": 14660
+   },
+   {
+    "key": "Longyearbyen|New York (Manhattan)",
+    "a": "Longyearbyen",
+    "b": "New York (Manhattan)",
+    "km": 5580
+   },
+   {
+    "key": "Longyearbyen|San Francisco",
+    "a": "Longyearbyen",
+    "b": "San Francisco",
+    "km": 6820
+   },
+   {
+    "key": "Longyearbyen|Las Vegas",
+    "a": "Longyearbyen",
+    "b": "Las Vegas",
+    "km": 6900
+   },
+   {
+    "key": "Longyearbyen|Rio de Janeiro",
+    "a": "Longyearbyen",
+    "b": "Rio de Janeiro",
+    "km": 11850
+   },
+   {
+    "key": "Longyearbyen|Havanna",
+    "a": "Longyearbyen",
+    "b": "Havanna",
+    "km": 7670
+   },
+   {
+    "key": "Longyearbyen|Mexico by",
+    "a": "Longyearbyen",
+    "b": "Mexico by",
+    "km": 8430
+   },
+   {
+    "key": "Longyearbyen|Honolulu",
+    "a": "Longyearbyen",
+    "b": "Honolulu",
+    "km": 8940
+   },
+   {
+    "key": "Reine|Reykjavík",
+    "a": "Reine",
+    "b": "Reykjavík",
+    "km": 1610
+   },
+   {
+    "key": "Reine|Dubrovnik",
+    "a": "Reine",
+    "b": "Dubrovnik",
+    "km": 2830
+   },
+   {
+    "key": "Reine|Santorini (Oia)",
+    "a": "Reine",
+    "b": "Santorini (Oia)",
+    "km": 3580
+   },
+   {
+    "key": "Reine|Istanbul",
+    "a": "Reine",
+    "b": "Istanbul",
+    "km": 3140
+   },
+   {
+    "key": "Reine|Kairo",
+    "a": "Reine",
+    "b": "Kairo",
+    "km": 4380
+   },
+   {
+    "key": "Reine|Cape Town",
+    "a": "Reine",
+    "b": "Cape Town",
+    "km": 11330
+   },
+   {
+    "key": "Reine|Marrakech",
+    "a": "Reine",
+    "b": "Marrakech",
+    "km": 4260
+   },
+   {
+    "key": "Reine|Dubai",
+    "a": "Reine",
+    "b": "Dubai",
+    "km": 5530
+   },
+   {
+    "key": "Reine|Mumbai",
+    "a": "Reine",
+    "b": "Mumbai",
+    "km": 6810
+   },
+   {
+    "key": "Reine|Tokyo",
+    "a": "Reine",
+    "b": "Tokyo",
+    "km": 7670
+   },
+   {
+    "key": "Reine|Hongkong",
+    "a": "Reine",
+    "b": "Hongkong",
+    "km": 8170
+   },
+   {
+    "key": "Reine|Singapore",
+    "a": "Reine",
+    "b": "Singapore",
+    "km": 9910
+   },
+   {
+    "key": "Reine|Sydney",
+    "a": "Reine",
+    "b": "Sydney",
+    "km": 15400
+   },
+   {
+    "key": "Reine|New York (Manhattan)",
+    "a": "Reine",
+    "b": "New York (Manhattan)",
+    "km": 5750
+   },
+   {
+    "key": "Reine|San Francisco",
+    "a": "Reine",
+    "b": "San Francisco",
+    "km": 7690
+   },
+   {
+    "key": "Reine|Las Vegas",
+    "a": "Reine",
+    "b": "Las Vegas",
+    "km": 7670
+   },
+   {
+    "key": "Reine|Rio de Janeiro",
+    "a": "Reine",
+    "b": "Rio de Janeiro",
+    "km": 11090
+   },
+   {
+    "key": "Reine|Havanna",
+    "a": "Reine",
+    "b": "Havanna",
+    "km": 7860
+   },
+   {
+    "key": "Reine|Mexico by",
+    "a": "Reine",
+    "b": "Mexico by",
+    "km": 8890
+   },
+   {
+    "key": "Reine|Honolulu",
+    "a": "Reine",
+    "b": "Honolulu",
+    "km": 10070
+   },
+   {
+    "key": "Reykjavík|Dubrovnik",
+    "a": "Reykjavík",
+    "b": "Dubrovnik",
+    "km": 3470
+   },
+   {
+    "key": "Reykjavík|Santorini (Oia)",
+    "a": "Reykjavík",
+    "b": "Santorini (Oia)",
+    "km": 4380
+   },
+   {
+    "key": "Reykjavík|Istanbul",
+    "a": "Reykjavík",
+    "b": "Istanbul",
+    "km": 4120
+   },
+   {
+    "key": "Reykjavík|Kairo",
+    "a": "Reykjavík",
+    "b": "Kairo",
+    "km": 5270
+   },
+   {
+    "key": "Reykjavík|Cape Town",
+    "a": "Reykjavík",
+    "b": "Cape Town",
+    "km": 11460
+   },
+   {
+    "key": "Reykjavík|Marrakech",
+    "a": "Reykjavík",
+    "b": "Marrakech",
+    "km": 3740
+   },
+   {
+    "key": "Reykjavík|Dubai",
+    "a": "Reykjavík",
+    "b": "Dubai",
+    "km": 6890
+   },
+   {
+    "key": "Reykjavík|Mumbai",
+    "a": "Reykjavík",
+    "b": "Mumbai",
+    "km": 8340
+   },
+   {
+    "key": "Reykjavík|Tokyo",
+    "a": "Reykjavík",
+    "b": "Tokyo",
+    "km": 8800
+   },
+   {
+    "key": "Reykjavík|Hongkong",
+    "a": "Reykjavík",
+    "b": "Hongkong",
+    "km": 9690
+   },
+   {
+    "key": "Reykjavík|Singapore",
+    "a": "Reykjavík",
+    "b": "Singapore",
+    "km": 11520
+   },
+   {
+    "key": "Reykjavík|Sydney",
+    "a": "Reykjavík",
+    "b": "Sydney",
+    "km": 16620
+   },
+   {
+    "key": "Reykjavík|New York (Manhattan)",
+    "a": "Reykjavík",
+    "b": "New York (Manhattan)",
+    "km": 4200
+   },
+   {
+    "key": "Reykjavík|San Francisco",
+    "a": "Reykjavík",
+    "b": "San Francisco",
+    "km": 6760
+   },
+   {
+    "key": "Reykjavík|Las Vegas",
+    "a": "Reykjavík",
+    "b": "Las Vegas",
+    "km": 6590
+   },
+   {
+    "key": "Reykjavík|Rio de Janeiro",
+    "a": "Reykjavík",
+    "b": "Rio de Janeiro",
+    "km": 9860
+   },
+   {
+    "key": "Reykjavík|Havanna",
+    "a": "Reykjavík",
+    "b": "Havanna",
+    "km": 6290
+   },
+   {
+    "key": "Reykjavík|Mexico by",
+    "a": "Reykjavík",
+    "b": "Mexico by",
+    "km": 7450
+   },
+   {
+    "key": "Reykjavík|Honolulu",
+    "a": "Reykjavík",
+    "b": "Honolulu",
+    "km": 9790
+   },
+   {
+    "key": "Dubrovnik|Santorini (Oia)",
+    "a": "Dubrovnik",
+    "b": "Santorini (Oia)",
+    "km": 930
+   },
+   {
+    "key": "Dubrovnik|Istanbul",
+    "a": "Dubrovnik",
+    "b": "Istanbul",
+    "km": 920
+   },
+   {
+    "key": "Dubrovnik|Kairo",
+    "a": "Dubrovnik",
+    "b": "Kairo",
+    "km": 1820
+   },
+   {
+    "key": "Dubrovnik|Cape Town",
+    "a": "Dubrovnik",
+    "b": "Cape Town",
+    "km": 8510
+   },
+   {
+    "key": "Dubrovnik|Marrakech",
+    "a": "Dubrovnik",
+    "b": "Marrakech",
+    "km": 2600
+   },
+   {
+    "key": "Dubrovnik|Dubai",
+    "a": "Dubrovnik",
+    "b": "Dubai",
+    "km": 3890
+   },
+   {
+    "key": "Dubrovnik|Mumbai",
+    "a": "Dubrovnik",
+    "b": "Mumbai",
+    "km": 5730
+   },
+   {
+    "key": "Dubrovnik|Tokyo",
+    "a": "Dubrovnik",
+    "b": "Tokyo",
+    "km": 9490
+   },
+   {
+    "key": "Dubrovnik|Hongkong",
+    "a": "Dubrovnik",
+    "b": "Hongkong",
+    "km": 8820
+   },
+   {
+    "key": "Dubrovnik|Singapore",
+    "a": "Dubrovnik",
+    "b": "Singapore",
+    "km": 9560
+   },
+   {
+    "key": "Dubrovnik|Sydney",
+    "a": "Dubrovnik",
+    "b": "Sydney",
+    "km": 15860
+   },
+   {
+    "key": "Dubrovnik|New York (Manhattan)",
+    "a": "Dubrovnik",
+    "b": "New York (Manhattan)",
+    "km": 7230
+   },
+   {
+    "key": "Dubrovnik|San Francisco",
+    "a": "Dubrovnik",
+    "b": "San Francisco",
+    "km": 10220
+   },
+   {
+    "key": "Dubrovnik|Las Vegas",
+    "a": "Dubrovnik",
+    "b": "Las Vegas",
+    "km": 10060
+   },
+   {
+    "key": "Dubrovnik|Rio de Janeiro",
+    "a": "Dubrovnik",
+    "b": "Rio de Janeiro",
+    "km": 9620
+   },
+   {
+    "key": "Dubrovnik|Havanna",
+    "a": "Dubrovnik",
+    "b": "Havanna",
+    "km": 9090
+   },
+   {
+    "key": "Dubrovnik|Mexico by",
+    "a": "Dubrovnik",
+    "b": "Mexico by",
+    "km": 10600
+   },
+   {
+    "key": "Dubrovnik|Honolulu",
+    "a": "Dubrovnik",
+    "b": "Honolulu",
+    "km": 12900
+   },
+   {
+    "key": "Santorini (Oia)|Istanbul",
+    "a": "Santorini (Oia)",
+    "b": "Istanbul",
+    "km": 590
+   },
+   {
+    "key": "Santorini (Oia)|Kairo",
+    "a": "Santorini (Oia)",
+    "b": "Kairo",
+    "km": 900
+   },
+   {
+    "key": "Santorini (Oia)|Cape Town",
+    "a": "Santorini (Oia)",
+    "b": "Cape Town",
+    "km": 7860
+   },
+   {
+    "key": "Santorini (Oia)|Marrakech",
+    "a": "Santorini (Oia)",
+    "b": "Marrakech",
+    "km": 3100
+   },
+   {
+    "key": "Santorini (Oia)|Dubai",
+    "a": "Santorini (Oia)",
+    "b": "Dubai",
+    "km": 3100
+   },
+   {
+    "key": "Santorini (Oia)|Mumbai",
+    "a": "Santorini (Oia)",
+    "b": "Mumbai",
+    "km": 5000
+   },
+   {
+    "key": "Santorini (Oia)|Tokyo",
+    "a": "Santorini (Oia)",
+    "b": "Tokyo",
+    "km": 9510
+   },
+   {
+    "key": "Santorini (Oia)|Hongkong",
+    "a": "Santorini (Oia)",
+    "b": "Hongkong",
+    "km": 8460
+   },
+   {
+    "key": "Santorini (Oia)|Singapore",
+    "a": "Santorini (Oia)",
+    "b": "Singapore",
+    "km": 8890
+   },
+   {
+    "key": "Santorini (Oia)|Sydney",
+    "a": "Santorini (Oia)",
+    "b": "Sydney",
+    "km": 15150
+   },
+   {
+    "key": "Santorini (Oia)|New York (Manhattan)",
+    "a": "Santorini (Oia)",
+    "b": "New York (Manhattan)",
+    "km": 8140
+   },
+   {
+    "key": "Santorini (Oia)|San Francisco",
+    "a": "Santorini (Oia)",
+    "b": "San Francisco",
+    "km": 11120
+   },
+   {
+    "key": "Santorini (Oia)|Las Vegas",
+    "a": "Santorini (Oia)",
+    "b": "Las Vegas",
+    "km": 10980
+   },
+   {
+    "key": "Santorini (Oia)|Rio de Janeiro",
+    "a": "Santorini (Oia)",
+    "b": "Rio de Janeiro",
+    "km": 9760
+   },
+   {
+    "key": "Santorini (Oia)|Havanna",
+    "a": "Santorini (Oia)",
+    "b": "Havanna",
+    "km": 9960
+   },
+   {
+    "key": "Santorini (Oia)|Mexico by",
+    "a": "Santorini (Oia)",
+    "b": "Mexico by",
+    "km": 11500
+   },
+   {
+    "key": "Santorini (Oia)|Honolulu",
+    "a": "Santorini (Oia)",
+    "b": "Honolulu",
+    "km": 13590
+   },
+   {
+    "key": "Istanbul|Kairo",
+    "a": "Istanbul",
+    "b": "Kairo",
+    "km": 1240
+   },
+   {
+    "key": "Istanbul|Cape Town",
+    "a": "Istanbul",
+    "b": "Cape Town",
+    "km": 8400
+   },
+   {
+    "key": "Istanbul|Marrakech",
+    "a": "Istanbul",
+    "b": "Marrakech",
+    "km": 3440
+   },
+   {
+    "key": "Istanbul|Dubai",
+    "a": "Istanbul",
+    "b": "Dubai",
+    "km": 2990
+   },
+   {
+    "key": "Istanbul|Mumbai",
+    "a": "Istanbul",
+    "b": "Mumbai",
+    "km": 4810
+   },
+   {
+    "key": "Istanbul|Tokyo",
+    "a": "Istanbul",
+    "b": "Tokyo",
+    "km": 8950
+   },
+   {
+    "key": "Istanbul|Hongkong",
+    "a": "Istanbul",
+    "b": "Hongkong",
+    "km": 8020
+   },
+   {
+    "key": "Istanbul|Singapore",
+    "a": "Istanbul",
+    "b": "Singapore",
+    "km": 8650
+   },
+   {
+    "key": "Istanbul|Sydney",
+    "a": "Istanbul",
+    "b": "Sydney",
+    "km": 14950
+   },
+   {
+    "key": "Istanbul|New York (Manhattan)",
+    "a": "Istanbul",
+    "b": "New York (Manhattan)",
+    "km": 8070
+   },
+   {
+    "key": "Istanbul|San Francisco",
+    "a": "Istanbul",
+    "b": "San Francisco",
+    "km": 10790
+   },
+   {
+    "key": "Istanbul|Las Vegas",
+    "a": "Istanbul",
+    "b": "Las Vegas",
+    "km": 10690
+   },
+   {
+    "key": "Istanbul|Rio de Janeiro",
+    "a": "Istanbul",
+    "b": "Rio de Janeiro",
+    "km": 10280
+   },
+   {
+    "key": "Istanbul|Havanna",
+    "a": "Istanbul",
+    "b": "Havanna",
+    "km": 9970
+   },
+   {
+    "key": "Istanbul|Mexico by",
+    "a": "Istanbul",
+    "b": "Mexico by",
+    "km": 11430
+   },
+   {
+    "key": "Istanbul|Honolulu",
+    "a": "Istanbul",
+    "b": "Honolulu",
+    "km": 13050
+   },
+   {
+    "key": "Kairo|Cape Town",
+    "a": "Kairo",
+    "b": "Cape Town",
+    "km": 7240
+   },
+   {
+    "key": "Kairo|Marrakech",
+    "a": "Kairo",
+    "b": "Marrakech",
+    "km": 3730
+   },
+   {
+    "key": "Kairo|Dubai",
+    "a": "Kairo",
+    "b": "Dubai",
+    "km": 2420
+   },
+   {
+    "key": "Kairo|Mumbai",
+    "a": "Kairo",
+    "b": "Mumbai",
+    "km": 4360
+   },
+   {
+    "key": "Kairo|Tokyo",
+    "a": "Kairo",
+    "b": "Tokyo",
+    "km": 9570
+   },
+   {
+    "key": "Kairo|Hongkong",
+    "a": "Kairo",
+    "b": "Hongkong",
+    "km": 8140
+   },
+   {
+    "key": "Kairo|Singapore",
+    "a": "Kairo",
+    "b": "Singapore",
+    "km": 8270
+   },
+   {
+    "key": "Kairo|Sydney",
+    "a": "Kairo",
+    "b": "Sydney",
+    "km": 14420
+   },
+   {
+    "key": "Kairo|New York (Manhattan)",
+    "a": "Kairo",
+    "b": "New York (Manhattan)",
+    "km": 9020
+   },
+   {
+    "key": "Kairo|San Francisco",
+    "a": "Kairo",
+    "b": "San Francisco",
+    "km": 11990
+   },
+   {
+    "key": "Kairo|Las Vegas",
+    "a": "Kairo",
+    "b": "Las Vegas",
+    "km": 11860
+   },
+   {
+    "key": "Kairo|Rio de Janeiro",
+    "a": "Kairo",
+    "b": "Rio de Janeiro",
+    "km": 9890
+   },
+   {
+    "key": "Kairo|Havanna",
+    "a": "Kairo",
+    "b": "Havanna",
+    "km": 10790
+   },
+   {
+    "key": "Kairo|Mexico by",
+    "a": "Kairo",
+    "b": "Mexico by",
+    "km": 12370
+   },
+   {
+    "key": "Kairo|Honolulu",
+    "a": "Kairo",
+    "b": "Honolulu",
+    "km": 14230
+   },
+   {
+    "key": "Cape Town|Marrakech",
+    "a": "Cape Town",
+    "b": "Marrakech",
+    "km": 7800
+   },
+   {
+    "key": "Cape Town|Dubai",
+    "a": "Cape Town",
+    "b": "Dubai",
+    "km": 7640
+   },
+   {
+    "key": "Cape Town|Mumbai",
+    "a": "Cape Town",
+    "b": "Mumbai",
+    "km": 8240
+   },
+   {
+    "key": "Cape Town|Tokyo",
+    "a": "Cape Town",
+    "b": "Tokyo",
+    "km": 14730
+   },
+   {
+    "key": "Cape Town|Hongkong",
+    "a": "Cape Town",
+    "b": "Hongkong",
+    "km": 11870
+   },
+   {
+    "key": "Cape Town|Singapore",
+    "a": "Cape Town",
+    "b": "Singapore",
+    "km": 9670
+   },
+   {
+    "key": "Cape Town|Sydney",
+    "a": "Cape Town",
+    "b": "Sydney",
+    "km": 11010
+   },
+   {
+    "key": "Cape Town|New York (Manhattan)",
+    "a": "Cape Town",
+    "b": "New York (Manhattan)",
+    "km": 12570
+   },
+   {
+    "key": "Cape Town|San Francisco",
+    "a": "Cape Town",
+    "b": "San Francisco",
+    "km": 16490
+   },
+   {
+    "key": "Cape Town|Las Vegas",
+    "a": "Cape Town",
+    "b": "Las Vegas",
+    "km": 15820
+   },
+   {
+    "key": "Cape Town|Rio de Janeiro",
+    "a": "Cape Town",
+    "b": "Rio de Janeiro",
+    "km": 6060
+   },
+   {
+    "key": "Cape Town|Havanna",
+    "a": "Cape Town",
+    "b": "Havanna",
+    "km": 12370
+   },
+   {
+    "key": "Cape Town|Mexico by",
+    "a": "Cape Town",
+    "b": "Mexico by",
+    "km": 13700
+   },
+   {
+    "key": "Cape Town|Honolulu",
+    "a": "Cape Town",
+    "b": "Honolulu",
+    "km": 18560
+   },
+   {
+    "key": "Marrakech|Dubai",
+    "a": "Marrakech",
+    "b": "Dubai",
+    "km": 6140
+   },
+   {
+    "key": "Marrakech|Mumbai",
+    "a": "Marrakech",
+    "b": "Mumbai",
+    "km": 8070
+   },
+   {
+    "key": "Marrakech|Tokyo",
+    "a": "Marrakech",
+    "b": "Tokyo",
+    "km": 11810
+   },
+   {
+    "key": "Marrakech|Hongkong",
+    "a": "Marrakech",
+    "b": "Hongkong",
+    "km": 11420
+   },
+   {
+    "key": "Marrakech|Singapore",
+    "a": "Marrakech",
+    "b": "Singapore",
+    "km": 11980
+   },
+   {
+    "key": "Marrakech|Sydney",
+    "a": "Marrakech",
+    "b": "Sydney",
+    "km": 18060
+   },
+   {
+    "key": "Marrakech|New York (Manhattan)",
+    "a": "Marrakech",
+    "b": "New York (Manhattan)",
+    "km": 5870
+   },
+   {
+    "key": "Marrakech|San Francisco",
+    "a": "Marrakech",
+    "b": "San Francisco",
+    "km": 9730
+   },
+   {
+    "key": "Marrakech|Las Vegas",
+    "a": "Marrakech",
+    "b": "Las Vegas",
+    "km": 9330
+   },
+   {
+    "key": "Marrakech|Rio de Janeiro",
+    "a": "Marrakech",
+    "b": "Rio de Janeiro",
+    "km": 7130
+   },
+   {
+    "key": "Marrakech|Havanna",
+    "a": "Marrakech",
+    "b": "Havanna",
+    "km": 7270
+   },
+   {
+    "key": "Marrakech|Mexico by",
+    "a": "Marrakech",
+    "b": "Mexico by",
+    "km": 8990
+   },
+   {
+    "key": "Marrakech|Honolulu",
+    "a": "Marrakech",
+    "b": "Honolulu",
+    "km": 13310
+   },
+   {
+    "key": "Dubai|Mumbai",
+    "a": "Dubai",
+    "b": "Mumbai",
+    "km": 1940
+   },
+   {
+    "key": "Dubai|Tokyo",
+    "a": "Dubai",
+    "b": "Tokyo",
+    "km": 7930
+   },
+   {
+    "key": "Dubai|Hongkong",
+    "a": "Dubai",
+    "b": "Hongkong",
+    "km": 5960
+   },
+   {
+    "key": "Dubai|Singapore",
+    "a": "Dubai",
+    "b": "Singapore",
+    "km": 5840
+   },
+   {
+    "key": "Dubai|Sydney",
+    "a": "Dubai",
+    "b": "Sydney",
+    "km": 12050
+   },
+   {
+    "key": "Dubai|New York (Manhattan)",
+    "a": "Dubai",
+    "b": "New York (Manhattan)",
+    "km": 11000
+   },
+   {
+    "key": "Dubai|San Francisco",
+    "a": "Dubai",
+    "b": "San Francisco",
+    "km": 13010
+   },
+   {
+    "key": "Dubai|Las Vegas",
+    "a": "Dubai",
+    "b": "Las Vegas",
+    "km": 13120
+   },
+   {
+    "key": "Dubai|Rio de Janeiro",
+    "a": "Dubai",
+    "b": "Rio de Janeiro",
+    "km": 11870
+   },
+   {
+    "key": "Dubai|Havanna",
+    "a": "Dubai",
+    "b": "Havanna",
+    "km": 12960
+   },
+   {
+    "key": "Dubai|Mexico by",
+    "a": "Dubai",
+    "b": "Mexico by",
+    "km": 14330
+   },
+   {
+    "key": "Dubai|Honolulu",
+    "a": "Dubai",
+    "b": "Honolulu",
+    "km": 13730
+   },
+   {
+    "key": "Mumbai|Tokyo",
+    "a": "Mumbai",
+    "b": "Tokyo",
+    "km": 6720
+   },
+   {
+    "key": "Mumbai|Hongkong",
+    "a": "Mumbai",
+    "b": "Hongkong",
+    "km": 4300
+   },
+   {
+    "key": "Mumbai|Singapore",
+    "a": "Mumbai",
+    "b": "Singapore",
+    "km": 3910
+   },
+   {
+    "key": "Mumbai|Sydney",
+    "a": "Mumbai",
+    "b": "Sydney",
+    "km": 10160
+   },
+   {
+    "key": "Mumbai|New York (Manhattan)",
+    "a": "Mumbai",
+    "b": "New York (Manhattan)",
+    "km": 12530
+   },
+   {
+    "key": "Mumbai|San Francisco",
+    "a": "Mumbai",
+    "b": "San Francisco",
+    "km": 13490
+   },
+   {
+    "key": "Mumbai|Las Vegas",
+    "a": "Mumbai",
+    "b": "Las Vegas",
+    "km": 13820
+   },
+   {
+    "key": "Mumbai|Rio de Janeiro",
+    "a": "Mumbai",
+    "b": "Rio de Janeiro",
+    "km": 13420
+   },
+   {
+    "key": "Mumbai|Havanna",
+    "a": "Mumbai",
+    "b": "Havanna",
+    "km": 14610
+   },
+   {
+    "key": "Mumbai|Mexico by",
+    "a": "Mumbai",
+    "b": "Mexico by",
+    "km": 15650
+   },
+   {
+    "key": "Mumbai|Honolulu",
+    "a": "Mumbai",
+    "b": "Honolulu",
+    "km": 12900
+   },
+   {
+    "key": "Tokyo|Hongkong",
+    "a": "Tokyo",
+    "b": "Hongkong",
+    "km": 2880
+   },
+   {
+    "key": "Tokyo|Singapore",
+    "a": "Tokyo",
+    "b": "Singapore",
+    "km": 5320
+   },
+   {
+    "key": "Tokyo|Sydney",
+    "a": "Tokyo",
+    "b": "Sydney",
+    "km": 7820
+   },
+   {
+    "key": "Tokyo|New York (Manhattan)",
+    "a": "Tokyo",
+    "b": "New York (Manhattan)",
+    "km": 10850
+   },
+   {
+    "key": "Tokyo|San Francisco",
+    "a": "Tokyo",
+    "b": "San Francisco",
+    "km": 8270
+   },
+   {
+    "key": "Tokyo|Las Vegas",
+    "a": "Tokyo",
+    "b": "Las Vegas",
+    "km": 8900
+   },
+   {
+    "key": "Tokyo|Rio de Janeiro",
+    "a": "Tokyo",
+    "b": "Rio de Janeiro",
+    "km": 18580
+   },
+   {
+    "key": "Tokyo|Havanna",
+    "a": "Tokyo",
+    "b": "Havanna",
+    "km": 12120
+   },
+   {
+    "key": "Tokyo|Mexico by",
+    "a": "Tokyo",
+    "b": "Mexico by",
+    "km": 11310
+   },
+   {
+    "key": "Tokyo|Honolulu",
+    "a": "Tokyo",
+    "b": "Honolulu",
+    "km": 6210
+   },
+   {
+    "key": "Hongkong|Singapore",
+    "a": "Hongkong",
+    "b": "Singapore",
+    "km": 2590
+   },
+   {
+    "key": "Hongkong|Sydney",
+    "a": "Hongkong",
+    "b": "Sydney",
+    "km": 7370
+   },
+   {
+    "key": "Hongkong|New York (Manhattan)",
+    "a": "Hongkong",
+    "b": "New York (Manhattan)",
+    "km": 12960
+   },
+   {
+    "key": "Hongkong|San Francisco",
+    "a": "Hongkong",
+    "b": "San Francisco",
+    "km": 11100
+   },
+   {
+    "key": "Hongkong|Las Vegas",
+    "a": "Hongkong",
+    "b": "Las Vegas",
+    "km": 11710
+   },
+   {
+    "key": "Hongkong|Rio de Janeiro",
+    "a": "Hongkong",
+    "b": "Rio de Janeiro",
+    "km": 17690
+   },
+   {
+    "key": "Hongkong|Havanna",
+    "a": "Hongkong",
+    "b": "Havanna",
+    "km": 14660
+   },
+   {
+    "key": "Hongkong|Mexico by",
+    "a": "Hongkong",
+    "b": "Mexico by",
+    "km": 14130
+   },
+   {
+    "key": "Hongkong|Honolulu",
+    "a": "Hongkong",
+    "b": "Honolulu",
+    "km": 8930
+   },
+   {
+    "key": "Singapore|Sydney",
+    "a": "Singapore",
+    "b": "Sydney",
+    "km": 6300
+   },
+   {
+    "key": "Singapore|New York (Manhattan)",
+    "a": "Singapore",
+    "b": "New York (Manhattan)",
+    "km": 15330
+   },
+   {
+    "key": "Singapore|San Francisco",
+    "a": "Singapore",
+    "b": "San Francisco",
+    "km": 13580
+   },
+   {
+    "key": "Singapore|Las Vegas",
+    "a": "Singapore",
+    "b": "Las Vegas",
+    "km": 14220
+   },
+   {
+    "key": "Singapore|Rio de Janeiro",
+    "a": "Singapore",
+    "b": "Rio de Janeiro",
+    "km": 15720
+   },
+   {
+    "key": "Singapore|Havanna",
+    "a": "Singapore",
+    "b": "Havanna",
+    "km": 17220
+   },
+   {
+    "key": "Singapore|Mexico by",
+    "a": "Singapore",
+    "b": "Mexico by",
+    "km": 16610
+   },
+   {
+    "key": "Singapore|Honolulu",
+    "a": "Singapore",
+    "b": "Honolulu",
+    "km": 10820
+   },
+   {
+    "key": "Sydney|New York (Manhattan)",
+    "a": "Sydney",
+    "b": "New York (Manhattan)",
+    "km": 15990
+   },
+   {
+    "key": "Sydney|San Francisco",
+    "a": "Sydney",
+    "b": "San Francisco",
+    "km": 11950
+   },
+   {
+    "key": "Sydney|Las Vegas",
+    "a": "Sydney",
+    "b": "Las Vegas",
+    "km": 12430
+   },
+   {
+    "key": "Sydney|Rio de Janeiro",
+    "a": "Sydney",
+    "b": "Rio de Janeiro",
+    "km": 13510
+   },
+   {
+    "key": "Sydney|Havanna",
+    "a": "Sydney",
+    "b": "Havanna",
+    "km": 14710
+   },
+   {
+    "key": "Sydney|Mexico by",
+    "a": "Sydney",
+    "b": "Mexico by",
+    "km": 12970
+   },
+   {
+    "key": "Sydney|Honolulu",
+    "a": "Sydney",
+    "b": "Honolulu",
+    "km": 8170
+   },
+   {
+    "key": "New York (Manhattan)|San Francisco",
+    "a": "New York (Manhattan)",
+    "b": "San Francisco",
+    "km": 4130
+   },
+   {
+    "key": "New York (Manhattan)|Las Vegas",
+    "a": "New York (Manhattan)",
+    "b": "Las Vegas",
+    "km": 3590
+   },
+   {
+    "key": "New York (Manhattan)|Rio de Janeiro",
+    "a": "New York (Manhattan)",
+    "b": "Rio de Janeiro",
+    "km": 7770
+   },
+   {
+    "key": "New York (Manhattan)|Havanna",
+    "a": "New York (Manhattan)",
+    "b": "Havanna",
+    "km": 2110
+   },
+   {
+    "key": "New York (Manhattan)|Mexico by",
+    "a": "New York (Manhattan)",
+    "b": "Mexico by",
+    "km": 3360
+   },
+   {
+    "key": "New York (Manhattan)|Honolulu",
+    "a": "New York (Manhattan)",
+    "b": "Honolulu",
+    "km": 7980
+   },
+   {
+    "key": "San Francisco|Las Vegas",
+    "a": "San Francisco",
+    "b": "Las Vegas",
+    "km": 670
+   },
+   {
+    "key": "San Francisco|Rio de Janeiro",
+    "a": "San Francisco",
+    "b": "Rio de Janeiro",
+    "km": 10670
+   },
+   {
+    "key": "San Francisco|Havanna",
+    "a": "San Francisco",
+    "b": "Havanna",
+    "km": 4130
+   },
+   {
+    "key": "San Francisco|Mexico by",
+    "a": "San Francisco",
+    "b": "Mexico by",
+    "km": 3040
+   },
+   {
+    "key": "San Francisco|Honolulu",
+    "a": "San Francisco",
+    "b": "Honolulu",
+    "km": 3850
+   },
+   {
+    "key": "Las Vegas|Rio de Janeiro",
+    "a": "Las Vegas",
+    "b": "Rio de Janeiro",
+    "km": 10010
+   },
+   {
+    "key": "Las Vegas|Havanna",
+    "a": "Las Vegas",
+    "b": "Havanna",
+    "km": 3460
+   },
+   {
+    "key": "Las Vegas|Mexico by",
+    "a": "Las Vegas",
+    "b": "Mexico by",
+    "km": 2430
+   },
+   {
+    "key": "Las Vegas|Honolulu",
+    "a": "Las Vegas",
+    "b": "Honolulu",
+    "km": 4430
+   },
+   {
+    "key": "Rio de Janeiro|Havanna",
+    "a": "Rio de Janeiro",
+    "b": "Havanna",
+    "km": 6650
+   },
+   {
+    "key": "Rio de Janeiro|Mexico by",
+    "a": "Rio de Janeiro",
+    "b": "Mexico by",
+    "km": 7690
+   },
+   {
+    "key": "Rio de Janeiro|Honolulu",
+    "a": "Rio de Janeiro",
+    "b": "Honolulu",
+    "km": 13340
+   },
+   {
+    "key": "Havanna|Mexico by",
+    "a": "Havanna",
+    "b": "Mexico by",
+    "km": 1780
+   },
+   {
+    "key": "Havanna|Honolulu",
+    "a": "Havanna",
+    "b": "Honolulu",
+    "km": 7680
+   },
+   {
+    "key": "Mexico by|Honolulu",
+    "a": "Mexico by",
+    "b": "Honolulu",
+    "km": 6090
+   }
+  ],
+  "folk": [
+   {
+    "key": "Norge",
+    "name": "Norge",
+    "mill": 5.6
+   },
+   {
+    "key": "Sverige",
+    "name": "Sverige",
+    "mill": 10.6
+   },
+   {
+    "key": "Danmark",
+    "name": "Danmark",
+    "mill": 5.9
+   },
+   {
+    "key": "Finland",
+    "name": "Finland",
+    "mill": 5.6
+   },
+   {
+    "key": "Island",
+    "name": "Island",
+    "mill": 0.39
+   },
+   {
+    "key": "Tyskland",
+    "name": "Tyskland",
+    "mill": 84
+   },
+   {
+    "key": "Frankrike",
+    "name": "Frankrike",
+    "mill": 68
+   },
+   {
+    "key": "Storbritannia",
+    "name": "Storbritannia",
+    "mill": 68
+   },
+   {
+    "key": "Irland",
+    "name": "Irland",
+    "mill": 5.3
+   },
+   {
+    "key": "Nederland",
+    "name": "Nederland",
+    "mill": 18
+   },
+   {
+    "key": "Belgia",
+    "name": "Belgia",
+    "mill": 11.8
+   },
+   {
+    "key": "Luxembourg",
+    "name": "Luxembourg",
+    "mill": 0.67
+   },
+   {
+    "key": "Sveits",
+    "name": "Sveits",
+    "mill": 8.9
+   },
+   {
+    "key": "Østerrike",
+    "name": "Østerrike",
+    "mill": 9.1
+   },
+   {
+    "key": "Italia",
+    "name": "Italia",
+    "mill": 59
+   },
+   {
+    "key": "Spania",
+    "name": "Spania",
+    "mill": 48
+   },
+   {
+    "key": "Portugal",
+    "name": "Portugal",
+    "mill": 10.5
+   },
+   {
+    "key": "Hellas",
+    "name": "Hellas",
+    "mill": 10.4
+   },
+   {
+    "key": "Malta",
+    "name": "Malta",
+    "mill": 0.54
+   },
+   {
+    "key": "Polen",
+    "name": "Polen",
+    "mill": 37
+   },
+   {
+    "key": "Tsjekkia",
+    "name": "Tsjekkia",
+    "mill": 10.9
+   },
+   {
+    "key": "Slovakia",
+    "name": "Slovakia",
+    "mill": 5.4
+   },
+   {
+    "key": "Slovenia",
+    "name": "Slovenia",
+    "mill": 2.1
+   },
+   {
+    "key": "Russland",
+    "name": "Russland",
+    "mill": 144
+   },
+   {
+    "key": "Serbia",
+    "name": "Serbia",
+    "mill": 6.6
+   },
+   {
+    "key": "Kroatia",
+    "name": "Kroatia",
+    "mill": 3.9
+   },
+   {
+    "key": "Ungarn",
+    "name": "Ungarn",
+    "mill": 9.6
+   },
+   {
+    "key": "Romania",
+    "name": "Romania",
+    "mill": 19
+   },
+   {
+    "key": "Bulgaria",
+    "name": "Bulgaria",
+    "mill": 6.4
+   },
+   {
+    "key": "Estland",
+    "name": "Estland",
+    "mill": 1.4
+   },
+   {
+    "key": "Latvia",
+    "name": "Latvia",
+    "mill": 1.9
+   },
+   {
+    "key": "Litauen",
+    "name": "Litauen",
+    "mill": 2.9
+   },
+   {
+    "key": "Albania",
+    "name": "Albania",
+    "mill": 2.8
+   },
+   {
+    "key": "Tyrkia",
+    "name": "Tyrkia",
+    "mill": 85
+   },
+   {
+    "key": "USA",
+    "name": "USA",
+    "mill": 340
+   },
+   {
+    "key": "Canada",
+    "name": "Canada",
+    "mill": 40
+   },
+   {
+    "key": "Mexico",
+    "name": "Mexico",
+    "mill": 130
+   },
+   {
+    "key": "Brasil",
+    "name": "Brasil",
+    "mill": 212
+   },
+   {
+    "key": "Argentina",
+    "name": "Argentina",
+    "mill": 46
+   },
+   {
+    "key": "Chile",
+    "name": "Chile",
+    "mill": 19.6
+   },
+   {
+    "key": "Colombia",
+    "name": "Colombia",
+    "mill": 52
+   },
+   {
+    "key": "Ecuador",
+    "name": "Ecuador",
+    "mill": 18
+   },
+   {
+    "key": "Peru",
+    "name": "Peru",
+    "mill": 34
+   },
+   {
+    "key": "Uruguay",
+    "name": "Uruguay",
+    "mill": 3.4
+   },
+   {
+    "key": "Jamaica",
+    "name": "Jamaica",
+    "mill": 2.8
+   },
+   {
+    "key": "Japan",
+    "name": "Japan",
+    "mill": 124
+   },
+   {
+    "key": "Kina",
+    "name": "Kina",
+    "mill": 1410
+   },
+   {
+    "key": "Vietnam",
+    "name": "Vietnam",
+    "mill": 100
+   },
+   {
+    "key": "Sør-Korea",
+    "name": "Sør-Korea",
+    "mill": 52
+   },
+   {
+    "key": "India",
+    "name": "India",
+    "mill": 1440
+   },
+   {
+    "key": "Pakistan",
+    "name": "Pakistan",
+    "mill": 245
+   },
+   {
+    "key": "Nepal",
+    "name": "Nepal",
+    "mill": 30
+   },
+   {
+    "key": "Thailand",
+    "name": "Thailand",
+    "mill": 72
+   },
+   {
+    "key": "Indonesia",
+    "name": "Indonesia",
+    "mill": 280
+   },
+   {
+    "key": "Filippinene",
+    "name": "Filippinene",
+    "mill": 115
+   },
+   {
+    "key": "Singapore",
+    "name": "Singapore",
+    "mill": 5.9
+   },
+   {
+    "key": "Mongolia",
+    "name": "Mongolia",
+    "mill": 3.4
+   },
+   {
+    "key": "Australia",
+    "name": "Australia",
+    "mill": 27
+   },
+   {
+    "key": "New Zealand",
+    "name": "New Zealand",
+    "mill": 5.2
+   },
+   {
+    "key": "Saudi-Arabia",
+    "name": "Saudi-Arabia",
+    "mill": 33
+   },
+   {
+    "key": "Iran",
+    "name": "Iran",
+    "mill": 90
+   },
+   {
+    "key": "Egypt",
+    "name": "Egypt",
+    "mill": 114
+   },
+   {
+    "key": "Marokko",
+    "name": "Marokko",
+    "mill": 37
+   },
+   {
+    "key": "Algerie",
+    "name": "Algerie",
+    "mill": 46
+   },
+   {
+    "key": "Tunisia",
+    "name": "Tunisia",
+    "mill": 12
+   },
+   {
+    "key": "Sør-Afrika",
+    "name": "Sør-Afrika",
+    "mill": 63
+   },
+   {
+    "key": "Kenya",
+    "name": "Kenya",
+    "mill": 56
+   },
+   {
+    "key": "Nigeria",
+    "name": "Nigeria",
+    "mill": 230
+   },
+   {
+    "key": "Ghana",
+    "name": "Ghana",
+    "mill": 34
+   },
+   {
+    "key": "Senegal",
+    "name": "Senegal",
+    "mill": 18
+   },
+   {
+    "key": "Etiopia",
+    "name": "Etiopia",
+    "mill": 130
+   },
+   {
+    "key": "Tsjad",
+    "name": "Tsjad",
+    "mill": 19
+   },
+   {
+    "key": "Elfenbenskysten",
+    "name": "Elfenbenskysten",
+    "mill": 31
+   },
+   {
+    "key": "Tanzania",
+    "name": "Tanzania",
+    "mill": 68
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "tall",
+   "name": "Gjett tallet",
+   "gen": "number",
+   "table": "tall",
+   "text": "{text}",
+   "answer": "answer",
+   "unit": "{unit}",
+   "weight": 2
+  },
+  {
+   "id": "avstand",
+   "name": "Luftlinje",
+   "gen": "number",
+   "table": "avstand",
+   "text": "Hvor langt er det i luftlinje fra {a} til {b}?",
+   "answer": "km",
+   "unit": "km"
+  },
+  {
+   "id": "folk",
+   "name": "Folketall",
+   "gen": "number",
+   "table": "folk",
+   "text": "Hvor mange millioner innbyggere har {name} (ca.)?",
+   "answer": "mill",
+   "unit": "millioner"
+  },
+  {
+   "id": "sorter",
+   "name": "Størst først",
+   "gen": "order",
+   "table": "folk",
+   "count": 4,
+   "minRatio": 1.6,
+   "text": "Sorter landene etter folketall – færrest først!",
+   "label": "{name}",
+   "value": "mill",
+   "unit": "mill."
+  }
+ ]
+}

@@ -12,8 +12,16 @@ const { Server } = require('socket.io');
 
 // 8080: Windows-brannmuren på denne PC-en slipper allerede Node.js gjennom på 8080–8082 (private nettverk)
 const PORT = Number(process.env.PORT) || 8080;
-// Quizfil: `node server.js quiz-auto.json` eller miljøvariabelen QUIZ (standard quiz.json)
-const QUIZ_FILE = path.resolve(__dirname, process.argv[2] || process.env.QUIZ || 'quiz.json');
+// Modus:
+//   node server.js            – spørsmålsbanken (bank/*.json), kategorier velges på startskjermen, med quizmaster
+//   node server.js --auto     – samme, men autopilot (ingen quizmaster)
+//   node server.js quiz.json  – fast quizfil (som før)
+const ARGS = process.argv.slice(2);
+const FILE_ARG = ARGS.find(a => a.endsWith('.json')) || process.env.QUIZ || null;
+const BANK_MODE = !FILE_ARG;
+const AUTO_FLAG = ARGS.includes('--auto');
+const QUIZ_FILE = FILE_ARG ? path.resolve(__dirname, FILE_ARG) : null;
+const bank = require('./bank');
 
 const app = express();
 const server = http.createServer(app);
@@ -106,7 +114,7 @@ const asArray = (p, fallback) => Array.isArray(p) ? p.map(Number) : (p != null ?
 function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
   const media = { kind: 'none', ...(q.media || {}) };
   let steps = [];
-  const autoFree = auto && (q.mode === 'number' || q.mode === 'map');   // fritt svar i autopilot
+  const autoFree = auto && ['number', 'map', 'order'].includes(q.mode || (q.items ? 'order' : ''));   // fritt svar i autopilot
   const autoTimer = auto ? (Number(q.timer) || (autoFree ? Math.max(30, auto.timer) : auto.timer)) : 0;
   if (media.kind === 'spotify') steps = asArray(media.steps, [auto ? autoTimer : 10]);
   else if (media.kind === 'youtube') {
@@ -116,6 +124,13 @@ function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
     const reveal = media.reveal || 'none';
     const n = reveal === 'none' || reveal === 'silhouette' ? 1 : (Number(media.levels) || 5);
     steps = Array.from({ length: n }, (_, i) => i + 1);
+  } else if (media.kind === 'audio') {
+    // Lydfil (f.eks. nasjonalsang eller historisk opptak fra Wikimedia Commons)
+    steps = asArray(media.steps, [auto ? autoTimer : 15]);
+  } else if (media.kind === 'multi') {
+    // Flere hint etter hverandre (Tidsmaskinen): [{kind:'spotify'|'audio'|'image'|'text'|'satellite', ...}, ...]
+    media.parts = (media.parts || []).map(p => ({ start: 0, ...p }));
+    steps = media.parts.map((_, i) => i + 1);
   } else if (media.kind === 'satellite') {
     // Satellittbilde som zoomer ut steg for steg: { lat, lon, zoomFrom, zoomTo, levels }
     media.zoomFrom = Number(media.zoomFrom) || 18;
@@ -127,8 +142,8 @@ function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
   const location = Array.isArray(q.location) ? q.location.map(Number)
     : media.kind === 'satellite' && media.lat != null ? [Number(media.lat), Number(media.lon)] : null;
   // Autopilot: flervalg med fartspoeng, eller fritt svar (tall/kartnål) med poeng etter plassering
-  const mode = auto ? (autoFree ? q.mode : 'choice')
-    : (q.mode || (q.choices ? 'choice' : media.kind === 'spotify' || media.kind === 'satellite' ? 'buzz' : 'oral'));
+  const mode = auto ? (autoFree ? (q.mode || 'order') : 'choice')
+    : (q.mode || (q.items ? 'order' : q.choices ? 'choice' : media.kind === 'spotify' || media.kind === 'satellite' ? 'buzz' : 'oral'));
   const nPts = Math.min(steps.length, 5);   // buzz med steg: f.eks. 3/2/1 eller 5/4/3/2/1
   return {
     roundIndex, round: round.name, roundInfo: round.info || '', hideScores: !!round.hideScores, firstInRound,
@@ -141,12 +156,15 @@ function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
     answer: q.answer ?? '',             // fasit (tekst / tall / "auto:year")
     accept: q.accept || [],
     unit: q.unit || '',
-    points: auto ? [auto.maxPoints] : asArray(q.points, mode === 'buzz' && steps.length > 1 ? Array.from({ length: nPts }, (_, i) => nPts - i) : [2]),
+    points: auto ? [auto.maxPoints] : asArray(q.points, mode === 'buzz' && steps.length > 1 ? Array.from({ length: nPts }, (_, i) => nPts - i) : mode === 'order' ? [3] : [2]),
     speedBonus: q.speedBonus ?? (mode === 'choice'),
-    timer: auto ? autoTimer : (Number(q.timer) || (mode === 'choice' ? 20 : mode === 'text' || mode === 'number' ? 40 : mode === 'map' ? 45 : 0)),
+    timer: auto ? autoTimer : (Number(q.timer) || (mode === 'choice' ? 20 : mode === 'text' || mode === 'number' || mode === 'order' ? 40 : mode === 'map' ? 45 : 0)),
     location,                           // [lat, lon] for kartspørsmål
     mapView: q.mapView || null,         // startvisning på mobilkartet: { center: [lat, lon], zoom }
     hint: q.hint || '',
+    items: q.items || null,             // sortering: [{ text, value }]
+    answerText: q.answerText || '',     // fasit-tekst for tall (f.eks. «1989 – Berlinmuren faller»)
+    variant: q.variant || '',
   };
 }
 
@@ -154,9 +172,16 @@ function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
 let quizRaw = null;
 let playlistGen = {};   // runde-indeks i fila -> genererte spørsmål
 function loadQuiz() {
-  quizRaw = JSON.parse(fs.readFileSync(QUIZ_FILE, 'utf8'));
+  if (BANK_MODE) {
+    quizRaw = { title: 'Partyquiz', autopilot: AUTO_FLAG || null, rounds: [] };   // rundene lages når spillet startes
+    categoriesCache = bank.categoryList(AUTO_FLAG);
+  } else {
+    quizRaw = JSON.parse(fs.readFileSync(QUIZ_FILE, 'utf8'));
+    if (AUTO_FLAG && !quizRaw.autopilot) quizRaw.autopilot = true;
+  }
   return buildQuiz();
 }
+let categoriesCache = [];
 function buildQuiz() {
   const raw = quizRaw;
   // "autopilot": true (eller { intro, reveal, timer, maxPoints }) = quiz uten quizmaster
@@ -165,7 +190,7 @@ function buildQuiz() {
   // Runder uten spørsmål (f.eks. spilleliste som ikke er hentet ennå) hoppes over
   const src = (raw.rounds || []).map((r, i) => ({ r, qs: isAutoRound(r) ? (playlistGen[i] || []) : (r.questions || []) }))
     .filter(x => x.qs.length);
-  const rounds = src.map(({ r }, i) => ({ name: r.name, info: r.info || '', hideScores: !!r.hideScores, index: i }));
+  const rounds = src.map(({ r }, i) => ({ name: r.name, info: r.info || '', icon: r.icon || '', hideScores: !!r.hideScores, index: i }));
   const questions = [];
   src.forEach(({ r, qs }, ri) => qs.forEach((q, qi) => questions.push(normalizeQuestion(q, r, ri, qi === 0, auto))));
   return { title: raw.title || 'Quiz', rounds, questions, auto };
@@ -192,6 +217,8 @@ const state = {
   autoNextAt: 0,      // autopilot: når neste skjerm kommer (for nedtelling)
   waitingMedia: false,
   playlistInfo: '',   // status for spilleliste-/søkerunder
+  setup: { cats: null, perRound: 5 },   // startskjerm: valgte kategorier og antall spørsmål per runde
+  building: false,
 };
 const cur = () => quiz.questions[state.qIndex];
 const youtubeIds = () => quiz.questions.map((q, i) => q.media.kind === 'youtube' ? { i, id: q.media.id } : null).filter(Boolean);
@@ -212,11 +239,13 @@ function targetValue(q, i = state.qIndex) {
 }
 function displayAnswer(q, i = state.qIndex) {
   if (q.mode === 'choice' && q.choices) return q.choices[q.correct] ?? '';
+  if (q.mode === 'order' && q.items) return [...q.items].sort((a, b) => a.value - b.value).map(x => `${x.text} (${x.value.toLocaleString('nb-NO')})`).join(' → ');
+  if (q.mode === 'number' && q.answerText) return q.answerText;
   if (q.mode === 'map') return q.answer || (q.location ? q.location.map(x => x.toFixed(3)).join(', ') : '?');
   const v = targetValue(q, i);
   const r = state.resolved[i];
   if (q.answer === 'auto:year') return `${v ?? '?'}${r ? ` – ${r.artist}: ${r.name}` : ''}`;
-  return `${v}${q.unit ? ' ' + q.unit : ''}`;
+  return `${Number.isFinite(Number(v)) && v !== '' ? Number(v).toLocaleString('nb-NO') : v}${q.unit ? ' ' + q.unit : ''}`;
 }
 function autoCorrectText(q, value) {
   const v = norm(value);
@@ -258,6 +287,15 @@ function numberWinners(q) {
   return ids;
 }
 const isMeasured = (q) => q.mode === 'number' || q.mode === 'map';
+// Sortering: andel par som står i riktig innbyrdes rekkefølge (1 = helt riktig)
+function orderFrac(q, value) {
+  if (!Array.isArray(value) || !q.items) return 0;
+  let ok = 0, tot = 0;
+  for (let i = 0; i < value.length; i++) for (let j = i + 1; j < value.length; j++) {
+    tot++; if (q.items[value[i]].value < q.items[value[j]].value) ok++;
+  }
+  return tot ? ok / tot : 0;
+}
 
 function award(teamId, pts) {
   const t = state.teams[teamId]; const q = cur();
@@ -279,6 +317,11 @@ function scoreQuestion() {
       const t = Math.min(1, Math.max(0, (a.at - state.openedAt) / T));
       award(id, Math.round(base * (1 - t / 2)));
     }
+    return;
+  }
+  if (q.mode === 'order') {
+    // Poeng etter hvor mange par som står riktig – nesten riktig gir også uttelling
+    for (const [id, a] of Object.entries(state.answers)) { const p = Math.round(base * orderFrac(q, a.value)); if (p > 0) award(id, p); }
     return;
   }
   if (quiz.auto && isMeasured(q)) {
@@ -329,6 +372,7 @@ function publicState(forTv) {
     answeredBy: Object.keys(state.answers),
     tv: state.tv,
     autopilot: !!quiz.auto, autoNextAt: state.autoNextAt, waitingMedia: state.waitingMedia, playlistInfo: state.playlistInfo,
+    bankMode: BANK_MODE, categories: BANK_MODE ? categoriesCache : null, setup: state.setup, building: state.building,
     question: null,
   };
   if (q) {
@@ -338,12 +382,15 @@ function publicState(forTv) {
       text: q.text, mode: q.mode, choices: q.choices, steps: q.steps, points: q.points, unit: q.unit, timer: q.timer,
       mediaKind: q.media.kind,
       mapView: q.mode === 'map' ? q.mapView : null,
+      variant: q.variant, roundIcon: quiz.rounds[q.roundIndex]?.icon || '',
+      items: q.items ? q.items.map(x => ({ text: x.text, value: state.phase === 'reveal' ? x.value : null })) : null,
       location: state.phase === 'reveal' ? q.location : null,
       answer: state.phase === 'reveal' ? displayAnswer(q) : null,
       correct: state.phase === 'reveal' ? q.correct : null,
       answers: showAnswers ? Object.fromEntries(Object.entries(state.answers).map(([id, a]) => [id, {
         value: a.value, correct: state.phase === 'reveal' ? isCorrect(q, a) : null,
         dist: state.phase === 'reveal' && isMeasured(q) ? distanceOf(q, a.value) : null,
+        frac: state.phase === 'reveal' && q.mode === 'order' ? orderFrac(q, a.value) : null,
       }])) : null,
       winners: state.phase === 'reveal' && isMeasured(q) ? numberWinners(q) : null,
       awarded: state.phase === 'reveal' ? state.awarded : null,
@@ -376,7 +423,10 @@ function broadcast() {
   io.to('host').emit('hostState', hostState());
 }
 const tvCmd = (cmd) => io.to('tv').emit('cmd', cmd);
-const spotifyTrackList = () => quiz.questions.map((q, i) => q.media.kind === 'spotify' ? { i, track: q.media.track } : null).filter(Boolean);
+const spotifyTrackList = () => quiz.questions.map((q, i) => {
+  const track = q.media.kind === 'spotify' ? q.media.track : q.media.kind === 'multi' ? q.media.parts?.find(p => p.kind === 'spotify')?.track : null;
+  return track ? { i, track } : null;
+}).filter(Boolean);
 
 // ---------- Spilleliste-/søkerunder: spørsmål med automatiske alternativer ----------
 // I quizfila: { "name": "...", "playlist": "<lenke>" } eller { "name": "...", "search": "year:1980-1989" },
@@ -424,7 +474,7 @@ async function searchTracks(q) {
 function generateRound(r, tracks) {
   // Fjern duplikater (samme låt i flere versjoner) og bland
   const seen = new Set();
-  const pool = shuffle(tracks).filter(t => { const k = norm(t.name) + '|' + norm(t.artist); if (seen.has(k) || !t.name) return false; seen.add(k); return true; });
+  const pool = (r.keepOrder ? tracks : shuffle(tracks)).filter(t => { const k = norm(t.name) + '|' + norm(t.artist); if (seen.has(k) || !t.name) return false; seen.add(k); return true; });
   if (pool.length < 4) throw new Error(`for få låter (${pool.length}) – trenger minst 4`);
   const asks = !r.ask || r.ask === 'mix' ? ['title', 'artist', 'year'] : [r.ask];
   const thisYear = new Date().getFullYear();
@@ -450,6 +500,58 @@ function generateRound(r, tracks) {
     };
   });
 }
+// ---------- Spill fra spørsmålsbanken ----------
+// Musikkvarianter: låter fra Spotify-søk/spilleliste, minst nylig spilt først
+async function spotifyQuestions(v, n) {
+  if (!spotifyAuth?.access) throw new Error('Spotify er ikke innlogget');
+  const search = Array.isArray(v.search) ? v.search[Math.floor(Math.random() * v.search.length)] : v.search;
+  const tracks = v.playlist ? await fetchPlaylistTracks(v.playlist) : await searchTracks(search);
+  const fresh = tracks.map(t => ({ t, h: bank.history['sp:' + t.uri] || 0, r: Math.random() })).sort((a, b) => a.h - b.h || a.r - b.r).map(o => o.t);
+  return generateRound({ ...v, count: n, keepOrder: true }, fresh).map(q => {
+    const out = { ...q, _keys: ['sp:' + q.media.track] };
+    if (v.mode === 'buzz') {   // f.eks. «Intro 1–3–5» med quizmaster: buzz uten alternativer
+      delete out.choices; delete out.correct;
+      out.mode = 'buzz'; out.media = { ...out.media, steps: v.steps || [1, 3, 5] }; out.points = v.points || [3, 2, 1];
+      out.text = v.text || out.text;
+    }
+    return out;
+  });
+}
+async function buildGame() {
+  if (state.building) return false;
+  state.building = true; broadcast();
+  try {
+    const setup = { ...state.setup, cats: state.setup.cats || categoriesCache.map(c => c.id) };
+    const { rounds, notes } = await bank.makeRounds(setup, { auto: !!quiz.auto, spotifyQuestions, spotifyOk: !!spotifyAuth?.access });
+    quizRaw.rounds = rounds;
+    quiz = buildQuiz();
+    state.resolved = {}; state.ytCheck = {};
+    state.playlistInfo = notes.length ? '⚠ ' + notes.join(' · ') : '';
+    if (notes.length) console.log('  Merknader: ' + notes.join(' · '));
+    console.log(`  Nytt spill: ${quiz.rounds.length} runder, ${quiz.questions.length} spørsmål`);
+    io.to('tv').emit('spotifyTracks', spotifyTrackList());
+    io.to('tv').emit('youtubeIds', youtubeIds());
+  } catch (e) {
+    console.error('  Kunne ikke lage spill:', e);
+    state.playlistInfo = '⚠ Kunne ikke lage spill: ' + e.message;
+  } finally { state.building = false; }
+  broadcast();
+  return quiz.questions.length > 0;
+}
+function applySetup(s) {
+  if (!BANK_MODE || !['lobby', 'end'].includes(state.phase) || !s) return;
+  const ids = new Set(categoriesCache.map(c => c.id));
+  if (Array.isArray(s.cats)) state.setup.cats = s.cats.filter(id => ids.has(id));
+  if (s.perRound != null) state.setup.perRound = Math.max(3, Math.min(10, Number(s.perRound) || 5));
+  broadcast();
+}
+async function startBankGame() {
+  if (!['lobby', 'end'].includes(state.phase)) return;
+  for (const x of Object.values(state.teams)) { x.score = 0; x.jokerRound = null; }
+  state.qIndex = -1;
+  if (await buildGame()) loadQuestion(0);
+}
+
 // Lager (nye, tilfeldige) spørsmål for alle spilleliste-/søkerunder. Bare mellom spill – aldri midt i et.
 let expanding = null;
 function expandPlaylists() {
@@ -499,7 +601,7 @@ function startDeadline() {
   clearTimeout(deadlineTimer);
   deadlineTimer = setTimeout(() => { state.deadline = 0; reveal(); }, secs * 1000);
   // Bilder avsløres gradvis mens tiden går
-  if ((q.media.kind === 'image' || q.media.kind === 'satellite') && q.steps.length > 1) {
+  if (['image', 'satellite', 'multi'].includes(q.media.kind) && q.steps.length > 1) {
     for (let k = 1; k < q.steps.length; k++) after(secs * k / q.steps.length, () => {
       if (state.phase === 'question') { state.step = k; broadcast(); }
     });
@@ -509,7 +611,8 @@ function startDeadline() {
 function autoBeginQuestion() {
   const q = cur();
   if (!quiz.auto || !q || state.phase !== 'question' || state.deadline || state.waitingMedia) return;
-  if (q.media.kind === 'spotify' || q.media.kind === 'youtube') {
+  if (q.media.kind === 'multi') { state.step = 0; startDeadline(); return; }   // hintene kommer etter hvert
+  if (['spotify', 'youtube', 'audio'].includes(q.media.kind)) {
     state.step = 0;
     tvCmd({ type: 'step', step: 0 });
     // Nedtellingen starter når TV-en melder at lyden/videoen spiller (maks 6 s venting)
@@ -534,11 +637,19 @@ function autoMaybeAllAnswered() {
 
 function loadQuestion(i, skipIntro = false) {
   if (i < 0) return;
+  // Autopilot: hopp over YouTube-videoer som TV-en har sjekket at ikke kan spilles her
+  let introFromSkipped = false;
+  if (quiz.auto) {
+    while (quiz.questions[i]?.media.kind === 'youtube' && state.ytCheck[quiz.questions[i].media.id] && state.ytCheck[quiz.questions[i].media.id] !== 'ok') {
+      if (quiz.questions[i].firstInRound && quiz.questions[i + 1]?.roundIndex === quiz.questions[i].roundIndex) introFromSkipped = true;
+      i++;
+    }
+  }
   if (i >= quiz.questions.length) { endQuiz(); return; }
   clearDeadline();
   state.qIndex = i;
   const q = cur();
-  state.phase = q.firstInRound && !skipIntro ? 'roundIntro' : 'question';
+  state.phase = (q.firstInRound || introFromSkipped) && !skipIntro ? 'roundIntro' : 'question';
   state.step = ['image', 'satellite', 'none'].includes(q.media.kind) ? 0 : -1;
   state.playing = false;
   state.buzz = null;
@@ -691,6 +802,8 @@ io.on('connection', (socket) => {
       } catch (e) { socket.emit('toast', 'Feil i quiz.json: ' + e.message); }
       broadcast();
     });
+    socket.on('setup', applySetup);
+    socket.on('startGame', () => { if (BANK_MODE) startBankGame(); });
     socket.on('resetGame', () => {
       for (const t of Object.values(state.teams)) { t.score = 0; t.jokerRound = null; }
       clearDeadline(); clearAuto(); state.qIndex = -1; state.phase = 'lobby'; broadcast();
@@ -731,11 +844,16 @@ io.on('connection', (socket) => {
 
   socket.on('answer', (value, ack) => {
     const t = mine(); const q = cur();
-    if (!t || !q || state.phase !== 'question' || !['choice', 'text', 'number', 'map'].includes(q.mode)) return ack?.({ error: 'Svar er stengt' });
+    if (!t || !q || state.phase !== 'question' || !['choice', 'text', 'number', 'map', 'order'].includes(q.mode)) return ack?.({ error: 'Svar er stengt' });
     let v = value;
     if (q.mode === 'choice') { v = Number(value); if (!(v >= 0 && v < (q.choices?.length || 0))) return; }
     if (q.mode === 'text') v = String(value ?? '').trim().slice(0, 80);
     if (q.mode === 'number') { v = Number(String(value).replace(',', '.').replace(/\s/g, '')); if (!Number.isFinite(v)) return ack?.({ error: 'Skriv et tall' }); }
+    if (q.mode === 'order') {
+      const n = q.items?.length || 0;
+      if (!Array.isArray(value) || value.length !== n || new Set(value.map(Number)).size !== n || value.some(x => !(x >= 0 && x < n))) return ack?.({ error: 'Velg alle i rekkefølge' });
+      v = value.map(Number);
+    }
     if (q.mode === 'map') {
       const lat = Number(value?.lat), lon = Number(value?.lon);
       if (!(Math.abs(lat) <= 90 && Number.isFinite(lon))) return ack?.({ error: 'Sett en nål på kartet' });
@@ -753,8 +871,10 @@ io.on('connection', (socket) => {
   });
 
   // Autopilot: hvilken som helst mobil kan starte quizen (og spille på nytt etter slutt)
+  socket.on('setup', (s) => { if (quiz.auto && mine()) applySetup(s); });
   socket.on('autoStart', async () => {
     if (!quiz.auto || !mine() || !['lobby', 'end'].includes(state.phase)) return;
+    if (BANK_MODE) return startBankGame();   // nytt, tilfeldig sett med spørsmål hver gang
     if (state.phase === 'end') {
       for (const x of Object.values(state.teams)) { x.score = 0; x.jokerRound = null; }
       await expandPlaylists();   // nye tilfeldige låter i spilleliste-rundene
@@ -776,7 +896,7 @@ io.on('connection', (socket) => {
 
 server.listen(PORT, () => {
   expandPlaylists();
-  console.log(`\n  Partyquiz kjører! (${path.basename(QUIZ_FILE)}${quiz.auto ? ' – autopilot, ingen quizmaster' : ''})\n`);
+  console.log(`\n  Partyquiz kjører! (${BANK_MODE ? `spørsmålsbank, ${categoriesCache.length} kategorier` : path.basename(QUIZ_FILE)}${quiz.auto ? ' – autopilot, ingen quizmaster' : ''})\n`);
   console.log(`  TV (åpne på PC-en, koble til TV):  http://localhost:${PORT}/tv`);
   console.log(`  Quizmaster (PC eller mobil):       http://${lanAddress()}:${PORT}/host`);
   console.log(`  Deltakere (QR-kode vises på TV):   ${JOIN_URL}\n`);

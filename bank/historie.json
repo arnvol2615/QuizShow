@@ -1,0 +1,1928 @@
+{
+ "id": "historie",
+ "name": "Historie",
+ "icon": "📜",
+ "order": 9,
+ "info": "Tidslinjer, tidsmaskin, kart og kuriosa fra historien.",
+ "tables": {
+  "hendelser": [
+   {
+    "name": "Pompeii begraves av Vesuv",
+    "year": 79,
+    "wiki": "Pompeii",
+    "lat": 40.751,
+    "lon": 14.486,
+    "place": "Pompeii, Italia",
+    "key": "Pompeii79",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Aerial_image_of_Pompeii_and_Mount_Vesuvius_%28view_from_the_southeast%29.jpg/1280px-Aerial_image_of_Pompeii_and_Mount_Vesuvius_%28view_from_the_southeast%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "gammel"
+   },
+   {
+    "name": "Gutenberg trykker Bibelen",
+    "year": 1455,
+    "wiki": "Gutenberg Bible",
+    "lat": 49.999,
+    "lon": 8.274,
+    "place": "Mainz, Tyskland",
+    "key": "Gutenberg Bible1455",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg/1280px-Gutenberg_Bible%2C_Lenox_Copy%2C_New_York_Public_Library%2C_2009._Pic_01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "gammel"
+   },
+   {
+    "name": "Columbus når Amerika",
+    "year": 1492,
+    "wiki": "Voyages of Christopher Columbus",
+    "lat": 24.05,
+    "lon": -74.5,
+    "place": "Bahamas",
+    "key": "Voyages of Christopher Columbus1492",
+    "photo": null,
+    "era": "gammel"
+   },
+   {
+    "name": "USAs uavhengighetserklæring",
+    "year": 1776,
+    "wiki": "United States Declaration of Independence",
+    "lat": 39.949,
+    "lon": -75.15,
+    "place": "Philadelphia, USA",
+    "key": "United States Declaration of Independence1776",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/United_States_Declaration_of_Independence.jpg/1280px-United_States_Declaration_of_Independence.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "gammel"
+   },
+   {
+    "name": "Stormingen av Bastillen",
+    "year": 1789,
+    "wiki": "Storming of the Bastille",
+    "lat": 48.853,
+    "lon": 2.369,
+    "place": "Paris, Frankrike",
+    "key": "Storming of the Bastille1789",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Anonymous_-_Prise_de_la_Bastille.jpg/1280px-Anonymous_-_Prise_de_la_Bastille.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "gammel"
+   },
+   {
+    "name": "Norges grunnlov vedtas",
+    "year": 1814,
+    "wiki": "Constitution of Norway",
+    "lat": 60.33,
+    "lon": 11.262,
+    "place": "Eidsvoll, Norge",
+    "key": "Constitution of Norway1814",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Norges_grunnlov_av_4._november_1814%2C_forsiden.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "era": "tidlig"
+   },
+   {
+    "name": "Ibsens «Et dukkehjem» har premiere",
+    "year": 1879,
+    "wiki": "A Doll's House",
+    "lat": 55.679,
+    "lon": 12.586,
+    "place": "København, Danmark",
+    "key": "A Doll's House1879",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fd/A_Doll%27s_House.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "era": "tidlig"
+   },
+   {
+    "name": "Nansen krysser Grønland på ski",
+    "year": 1888,
+    "wiki": "Nansen's Greenland expedition",
+    "lat": 64.18,
+    "lon": -51.72,
+    "place": "Grønland",
+    "key": "Nansen's Greenland expedition1888",
+    "photo": null,
+    "era": "tidlig"
+   },
+   {
+    "name": "Eiffeltårnet står ferdig",
+    "year": 1889,
+    "wiki": "Eiffel Tower",
+    "lat": 48.858,
+    "lon": 2.294,
+    "place": "Paris, Frankrike",
+    "key": "Eiffel Tower1889",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg/1280px-Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "Første skirenn i Holmenkollen",
+    "year": 1892,
+    "wiki": "Holmenkollbakken",
+    "lat": 59.964,
+    "lon": 10.667,
+    "place": "Oslo, Norge",
+    "key": "Holmenkollbakken1892",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Bakken2.jpg/1280px-Bakken2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "Hurtigruten starter",
+    "year": 1893,
+    "wiki": "Hurtigruten",
+    "lat": 63.436,
+    "lon": 10.399,
+    "place": "Trondheim, Norge",
+    "key": "Hurtigruten1893",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/0612_Polarlys_departing_from_Geiranger_-_starboard_bow_detailed_-_V-P.jpg/1280px-0612_Polarlys_departing_from_Geiranger_-_starboard_bow_detailed_-_V-P.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "Munch maler «Skrik»",
+    "year": 1893,
+    "wiki": "The Scream",
+    "lat": 59.913,
+    "lon": 10.752,
+    "place": "Oslo, Norge",
+    "key": "The Scream1893",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg/1280px-Edvard_Munch%2C_1893%2C_The_Scream%2C_oil%2C_tempera_and_pastel_on_cardboard%2C_91_x_73_cm%2C_National_Gallery_of_Norway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "De første moderne olympiske leker",
+    "year": 1896,
+    "wiki": "1896 Summer Olympics",
+    "lat": 37.968,
+    "lon": 23.741,
+    "place": "Athen, Hellas",
+    "key": "1896 Summer Olympics1896",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Commemorative_album_of_1896_Olympic_Games_-_cover_by_E._Gilli%C3%A9ron.jpg/1280px-Commemorative_album_of_1896_Olympic_Games_-_cover_by_E._Gilli%C3%A9ron.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "Den første nobelprisen deles ut",
+    "year": 1901,
+    "wiki": "Nobel Prize",
+    "lat": 59.329,
+    "lon": 18.069,
+    "place": "Stockholm, Sverige",
+    "key": "Nobel Prize1901",
+    "photo": "https://upload.wikimedia.org/wikipedia/en/e/ed/Nobel_Prize.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "era": "tidlig"
+   },
+   {
+    "name": "Brødrene Wright flyr for første gang",
+    "year": 1903,
+    "wiki": "Wright Flyer",
+    "lat": 36.019,
+    "lon": -75.668,
+    "place": "Kitty Hawk, USA",
+    "key": "Wright Flyer1903",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/First_flight2.jpg/1280px-First_flight2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "Det første Tour de France",
+    "year": 1903,
+    "wiki": "1903 Tour de France",
+    "lat": 48.857,
+    "lon": 2.352,
+    "place": "Frankrike",
+    "key": "1903 Tour de France1903",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Route_of_the_1903_Tour_de_France.png/1280px-Route_of_the_1903_Tour_de_France.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "Unionen med Sverige oppløses",
+    "year": 1905,
+    "wiki": "Dissolution of the union between Norway and Sweden",
+    "lat": 59.913,
+    "lon": 10.752,
+    "place": "Norge",
+    "key": "Dissolution of the union between Norway and Sweden1905",
+    "photo": null,
+    "era": "tidlig"
+   },
+   {
+    "name": "Bergensbanen åpner",
+    "year": 1909,
+    "wiki": "Bergen Line",
+    "lat": 60.391,
+    "lon": 5.333,
+    "place": "Bergen, Norge",
+    "key": "Bergen Line1909",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/NSB_El_18_2245_Tunga.jpg/1280px-NSB_El_18_2245_Tunga.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "Amundsen når Sydpolen",
+    "year": 1911,
+    "wiki": "Amundsen's South Pole expedition",
+    "lat": null,
+    "lon": null,
+    "place": "Sydpolen",
+    "key": "Amundsen's South Pole expedition1911",
+    "photo": "https://thumb.wikimedia.org/wikipedia/en/thumb/1/1e/At_the_South_Pole%2C_December_1911.jpg/1280px-At_the_South_Pole%2C_December_1911.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "Mona Lisa stjeles fra Louvre",
+    "year": 1911,
+    "wiki": "Mona Lisa",
+    "lat": 48.861,
+    "lon": 2.336,
+    "place": "Paris, Frankrike",
+    "key": "Mona Lisa1911",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg/1280px-Mona_Lisa%2C_by_Leonardo_da_Vinci%2C_from_C2RMF_retouched.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "Titanic synker",
+    "year": 1912,
+    "wiki": "Titanic",
+    "lat": 41.726,
+    "lon": -49.948,
+    "place": "Nord-Atlanteren",
+    "key": "Titanic1912",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/RMS_Titanic_3_%28cropped_to_ship%29.jpg/1280px-RMS_Titanic_3_%28cropped_to_ship%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "Panamakanalen åpner",
+    "year": 1914,
+    "wiki": "Panama Canal",
+    "lat": 9.08,
+    "lon": -79.68,
+    "place": "Panama",
+    "key": "Panama Canal1914",
+    "photo": null,
+    "era": "tidlig"
+   },
+   {
+    "name": "Tutankhamons grav blir funnet",
+    "year": 1922,
+    "wiki": "Tutankhamun",
+    "lat": 25.74,
+    "lon": 32.601,
+    "place": "Kongenes dal, Egypt",
+    "key": "Tutankhamun1922",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/CairoEgMuseumTaaMaskMostlyPhotographed.jpg/1280px-CairoEgMuseumTaaMaskMostlyPhotographed.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "Fleming oppdager penicillin",
+    "year": 1928,
+    "wiki": "Penicillin",
+    "lat": 51.517,
+    "lon": -0.174,
+    "place": "London, England",
+    "key": "Penicillin1928",
+    "photo": null,
+    "era": "tidlig"
+   },
+   {
+    "name": "Det første fotball-VM",
+    "year": 1930,
+    "wiki": "1930 FIFA World Cup",
+    "lat": -34.894,
+    "lon": -56.153,
+    "place": "Montevideo, Uruguay",
+    "key": "1930 FIFA World Cup1930",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/4/42/Uruguay_1930_World_Cup.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "era": "tidlig"
+   },
+   {
+    "name": "Empire State Building står ferdig",
+    "year": 1931,
+    "wiki": "Empire State Building",
+    "lat": 40.748,
+    "lon": -73.986,
+    "place": "New York, USA",
+    "key": "Empire State Building1931",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/1/10/Empire_State_Building_%28aerial_view%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "era": "tidlig"
+   },
+   {
+    "name": "Golden Gate Bridge åpner",
+    "year": 1937,
+    "wiki": "Golden Gate Bridge",
+    "lat": 37.82,
+    "lon": -122.478,
+    "place": "San Francisco, USA",
+    "key": "Golden Gate Bridge1937",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Golden_Gate_Bridge_as_seen_from_Battery_East.jpg/1280px-Golden_Gate_Bridge_as_seen_from_Battery_East.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "Luftskipet Hindenburg brenner",
+    "year": 1937,
+    "wiki": "Hindenburg disaster",
+    "lat": 40.03,
+    "lon": -74.326,
+    "place": "New Jersey, USA",
+    "key": "Hindenburg disaster1937",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Hindenburg_disaster.jpg/1280px-Hindenburg_disaster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "Angrepet på Pearl Harbor",
+    "year": 1941,
+    "wiki": "Attack on Pearl Harbor",
+    "lat": 21.364,
+    "lon": -157.95,
+    "place": "Hawaii, USA",
+    "key": "Attack on Pearl Harbor1941",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Attack_on_Pearl_Harbor_Japanese_planes_view.jpg/1280px-Attack_on_Pearl_Harbor_Japanese_planes_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "D-dagen – landgangen i Normandie",
+    "year": 1944,
+    "wiki": "Normandy landings",
+    "lat": 49.37,
+    "lon": -0.87,
+    "place": "Normandie, Frankrike",
+    "key": "Normandy landings1944",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg/1280px-Into_the_Jaws_of_Death_23-0455M_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "Freden kommer til Europa",
+    "year": 1945,
+    "wiki": "Victory in Europe Day",
+    "lat": null,
+    "lon": null,
+    "place": "Europa",
+    "key": "Victory in Europe Day1945",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Winston_Churchill_waves_to_crowds_in_Whitehall_in_London_as_they_celebrate_VE_Day%2C_8_May_1945._H41849.jpg/1280px-Winston_Churchill_waves_to_crowds_in_Whitehall_in_London_as_they_celebrate_VE_Day%2C_8_May_1945._H41849.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "Kon-Tiki-ferden over Stillehavet",
+    "year": 1947,
+    "wiki": "Kon-Tiki expedition",
+    "lat": -16.03,
+    "lon": -142.47,
+    "place": "Raroia, Fransk Polynesia",
+    "key": "Kon-Tiki expedition1947",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Kon-Tiki%2C_Kon-Tiki_Museum%2C_2019_%2802%29.jpg/1280px-Kon-Tiki%2C_Kon-Tiki_Museum%2C_2019_%2802%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "tidlig"
+   },
+   {
+    "name": "Vinter-OL i Oslo",
+    "year": 1952,
+    "wiki": "1952 Winter Olympics",
+    "lat": 59.963,
+    "lon": 10.667,
+    "place": "Oslo, Norge",
+    "key": "1952 Winter Olympics1952",
+    "photo": null,
+    "era": "midt"
+   },
+   {
+    "name": "Mount Everest bestiges for første gang",
+    "year": 1953,
+    "wiki": "1953 British Mount Everest expedition",
+    "lat": 27.988,
+    "lon": 86.925,
+    "place": "Nepal/Tibet",
+    "key": "1953 British Mount Everest expedition1953",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Edmund_Hillary_and_Tenzing_Norgay.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "era": "midt"
+   },
+   {
+    "name": "Dronning Elizabeth II krones",
+    "year": 1953,
+    "wiki": "Coronation of Elizabeth II",
+    "lat": 51.499,
+    "lon": -0.127,
+    "place": "London, England",
+    "key": "Coronation of Elizabeth II1953",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Queen_Elizabeth_II_on_her_Coronation_Day.jpg/1280px-Queen_Elizabeth_II_on_her_Coronation_Day.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "midt"
+   },
+   {
+    "name": "Sputnik – den første satellitten",
+    "year": 1957,
+    "wiki": "Sputnik 1",
+    "lat": 45.92,
+    "lon": 63.34,
+    "place": "Bajkonur, Kasakhstan",
+    "key": "Sputnik 11957",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg/1280px-%D0%9F%D0%B5%D1%80%D0%B2%D1%8B%D0%B9_%D0%B2_%D0%BC%D0%B8%D1%80%D0%B5_%D0%B8%D1%81%D0%BA%D1%83%D1%81%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D1%81%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%D0%97%D0%B5%D0%BC%D0%BB%D0%B8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "midt"
+   },
+   {
+    "name": "Gagarin blir første menneske i rommet",
+    "year": 1961,
+    "wiki": "Yuri Gagarin",
+    "lat": 45.92,
+    "lon": 63.34,
+    "place": "Bajkonur, Kasakhstan",
+    "key": "Yuri Gagarin1961",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Yuri_Gagarin_with_awards_%28cropped%29_2.jpg/1280px-Yuri_Gagarin_with_awards_%28cropped%29_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "midt"
+   },
+   {
+    "name": "Berlinmuren bygges",
+    "year": 1961,
+    "wiki": "Berlin Wall",
+    "lat": 52.516,
+    "lon": 13.377,
+    "place": "Berlin, Tyskland",
+    "key": "Berlin Wall1961",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Berlinermauer.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "era": "midt"
+   },
+   {
+    "name": "President Kennedy skytes i Dallas",
+    "year": 1963,
+    "wiki": "Assassination of John F. Kennedy",
+    "lat": 32.779,
+    "lon": -96.808,
+    "place": "Dallas, USA",
+    "key": "Assassination of John F. Kennedy1963",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/JFK_Motorcade_GettyImages-517330536.jpg/1280px-JFK_Motorcade_GettyImages-517330536.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "midt"
+   },
+   {
+    "name": "Den første hjertetransplantasjonen",
+    "year": 1967,
+    "wiki": "Christiaan Barnard",
+    "lat": -33.941,
+    "lon": 18.463,
+    "place": "Cape Town, Sør-Afrika",
+    "key": "Christiaan Barnard1967",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Heart_transplant_pioneer_Barnard_here_on_Visit_%28FL61733185%29.jpg/1280px-Heart_transplant_pioneer_Barnard_here_on_Visit_%28FL61733185%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "midt"
+   },
+   {
+    "name": "Mennesket lander på månen",
+    "year": 1969,
+    "wiki": "Apollo 11",
+    "lat": 28.573,
+    "lon": -80.649,
+    "place": "Skutt opp fra Florida, USA",
+    "key": "Apollo 111969",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/A_Man_on_the_Moon%2C_AS11-40-5903_%28cropped%29.jpg/1280px-A_Man_on_the_Moon%2C_AS11-40-5903_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "midt"
+   },
+   {
+    "name": "Woodstock-festivalen",
+    "year": 1969,
+    "wiki": "Woodstock",
+    "lat": 41.701,
+    "lon": -74.88,
+    "place": "Bethel, New York, USA",
+    "key": "Woodstock1969",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Woodstock_poster.jpg/1280px-Woodstock_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "midt"
+   },
+   {
+    "name": "Oljefunnet på Ekofisk",
+    "year": 1969,
+    "wiki": "Ekofisk oil field",
+    "lat": 56.54,
+    "lon": 3.21,
+    "place": "Nordsjøen",
+    "key": "Ekofisk oil field1969",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/5/5e/North_Sea_Fields_Zoom.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "era": "midt"
+   },
+   {
+    "name": "Concorde flyr for første gang",
+    "year": 1969,
+    "wiki": "Concorde",
+    "lat": 43.63,
+    "lon": 1.37,
+    "place": "Toulouse, Frankrike",
+    "key": "Concorde1969",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/e/eb/British_Airways_Concorde_G-BOAC_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "era": "midt"
+   },
+   {
+    "name": "Norge sier nei til EF",
+    "year": 1972,
+    "wiki": "1972 Norwegian European Communities membership referendum",
+    "lat": null,
+    "lon": null,
+    "place": "Norge",
+    "key": "1972 Norwegian European Communities membership referendum1972",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Norwegian_EEC_membership_referendum%2C_1972_result_by_counties.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "era": "midt"
+   },
+   {
+    "name": "Operahuset i Sydney åpner",
+    "year": 1973,
+    "wiki": "Sydney Opera House",
+    "lat": -33.857,
+    "lon": 151.215,
+    "place": "Sydney, Australia",
+    "key": "Sydney Opera House1973",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Sydney_Opera_House_2026.jpg/1280px-Sydney_Opera_House_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "midt"
+   },
+   {
+    "name": "Saigons fall – Vietnamkrigen slutter",
+    "year": 1975,
+    "wiki": "Fall of Saigon",
+    "lat": 10.78,
+    "lon": 106.7,
+    "place": "Saigon, Vietnam",
+    "key": "Fall of Saigon1975",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Helicopter_evacuation_of_Saigon_atop_22_Gia_Long_Street.webp?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "era": "midt"
+   },
+   {
+    "name": "Star Wars har kinopremiere",
+    "year": 1977,
+    "wiki": "Star Wars (film)",
+    "lat": 34.102,
+    "lon": -118.341,
+    "place": "Los Angeles, USA",
+    "key": "Star Wars (film)1977",
+    "photo": null,
+    "era": "midt"
+   },
+   {
+    "name": "Sony lanserer Walkman",
+    "year": 1979,
+    "wiki": "Walkman",
+    "lat": 35.68,
+    "lon": 139.69,
+    "place": "Tokyo, Japan",
+    "key": "Walkman1979",
+    "photo": null,
+    "era": "midt"
+   },
+   {
+    "name": "Gro blir Norges første kvinnelige statsminister",
+    "year": 1981,
+    "wiki": "Gro Harlem Brundtland",
+    "lat": 59.913,
+    "lon": 10.752,
+    "place": "Oslo, Norge",
+    "key": "Gro Harlem Brundtland1981",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Gro_Harlem_Brundtland_in_2025_%28cropped%29.jpg/1280px-Gro_Harlem_Brundtland_in_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "midt"
+   },
+   {
+    "name": "Charles og Diana gifter seg",
+    "year": 1981,
+    "wiki": "Wedding of Prince Charles and Lady Diana Spencer",
+    "lat": 51.514,
+    "lon": -0.098,
+    "place": "London, England",
+    "key": "Wedding of Prince Charles and Lady Diana Spencer1981",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Wedding_of_Prince_Charles_and_Lady_Diana.jpg/1280px-Wedding_of_Prince_Charles_and_Lady_Diana.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "midt"
+   },
+   {
+    "name": "MTV begynner å sende",
+    "year": 1981,
+    "wiki": "MTV",
+    "lat": 40.758,
+    "lon": -73.986,
+    "place": "New York, USA",
+    "key": "MTV1981",
+    "photo": null,
+    "era": "midt"
+   },
+   {
+    "name": "Apple lanserer Macintosh",
+    "year": 1984,
+    "wiki": "Macintosh 128K",
+    "lat": 37.332,
+    "lon": -122.031,
+    "place": "California, USA",
+    "key": "Macintosh 128K1984",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg/1280px-Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "midt"
+   },
+   {
+    "name": "Live Aid-konsertene",
+    "year": 1985,
+    "wiki": "Live Aid",
+    "lat": 51.556,
+    "lon": -0.28,
+    "place": "London, England",
+    "key": "Live Aid1985",
+    "photo": null,
+    "era": "midt"
+   },
+   {
+    "name": "Bobbysocks vinner Eurovision",
+    "year": 1985,
+    "wiki": "Bobbysocks!",
+    "lat": 57.708,
+    "lon": 11.974,
+    "place": "Göteborg, Sverige",
+    "key": "Bobbysocks!1985",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Bobbysocks_p%C3%A5_lanseringen_til_MGP_2025_%28cropped%29.jpg/1280px-Bobbysocks_p%C3%A5_lanseringen_til_MGP_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "midt"
+   },
+   {
+    "name": "Atomulykken i Tsjernobyl",
+    "year": 1986,
+    "wiki": "Chernobyl disaster",
+    "lat": 51.389,
+    "lon": 30.099,
+    "place": "Tsjernobyl, Ukraina",
+    "key": "Chernobyl disaster1986",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/IAEA_02790015_%285613115146%29.jpg/1280px-IAEA_02790015_%285613115146%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "midt"
+   },
+   {
+    "name": "Berlinmuren faller",
+    "year": 1989,
+    "wiki": "Fall of the Berlin Wall",
+    "lat": 52.516,
+    "lon": 13.377,
+    "place": "Berlin, Tyskland",
+    "key": "Fall of the Berlin Wall1989",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "era": "midt"
+   },
+   {
+    "name": "Nelson Mandela slippes fri",
+    "year": 1990,
+    "wiki": "Nelson Mandela",
+    "lat": -33.925,
+    "lon": 18.424,
+    "place": "Cape Town, Sør-Afrika",
+    "key": "Nelson Mandela1990",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/1280px-Nelson_Mandela_1994.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "ny"
+   },
+   {
+    "name": "Verdens første nettside publiseres",
+    "year": 1991,
+    "wiki": "World Wide Web",
+    "lat": 46.234,
+    "lon": 6.055,
+    "place": "CERN, Sveits",
+    "key": "World Wide Web1991",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Chrome_on_Linux.png/1280px-Chrome_on_Linux.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "ny"
+   },
+   {
+    "name": "Harald V blir konge",
+    "year": 1991,
+    "wiki": "Harald V",
+    "lat": 59.917,
+    "lon": 10.727,
+    "place": "Oslo, Norge",
+    "key": "Harald V1991",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Kong_Harald_%C3%A5pner_Sametinget_1993_%28cropped%29.jpg/1280px-Kong_Harald_%C3%A5pner_Sametinget_1993_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "ny"
+   },
+   {
+    "name": "Vinter-OL på Lillehammer",
+    "year": 1994,
+    "wiki": "1994 Winter Olympics",
+    "lat": 61.115,
+    "lon": 10.466,
+    "place": "Lillehammer, Norge",
+    "key": "1994 Winter Olympics1994",
+    "photo": null,
+    "era": "ny"
+   },
+   {
+    "name": "Kanaltunnelen åpner",
+    "year": 1994,
+    "wiki": "Channel Tunnel",
+    "lat": 51.01,
+    "lon": 1.5,
+    "place": "Den engelske kanal",
+    "key": "Channel Tunnel1994",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/TGV_TMST_3011-2_-_Sortie_Tunnel_sous_la_Manche_%C3%A0_Coquelles.jpg/1280px-TGV_TMST_3011-2_-_Sortie_Tunnel_sous_la_Manche_%C3%A0_Coquelles.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "ny"
+   },
+   {
+    "name": "Den første Harry Potter-boka kommer ut",
+    "year": 1997,
+    "wiki": "Harry Potter and the Philosopher's Stone",
+    "lat": 51.507,
+    "lon": -0.128,
+    "place": "London, England",
+    "key": "Harry Potter and the Philosopher's Stone1997",
+    "photo": null,
+    "era": "ny"
+   },
+   {
+    "name": "Google blir grunnlagt",
+    "year": 1998,
+    "wiki": "Google",
+    "lat": 37.45,
+    "lon": -122.18,
+    "place": "California, USA",
+    "key": "Google1998",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Googleplex_HQ_%28cropped%29.jpg/1280px-Googleplex_HQ_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "ny"
+   },
+   {
+    "name": "Øresundsbroen åpner",
+    "year": 2000,
+    "wiki": "Øresund Bridge",
+    "lat": 55.575,
+    "lon": 12.83,
+    "place": "Mellom Danmark og Sverige",
+    "key": "Øresund Bridge2000",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/%C3%98resund_Bridge_from_the_air_in_September_2015.jpg/1280px-%C3%98resund_Bridge_from_the_air_in_September_2015.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "ny"
+   },
+   {
+    "name": "Wikipedia lanseres",
+    "year": 2001,
+    "wiki": "Wikipedia",
+    "lat": null,
+    "lon": null,
+    "place": "Internett",
+    "key": "Wikipedia2001",
+    "photo": null,
+    "era": "ny"
+   },
+   {
+    "name": "Facebook lanseres",
+    "year": 2004,
+    "wiki": "Facebook",
+    "lat": 42.374,
+    "lon": -71.118,
+    "place": "Cambridge, USA",
+    "key": "Facebook2004",
+    "photo": null,
+    "era": "ny"
+   },
+   {
+    "name": "Den første iPhonen lanseres",
+    "year": 2007,
+    "wiki": "IPhone (1st generation)",
+    "lat": 37.784,
+    "lon": -122.401,
+    "place": "San Francisco, USA",
+    "key": "IPhone (1st generation)2007",
+    "photo": null,
+    "era": "ny"
+   },
+   {
+    "name": "Operahuset i Oslo åpner",
+    "year": 2008,
+    "wiki": "Oslo Opera House",
+    "lat": 59.907,
+    "lon": 10.753,
+    "place": "Oslo, Norge",
+    "key": "Oslo Opera House2008",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Oslo_Opera_House_-_2025.jpg/1280px-Oslo_Opera_House_-_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "ny"
+   },
+   {
+    "name": "Alexander Rybak vinner Eurovision",
+    "year": 2009,
+    "wiki": "Alexander Rybak",
+    "lat": 55.756,
+    "lon": 37.617,
+    "place": "Moskva, Russland",
+    "key": "Alexander Rybak2009",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/d/db/Alexander_Rybak_%284%29_20180510_EuroVisionary_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "era": "ny"
+   },
+   {
+    "name": "Askeskyen fra Eyjafjallajökull",
+    "year": 2010,
+    "wiki": "2010 eruptions of Eyjafjallajökull",
+    "lat": 63.63,
+    "lon": -19.62,
+    "place": "Island",
+    "key": "2010 eruptions of Eyjafjallajökull2010",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Eyjafjallajokull-April-17.JPG/1280px-Eyjafjallajokull-April-17.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "ny"
+   },
+   {
+    "name": "Curiosity lander på Mars",
+    "year": 2012,
+    "wiki": "Curiosity (rover)",
+    "lat": null,
+    "lon": null,
+    "place": "Mars",
+    "key": "Curiosity (rover)2012",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg/1280px-Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "ny"
+   },
+   {
+    "name": "Magnus Carlsen blir verdensmester i sjakk",
+    "year": 2013,
+    "wiki": "Magnus Carlsen",
+    "lat": 13.08,
+    "lon": 80.27,
+    "place": "Chennai, India",
+    "key": "Magnus Carlsen2013",
+    "photo": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Magnus_Carlsen_Tata_2023_-_71_%28cropped_v4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+    "era": "ny"
+   },
+   {
+    "name": "Storbritannia stemmer for å forlate EU",
+    "year": 2016,
+    "wiki": "2016 United Kingdom European Union membership referendum",
+    "lat": 51.507,
+    "lon": -0.128,
+    "place": "Storbritannia",
+    "key": "2016 United Kingdom European Union membership referendum2016",
+    "photo": null,
+    "era": "ny"
+   },
+   {
+    "name": "Første bilde av et svart hull",
+    "year": 2019,
+    "wiki": "Messier 87",
+    "lat": null,
+    "lon": null,
+    "place": "Verdensrommet",
+    "key": "Messier 872019",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Messier_87_Hubble_WikiSky.jpg/1280px-Messier_87_Hubble_WikiSky.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "ny"
+   },
+   {
+    "name": "Notre-Dame brenner",
+    "year": 2019,
+    "wiki": "Notre-Dame fire",
+    "lat": 48.853,
+    "lon": 2.35,
+    "place": "Paris, Frankrike",
+    "key": "Notre-Dame fire2019",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Incendie_Notre_Dame_de_Paris.jpg/1280px-Incendie_Notre_Dame_de_Paris.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "ny"
+   },
+   {
+    "name": "Koronapandemien stenger verden",
+    "year": 2020,
+    "wiki": "COVID-19 pandemic",
+    "lat": null,
+    "lon": null,
+    "place": "Hele verden",
+    "key": "COVID-19 pandemic2020",
+    "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Covid-19_SP_-_UTI_V._Nova_Cachoeirinha.jpg/1280px-Covid-19_SP_-_UTI_V._Nova_Cachoeirinha.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "era": "ny"
+   }
+  ],
+  "tidsmaskin": [
+   {
+    "year": 1963,
+    "song": "The Beatles She Loves You",
+    "wiki": "John F. Kennedy",
+    "headline": "President Kennedy skutt i Dallas",
+    "event": "Kennedy-attentatet",
+    "key": "1963",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/John_F._Kennedy%2C_White_House_color_photo_portrait.jpg/1280px-John_F._Kennedy%2C_White_House_color_photo_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 1966,
+    "song": "The Beach Boys Good Vibrations",
+    "wiki": "Bobby Moore",
+    "headline": "England vinner VM på hjemmebane!",
+    "event": "England vinner fotball-VM",
+    "key": "1966",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Bobby_moore_elgrafico_1970.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "year": 1967,
+    "song": "The Beatles All You Need Is Love",
+    "wiki": "Christiaan Barnard",
+    "headline": "Første hjerte transplantert i Cape Town",
+    "event": "Første hjertetransplantasjon",
+    "key": "1967",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Heart_transplant_pioneer_Barnard_here_on_Visit_%28FL61733185%29.jpg/1280px-Heart_transplant_pioneer_Barnard_here_on_Visit_%28FL61733185%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 1969,
+    "song": "The Beatles Come Together",
+    "wiki": "Apollo 11",
+    "headline": "«Ett lite skritt for et menneske …»",
+    "event": "Månelandingen",
+    "key": "1969",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/A_Man_on_the_Moon%2C_AS11-40-5903_%28cropped%29.jpg/1280px-A_Man_on_the_Moon%2C_AS11-40-5903_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 1972,
+    "song": "Elton John Rocket Man",
+    "wiki": "The Blue Marble",
+    "headline": "Folket sa nei: Norge blir ikke med i EF",
+    "event": "EF-avstemningen",
+    "key": "1972",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/The_Blue_Marble%2C_AS17-148-22727.jpg/1280px-The_Blue_Marble%2C_AS17-148-22727.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 1974,
+    "song": "ABBA Waterloo",
+    "wiki": "Richard Nixon",
+    "headline": "Nixon går av etter Watergate",
+    "event": "Watergate",
+    "key": "1974",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Richard_Nixon_presidential_portrait_%282%29.jpg/1280px-Richard_Nixon_presidential_portrait_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 1976,
+    "song": "ABBA Dancing Queen",
+    "wiki": "Concorde",
+    "headline": "Concorde i rute – over Atlanteren på tre timer",
+    "event": "Concorde i rutetrafikk",
+    "key": "1976",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/British_Airways_Concorde_G-BOAC_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "year": 1977,
+    "song": "Queen We Are the Champions",
+    "wiki": "Elvis Presley",
+    "headline": "Kongen er død: Elvis Presley ble 42 år",
+    "event": "Elvis dør",
+    "key": "1977",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Elvis_Presley_promoting_Jailhouse_Rock.jpg/1280px-Elvis_Presley_promoting_Jailhouse_Rock.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 1979,
+    "song": "Pink Floyd Another Brick in the Wall",
+    "wiki": "Walkman",
+    "headline": "Ny lommespiller fra Sony: musikk overalt",
+    "event": "Walkman lanseres",
+    "key": "1979",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Walkman_logo_%282000%29.svg/1280px-Walkman_logo_%282000%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 1981,
+    "song": "Queen Under Pressure",
+    "wiki": "Gro Harlem Brundtland",
+    "headline": "Gro blir Norges første kvinnelige statsminister",
+    "event": "Gro statsminister",
+    "key": "1981",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Gro_Harlem_Brundtland_in_2025_%28cropped%29.jpg/1280px-Gro_Harlem_Brundtland_in_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 1982,
+    "song": "Survivor Eye of the Tiger",
+    "wiki": "Commodore 64",
+    "headline": "Ny hjemmedatamaskin: Commodore 64",
+    "event": "Commodore 64 lanseres",
+    "key": "1982",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Commodore-64-Computer-FL.jpg/1280px-Commodore-64-Computer-FL.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 1984,
+    "song": "Wham! Last Christmas",
+    "wiki": "Macintosh 128K",
+    "headline": "Apple viser fram Macintosh",
+    "event": "Macintosh lanseres",
+    "key": "1984",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg/1280px-Computer_macintosh_128k%2C_1984_%28all_about_Apple_onlus%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 1985,
+    "song": "a-ha Take On Me",
+    "wiki": "Mikhail Gorbachev",
+    "headline": "«La det swinge» – Bobbysocks vinner Grand Prix!",
+    "event": "Bobbysocks vinner – og Gorbatsjov tar over i Sovjet",
+    "key": "1985",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_%28crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "year": 1986,
+    "song": "Europe The Final Countdown",
+    "wiki": "Chernobyl disaster",
+    "headline": "Radioaktivt nedfall over Norge etter Tsjernobyl",
+    "event": "Tsjernobyl-ulykken",
+    "key": "1986",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/IAEA_02790015_%285613115146%29.jpg/1280px-IAEA_02790015_%285613115146%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 1989,
+    "song": "Madonna Like a Prayer",
+    "wiki": "Fall of the Berlin Wall",
+    "headline": "Muren har falt!",
+    "event": "Berlinmurens fall",
+    "key": "1989",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/West_and_East_Germans_at_the_Brandenburg_Gate_in_1989.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "year": 1990,
+    "song": "Sinéad O'Connor Nothing Compares 2 U",
+    "wiki": "Nelson Mandela",
+    "headline": "Mandela fri etter 27 år",
+    "event": "Mandela løslatt",
+    "key": "1990",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Nelson_Mandela_1994.jpg/1280px-Nelson_Mandela_1994.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 1991,
+    "song": "Nirvana Smells Like Teen Spirit",
+    "wiki": "Harald V",
+    "headline": "Kong Olav er død – Harald blir konge",
+    "event": "Harald V blir konge",
+    "key": "1991",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Kong_Harald_%C3%A5pner_Sametinget_1993_%28cropped%29.jpg/1280px-Kong_Harald_%C3%A5pner_Sametinget_1993_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 1994,
+    "song": "Green Day Basket Case",
+    "wiki": "Lysgårdsbakken",
+    "headline": "OL-feber på Lillehammer",
+    "event": "OL på Lillehammer",
+    "key": "1994",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Lysg%C3%A5rd.JPG/1280px-Lysg%C3%A5rd.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 1995,
+    "song": "Coolio Gangsta's Paradise",
+    "wiki": "Secret Garden (duo)",
+    "headline": "Norsk seier i Grand Prix: Secret Garden",
+    "event": "Secret Garden vinner Eurovision",
+    "key": "1995",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Secret_Garden1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "year": 1998,
+    "song": "Britney Spears ...Baby One More Time",
+    "wiki": "Oslo Airport, Gardermoen",
+    "headline": "Nye Gardermoen åpner",
+    "event": "Gardermoen åpner",
+    "key": "1998",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Oslo_Airport_terminal_night_view.jpg/1280px-Oslo_Airport_terminal_night_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 2001,
+    "song": "Shakira Whenever, Wherever",
+    "wiki": "IPod",
+    "headline": "Apple: «1000 sanger i lomma»",
+    "event": "iPod lanseres",
+    "key": "2001",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/IPod_family.png/1280px-IPod_family.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 2004,
+    "song": "Usher Yeah!",
+    "wiki": "Mark Zuckerberg",
+    "headline": "Ny nettside for studenter: Facebook",
+    "event": "Facebook starter",
+    "key": "2004",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/P20260929DT-1655_%2855561811540%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "year": 2007,
+    "song": "Rihanna Umbrella",
+    "wiki": "IPhone (1st generation)",
+    "headline": "Apple viser fram iPhone",
+    "event": "Første iPhone",
+    "key": "2007",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/IPhone_1st_Gen.svg/1280px-IPhone_1st_Gen.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 2008,
+    "song": "Coldplay Viva la Vida",
+    "wiki": "Barack Obama",
+    "headline": "Obama valgt til president",
+    "event": "Obama vinner valget",
+    "key": "2008",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/President_Barack_Obama.jpg/1280px-President_Barack_Obama.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 2009,
+    "song": "Black Eyed Peas I Gotta Feeling",
+    "wiki": "Alexander Rybak",
+    "headline": "Rybak knuser poengrekorden i Moskva",
+    "event": "Rybak vinner Eurovision",
+    "key": "2009",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Alexander_Rybak_%284%29_20180510_EuroVisionary_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "year": 2010,
+    "song": "Shakira Waka Waka",
+    "wiki": "2010 eruptions of Eyjafjallajökull",
+    "headline": "Askesky stanser flytrafikken i Europa",
+    "event": "Askeskyen fra Island",
+    "key": "2010",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Eyjafjallajokull-April-17.JPG/1280px-Eyjafjallajokull-April-17.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 2012,
+    "song": "PSY Gangnam Style",
+    "wiki": "Curiosity (rover)",
+    "headline": "Curiosity har landet på Mars",
+    "event": "Curiosity på Mars",
+    "key": "2012",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg/1280px-Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 2013,
+    "song": "Ylvis The Fox",
+    "wiki": "Magnus Carlsen",
+    "headline": "Magnus Carlsen er verdensmester!",
+    "event": "Carlsen blir verdensmester",
+    "key": "2013",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Magnus_Carlsen_Tata_2023_-_71_%28cropped_v4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "year": 2015,
+    "song": "Adele Hello",
+    "wiki": "Pluto",
+    "headline": "Første skarpe bilder av Pluto",
+    "event": "New Horizons ved Pluto",
+    "key": "2015",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Pluto_in_True_Color_-_High-Res.png/1280px-Pluto_in_True_Color_-_High-Res.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 2016,
+    "song": "Drake One Dance",
+    "wiki": "Donald Trump",
+    "headline": "Trump vinner presidentvalget",
+    "event": "Trump valgt til president",
+    "key": "2016",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 2019,
+    "song": "Billie Eilish bad guy",
+    "wiki": "Messier 87",
+    "headline": "Her er det første bildet av et svart hull",
+    "event": "Bilde av svart hull",
+    "key": "2019",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Messier_87_Hubble_WikiSky.jpg/1280px-Messier_87_Hubble_WikiSky.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 2020,
+    "song": "BTS Dynamite",
+    "wiki": "COVID-19 pandemic",
+    "headline": "Norge stenger ned",
+    "event": "Koronapandemien",
+    "key": "2020",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Covid-19_SP_-_UTI_V._Nova_Cachoeirinha.jpg/1280px-Covid-19_SP_-_UTI_V._Nova_Cachoeirinha.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "year": 2022,
+    "song": "Harry Styles As It Was",
+    "wiki": "Lionel Messi",
+    "headline": "Messi og Argentina vinner VM",
+    "event": "Argentina verdensmester",
+    "key": "2022",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/1280px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "taler": [
+   {
+    "file": "File:Armstrong Small Step.ogg",
+    "start": 0,
+    "who": "Neil Armstrong",
+    "what": "Første skritt på månen",
+    "year": 1969,
+    "key": "File:Armstrong Small Step.ogg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Armstrong_Small_Step.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "file": "File:Jfk rice university we choose to go to the moon.ogg",
+    "start": 0,
+    "who": "John F. Kennedy",
+    "what": "«We choose to go to the Moon»",
+    "year": 1962,
+    "key": "File:Jfk rice university we choose to go to the moon.ogg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/5/50/Jfk_rice_university_we_choose_to_go_to_the_moon.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "file": "File:Roosevelt Pearl Harbor.ogg",
+    "start": 0,
+    "who": "Franklin D. Roosevelt",
+    "what": "Talen etter angrepet på Pearl Harbor",
+    "year": 1941,
+    "key": "File:Roosevelt Pearl Harbor.ogg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Roosevelt_Pearl_Harbor.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "file": "File:Ich bin ein Berliner.ogg",
+    "start": 0,
+    "who": "John F. Kennedy",
+    "what": "«Ich bin ein Berliner»",
+    "year": 1963,
+    "key": "File:Ich bin ein Berliner.ogg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Ich_bin_ein_Berliner.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "file": "File:Winston Churchill - Be Ye Men of Valour.ogg",
+    "start": 0,
+    "who": "Winston Churchill",
+    "what": "Krigstalen «Be Ye Men of Valour»",
+    "year": 1940,
+    "key": "File:Winston Churchill - Be Ye Men of Valour.ogg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/7/75/Winston_Churchill_-_Be_Ye_Men_of_Valour.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "file": "File:Nixon resignation audio with buzz removed.ogg",
+    "start": 0,
+    "who": "Richard Nixon",
+    "what": "Går av som president etter Watergate",
+    "year": 1974,
+    "key": "File:Nixon resignation audio with buzz removed.ogg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Nixon_resignation_audio_with_buzz_removed.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "file": "File:Live audio recording from the scene of the Hindenburg disaster 1937-05-06 19-25 EST.oga",
+    "start": 0,
+    "who": "Radioreporter Herbert Morrison",
+    "what": "Hindenburg-ulykken direkte",
+    "year": 1937,
+    "key": "File:Live audio recording from the scene of the Hindenburg disaster 1937-05-06 19-25 EST.oga",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/1/18/Live_audio_recording_from_the_scene_of_the_Hindenburg_disaster_1937-05-06_19-25_EST.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "file": "File:Barack Obama inauguration speech 2009.ogg",
+    "start": 0,
+    "who": "Barack Obama",
+    "what": "Innsettelsestalen",
+    "year": 2009,
+    "key": "File:Barack Obama inauguration speech 2009.ogg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Barack_Obama_inauguration_speech_2009.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "file": "File:Gagarin-Poyekhali.ogg",
+    "start": 0,
+    "who": "Jurij Gagarin",
+    "what": "«Pojekhali!» – første menneske i rommet",
+    "year": 1961,
+    "key": "File:Gagarin-Poyekhali.ogg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Gagarin-Poyekhali.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "file": "File:Thomas Edison Mary had lamb.ogg",
+    "start": 0,
+    "who": "Thomas Edison",
+    "what": "Et av verdens første lydopptak, gjenskapt",
+    "year": 1927,
+    "key": "File:Thomas Edison Mary had lamb.ogg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/6/63/Thomas_Edison_Mary_had_lamb.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "file": "File:Chamberlain returns from Munich with Anglo-German Agreement.ogg",
+    "start": 0,
+    "who": "Neville Chamberlain",
+    "what": "«Peace for our time» etter München-avtalen",
+    "year": 1938,
+    "key": "File:Chamberlain returns from Munich with Anglo-German Agreement.ogg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Chamberlain_returns_from_Munich_with_Anglo-German_Agreement.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   },
+   {
+    "file": "File:Gen. Dwight D. Eisenhower s D-Day order of the day.mp3",
+    "start": 0,
+    "who": "Dwight D. Eisenhower",
+    "what": "Dagsordren på D-dagen",
+    "year": 1944,
+    "key": "File:Gen. Dwight D. Eisenhower s D-Day order of the day.mp3",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Gen._Dwight_D._Eisenhower_s_D-Day_order_of_the_day.mp3?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original"
+   }
+  ],
+  "foerNaa": [
+   {
+    "file": "File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg",
+    "name": "Eiffeltårnet, Paris",
+    "year": 1888,
+    "lat": 48.8583,
+    "lon": 2.2945,
+    "key": "File:Louis-Emile Durandelle, The Eiffel Tower - State of the Construction, 1888.jpg",
+    "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg/1280px-Louis-Emile_Durandelle%2C_The_Eiffel_Tower_-_State_of_the_Construction%2C_1888.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "file": "File:Times Square illumination 1921.jpeg",
+    "name": "Times Square, New York",
+    "year": 1921,
+    "lat": 40.758,
+    "lon": -73.9855,
+    "key": "File:Times Square illumination 1921.jpeg",
+    "old": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Times_Square_illumination_1921.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "file": "File:Karl Johans gate abt 1890.jpg",
+    "name": "Karl Johans gate, Oslo",
+    "year": 1890,
+    "lat": 59.9133,
+    "lon": 10.7389,
+    "key": "File:Karl Johans gate abt 1890.jpg",
+    "old": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Karl_Johans_gate_abt_1890.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "file": "File:Sydney Harbour Bridge under construction.jpg",
+    "name": "Sydney Harbour Bridge, Sydney",
+    "year": 1930,
+    "lat": -33.8523,
+    "lon": 151.2108,
+    "key": "File:Sydney Harbour Bridge under construction.jpg",
+    "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Sydney_Harbour_Bridge_under_construction.jpg/1280px-Sydney_Harbour_Bridge_under_construction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "file": "File:Piccadilly Circus, London, England-LCCN2002696938.jpg",
+    "name": "Piccadilly Circus, London",
+    "year": 1900,
+    "lat": 51.5101,
+    "lon": -0.134,
+    "key": "File:Piccadilly Circus, London, England-LCCN2002696938.jpg",
+    "old": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Piccadilly_Circus%2C_London%2C_England-LCCN2002696938.jpg/1280px-Piccadilly_Circus%2C_London%2C_England-LCCN2002696938.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "file": "File:Berlin Brandenburger Tor um 1900.jpeg",
+    "name": "Brandenburger Tor, Berlin",
+    "year": 1900,
+    "lat": 52.5163,
+    "lon": 13.3777,
+    "key": "File:Berlin Brandenburger Tor um 1900.jpeg",
+    "old": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Berlin_Brandenburger_Tor_um_1900.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "tidslinje",
+   "name": "Tidslinja",
+   "gen": "order",
+   "table": "hendelser",
+   "count": 4,
+   "text": "Sett i riktig rekkefølge – eldst først!",
+   "label": "{name}",
+   "value": "year",
+   "weight": 2
+  },
+  {
+   "id": "tidsmaskin",
+   "name": "Tidsmaskinen",
+   "gen": "number",
+   "table": "tidsmaskin",
+   "text": "Tidsmaskinen: hvilket år er vi i?",
+   "timer": 36,
+   "media": {
+    "kind": "multi",
+    "parts": [
+     {
+      "kind": "spotify",
+      "track": "{song}",
+      "start": 30,
+      "clip": 12
+     },
+     {
+      "kind": "image",
+      "src": "{image}"
+     },
+     {
+      "kind": "text",
+      "text": "{headline}"
+     }
+    ]
+   },
+   "answer": "year",
+   "answerText": "{year} – {event}",
+   "weight": 2
+  },
+  {
+   "id": "aar",
+   "name": "Hvilket år?",
+   "gen": "number",
+   "table": "hendelser",
+   "text": "Hvilket år: {name}?",
+   "answer": "year",
+   "answerText": "{year} – {name}"
+  },
+  {
+   "id": "aar-valg",
+   "name": "Hvilket år? (flervalg)",
+   "gen": "choice",
+   "table": "hendelser",
+   "text": "Når skjedde dette: {name}?",
+   "answer": "year",
+   "yearChoices": true,
+   "answerText": "{year} – {name}"
+  },
+  {
+   "id": "hvor",
+   "name": "Hvor skjedde det?",
+   "gen": "map",
+   "table": "hendelser",
+   "requires": [
+    "lat"
+   ],
+   "text": "Hvor skjedde dette: {name} ({year})?",
+   "answerText": "{place}"
+  },
+  {
+   "id": "bilde",
+   "name": "Hva skjedde her?",
+   "gen": "choice",
+   "table": "hendelser",
+   "requires": [
+    "photo"
+   ],
+   "text": "Hvilken hendelse viser bildet?",
+   "media": {
+    "kind": "image",
+    "src": "{photo}",
+    "reveal": "blocks",
+    "levels": 3
+   },
+   "answer": "name",
+   "groups": [
+    "era"
+   ],
+   "answerText": "{name} ({year})"
+  },
+  {
+   "id": "sant",
+   "name": "Sant eller usant?",
+   "gen": "static",
+   "questions": [
+    {
+     "text": "Kleopatra levde nærmere månelandingen i tid enn byggingen av den store pyramiden i Giza.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Universitetet i Oxford er eldre enn Aztekerriket.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Napoleon var uvanlig lav for sin tid.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Vikingene hadde horn på hjelmene.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Den kinesiske mur kan ses med det blotte øye fra månen.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Albert Einstein strøk i matematikk på skolen.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Titanic hadde ikke nok livbåter til alle om bord.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Eiffeltårnet var opprinnelig ment å være midlertidig.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Norge hadde forbud mot brennevin på 1910- og 1920-tallet.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Kong Haakon VII var opprinnelig dansk prins.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Fridtjof Nansen fikk Nobels fredspris.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Det første skirennet i Holmenkollen ble arrangert før år 1900.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Frihetsgudinnen var en gave fra Storbritannia.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Mammutene døde helt ut før pyramidene i Giza ble bygget.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Det første bildet av jorda tatt fra verdensrommet ble tatt etter 1960.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Norges grunnlov er en av verdens eldste skrevne grunnlover som fortsatt er i bruk.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Shakespeare og Cervantes døde samme år.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Romerne brukte urin til å vaske klær.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Tutankhamon ble bare rundt 19 år gammel.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Pompeii ble ødelagt av Vesuv i år 1066.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Norske kvinner fikk stemmerett før kvinnene i Sveits.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Den første nobelprisen for fred ble delt ut i Stockholm.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Columbus trodde han hadde kommet til Asia.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Berlinmuren sto i mer enn 30 år.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Kong Olav tok trikken under oljekrisen i 1973.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Norge deltok i Eurovision for første gang i 1960.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Vinter-OL på Lillehammer kom bare to år etter forrige vinter-OL.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Den første iPhonen hadde ikke App Store.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Roald Amundsen var også den første som nådde Nordpolen til fots.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Kon-Tiki-flåten var laget av balsatre.",
+     "choices": [
+      "Sant",
+      "Usant"
+     ],
+     "correct": 0
+    }
+   ]
+  },
+  {
+   "id": "avis",
+   "name": "Avisforsiden",
+   "gen": "static",
+   "questions": [
+    {
+     "text": "«███ har falt!» (Berlin, 1989)",
+     "choices": [
+      "Muren",
+      "Kongen",
+      "Regjeringen",
+      "Børsen"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "«Mennesket har landet på ███» (1969)",
+     "choices": [
+      "Mars",
+      "Månen",
+      "Venus",
+      "Kometen"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "«Titanic har ███» (1912)",
+     "choices": [
+      "ankommet New York",
+      "sunket",
+      "kantret i Southampton",
+      "satt fartsrekord"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "«Folket sa ███ til EF» (1972)",
+     "choices": [
+      "ja",
+      "nei",
+      "kanskje",
+      "vent"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "«Bobbysocks vant med ‹La det ███›» (1985)",
+     "choices": [
+      "svinge",
+      "swinge",
+      "rocke",
+      "gynge"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "«Elvis er ███» (1977)",
+     "choices": [
+      "død",
+      "gift",
+      "tilbake",
+      "i hæren"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "«Mandela er ███ etter 27 år» (1990)",
+     "choices": [
+      "president",
+      "fri",
+      "gift",
+      "sykmeldt"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "«Kongen tar ███ under oljekrisen» (1973)",
+     "choices": [
+      "trikken",
+      "sykkelen",
+      "hesten",
+      "bussen"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "«Unionen er ███» (1905)",
+     "choices": [
+      "oppløst",
+      "utvidet",
+      "fornyet",
+      "forlenget"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "«Amundsen nådde ███ først» (1911)",
+     "choices": [
+      "Nordpolen",
+      "Sydpolen",
+      "Grønland",
+      "Svalbard"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "«Radioaktivt ███ over Norge» (1986)",
+     "choices": [
+      "nedfall",
+      "regn",
+      "nordlys",
+      "utslipp fra Sverige"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "«Apple lanserer ███» (2007)",
+     "choices": [
+      "iPod",
+      "iPad",
+      "iPhone",
+      "iMac"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "«Magnus er ███!» (2013)",
+     "choices": [
+      "olympisk mester",
+      "verdensmester",
+      "stormester",
+      "norgesmester"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "«Askeskyen stanser all ███» (2010)",
+     "choices": [
+      "togtrafikk",
+      "flytrafikk",
+      "skipsfart",
+      "skolegang"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "«Olje funnet i ███» (1969)",
+     "choices": [
+      "Nordsjøen",
+      "Barentshavet",
+      "Mjøsa",
+      "Skagerrak"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "«Luftskipet Hindenburg i ███» (1937)",
+     "choices": [
+      "flammer",
+      "rute",
+      "havn",
+      "storm"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "«Gro blir ███» (1981)",
+     "choices": [
+      "FN-sjef",
+      "statsminister",
+      "ordfører",
+      "stortingspresident"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "«Norge vinner ███ på hjemmebane» (Lillehammer 1994)",
+     "choices": [
+      "medaljetoppen",
+      "ingenting",
+      "bare sølv",
+      "fotball-EM"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "«Rybak vant med rekordmange ███» (2009)",
+     "choices": [
+      "poeng",
+      "stemmer",
+      "fans",
+      "feler"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "«Freden er ███!» (1945)",
+     "choices": [
+      "her",
+      "tapt",
+      "utsatt",
+      "over"
+     ],
+     "correct": 0
+    }
+   ]
+  },
+  {
+   "id": "lyd",
+   "name": "Hør historien",
+   "gen": "choice",
+   "table": "taler",
+   "text": "Lytt! Hvem er dette?",
+   "media": {
+    "kind": "audio",
+    "src": "{src}",
+    "start": "{start}",
+    "steps": [
+     20
+    ]
+   },
+   "answer": "who",
+   "answerText": "{who}: {what} ({year})"
+  },
+  {
+   "id": "lyd-hva",
+   "name": "Hva hører vi?",
+   "gen": "choice",
+   "table": "taler",
+   "text": "Lytt! Hva er dette opptaket?",
+   "media": {
+    "kind": "audio",
+    "src": "{src}",
+    "start": "{start}",
+    "steps": [
+     20
+    ]
+   },
+   "answer": "what",
+   "answerText": "{who}: {what} ({year})"
+  },
+  {
+   "id": "foer-naa",
+   "name": "Før og nå",
+   "gen": "map",
+   "table": "foerNaa",
+   "text": "Et gammelt bilde – og samme sted i dag. Hvor er vi?",
+   "media": {
+    "kind": "multi",
+    "parts": [
+     {
+      "kind": "image",
+      "src": "{old}"
+     },
+     {
+      "kind": "satellite",
+      "lat": "{lat}",
+      "lon": "{lon}",
+      "zoomFrom": 16
+     }
+    ]
+   },
+   "answerText": "{name} ({year} og i dag)"
+  }
+ ]
+}

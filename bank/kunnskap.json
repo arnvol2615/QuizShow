@@ -1,0 +1,757 @@
+{
+ "id": "kunnskap",
+ "name": "Allmennkunnskap",
+ "icon": "🧠",
+ "order": 5,
+ "info": "Geografi, natur, sport og mat.",
+ "variants": [
+  {
+   "id": "geografi",
+   "name": "Geografi",
+   "gen": "static",
+   "questions": [
+    {
+     "text": "Hva er hovedstaden i Canada?",
+     "choices": [
+      "Toronto",
+      "Ottawa",
+      "Vancouver",
+      "Montreal"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken er Europas lengste elv?",
+     "choices": [
+      "Donau",
+      "Volga",
+      "Rhinen",
+      "Dnepr"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land har flest innbyggere?",
+     "choices": [
+      "Kina",
+      "USA",
+      "India",
+      "Indonesia"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket hav er størst?",
+     "choices": [
+      "Atlanterhavet",
+      "Stillehavet",
+      "Indiahavet",
+      "Sørishavet"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken er Norges lengste fjord?",
+     "choices": [
+      "Hardangerfjorden",
+      "Sognefjorden",
+      "Geirangerfjorden",
+      "Trondheimsfjorden"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken er Norges største innsjø?",
+     "choices": [
+      "Femunden",
+      "Mjøsa",
+      "Randsfjorden",
+      "Tyrifjorden"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land grenser IKKE til Norge?",
+     "choices": [
+      "Sverige",
+      "Finland",
+      "Russland",
+      "Danmark"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva er hovedstaden i Australia?",
+     "choices": [
+      "Sydney",
+      "Melbourne",
+      "Canberra",
+      "Perth"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket kontinent ligger Egypt i?",
+     "choices": [
+      "Asia",
+      "Afrika",
+      "Europa",
+      "Oseania"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "I hvilket land ligger Machu Picchu?",
+     "choices": [
+      "Bolivia",
+      "Peru",
+      "Chile",
+      "Mexico"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land har flest øyer?",
+     "choices": [
+      "Norge",
+      "Indonesia",
+      "Sverige",
+      "Filippinene"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "K2 ligger på grensen mellom Pakistan og …",
+     "choices": [
+      "India",
+      "Nepal",
+      "Kina",
+      "Afghanistan"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken by kalles «Den evige stad»?",
+     "choices": [
+      "Athen",
+      "Roma",
+      "Jerusalem",
+      "Paris"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er hovedstaden i Tyrkia?",
+     "choices": [
+      "Istanbul",
+      "Ankara",
+      "Izmir",
+      "Antalya"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er verdens største varme ørken?",
+     "choices": [
+      "Gobi",
+      "Sahara",
+      "Kalahari",
+      "Atacama"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange fylker har Norge fra 2024?",
+     "choices": [
+      "11",
+      "13",
+      "15",
+      "19"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken av disse byene ligger lengst nord?",
+     "choices": [
+      "Tromsø",
+      "Bodø",
+      "Alta",
+      "Narvik"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Grønland er en del av hvilket kongerike?",
+     "choices": [
+      "Norge",
+      "Danmark",
+      "Storbritannia",
+      "Island"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken elv renner gjennom London?",
+     "choices": [
+      "Seinen",
+      "Themsen",
+      "Donau",
+      "Rhinen"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Nairobi er hovedstaden i …",
+     "choices": [
+      "Uganda",
+      "Tanzania",
+      "Kenya",
+      "Etiopia"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket land har flest tidssoner (med territorier)?",
+     "choices": [
+      "Russland",
+      "USA",
+      "Frankrike",
+      "Kina"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket av disse landene er IKKE i EU?",
+     "choices": [
+      "Østerrike",
+      "Sveits",
+      "Belgia",
+      "Irland"
+     ],
+     "correct": 1
+    }
+   ]
+  },
+  {
+   "id": "vitenskap",
+   "name": "Natur og vitenskap",
+   "gen": "static",
+   "questions": [
+    {
+     "text": "Hvor mange ben har en edderkopp?",
+     "choices": [
+      "6",
+      "8",
+      "10",
+      "12"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket grunnstoff har symbolet Fe?",
+     "choices": [
+      "Fluor",
+      "Jern",
+      "Fosfor",
+      "Bly"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket grunnstoff har symbolet Au?",
+     "choices": [
+      "Sølv",
+      "Gull",
+      "Aluminium",
+      "Argon"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken planet er nærmest sola?",
+     "choices": [
+      "Venus",
+      "Mars",
+      "Merkur",
+      "Jorda"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken planet er størst?",
+     "choices": [
+      "Saturn",
+      "Jupiter",
+      "Neptun",
+      "Uranus"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange hjertekamre har et menneske?",
+     "choices": [
+      "2",
+      "3",
+      "4",
+      "6"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva er kroppens største organ?",
+     "choices": [
+      "Leveren",
+      "Huden",
+      "Lungene",
+      "Hjernen"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken gass tar plantene opp fra lufta?",
+     "choices": [
+      "Oksygen",
+      "Nitrogen",
+      "Karbondioksid",
+      "Helium"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva er verdens raskeste landdyr?",
+     "choices": [
+      "Løve",
+      "Gepard",
+      "Antilope",
+      "Struts"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er verdens største dyr?",
+     "choices": [
+      "Afrikansk elefant",
+      "Blåhval",
+      "Kaskelott",
+      "Hvalhai"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange tenner har et voksent menneske med visdomstenner?",
+     "choices": [
+      "28",
+      "30",
+      "32",
+      "36"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva måles i hertz?",
+     "choices": [
+      "Effekt",
+      "Frekvens",
+      "Spenning",
+      "Trykk"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken blodtype er universell giver?",
+     "choices": [
+      "A positiv",
+      "AB positiv",
+      "O negativ",
+      "B negativ"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor mange bein har et insekt?",
+     "choices": [
+      "4",
+      "6",
+      "8",
+      "10"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket organ produserer insulin?",
+     "choices": [
+      "Leveren",
+      "Nyrene",
+      "Bukspyttkjertelen",
+      "Milten"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter stjernen som er nærmest sola?",
+     "choices": [
+      "Sirius",
+      "Proxima Centauri",
+      "Polarstjernen",
+      "Betelgeuse"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange planeter er det i solsystemet?",
+     "choices": [
+      "7",
+      "8",
+      "9",
+      "10"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket landdyr har lengst svangerskap?",
+     "choices": [
+      "Hval",
+      "Elefant",
+      "Giraff",
+      "Neshorn"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva kalles en unge av en kenguru?",
+     "choices": [
+      "Joey",
+      "Kalv",
+      "Valp",
+      "Kje"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket metall er flytende ved romtemperatur?",
+     "choices": [
+      "Bly",
+      "Kvikksølv",
+      "Tinn",
+      "Natrium"
+     ],
+     "correct": 1
+    }
+   ]
+  },
+  {
+   "id": "sport",
+   "name": "Sport",
+   "gen": "static",
+   "questions": [
+    {
+     "text": "Hvor mange spillere har et fotballag på banen?",
+     "choices": [
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken nasjon har vunnet flest gull i vinter-OL totalt?",
+     "choices": [
+      "USA",
+      "Tyskland",
+      "Norge",
+      "Russland"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor langt er et maraton (avrundet)?",
+     "choices": [
+      "40 km",
+      "42 km",
+      "44 km",
+      "46 km"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor ble sommer-OL 2024 arrangert?",
+     "choices": [
+      "London",
+      "Tokyo",
+      "Paris",
+      "Los Angeles"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket land vant fotball-VM 2022?",
+     "choices": [
+      "Frankrike",
+      "Argentina",
+      "Brasil",
+      "Kroatia"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange ringer har det olympiske flagget?",
+     "choices": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken sport forbindes med Wimbledon?",
+     "choices": [
+      "Golf",
+      "Cricket",
+      "Tennis",
+      "Hesteveddeløp"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor mange poeng gir en touchdown i amerikansk fotball?",
+     "choices": [
+      "3",
+      "5",
+      "6",
+      "7"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken nordmann satte verdensrekord på 400 m hekk i Tokyo-OL?",
+     "choices": [
+      "Jakob Ingebrigtsen",
+      "Karsten Warholm",
+      "Andreas Thorkildsen",
+      "Vebjørn Rodal"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange minutter varer en ordinær fotballkamp?",
+     "choices": [
+      "80",
+      "90",
+      "100",
+      "120"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land har vunnet flest fotball-VM?",
+     "choices": [
+      "Tyskland",
+      "Italia",
+      "Brasil",
+      "Argentina"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor langt er et olympisk svømmebasseng?",
+     "choices": [
+      "25 m",
+      "50 m",
+      "75 m",
+      "100 m"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor ble vinter-OL 2018 arrangert?",
+     "choices": [
+      "Sotsji",
+      "Pyeongchang",
+      "Beijing",
+      "Vancouver"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange hull har en vanlig golfbane?",
+     "choices": [
+      "9",
+      "12",
+      "18",
+      "21"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor mange spillere har et ishockeylag på isen (med keeper)?",
+     "choices": [
+      "5",
+      "6",
+      "7",
+      "11"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "I hvilken idrett kan man få en «strike»?",
+     "choices": [
+      "Bowling",
+      "Curling",
+      "Golf",
+      "Badminton"
+     ],
+     "correct": 0
+    }
+   ]
+  },
+  {
+   "id": "mat",
+   "name": "Mat og drikke",
+   "gen": "static",
+   "questions": [
+    {
+     "text": "Hvilket land kommer sushi fra?",
+     "choices": [
+      "Kina",
+      "Japan",
+      "Korea",
+      "Thailand"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er hovedingrediensen i guacamole?",
+     "choices": [
+      "Agurk",
+      "Avokado",
+      "Kikerter",
+      "Erter"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land kommer paella fra?",
+     "choices": [
+      "Italia",
+      "Portugal",
+      "Spania",
+      "Mexico"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva lages brunost hovedsakelig av?",
+     "choices": [
+      "Fløte",
+      "Myse",
+      "Smør",
+      "Kesam"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er verdens dyreste krydder?",
+     "choices": [
+      "Vanilje",
+      "Kardemomme",
+      "Safran",
+      "Kanel"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket kjøtt er pinnekjøtt?",
+     "choices": [
+      "Svin",
+      "Sau/lam",
+      "Storfe",
+      "Rein"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken frukt brukes i en klassisk tarte Tatin?",
+     "choices": [
+      "Pære",
+      "Plomme",
+      "Eple",
+      "Fersken"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket land kommer champagne fra?",
+     "choices": [
+      "Italia",
+      "Frankrike",
+      "Spania",
+      "Tyskland"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter den italienske desserten med mascarpone og kaffe?",
+     "choices": [
+      "Panna cotta",
+      "Tiramisu",
+      "Cannoli",
+      "Gelato"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken nøtt brukes i marsipan?",
+     "choices": [
+      "Hasselnøtt",
+      "Valnøtt",
+      "Mandel",
+      "Peanøtt"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter den spanske kalde tomatsuppen?",
+     "choices": [
+      "Gazpacho",
+      "Minestrone",
+      "Borsjtsj",
+      "Bouillabaisse"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Fra hvilket land kommer goudaost?",
+     "choices": [
+      "Belgia",
+      "Nederland",
+      "Sveits",
+      "Danmark"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er hovedingrediensen i hummus?",
+     "choices": [
+      "Linser",
+      "Kikerter",
+      "Bønner",
+      "Erter"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva slags mat er «lefse»?",
+     "choices": [
+      "Fiskerett",
+      "Flatbrød-lignende bakst",
+      "Pølse",
+      "Grøt"
+     ],
+     "correct": 1
+    }
+   ]
+  }
+ ]
+}

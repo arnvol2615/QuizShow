@@ -1,0 +1,340 @@
+{
+ "id": "emoji",
+ "name": "Emoji-rebus",
+ "icon": "🤔",
+ "order": 4,
+ "info": "Hva skjuler seg bak emojiene?",
+ "tables": {
+  "emoji": [
+   {
+    "emoji": "🦁👑",
+    "answer": "Løvenes konge",
+    "kind": "film",
+    "key": "🦁👑"
+   },
+   {
+    "emoji": "🚢🧊💔",
+    "answer": "Titanic",
+    "kind": "film",
+    "key": "🚢🧊💔"
+   },
+   {
+    "emoji": "🧙‍♂️💍🌋",
+    "answer": "Ringenes herre",
+    "kind": "film",
+    "key": "🧙‍♂️💍🌋"
+   },
+   {
+    "emoji": "🦖🏝️🧬",
+    "answer": "Jurassic Park",
+    "kind": "film",
+    "key": "🦖🏝️🧬"
+   },
+   {
+    "emoji": "🧊👸⛄",
+    "answer": "Frost",
+    "kind": "film",
+    "key": "🧊👸⛄"
+   },
+   {
+    "emoji": "🐠🔍",
+    "answer": "Oppdrag Nemo",
+    "kind": "film",
+    "key": "🐠🔍"
+   },
+   {
+    "emoji": "👻🚫",
+    "answer": "Ghostbusters",
+    "kind": "film",
+    "key": "👻🚫"
+   },
+   {
+    "emoji": "🏠🎈👴",
+    "answer": "Se opp! (Up)",
+    "kind": "film",
+    "key": "🏠🎈👴"
+   },
+   {
+    "emoji": "🍫🏭🎩",
+    "answer": "Charlie og sjokoladefabrikken",
+    "kind": "film",
+    "key": "🍫🏭🎩"
+   },
+   {
+    "emoji": "🦈🏖️",
+    "answer": "Haisommer",
+    "kind": "film",
+    "key": "🦈🏖️"
+   },
+   {
+    "emoji": "👽📞🏠",
+    "answer": "E.T.",
+    "kind": "film",
+    "key": "👽📞🏠"
+   },
+   {
+    "emoji": "🐀👨‍🍳",
+    "answer": "Ratatouille",
+    "kind": "film",
+    "key": "🐀👨‍🍳"
+   },
+   {
+    "emoji": "🧸🤠🚀",
+    "answer": "Toy Story",
+    "kind": "film",
+    "key": "🧸🤠🚀"
+   },
+   {
+    "emoji": "🚗⏰⚡",
+    "answer": "Tilbake til fremtiden",
+    "kind": "film",
+    "key": "🚗⏰⚡"
+   },
+   {
+    "emoji": "🥊🇺🇸",
+    "answer": "Rocky",
+    "kind": "film",
+    "key": "🥊🇺🇸"
+   },
+   {
+    "emoji": "🐼🥋",
+    "answer": "Kung Fu Panda",
+    "kind": "film",
+    "key": "🐼🥋"
+   },
+   {
+    "emoji": "🦍🏙️",
+    "answer": "King Kong",
+    "kind": "film",
+    "key": "🦍🏙️"
+   },
+   {
+    "emoji": "🧔🏝️🏐",
+    "answer": "Cast Away",
+    "kind": "film",
+    "key": "🧔🏝️🏐"
+   },
+   {
+    "emoji": "⏰🐊🏴‍☠️",
+    "answer": "Peter Pan",
+    "kind": "film",
+    "key": "⏰🐊🏴‍☠️"
+   },
+   {
+    "emoji": "💊🕶️",
+    "answer": "Matrix",
+    "kind": "film",
+    "key": "💊🕶️"
+   },
+   {
+    "emoji": "🌪️👠🦁🤖",
+    "answer": "Trollmannen fra Oz",
+    "kind": "film",
+    "key": "🌪️👠🦁🤖"
+   },
+   {
+    "emoji": "🧹⚡👓",
+    "answer": "Harry Potter",
+    "kind": "film",
+    "key": "🧹⚡👓"
+   },
+   {
+    "emoji": "🕷️🧑",
+    "answer": "Spider-Man",
+    "kind": "film",
+    "key": "🕷️🧑"
+   },
+   {
+    "emoji": "🐒🏔️🤖",
+    "answer": "Planet of the Apes",
+    "kind": "film",
+    "key": "🐒🏔️🤖"
+   },
+   {
+    "emoji": "💜🌧️",
+    "answer": "Purple Rain",
+    "kind": "sang",
+    "key": "💜🌧️"
+   },
+   {
+    "emoji": "🏨🌵",
+    "answer": "Hotel California",
+    "kind": "sang",
+    "key": "🏨🌵"
+   },
+   {
+    "emoji": "☔🎶",
+    "answer": "Singin' in the Rain",
+    "kind": "sang",
+    "key": "☔🎶"
+   },
+   {
+    "emoji": "🍉🍬",
+    "answer": "Watermelon Sugar",
+    "kind": "sang",
+    "key": "🍉🍬"
+   },
+   {
+    "emoji": "🐯👁️",
+    "answer": "Eye of the Tiger",
+    "kind": "sang",
+    "key": "🐯👁️"
+   },
+   {
+    "emoji": "🧊🧊👶",
+    "answer": "Ice Ice Baby",
+    "kind": "sang",
+    "key": "🧊🧊👶"
+   },
+   {
+    "emoji": "🦊❓",
+    "answer": "The Fox",
+    "kind": "sang",
+    "key": "🦊❓"
+   },
+   {
+    "emoji": "🟡🚢",
+    "answer": "Yellow Submarine",
+    "kind": "sang",
+    "key": "🟡🚢"
+   },
+   {
+    "emoji": "🛣️🔥",
+    "answer": "Highway to Hell",
+    "kind": "sang",
+    "key": "🛣️🔥"
+   },
+   {
+    "emoji": "💃👑",
+    "answer": "Dancing Queen",
+    "kind": "sang",
+    "key": "💃👑"
+   },
+   {
+    "emoji": "🌧️☔",
+    "answer": "Umbrella",
+    "kind": "sang",
+    "key": "🌧️☔"
+   },
+   {
+    "emoji": "👸💍👸",
+    "answer": "Single Ladies",
+    "kind": "sang",
+    "key": "👸💍👸"
+   },
+   {
+    "emoji": "🌙🚶",
+    "answer": "Walking on the Moon",
+    "kind": "sang",
+    "key": "🌙🚶"
+   },
+   {
+    "emoji": "🔥🌍",
+    "answer": "We Didn’t Start the Fire",
+    "kind": "sang",
+    "key": "🔥🌍"
+   },
+   {
+    "emoji": "🚀👨",
+    "answer": "Rocket Man",
+    "kind": "sang",
+    "key": "🚀👨"
+   },
+   {
+    "emoji": "🐍💃",
+    "answer": "Anaconda",
+    "kind": "sang",
+    "key": "🐍💃"
+   },
+   {
+    "emoji": "🐈🔄🥣",
+    "answer": "Gå som katten rundt grøten",
+    "kind": "uttrykk",
+    "key": "🐈🔄🥣"
+   },
+   {
+    "emoji": "🌳🍎⬇️",
+    "answer": "Eplet faller ikke langt fra stammen",
+    "kind": "uttrykk",
+    "key": "🌳🍎⬇️"
+   },
+   {
+    "emoji": "🐦✋🔟🏠",
+    "answer": "Bedre med én fugl i hånden enn ti på taket",
+    "kind": "uttrykk",
+    "key": "🐦✋🔟🏠"
+   },
+   {
+    "emoji": "🌄💰👄",
+    "answer": "Morgenstund har gull i munn",
+    "kind": "uttrykk",
+    "key": "🌄💰👄"
+   },
+   {
+    "emoji": "🐱❌🐭💃",
+    "answer": "Når katten er borte, danser musene på bordet",
+    "kind": "uttrykk",
+    "key": "🐱❌🐭💃"
+   },
+   {
+    "emoji": "🔥👶😨",
+    "answer": "Brent barn skyr ilden",
+    "kind": "uttrykk",
+    "key": "🔥👶😨"
+   },
+   {
+    "emoji": "🦉🌿",
+    "answer": "Det er ugler i mosen",
+    "kind": "uttrykk",
+    "key": "🦉🌿"
+   },
+   {
+    "emoji": "🪵🔥⚒️",
+    "answer": "Smi mens jernet er varmt",
+    "kind": "uttrykk",
+    "key": "🪵🔥⚒️"
+   },
+   {
+    "emoji": "🐻💰",
+    "answer": "Selg ikke skinnet før bjørnen er skutt",
+    "kind": "uttrykk",
+    "key": "🐻💰"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "film",
+   "name": "Hvilken film?",
+   "gen": "choice",
+   "table": "emoji",
+   "where": {
+    "kind": "film"
+   },
+   "text": "{emoji}",
+   "answer": "answer"
+  },
+  {
+   "id": "sang",
+   "name": "Hvilken sang?",
+   "gen": "choice",
+   "table": "emoji",
+   "where": {
+    "kind": "sang"
+   },
+   "text": "{emoji}",
+   "answer": "answer"
+  },
+  {
+   "id": "uttrykk",
+   "name": "Hvilket uttrykk?",
+   "gen": "choice",
+   "table": "emoji",
+   "where": {
+    "kind": "uttrykk"
+   },
+   "text": "{emoji}",
+   "answer": "answer"
+  }
+ ]
+}

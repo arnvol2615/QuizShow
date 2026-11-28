@@ -1,0 +1,217 @@
+// Spørsmålsbank: kategorier (bank/*.json) med varianter. Hver runde = én kategori, der spørsmålene
+// blandes på tvers av kategoriens varianter. Historikk (played.json) sørger for at de spørsmålene som
+// er spilt sist, havner bakerst i køen – så det tar lang tid før noe gjentar seg.
+//
+// Variant-typer ("gen"):
+//   static  – ferdige spørsmål i "questions"
+//   choice  – flervalg laget fra en tabell: fasit = rad[answer], gale alternativer fra andre rader (helst samme "group")
+//   number  – gjett tallet (f.eks. årstall) fra en tabell
+//   map     – kartnål: rad.lat/rad.lon er fasit
+//   order   – sett 4 rader i riktig rekkefølge etter rad[value] (f.eks. årstall)
+//   spotify – låter fra Spotify-søk/spilleliste med automatiske alternativer (gjøres av serveren)
+// Tekst og media i en variant er maler: "{felt}" byttes ut med radens verdi.
+const fs = require('fs');
+const path = require('path');
+
+const BANK_DIR = path.join(__dirname, 'bank');
+const HISTORY_FILE = path.join(__dirname, 'played.json');
+
+function loadBank() {
+  const cats = [];
+  if (!fs.existsSync(BANK_DIR)) return cats;
+  for (const f of fs.readdirSync(BANK_DIR).filter(f => f.endsWith('.json')).sort()) {
+    try { const c = JSON.parse(fs.readFileSync(path.join(BANK_DIR, f), 'utf8')); c.file = f; cats.push(c); }
+    catch (e) { console.error(`  Feil i bank/${f}: ${e.message}`); }
+  }
+  return cats.sort((a, b) => (a.order ?? 99) - (b.order ?? 99));
+}
+
+let history = {};
+try { history = JSON.parse(fs.readFileSync(HISTORY_FILE, 'utf8')); } catch { /* ingen historikk ennå */ }
+const saveHistory = () => { try { fs.writeFileSync(HISTORY_FILE, JSON.stringify(history)); } catch { /* ok */ } };
+
+const shuffle = (a) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const normKey = (s) => String(s ?? '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9æøå]+/g, ' ').trim();
+// Minst nylig spilt først; aldri spilt aller først; tilfeldig blant like
+const freshFirst = (items, keyOf) => items.map(x => ({ x, t: history[keyOf(x)] || 0, r: Math.random() }))
+  .sort((a, b) => a.t - b.t || a.r - b.r).map(o => o.x);
+
+// Fyll ut mal med verdier fra en rad. "{felt}" alene beholder verdiens type (tall forblir tall).
+class Missing extends Error {}
+function fill(tpl, row) {
+  if (typeof tpl === 'string') {
+    const m = tpl.match(/^\{(\w+)\}$/);
+    if (m) { const v = row[m[1]]; if (v == null || v === '') throw new Missing(m[1]); return v; }
+    return tpl.replace(/\{(\w+)\}/g, (_, k) => { if (row[k] == null || row[k] === '') throw new Missing(k); return row[k]; });
+  }
+  if (Array.isArray(tpl)) return tpl.map(t => fill(t, row));
+  if (tpl && typeof tpl === 'object') return Object.fromEntries(Object.entries(tpl).map(([k, v]) => [k, fill(v, row)]));
+  return tpl;
+}
+const tryFill = (tpl, row) => { try { return fill(tpl, row); } catch (e) { if (e instanceof Missing) return undefined; throw e; } };
+
+function rowsFor(cat, v) {
+  const rows = (typeof v.table === 'string' ? cat.tables?.[v.table] : v.rows) || [];
+  // Bare rader som har alt varianten trenger
+  return rows.filter(r => (v.requires || []).every(k => r[k] != null && r[k] !== '')
+    && Object.entries(v.where || {}).every(([k, val]) => r[k] === val)
+    && tryFill(v.text ?? '', r) !== undefined && (v.media == null || tryFill(v.media, r) !== undefined));
+}
+const rowKey = (cat, v, r) => `${cat.id}/${v.table || v.id}/${r.key ?? r.name ?? JSON.stringify(r)}`;
+
+// Lager en «kilde» som gir ett spørsmål om gangen for en variant
+async function makeSource(cat, v, ctx) {
+  const base = (r) => ({ text: fill(v.text ?? '', r), ...(v.media ? { media: fill(v.media, r) } : {}), ...(v.timer ? { timer: v.timer } : {}) });
+
+  if (v.gen === 'static') {
+    const ok = (v.questions || []).filter(q => !ctx.auto || q.choices || ['number', 'map', 'order'].includes(q.mode));
+    const key = (q) => `${cat.id}/${v.id}/${q.id ?? normKey((q.text || '') + '|' + (q.answer ?? q.choices?.[q.correct] ?? ''))}`;
+    const list = freshFirst(ok, key);
+    return { size: list.length, next: () => { const q = list.shift(); return q ? { ...structuredClone(q), _keys: [key(q)] } : null; } };
+  }
+
+  if (v.gen === 'spotify') {
+    const qs = await ctx.spotifyQuestions(v, ctx.perRound);   // serveren henter låter og lager spørsmål
+    return { size: qs.length, next: () => qs.shift() || null };
+  }
+
+  const rows = rowsFor(cat, v);
+  const key = (r) => rowKey(cat, v, r);
+  const list = freshFirst(rows, key);
+
+  if (v.gen === 'choice') {
+    const ansOf = (r) => String(r[v.answer]);
+    return {
+      size: list.length,
+      next: () => {
+        while (list.length) {
+          const r = list.shift();
+          const ans = ansOf(r);
+          let wrong;
+          if (v.yearChoices) {
+            const y = Number(r[v.answer]), now = new Date().getFullYear();
+            wrong = shuffle([-12, -9, -7, -5, -4, -3, -2, 2, 3, 4, 5, 7, 9, 12].map(o => y + o).filter(x => x <= now)).slice(0, 3).map(String);
+          } else {
+            const others = rows.filter(x => normKey(ansOf(x)) !== normKey(ans));
+            // Lure alternativer: først rader i samme gruppe (f.eks. flagg som ligner), så neste gruppe (f.eks. region)
+            const groups = v.groups || (v.group ? [v.group] : []);
+            const same = groups.flatMap(g => r[g] != null ? shuffle(others.filter(x => x[g] === r[g])) : []);
+            const seen = new Set([normKey(ans)]);
+            wrong = [];
+            for (const x of [...same, ...shuffle(others)]) { const a = ansOf(x), k = normKey(a); if (!seen.has(k)) { seen.add(k); wrong.push(a); } if (wrong.length === 3) break; }
+          }
+          if (wrong.length < 3) continue;
+          let choices = shuffle([ans, ...wrong]);
+          if (v.sortChoices || v.yearChoices) choices = choices.sort((a, b) => (Number(a) - Number(b)) || a.localeCompare(b));
+          return { ...base(r), choices, correct: choices.indexOf(ans), answer: v.answerText ? fill(v.answerText, r) : ans, _keys: [key(r)] };
+        }
+        return null;
+      },
+    };
+  }
+
+  if (v.gen === 'number') {
+    return {
+      size: list.length,
+      next: () => { const r = list.shift(); return r ? { ...base(r), mode: 'number', answer: Number(r[v.answer]), unit: v.unit ? fill(v.unit, r) : '', ...(v.answerText ? { answerText: fill(v.answerText, r) } : {}), _keys: [key(r)] } : null; },
+    };
+  }
+
+  if (v.gen === 'map') {
+    return {
+      size: list.length,
+      next: () => {
+        const r = list.shift(); if (!r) return null;
+        return { ...base(r), mode: 'map', location: [Number(r.lat), Number(r.lon)], answer: fill(v.answerText || '{name}', r), ...(v.mapView ? { mapView: v.mapView } : {}), _keys: [key(r)] };
+      },
+    };
+  }
+
+  if (v.gen === 'order') {
+    const n = v.count || 4;
+    return {
+      size: Math.floor(list.length / n),
+      next: () => {
+        // Plukk n rader med ulike verdier, så rekkefølgen er entydig
+        // minRatio: verdiene må skille seg tydelig (f.eks. 1.5 = minst 50 % forskjell) når tallene er omtrentlige
+        const pick = [], vals = [];
+        const farEnough = (val) => vals.every(x => x !== val && (!v.minRatio || Math.max(x, val) / Math.min(x, val) >= v.minRatio));
+        for (let i = 0; i < list.length && pick.length < n; i++) {
+          const val = Number(list[i][v.value]);
+          if (farEnough(val)) { vals.push(val); pick.push(list[i]); }
+        }
+        if (pick.length < n) return null;
+        for (const p of pick) list.splice(list.indexOf(p), 1);
+        const items = shuffle(pick).map(r => ({ text: fill(v.label, r), value: Number(r[v.value]) }));
+        return { text: v.text, mode: 'order', items, unit: v.unit || '', _keys: pick.map(key), ...(v.timer ? { timer: v.timer } : {}) };
+      },
+    };
+  }
+  throw new Error('ukjent variant-type ' + v.gen);
+}
+
+// Rekkefølge av varianter for en runde: blandet, med vekt, og helst ikke samme variant to ganger på rad
+function variantSequence(sources, n) {
+  const seq = [];
+  let last = -1;
+  if (!sources.length) return seq;
+  while (seq.length < n * 3) {
+    let bag = shuffle(sources.flatMap((s, i) => Array(Math.max(1, s.v.weight ?? 1)).fill(i)));
+    if (bag.length > 1 && bag[0] === last) bag.push(bag.shift());
+    seq.push(...bag);
+    last = seq[seq.length - 1];
+  }
+  return seq;
+}
+
+// Lager rundene for et spill. setup = { cats: [id…], perRound }, ctx = { auto, spotifyQuestions }
+async function makeRounds(setup, ctx) {
+  const bank = loadBank();
+  const perRound = Math.max(1, Math.min(15, Number(setup.perRound) || 5));
+  ctx = { ...ctx, perRound };
+  const rounds = [], notes = [], usedKeys = new Set();
+  for (const id of setup.cats) {
+    const cat = bank.find(c => c.id === id);
+    if (!cat) continue;
+    const sources = [];
+    let needSpotify = false;
+    for (const v of cat.variants || []) {
+      if (ctx.auto && v.auto === false) continue;
+      if (!ctx.auto && v.host === false) continue;
+      if ((v.gen === 'spotify' || v.spotify) && ctx.spotifyOk === false) { needSpotify = true; continue; }
+      try { const src = await makeSource(cat, v, ctx); if (src.size > 0) sources.push({ v, src }); }
+      catch (e) { notes.push(`${cat.name} – ${v.name || v.id}: ${e.message}`); }
+    }
+    if (!sources.length) { notes.push(`${cat.name} hoppet over${needSpotify ? ' (trenger Spotify)' : ''}`); continue; }
+    const questions = [];
+    const seq = variantSequence(sources, perRound);
+    const dead = new Set();
+    for (const i of seq) {
+      if (questions.length >= perRound || dead.size === sources.length) break;
+      if (dead.has(i)) continue;
+      // Samme person/hendelse/land skal ikke komme to ganger i ett spill (selv om to varianter bruker samme tabell)
+      let q = sources[i].src.next();
+      while (q && (q._keys || []).some(k => usedKeys.has(k))) q = sources[i].src.next();
+      if (!q) { dead.add(i); continue; }
+      for (const k of q._keys || []) usedKeys.add(k);
+      q.variant = sources[i].v.name || '';
+      questions.push(q);
+    }
+    if (!questions.length) { notes.push(`${cat.name}: fant ingen spørsmål`); continue; }
+    const now = Date.now();
+    for (const q of questions) { for (const k of q._keys || []) history[k] = now; delete q._keys; }
+    rounds.push({ name: cat.name, info: cat.info || '', icon: cat.icon || '', questions });
+  }
+  saveHistory();
+  return { rounds, notes };
+}
+
+// Kort oversikt til startskjermen
+function categoryList(auto) {
+  return loadBank().map(c => {
+    const vs = (c.variants || []).filter(v => auto ? v.auto !== false : v.host !== false);
+    return { id: c.id, name: c.name, icon: c.icon || '', info: c.info || '', needsSpotify: vs.length > 0 && vs.every(v => v.gen === 'spotify' || v.spotify), variants: vs.map(v => v.name || v.id) };
+  }).filter(c => c.variants.length);
+}
+
+module.exports = { makeRounds, categoryList, loadBank, history };

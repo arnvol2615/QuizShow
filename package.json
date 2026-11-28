@@ -6,7 +6,9 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "auto": "node server.js quiz-auto.json"
+    "auto": "node server.js --auto",
+    "fast": "node server.js quiz.json",
+    "fast-auto": "node server.js quiz-auto.json"
   },
   "dependencies": {
     "express": "^4.21.2",

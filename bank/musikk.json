@@ -1,0 +1,267 @@
+{
+ "id": "musikk",
+ "name": "Musikk",
+ "icon": "🎵",
+ "order": 1,
+ "info": "Låter fra Spotify – nye hver gang. Gjett tittel, artist eller år.",
+ "variants": [
+  {
+   "id": "tittel",
+   "name": "Hvilken låt?",
+   "gen": "spotify",
+   "search": [
+    "year:1960-1969",
+    "year:1970-1979",
+    "year:1980-1989",
+    "year:1990-1999",
+    "year:2000-2009",
+    "year:2010-2019",
+    "year:2020-2025"
+   ],
+   "ask": "title",
+   "start": 30,
+   "weight": 2
+  },
+  {
+   "id": "artist",
+   "name": "Hvem synger?",
+   "gen": "spotify",
+   "search": [
+    "year:1960-1969",
+    "year:1970-1979",
+    "year:1980-1989",
+    "year:1990-1999",
+    "year:2000-2009",
+    "year:2010-2019",
+    "year:2020-2025"
+   ],
+   "ask": "artist",
+   "start": 40
+  },
+  {
+   "id": "aar",
+   "name": "Når kom den?",
+   "gen": "spotify",
+   "search": [
+    "year:1960-1969",
+    "year:1970-1979",
+    "year:1980-1989",
+    "year:1990-1999",
+    "year:2000-2009",
+    "year:2010-2019",
+    "year:2020-2025"
+   ],
+   "ask": "year",
+   "start": 30
+  },
+  {
+   "id": "norsk",
+   "name": "Norske låter",
+   "gen": "spotify",
+   "search": [
+    "genre:\"norwegian pop\"",
+    "genre:\"norwegian rock\"",
+    "genre:\"norwegian hip hop\""
+   ],
+   "ask": "mix",
+   "start": 30
+  },
+  {
+   "id": "intro",
+   "name": "Intro 1–3–5",
+   "gen": "spotify",
+   "search": [
+    "year:1960-1969",
+    "year:1970-1979",
+    "year:1980-1989",
+    "year:1990-1999",
+    "year:2000-2009",
+    "year:2010-2019",
+    "year:2020-2025"
+   ],
+   "ask": "title",
+   "start": 0,
+   "mode": "buzz",
+   "steps": [
+    1,
+    3,
+    5
+   ],
+   "points": [
+    3,
+    2,
+    1
+   ],
+   "auto": false,
+   "text": "Kjenner dere igjen introen?"
+  },
+  {
+   "id": "forkledd",
+   "name": "Forkledd",
+   "gen": "static",
+   "spotify": true,
+   "questions": [
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Rockabye Baby Smells Like Teen Spirit",
+      "start": 20
+     },
+     "choices": [
+      "Smells Like Teen Spirit",
+      "Lithium",
+      "Come as You Are",
+      "Heart-Shaped Box"
+     ],
+     "correct": 0,
+     "answer": "Smells Like Teen Spirit"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Rockabye Baby Bohemian Rhapsody",
+      "start": 20
+     },
+     "choices": [
+      "We Are the Champions",
+      "Bohemian Rhapsody",
+      "Don't Stop Me Now",
+      "Somebody to Love"
+     ],
+     "correct": 1,
+     "answer": "Bohemian Rhapsody"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Postmodern Jukebox Thrift Shop",
+      "start": 20
+     },
+     "choices": [
+      "Happy",
+      "Thrift Shop",
+      "Uptown Funk",
+      "Can’t Hold Us"
+     ],
+     "correct": 1,
+     "answer": "Thrift Shop"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Postmodern Jukebox All About That Bass",
+      "start": 20
+     },
+     "choices": [
+      "All About That Bass",
+      "Call Me Maybe",
+      "Shake It Off",
+      "Royals"
+     ],
+     "correct": 0,
+     "answer": "All About That Bass"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Postmodern Jukebox Creep",
+      "start": 20
+     },
+     "choices": [
+      "Creep",
+      "Karma Police",
+      "Zombie",
+      "Wonderwall"
+     ],
+     "correct": 0,
+     "answer": "Creep"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Hayseed Dixie Highway to Hell",
+      "start": 20
+     },
+     "choices": [
+      "Thunderstruck",
+      "Highway to Hell",
+      "T.N.T.",
+      "Back in Black"
+     ],
+     "correct": 1,
+     "answer": "Highway to Hell"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Hayseed Dixie Bohemian Rhapsody",
+      "start": 20
+     },
+     "choices": [
+      "Hotel California",
+      "Stairway to Heaven",
+      "Sweet Child O’ Mine",
+      "Bohemian Rhapsody"
+     ],
+     "correct": 3,
+     "answer": "Bohemian Rhapsody"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Vitamin String Quartet Viva la Vida",
+      "start": 20
+     },
+     "choices": [
+      "Viva la Vida",
+      "Yellow",
+      "Fix You",
+      "Clocks"
+     ],
+     "correct": 0,
+     "answer": "Viva la Vida"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Vitamin String Quartet Toxic",
+      "start": 20
+     },
+     "choices": [
+      "Bad Romance",
+      "Umbrella",
+      "Oops!... I Did It Again",
+      "Toxic"
+     ],
+     "correct": 3,
+     "answer": "Toxic"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Rockabye Baby Take On Me",
+      "start": 20
+     },
+     "choices": [
+      "Summer of ’69",
+      "The Sun Always Shines on T.V.",
+      "Hunting High and Low",
+      "Take On Me"
+     ],
+     "correct": 3,
+     "answer": "Take On Me"
+    }
+   ]
+  }
+ ]
+}

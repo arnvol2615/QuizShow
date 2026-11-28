@@ -1,0 +1,786 @@
+{
+ "id": "steder",
+ "name": "Kjente steder",
+ "icon": "🗺️",
+ "order": 8,
+ "info": "Landemerker fra bakken og fra lufta – og hvor i all verden er vi?",
+ "tables": {
+  "landemerker": [
+   {
+    "name": "Eiffeltårnet",
+    "wiki": "Eiffel Tower",
+    "lat": 48.8583,
+    "lon": 2.2945,
+    "city": "Paris",
+    "group": "europa",
+    "key": "Eiffel Tower",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg/1280px-Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Triumfbuen",
+    "wiki": "Arc de Triomphe",
+    "lat": 48.8738,
+    "lon": 2.295,
+    "city": "Paris",
+    "group": "europa",
+    "key": "Arc de Triomphe",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg/1280px-Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Louvre",
+    "wiki": "Louvre",
+    "lat": 48.8606,
+    "lon": 2.3376,
+    "city": "Paris",
+    "group": "europa",
+    "key": "Louvre",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/1280px-Louvre_Museum_Wikimedia_Commons.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Colosseum",
+    "wiki": "Colosseum",
+    "lat": 41.8902,
+    "lon": 12.4922,
+    "city": "Roma",
+    "group": "europa",
+    "key": "Colosseum",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/1280px-Colosseo_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Peterskirken",
+    "wiki": "St. Peter's Basilica",
+    "lat": 41.9022,
+    "lon": 12.4539,
+    "city": "Vatikanstaten",
+    "group": "europa",
+    "key": "St. Peter's Basilica",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg/1280px-Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Det skjeve tårn i Pisa",
+    "wiki": "Leaning Tower of Pisa",
+    "lat": 43.723,
+    "lon": 10.3966,
+    "city": "Pisa",
+    "group": "europa",
+    "key": "Leaning Tower of Pisa",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Italy_-_Pisa_-_Leaning_Tower.jpg/1280px-Italy_-_Pisa_-_Leaning_Tower.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Akropolis",
+    "wiki": "Acropolis of Athens",
+    "lat": 37.9715,
+    "lon": 23.7257,
+    "city": "Athen",
+    "group": "europa",
+    "key": "Acropolis of Athens",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg/1280px-1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Sagrada Família",
+    "wiki": "Sagrada Família",
+    "lat": 41.4036,
+    "lon": 2.1744,
+    "city": "Barcelona",
+    "group": "europa",
+    "key": "Sagrada Família",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/ef/SF_maig_2_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Alhambra",
+    "wiki": "Alhambra",
+    "lat": 37.1761,
+    "lon": -3.5881,
+    "city": "Granada",
+    "group": "europa",
+    "key": "Alhambra",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg/1280px-Dawn_Charles_V_Palace_Alhambra_Granada_Andalusia_Spain.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Big Ben",
+    "wiki": "Big Ben",
+    "lat": 51.5007,
+    "lon": -0.1246,
+    "city": "London",
+    "group": "europa",
+    "key": "Big Ben",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster%2C_London.jpg/1280px-Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster%2C_London.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Tower Bridge",
+    "wiki": "Tower Bridge",
+    "lat": 51.5055,
+    "lon": -0.0754,
+    "city": "London",
+    "group": "europa",
+    "key": "Tower Bridge",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tower_Bridge_at_Dawn.jpg/1280px-Tower_Bridge_at_Dawn.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Stonehenge",
+    "wiki": "Stonehenge",
+    "lat": 51.1789,
+    "lon": -1.8262,
+    "city": "England",
+    "group": "europa",
+    "key": "Stonehenge",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/1280px-Stonehenge2007_07_30.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Brandenburger Tor",
+    "wiki": "Brandenburg Gate",
+    "lat": 52.5163,
+    "lon": 13.3777,
+    "city": "Berlin",
+    "group": "europa",
+    "key": "Brandenburg Gate",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Brandenburger_Tor_abends.jpg/1280px-Brandenburger_Tor_abends.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Neuschwanstein",
+    "wiki": "Neuschwanstein Castle",
+    "lat": 47.5576,
+    "lon": 10.7498,
+    "city": "Bayern",
+    "group": "europa",
+    "key": "Neuschwanstein Castle",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Schloss_Neuschwanstein_%2845_mm%29.jpg/1280px-Schloss_Neuschwanstein_%2845_mm%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Atomium",
+    "wiki": "Atomium",
+    "lat": 50.8949,
+    "lon": 4.3415,
+    "city": "Brussel",
+    "group": "europa",
+    "key": "Atomium",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg/1280px-The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Basilikatkatedralen (Kreml)",
+    "wiki": "Saint Basil's Cathedral",
+    "lat": 55.7525,
+    "lon": 37.6231,
+    "city": "Moskva",
+    "group": "europa",
+    "key": "Saint Basil's Cathedral",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Saint_Basil%27s_Cathedral_in_Moscow.jpg/1280px-Saint_Basil%27s_Cathedral_in_Moscow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Operahuset i Oslo",
+    "wiki": "Oslo Opera House",
+    "lat": 59.9075,
+    "lon": 10.7531,
+    "city": "Oslo",
+    "group": "norge",
+    "key": "Oslo Opera House",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Oslo_Opera_House_-_2025.jpg/1280px-Oslo_Opera_House_-_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Nidarosdomen",
+    "wiki": "Nidaros Cathedral",
+    "lat": 63.4269,
+    "lon": 10.3969,
+    "city": "Trondheim",
+    "group": "norge",
+    "key": "Nidaros Cathedral",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Nidaros_Cathedral%2C_Trondheim%2C_West_view_20150605_1.jpg/1280px-Nidaros_Cathedral%2C_Trondheim%2C_West_view_20150605_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Bryggen",
+    "wiki": "Bryggen",
+    "lat": 60.3975,
+    "lon": 5.3243,
+    "city": "Bergen",
+    "group": "norge",
+    "key": "Bryggen",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Bryggen%2C_Bergen%2C_Noruega%2C_2019-09-08%2C_DD_115-117_PAN.jpg/1280px-Bryggen%2C_Bergen%2C_Noruega%2C_2019-09-08%2C_DD_115-117_PAN.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Holmenkollbakken",
+    "wiki": "Holmenkollbakken",
+    "lat": 59.964,
+    "lon": 10.6672,
+    "city": "Oslo",
+    "group": "norge",
+    "key": "Holmenkollbakken",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Bakken2.jpg/1280px-Bakken2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Preikestolen",
+    "wiki": "Preikestolen",
+    "lat": 58.9864,
+    "lon": 6.1904,
+    "city": "Rogaland",
+    "group": "norge",
+    "key": "Preikestolen",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Lyse_Fjord_et_Preikestolen.jpg/1280px-Lyse_Fjord_et_Preikestolen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Atlanterhavsveien",
+    "wiki": "Atlantic Ocean Road",
+    "lat": 63.017,
+    "lon": 7.356,
+    "city": "Møre og Romsdal",
+    "group": "norge",
+    "key": "Atlantic Ocean Road",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Atlantic_Ocean_Road_map.svg/1280px-Atlantic_Ocean_Road_map.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Nordkapp",
+    "wiki": "North Cape (Norway)",
+    "lat": 71.171,
+    "lon": 25.7838,
+    "city": "Finnmark",
+    "group": "norge",
+    "key": "North Cape (Norway)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Norway%2C_North_Cape.jpg/1280px-Norway%2C_North_Cape.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Akershus festning",
+    "wiki": "Akershus Fortress",
+    "lat": 59.9074,
+    "lon": 10.7369,
+    "city": "Oslo",
+    "group": "norge",
+    "key": "Akershus Fortress",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/14-09-02-oslo-RalfR-370.jpg/1280px-14-09-02-oslo-RalfR-370.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Vigelandsparken",
+    "wiki": "Vigeland installation",
+    "lat": 59.927,
+    "lon": 10.7004,
+    "city": "Oslo",
+    "group": "norge",
+    "key": "Vigeland installation",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Vigeland_Sculpture_Park_-_Panoramic_view_towards_the_Monolith%2C_Oslo%2C_Norway.jpg/1280px-Vigeland_Sculpture_Park_-_Panoramic_view_towards_the_Monolith%2C_Oslo%2C_Norway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Ishavskatedralen",
+    "wiki": "Arctic Cathedral",
+    "lat": 69.648,
+    "lon": 18.9874,
+    "city": "Tromsø",
+    "group": "norge",
+    "key": "Arctic Cathedral",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Arctic_Cathedral_in_Tromsoe.jpg/1280px-Arctic_Cathedral_in_Tromsoe.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Frihetsgudinnen",
+    "wiki": "Statue of Liberty",
+    "lat": 40.6892,
+    "lon": -74.0445,
+    "city": "New York",
+    "group": "amerika",
+    "key": "Statue of Liberty",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Front_view_of_Statue_of_Liberty_%28cropped%29.jpg/1280px-Front_view_of_Statue_of_Liberty_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Golden Gate Bridge",
+    "wiki": "Golden Gate Bridge",
+    "lat": 37.8199,
+    "lon": -122.4783,
+    "city": "San Francisco",
+    "group": "amerika",
+    "key": "Golden Gate Bridge",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Golden_Gate_Bridge_as_seen_from_Battery_East.jpg/1280px-Golden_Gate_Bridge_as_seen_from_Battery_East.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Mount Rushmore",
+    "wiki": "Mount Rushmore",
+    "lat": 43.8791,
+    "lon": -103.4591,
+    "city": "South Dakota",
+    "group": "amerika",
+    "key": "Mount Rushmore",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Mount_Rushmore_detail_view_%28100MP%29.jpg/1280px-Mount_Rushmore_detail_view_%28100MP%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Det hvite hus",
+    "wiki": "White House",
+    "lat": 38.8977,
+    "lon": -77.0365,
+    "city": "Washington",
+    "group": "amerika",
+    "key": "White House",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/White_House_north_and_south_sides.jpg/1280px-White_House_north_and_south_sides.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Kristusstatuen",
+    "wiki": "Christ the Redeemer (statue)",
+    "lat": -22.9519,
+    "lon": -43.2105,
+    "city": "Rio de Janeiro",
+    "group": "amerika",
+    "key": "Christ the Redeemer (statue)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/1280px-Christ_the_Redeemer_-_Cristo_Redentor.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Machu Picchu",
+    "wiki": "Machu Picchu",
+    "lat": -13.1631,
+    "lon": -72.545,
+    "city": "Peru",
+    "group": "amerika",
+    "key": "Machu Picchu",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg/1280px-Machu_Picchu%2C_2023_%28012%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Chichén Itzá",
+    "wiki": "Chichen Itza",
+    "lat": 20.6829,
+    "lon": -88.5686,
+    "city": "Mexico",
+    "group": "amerika",
+    "key": "Chichen Itza",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/1280px-Chichen_Itza_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Pyramidene i Giza",
+    "wiki": "Giza pyramid complex",
+    "lat": 29.9792,
+    "lon": 31.1342,
+    "city": "Egypt",
+    "group": "afrika",
+    "key": "Giza pyramid complex",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pyramids_of_the_Giza_Necropolis.jpg/1280px-Pyramids_of_the_Giza_Necropolis.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Taj Mahal",
+    "wiki": "Taj Mahal",
+    "lat": 27.1751,
+    "lon": 78.0421,
+    "city": "Agra",
+    "group": "asia",
+    "key": "Taj Mahal",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/1280px-Taj_Mahal_%28Edited%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den kinesiske mur",
+    "wiki": "Great Wall of China",
+    "lat": 40.4319,
+    "lon": 116.5704,
+    "city": "Kina",
+    "group": "asia",
+    "key": "Great Wall of China",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/1280px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den forbudte by",
+    "wiki": "Forbidden City",
+    "lat": 39.9163,
+    "lon": 116.3972,
+    "city": "Beijing",
+    "group": "asia",
+    "key": "Forbidden City",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/1280px-The_Forbidden_City_-_View_from_Coal_Hill.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Angkor Wat",
+    "wiki": "Angkor Wat",
+    "lat": 13.4125,
+    "lon": 103.867,
+    "city": "Kambodsja",
+    "group": "asia",
+    "key": "Angkor Wat",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/1280px-Angkor_Wat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Petra",
+    "wiki": "Petra",
+    "lat": 30.3285,
+    "lon": 35.4444,
+    "city": "Jordan",
+    "group": "asia",
+    "key": "Petra",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Al_Deir_Petra.JPG/1280px-Al_Deir_Petra.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Burj Khalifa",
+    "wiki": "Burj Khalifa",
+    "lat": 25.1972,
+    "lon": 55.2744,
+    "city": "Dubai",
+    "group": "asia",
+    "key": "Burj Khalifa",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg/1280px-Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Marina Bay Sands",
+    "wiki": "Marina Bay Sands",
+    "lat": 1.2834,
+    "lon": 103.8607,
+    "city": "Singapore",
+    "group": "asia",
+    "key": "Marina Bay Sands",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Marina_Bay_Sands_%28I%29.jpg/1280px-Marina_Bay_Sands_%28I%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Operahuset i Sydney",
+    "wiki": "Sydney Opera House",
+    "lat": -33.8568,
+    "lon": 151.2153,
+    "city": "Sydney",
+    "group": "oseania",
+    "key": "Sydney Opera House",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Sydney_Opera_House_2026.jpg/1280px-Sydney_Opera_House_2026.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Uluru",
+    "wiki": "Uluru",
+    "lat": -25.3444,
+    "lon": 131.0369,
+    "city": "Australia",
+    "group": "oseania",
+    "key": "Uluru",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/ULURU.jpg/1280px-ULURU.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   }
+  ],
+  "byer": [
+   {
+    "name": "Venezia",
+    "country": "Italia",
+    "lat": 45.4371,
+    "lon": 12.3326,
+    "key": "Venezia"
+   },
+   {
+    "name": "Amsterdam",
+    "country": "Nederland",
+    "lat": 52.3731,
+    "lon": 4.8922,
+    "key": "Amsterdam"
+   },
+   {
+    "name": "Paris",
+    "country": "Frankrike",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "key": "Paris"
+   },
+   {
+    "name": "Roma",
+    "country": "Italia",
+    "lat": 41.8986,
+    "lon": 12.4769,
+    "key": "Roma"
+   },
+   {
+    "name": "Barcelona",
+    "country": "Spania",
+    "lat": 41.3874,
+    "lon": 2.1686,
+    "key": "Barcelona"
+   },
+   {
+    "name": "London",
+    "country": "Storbritannia",
+    "lat": 51.5072,
+    "lon": -0.1276,
+    "key": "London"
+   },
+   {
+    "name": "København",
+    "country": "Danmark",
+    "lat": 55.6761,
+    "lon": 12.5683,
+    "key": "København"
+   },
+   {
+    "name": "Stockholm",
+    "country": "Sverige",
+    "lat": 59.3251,
+    "lon": 18.0711,
+    "key": "Stockholm"
+   },
+   {
+    "name": "Bergen",
+    "country": "Norge",
+    "lat": 60.3929,
+    "lon": 5.3241,
+    "key": "Bergen"
+   },
+   {
+    "name": "Tromsø",
+    "country": "Norge",
+    "lat": 69.6492,
+    "lon": 18.9553,
+    "key": "Tromsø"
+   },
+   {
+    "name": "Trondheim",
+    "country": "Norge",
+    "lat": 63.4305,
+    "lon": 10.3951,
+    "key": "Trondheim"
+   },
+   {
+    "name": "Stavanger",
+    "country": "Norge",
+    "lat": 58.97,
+    "lon": 5.7331,
+    "key": "Stavanger"
+   },
+   {
+    "name": "Ålesund",
+    "country": "Norge",
+    "lat": 62.4722,
+    "lon": 6.1495,
+    "key": "Ålesund"
+   },
+   {
+    "name": "Longyearbyen",
+    "country": "Svalbard",
+    "lat": 78.2232,
+    "lon": 15.6267,
+    "key": "Longyearbyen"
+   },
+   {
+    "name": "Reine",
+    "country": "Lofoten",
+    "lat": 67.9329,
+    "lon": 13.0888,
+    "key": "Reine"
+   },
+   {
+    "name": "Reykjavík",
+    "country": "Island",
+    "lat": 64.1466,
+    "lon": -21.9426,
+    "key": "Reykjavík"
+   },
+   {
+    "name": "Dubrovnik",
+    "country": "Kroatia",
+    "lat": 42.641,
+    "lon": 18.11,
+    "key": "Dubrovnik"
+   },
+   {
+    "name": "Santorini (Oia)",
+    "country": "Hellas",
+    "lat": 36.4618,
+    "lon": 25.3753,
+    "key": "Santorini (Oia)"
+   },
+   {
+    "name": "Istanbul",
+    "country": "Tyrkia",
+    "lat": 41.0086,
+    "lon": 28.9802,
+    "key": "Istanbul"
+   },
+   {
+    "name": "Kairo",
+    "country": "Egypt",
+    "lat": 30.0444,
+    "lon": 31.2357,
+    "key": "Kairo"
+   },
+   {
+    "name": "Cape Town",
+    "country": "Sør-Afrika",
+    "lat": -33.9249,
+    "lon": 18.4241,
+    "key": "Cape Town"
+   },
+   {
+    "name": "Marrakech",
+    "country": "Marokko",
+    "lat": 31.6295,
+    "lon": -7.9811,
+    "key": "Marrakech"
+   },
+   {
+    "name": "Dubai",
+    "country": "De forente arabiske emirater",
+    "lat": 25.2048,
+    "lon": 55.2708,
+    "key": "Dubai"
+   },
+   {
+    "name": "Mumbai",
+    "country": "India",
+    "lat": 19.076,
+    "lon": 72.8777,
+    "key": "Mumbai"
+   },
+   {
+    "name": "Tokyo",
+    "country": "Japan",
+    "lat": 35.6595,
+    "lon": 139.7005,
+    "key": "Tokyo"
+   },
+   {
+    "name": "Hongkong",
+    "country": "Kina",
+    "lat": 22.2793,
+    "lon": 114.1628,
+    "key": "Hongkong"
+   },
+   {
+    "name": "Singapore",
+    "country": "Singapore",
+    "lat": 1.2868,
+    "lon": 103.8545,
+    "key": "Singapore"
+   },
+   {
+    "name": "Sydney",
+    "country": "Australia",
+    "lat": -33.8688,
+    "lon": 151.2093,
+    "key": "Sydney"
+   },
+   {
+    "name": "New York (Manhattan)",
+    "country": "USA",
+    "lat": 40.758,
+    "lon": -73.9855,
+    "key": "New York (Manhattan)"
+   },
+   {
+    "name": "San Francisco",
+    "country": "USA",
+    "lat": 37.7749,
+    "lon": -122.4194,
+    "key": "San Francisco"
+   },
+   {
+    "name": "Las Vegas",
+    "country": "USA",
+    "lat": 36.1147,
+    "lon": -115.1728,
+    "key": "Las Vegas"
+   },
+   {
+    "name": "Rio de Janeiro",
+    "country": "Brasil",
+    "lat": -22.9711,
+    "lon": -43.1822,
+    "key": "Rio de Janeiro"
+   },
+   {
+    "name": "Havanna",
+    "country": "Cuba",
+    "lat": 23.1365,
+    "lon": -82.359,
+    "key": "Havanna"
+   },
+   {
+    "name": "Mexico by",
+    "country": "Mexico",
+    "lat": 19.4326,
+    "lon": -99.1332,
+    "key": "Mexico by"
+   },
+   {
+    "name": "Machu Picchu",
+    "country": "Peru",
+    "lat": -13.1631,
+    "lon": -72.545,
+    "key": "Machu Picchu"
+   },
+   {
+    "name": "Honolulu",
+    "country": "Hawaii, USA",
+    "lat": 21.281,
+    "lon": -157.8374,
+    "key": "Honolulu"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "bilde",
+   "name": "Bit for bit",
+   "gen": "choice",
+   "table": "landemerker",
+   "requires": [
+    "image"
+   ],
+   "text": "Hvilket landemerke?",
+   "media": {
+    "kind": "image",
+    "src": "{image}",
+    "reveal": "blocks",
+    "levels": 5
+   },
+   "answer": "name",
+   "groups": [
+    "group"
+   ],
+   "answerText": "{name}, {city}"
+  },
+  {
+   "id": "lufta",
+   "name": "Fra lufta",
+   "gen": "choice",
+   "table": "landemerker",
+   "text": "Vi zoomer inn – hva er det?",
+   "media": {
+    "kind": "satellite",
+    "lat": "{lat}",
+    "lon": "{lon}",
+    "zoomFrom": 11,
+    "zoomTo": 17,
+    "levels": 5
+   },
+   "answer": "name",
+   "groups": [
+    "group"
+   ],
+   "answerText": "{name}, {city}"
+  },
+  {
+   "id": "hvor",
+   "name": "Hvor ligger det?",
+   "gen": "map",
+   "table": "landemerker",
+   "requires": [
+    "image"
+   ],
+   "text": "Hvor i verden ligger dette?",
+   "media": {
+    "kind": "image",
+    "src": "{image}"
+   },
+   "answerText": "{name}, {city}"
+  },
+  {
+   "id": "verden",
+   "name": "Hvor i verden?",
+   "gen": "map",
+   "table": "byer",
+   "text": "Hvor i verden er vi?",
+   "media": {
+    "kind": "satellite",
+    "lat": "{lat}",
+    "lon": "{lon}",
+    "zoomFrom": 15,
+    "zoomTo": 11,
+    "levels": 3
+   },
+   "answerText": "{name}, {country}"
+  },
+  {
+   "id": "by",
+   "name": "Hvilken by?",
+   "gen": "choice",
+   "table": "byer",
+   "text": "Hvilken by ser vi ovenfra?",
+   "media": {
+    "kind": "satellite",
+    "lat": "{lat}",
+    "lon": "{lon}",
+    "zoomFrom": 16,
+    "zoomTo": 12,
+    "levels": 4
+   },
+   "answer": "name",
+   "answerText": "{name}, {country}"
+  }
+ ]
+}

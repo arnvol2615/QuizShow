@@ -1,0 +1,402 @@
+{
+ "id": "musikkvideo",
+ "name": "Musikkvideoer",
+ "icon": "🎬",
+ "order": 2,
+ "info": "Kjente musikkvideoer fra YouTube. Virker også uten Spotify.",
+ "tables": {
+  "videoer": [
+   {
+    "key": "dQw4w9WgXcQ",
+    "id": "dQw4w9WgXcQ",
+    "start": 25,
+    "title": "Never Gonna Give You Up",
+    "artist": "Rick Astley"
+   },
+   {
+    "key": "9bZkp7q19f0",
+    "id": "9bZkp7q19f0",
+    "start": 20,
+    "title": "Gangnam Style",
+    "artist": "PSY"
+   },
+   {
+    "key": "djV11Xbc914",
+    "id": "djV11Xbc914",
+    "start": 60,
+    "title": "Take On Me",
+    "artist": "a-ha"
+   },
+   {
+    "key": "kJQP7kiw5Fk",
+    "id": "kJQP7kiw5Fk",
+    "start": 30,
+    "title": "Despacito",
+    "artist": "Luis Fonsi"
+   },
+   {
+    "key": "JGwWNGJdvx8",
+    "id": "JGwWNGJdvx8",
+    "start": 30,
+    "title": "Shape of You",
+    "artist": "Ed Sheeran"
+   },
+   {
+    "key": "fJ9rUzIMcZQ",
+    "id": "fJ9rUzIMcZQ",
+    "start": 60,
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen"
+   },
+   {
+    "key": "OPf0YbXqDm0",
+    "id": "OPf0YbXqDm0",
+    "start": 40,
+    "title": "Uptown Funk",
+    "artist": "Mark Ronson"
+   },
+   {
+    "key": "RgKAFK5djSk",
+    "id": "RgKAFK5djSk",
+    "start": 30,
+    "title": "See You Again",
+    "artist": "Wiz Khalifa"
+   },
+   {
+    "key": "YQHsXMglC9A",
+    "id": "YQHsXMglC9A",
+    "start": 60,
+    "title": "Hello",
+    "artist": "Adele"
+   },
+   {
+    "key": "60ItHLz5WEA",
+    "id": "60ItHLz5WEA",
+    "start": 30,
+    "title": "Faded",
+    "artist": "Alan Walker"
+   },
+   {
+    "key": "pRpeEdMmmQ0",
+    "id": "pRpeEdMmmQ0",
+    "start": 30,
+    "title": "Waka Waka",
+    "artist": "Shakira"
+   },
+   {
+    "key": "nfWlot6h_JM",
+    "id": "nfWlot6h_JM",
+    "start": 30,
+    "title": "Shake It Off",
+    "artist": "Taylor Swift"
+   },
+   {
+    "key": "09R8_2nJtjg",
+    "id": "09R8_2nJtjg",
+    "start": 40,
+    "title": "Sugar",
+    "artist": "Maroon 5"
+   },
+   {
+    "key": "KQ6zr6kCPj8",
+    "id": "KQ6zr6kCPj8",
+    "start": 40,
+    "title": "Party Rock Anthem",
+    "artist": "LMFAO"
+   },
+   {
+    "key": "CevxZvSJLk8",
+    "id": "CevxZvSJLk8",
+    "start": 30,
+    "title": "Roar",
+    "artist": "Katy Perry"
+   },
+   {
+    "key": "hT_nvWreIhg",
+    "id": "hT_nvWreIhg",
+    "start": 30,
+    "title": "Counting Stars",
+    "artist": "OneRepublic"
+   },
+   {
+    "key": "lp-EO5I60KA",
+    "id": "lp-EO5I60KA",
+    "start": 30,
+    "title": "Thinking Out Loud",
+    "artist": "Ed Sheeran"
+   },
+   {
+    "key": "YykjpeuMNEk",
+    "id": "YykjpeuMNEk",
+    "start": 30,
+    "title": "Hymn for the Weekend",
+    "artist": "Coldplay"
+   },
+   {
+    "key": "1G4isv_Fylg",
+    "id": "1G4isv_Fylg",
+    "start": 40,
+    "title": "Paradise",
+    "artist": "Coldplay"
+   },
+   {
+    "key": "kXYiU_JCYtU",
+    "id": "kXYiU_JCYtU",
+    "start": 30,
+    "title": "Numb",
+    "artist": "Linkin Park"
+   },
+   {
+    "key": "hTWKbfoikeg",
+    "id": "hTWKbfoikeg",
+    "start": 30,
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana"
+   },
+   {
+    "key": "Zi_XLOBDo_Y",
+    "id": "Zi_XLOBDo_Y",
+    "start": 40,
+    "title": "Billie Jean",
+    "artist": "Michael Jackson"
+   },
+   {
+    "key": "sOnqjkJTMaA",
+    "id": "sOnqjkJTMaA",
+    "start": 120,
+    "title": "Thriller",
+    "artist": "Michael Jackson"
+   },
+   {
+    "key": "1w7OgIMMRc4",
+    "id": "1w7OgIMMRc4",
+    "start": 30,
+    "title": "Sweet Child O' Mine",
+    "artist": "Guns N' Roses"
+   },
+   {
+    "key": "btPJPFnesV4",
+    "id": "btPJPFnesV4",
+    "start": 30,
+    "title": "Eye of the Tiger",
+    "artist": "Survivor"
+   },
+   {
+    "key": "3JWTaaS7LdU",
+    "id": "3JWTaaS7LdU",
+    "start": 60,
+    "title": "I Will Always Love You",
+    "artist": "Whitney Houston"
+   },
+   {
+    "key": "xFrGuyw1V8s",
+    "id": "xFrGuyw1V8s",
+    "start": 20,
+    "title": "Dancing Queen",
+    "artist": "ABBA"
+   },
+   {
+    "key": "QJO3ROT-A4E",
+    "id": "QJO3ROT-A4E",
+    "start": 30,
+    "title": "What Makes You Beautiful",
+    "artist": "One Direction"
+   },
+   {
+    "key": "2vjPBrBU-TM",
+    "id": "2vjPBrBU-TM",
+    "start": 40,
+    "title": "Chandelier",
+    "artist": "Sia"
+   },
+   {
+    "key": "uelHwf8o7_U",
+    "id": "uelHwf8o7_U",
+    "start": 40,
+    "title": "Love The Way You Lie",
+    "artist": "Eminem"
+   },
+   {
+    "key": "fWNaR-rxAic",
+    "id": "fWNaR-rxAic",
+    "start": 30,
+    "title": "Call Me Maybe",
+    "artist": "Carly Rae Jepsen"
+   },
+   {
+    "key": "ru0K8uYEZWw",
+    "id": "ru0K8uYEZWw",
+    "start": 40,
+    "title": "Can't Stop the Feeling!",
+    "artist": "Justin Timberlake"
+   },
+   {
+    "key": "rYEDA3JcQqw",
+    "id": "rYEDA3JcQqw",
+    "start": 30,
+    "title": "Rolling in the Deep",
+    "artist": "Adele"
+   },
+   {
+    "key": "hLQl3WQQoQ0",
+    "id": "hLQl3WQQoQ0",
+    "start": 40,
+    "title": "Someone Like You",
+    "artist": "Adele"
+   },
+   {
+    "key": "4NRXx6U8ABQ",
+    "id": "4NRXx6U8ABQ",
+    "start": 30,
+    "title": "Blinding Lights",
+    "artist": "The Weeknd"
+   },
+   {
+    "key": "TUVcZfQe-Kw",
+    "id": "TUVcZfQe-Kw",
+    "start": 30,
+    "title": "Levitating",
+    "artist": "Dua Lipa"
+   },
+   {
+    "key": "oygrmJFKYZY",
+    "id": "oygrmJFKYZY",
+    "start": 30,
+    "title": "Don't Start Now",
+    "artist": "Dua Lipa"
+   },
+   {
+    "key": "DyDfgMOUjCI",
+    "id": "DyDfgMOUjCI",
+    "start": 30,
+    "title": "bad guy",
+    "artist": "Billie Eilish"
+   },
+   {
+    "key": "lWA2pjMjpBs",
+    "id": "lWA2pjMjpBs",
+    "start": 40,
+    "title": "Diamonds",
+    "artist": "Rihanna"
+   },
+   {
+    "key": "bx1Bh8ZvH84",
+    "id": "bx1Bh8ZvH84",
+    "start": 30,
+    "title": "Wonderwall",
+    "artist": "Oasis"
+   },
+   {
+    "key": "CvBfHwUxHIk",
+    "id": "CvBfHwUxHIk",
+    "start": 30,
+    "title": "Umbrella",
+    "artist": "Rihanna"
+   },
+   {
+    "key": "YR5ApYxkU-U",
+    "id": "YR5ApYxkU-U",
+    "start": 60,
+    "title": "Another Brick in the Wall",
+    "artist": "Pink Floyd"
+   },
+   {
+    "key": "L_jWHffIx5E",
+    "id": "L_jWHffIx5E",
+    "start": 30,
+    "title": "All Star",
+    "artist": "Smash Mouth"
+   },
+   {
+    "key": "ZbZSe6N_BXs",
+    "id": "ZbZSe6N_BXs",
+    "start": 40,
+    "title": "Happy",
+    "artist": "Pharrell Williams"
+   },
+   {
+    "key": "ktvTqknDobU",
+    "id": "ktvTqknDobU",
+    "start": 40,
+    "title": "Radioactive",
+    "artist": "Imagine Dragons"
+   },
+   {
+    "key": "gGdGFtwCNBE",
+    "id": "gGdGFtwCNBE",
+    "start": 30,
+    "title": "Mr. Brightside",
+    "artist": "The Killers"
+   },
+   {
+    "key": "pAgnJDJN4VA",
+    "id": "pAgnJDJN4VA",
+    "start": 30,
+    "title": "Back in Black",
+    "artist": "AC/DC"
+   },
+   {
+    "key": "ZyhrYis509A",
+    "id": "ZyhrYis509A",
+    "start": 40,
+    "title": "Barbie Girl",
+    "artist": "Aqua"
+   },
+   {
+    "key": "C-u5WLJ9Yk4",
+    "id": "C-u5WLJ9Yk4",
+    "start": 30,
+    "title": "Baby One More Time",
+    "artist": "Britney Spears"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "uten-lyd",
+   "name": "Uten lyd",
+   "gen": "choice",
+   "table": "videoer",
+   "text": "Hvilken låt er dette?",
+   "media": {
+    "kind": "youtube",
+    "id": "{id}",
+    "start": "{start}",
+    "mute": true
+   },
+   "answer": "title",
+   "answerText": "{artist} – {title}",
+   "weight": 2
+  },
+  {
+   "id": "hvem",
+   "name": "Hvem er artisten?",
+   "gen": "choice",
+   "table": "videoer",
+   "text": "Hvem er artisten?",
+   "media": {
+    "kind": "youtube",
+    "id": "{id}",
+    "start": "{start}",
+    "mute": true
+   },
+   "answer": "artist",
+   "answerText": "{artist} – {title}"
+  },
+  {
+   "id": "bare-lyd",
+   "name": "Bare lyd",
+   "gen": "choice",
+   "table": "videoer",
+   "text": "Lytt! Hvilken låt er det?",
+   "media": {
+    "kind": "youtube",
+    "id": "{id}",
+    "start": "{start}",
+    "audioOnly": true
+   },
+   "answer": "title",
+   "answerText": "{artist} – {title}"
+  }
+ ]
+}

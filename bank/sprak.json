@@ -1,0 +1,1223 @@
+{
+ "id": "sprak",
+ "name": "Språk og ordtak",
+ "icon": "💬",
+ "order": 10,
+ "info": "Rare ord, ordtak, uttrykk – og «takk» på mange språk.",
+ "tables": {
+  "ord": [
+   {
+    "word": "fadese",
+    "meaning": "pinlig tabbe",
+    "key": "fadese"
+   },
+   {
+    "word": "kverulant",
+    "meaning": "en som stadig klager og krangler",
+    "key": "kverulant"
+   },
+   {
+    "word": "lurendreier",
+    "meaning": "svindler, bedrager",
+    "key": "lurendreier"
+   },
+   {
+    "word": "forfjamset",
+    "meaning": "forvirret, satt ut",
+    "key": "forfjamset"
+   },
+   {
+    "word": "fjasete",
+    "meaning": "tullete, useriøs",
+    "key": "fjasete"
+   },
+   {
+    "word": "snål",
+    "meaning": "rar, underlig",
+    "key": "snål"
+   },
+   {
+    "word": "ufyselig",
+    "meaning": "ekkel, motbydelig",
+    "key": "ufyselig"
+   },
+   {
+    "word": "furten",
+    "meaning": "sur og fornærmet",
+    "key": "furten"
+   },
+   {
+    "word": "petimeter",
+    "meaning": "overdrevent pertentlig person",
+    "key": "petimeter"
+   },
+   {
+    "word": "kaudervelsk",
+    "meaning": "uforståelig språk",
+    "key": "kaudervelsk"
+   },
+   {
+    "word": "lakonisk",
+    "meaning": "kort og tørr i formen",
+    "key": "lakonisk"
+   },
+   {
+    "word": "flegmatisk",
+    "meaning": "rolig og vanskelig å bringe ut av fatning",
+    "key": "flegmatisk"
+   },
+   {
+    "word": "pittoresk",
+    "meaning": "malerisk",
+    "key": "pittoresk"
+   },
+   {
+    "word": "sjarlatan",
+    "meaning": "bløffmaker som utgir seg for å være ekspert",
+    "key": "sjarlatan"
+   },
+   {
+    "word": "prekær",
+    "meaning": "vanskelig, kritisk",
+    "key": "prekær"
+   },
+   {
+    "word": "pompøs",
+    "meaning": "oppblåst og overdrevent høytidelig",
+    "key": "pompøs"
+   },
+   {
+    "word": "sneversynt",
+    "meaning": "trangsynt",
+    "key": "sneversynt"
+   },
+   {
+    "word": "mismodig",
+    "meaning": "motløs",
+    "key": "mismodig"
+   },
+   {
+    "word": "tufs",
+    "meaning": "klønete og dum person",
+    "key": "tufs"
+   },
+   {
+    "word": "kålhue",
+    "meaning": "dumming",
+    "key": "kålhue"
+   },
+   {
+    "word": "pjokk",
+    "meaning": "liten gutt",
+    "key": "pjokk"
+   },
+   {
+    "word": "dorsk",
+    "meaning": "sløv, doven",
+    "key": "dorsk"
+   },
+   {
+    "word": "skvær",
+    "meaning": "real, ordentlig",
+    "key": "skvær"
+   },
+   {
+    "word": "sardonisk",
+    "meaning": "hånlig og bitter",
+    "key": "sardonisk"
+   },
+   {
+    "word": "obskur",
+    "meaning": "lite kjent, dunkel",
+    "key": "obskur"
+   },
+   {
+    "word": "eksentrisk",
+    "meaning": "særpreget, litt rar",
+    "key": "eksentrisk"
+   },
+   {
+    "word": "lunefull",
+    "meaning": "uforutsigbar, skiftende",
+    "key": "lunefull"
+   },
+   {
+    "word": "ambivalent",
+    "meaning": "har motstridende følelser",
+    "key": "ambivalent"
+   },
+   {
+    "word": "prokrastinere",
+    "meaning": "utsette ting",
+    "key": "prokrastinere"
+   },
+   {
+    "word": "kakofoni",
+    "meaning": "stygg blanding av lyder",
+    "key": "kakofoni"
+   },
+   {
+    "word": "nostalgi",
+    "meaning": "lengsel tilbake til fortiden",
+    "key": "nostalgi"
+   },
+   {
+    "word": "hybris",
+    "meaning": "overmot",
+    "key": "hybris"
+   },
+   {
+    "word": "empati",
+    "meaning": "evnen til å sette seg inn i andres følelser",
+    "key": "empati"
+   },
+   {
+    "word": "akrofobi",
+    "meaning": "høydeskrekk",
+    "key": "akrofobi"
+   },
+   {
+    "word": "klaustrofobi",
+    "meaning": "angst for trange rom",
+    "key": "klaustrofobi"
+   },
+   {
+    "word": "svada",
+    "meaning": "langt og innholdsløst prat",
+    "key": "svada"
+   },
+   {
+    "word": "hoven",
+    "meaning": "overlegen, kry",
+    "key": "hoven"
+   },
+   {
+    "word": "hespetre",
+    "meaning": "klønete og ubehjelpelig person",
+    "key": "hespetre"
+   },
+   {
+    "word": "pirrelig",
+    "meaning": "irritabel",
+    "key": "pirrelig"
+   },
+   {
+    "word": "selvhøytidelig",
+    "meaning": "tar seg selv for alvorlig",
+    "key": "selvhøytidelig"
+   },
+   {
+    "word": "slaraffenliv",
+    "meaning": "liv i lediggang og overflod",
+    "key": "slaraffenliv"
+   },
+   {
+    "word": "serendipitet",
+    "meaning": "å finne noe verdifullt ved et lykketreff",
+    "key": "serendipitet"
+   },
+   {
+    "word": "gnål",
+    "meaning": "mas og gnagende klaging",
+    "key": "gnål"
+   },
+   {
+    "word": "kjeltring",
+    "meaning": "skurk",
+    "key": "kjeltring"
+   },
+   {
+    "word": "rabulist",
+    "meaning": "bråkmaker som vil velte det bestående",
+    "key": "rabulist"
+   },
+   {
+    "word": "pedant",
+    "meaning": "person som er overdrevent nøye med detaljer",
+    "key": "pedant"
+   },
+   {
+    "word": "filantrop",
+    "meaning": "person som gir penger til gode formål",
+    "key": "filantrop"
+   },
+   {
+    "word": "misantrop",
+    "meaning": "person som misliker andre mennesker",
+    "key": "misantrop"
+   },
+   {
+    "word": "eufemisme",
+    "meaning": "mildere ord for noe ubehagelig",
+    "key": "eufemisme"
+   },
+   {
+    "word": "ironi",
+    "meaning": "å si det motsatte av det man mener",
+    "key": "ironi"
+   },
+   {
+    "word": "plagiat",
+    "meaning": "kopiering av andres verk som sitt eget",
+    "key": "plagiat"
+   }
+  ],
+  "ordtak": [
+   {
+    "start": "Borte bra, men hjemme",
+    "end": "best",
+    "key": "Borte bra, men hjemme"
+   },
+   {
+    "start": "Den som intet våger,",
+    "end": "intet vinner",
+    "key": "Den som intet våger,"
+   },
+   {
+    "start": "Morgenstund har",
+    "end": "gull i munn",
+    "key": "Morgenstund har"
+   },
+   {
+    "start": "Bedre føre var",
+    "end": "enn etter snar",
+    "key": "Bedre føre var"
+   },
+   {
+    "start": "Når katten er borte,",
+    "end": "danser musene på bordet",
+    "key": "Når katten er borte,"
+   },
+   {
+    "start": "Mange bekker små",
+    "end": "gjør en stor å",
+    "key": "Mange bekker små"
+   },
+   {
+    "start": "Den som ler sist,",
+    "end": "ler best",
+    "key": "Den som ler sist,"
+   },
+   {
+    "start": "Ingen roser",
+    "end": "uten torner",
+    "key": "Ingen roser"
+   },
+   {
+    "start": "Liten tue kan",
+    "end": "velte stort lass",
+    "key": "Liten tue kan"
+   },
+   {
+    "start": "Det er ikke gull alt",
+    "end": "som glimrer",
+    "key": "Det er ikke gull alt"
+   },
+   {
+    "start": "Smi mens",
+    "end": "jernet er varmt",
+    "key": "Smi mens"
+   },
+   {
+    "start": "Man skal ikke skue hunden",
+    "end": "på hårene",
+    "key": "Man skal ikke skue hunden"
+   },
+   {
+    "start": "Kjært barn",
+    "end": "har mange navn",
+    "key": "Kjært barn"
+   },
+   {
+    "start": "Brent barn",
+    "end": "skyr ilden",
+    "key": "Brent barn"
+   },
+   {
+    "start": "Bedre med en fugl i hånden",
+    "end": "enn ti på taket",
+    "key": "Bedre med en fugl i hånden"
+   },
+   {
+    "start": "Øvelse gjør",
+    "end": "mester",
+    "key": "Øvelse gjør"
+   },
+   {
+    "start": "Tiden leger",
+    "end": "alle sår",
+    "key": "Tiden leger"
+   },
+   {
+    "start": "Som man reder,",
+    "end": "ligger man",
+    "key": "Som man reder,"
+   },
+   {
+    "start": "Stille vann",
+    "end": "har dyp bunn",
+    "key": "Stille vann"
+   },
+   {
+    "start": "Man skal ikke selge skinnet",
+    "end": "før bjørnen er skutt",
+    "key": "Man skal ikke selge skinnet"
+   },
+   {
+    "start": "Den enes død,",
+    "end": "den andres brød",
+    "key": "Den enes død,"
+   },
+   {
+    "start": "Hastverk er",
+    "end": "lastverk",
+    "key": "Hastverk er"
+   },
+   {
+    "start": "Eplet faller ikke langt",
+    "end": "fra stammen",
+    "key": "Eplet faller ikke langt"
+   },
+   {
+    "start": "Ingen røyk",
+    "end": "uten ild",
+    "key": "Ingen røyk"
+   },
+   {
+    "start": "Ute av øye,",
+    "end": "ute av sinn",
+    "key": "Ute av øye,"
+   },
+   {
+    "start": "Først til mølla",
+    "end": "får først malt",
+    "key": "Først til mølla"
+   },
+   {
+    "start": "Alle gode ting",
+    "end": "er tre",
+    "key": "Alle gode ting"
+   },
+   {
+    "start": "Man skal ikke kaste stein",
+    "end": "når man sitter i glasshus",
+    "key": "Man skal ikke kaste stein"
+   },
+   {
+    "start": "Mens gresset gror,",
+    "end": "dør kua",
+    "key": "Mens gresset gror,"
+   },
+   {
+    "start": "Det man ikke har i hodet,",
+    "end": "får man ha i beina",
+    "key": "Det man ikke har i hodet,"
+   },
+   {
+    "start": "Tomme tønner",
+    "end": "ramler mest",
+    "key": "Tomme tønner"
+   },
+   {
+    "start": "Bedre sent",
+    "end": "enn aldri",
+    "key": "Bedre sent"
+   },
+   {
+    "start": "Den som graver en grav for andre,",
+    "end": "faller selv i den",
+    "key": "Den som graver en grav for andre,"
+   },
+   {
+    "start": "Skomakerens barn",
+    "end": "har dårligst sko",
+    "key": "Skomakerens barn"
+   },
+   {
+    "start": "Man må krype",
+    "end": "før man kan gå",
+    "key": "Man må krype"
+   },
+   {
+    "start": "Alle veier",
+    "end": "fører til Rom",
+    "key": "Alle veier"
+   },
+   {
+    "start": "Lykken er",
+    "end": "en ny tralle",
+    "key": "Lykken er"
+   },
+   {
+    "start": "Lite og godt",
+    "end": "er bedre enn mye og vondt",
+    "key": "Lite og godt"
+   },
+   {
+    "start": "Etter regn",
+    "end": "kommer solskinn",
+    "key": "Etter regn"
+   }
+  ],
+  "uttrykk": [
+   {
+    "expr": "å gå som katten rundt den varme grøten",
+    "meaning": "å unngå det egentlige temaet",
+    "key": "å gå som katten rundt den varme grøten"
+   },
+   {
+    "expr": "å kaste perler for svin",
+    "meaning": "å gi noe verdifullt til noen som ikke setter pris på det",
+    "key": "å kaste perler for svin"
+   },
+   {
+    "expr": "å ha is i magen",
+    "meaning": "å holde seg rolig og avvente",
+    "key": "å ha is i magen"
+   },
+   {
+    "expr": "å ta seg vann over hodet",
+    "meaning": "å påta seg mer enn man klarer",
+    "key": "å ta seg vann over hodet"
+   },
+   {
+    "expr": "å være på bærtur",
+    "meaning": "å være helt på villspor",
+    "key": "å være på bærtur"
+   },
+   {
+    "expr": "å ha bein i nesa",
+    "meaning": "å være tøff og handlekraftig",
+    "key": "å ha bein i nesa"
+   },
+   {
+    "expr": "å gå over bekken etter vann",
+    "meaning": "å gjøre noe unødvendig tungvint",
+    "key": "å gå over bekken etter vann"
+   },
+   {
+    "expr": "å skjære alle over én kam",
+    "meaning": "å behandle alle likt uten å skille",
+    "key": "å skjære alle over én kam"
+   },
+   {
+    "expr": "å slå to fluer i én smekk",
+    "meaning": "å oppnå to ting på én gang",
+    "key": "å slå to fluer i én smekk"
+   },
+   {
+    "expr": "å ha en høne å plukke med noen",
+    "meaning": "å ha noe uoppgjort med noen",
+    "key": "å ha en høne å plukke med noen"
+   },
+   {
+    "expr": "å snakke rett fra levra",
+    "meaning": "å si åpent hva man mener",
+    "key": "å snakke rett fra levra"
+   },
+   {
+    "expr": "å stikke kjepper i hjulene",
+    "meaning": "å hindre eller sabotere",
+    "key": "å stikke kjepper i hjulene"
+   },
+   {
+    "expr": "å henge med nebbet",
+    "meaning": "å være nedfor",
+    "key": "å henge med nebbet"
+   },
+   {
+    "expr": "å ta noen på senga",
+    "meaning": "å overraske noen",
+    "key": "å ta noen på senga"
+   },
+   {
+    "expr": "å legge alle eggene i én kurv",
+    "meaning": "å satse alt på én ting",
+    "key": "å legge alle eggene i én kurv"
+   },
+   {
+    "expr": "å ha flere jern i ilden",
+    "meaning": "å ha flere muligheter samtidig",
+    "key": "å ha flere jern i ilden"
+   },
+   {
+    "expr": "å smøre tykt på",
+    "meaning": "å overdrive",
+    "key": "å smøre tykt på"
+   },
+   {
+    "expr": "å koke suppe på en spiker",
+    "meaning": "å lage mye ut av lite",
+    "key": "å koke suppe på en spiker"
+   },
+   {
+    "expr": "å bite i det sure eplet",
+    "meaning": "å gjøre noe ubehagelig man ikke kommer unna",
+    "key": "å bite i det sure eplet"
+   },
+   {
+    "expr": "å være ute på tynn is",
+    "meaning": "å ta en risiko",
+    "key": "å være ute på tynn is"
+   },
+   {
+    "expr": "å feie for egen dør",
+    "meaning": "å rette egne feil før man kritiserer andre",
+    "key": "å feie for egen dør"
+   },
+   {
+    "expr": "å ha en finger med i spillet",
+    "meaning": "å være involvert",
+    "key": "å ha en finger med i spillet"
+   },
+   {
+    "expr": "å kjøpe katta i sekken",
+    "meaning": "å kjøpe noe uten å vite hva man får",
+    "key": "å kjøpe katta i sekken"
+   },
+   {
+    "expr": "å få kalde føtter",
+    "meaning": "å angre seg i siste liten",
+    "key": "å få kalde føtter"
+   },
+   {
+    "expr": "å slå seg på brystet",
+    "meaning": "å skryte",
+    "key": "å slå seg på brystet"
+   },
+   {
+    "expr": "å være på felgen",
+    "meaning": "å være helt utslitt",
+    "key": "å være på felgen"
+   },
+   {
+    "expr": "å trå i salaten",
+    "meaning": "å dumme seg ut",
+    "key": "å trå i salaten"
+   },
+   {
+    "expr": "å male fanden på veggen",
+    "meaning": "å forestille seg det verste",
+    "key": "å male fanden på veggen"
+   },
+   {
+    "expr": "å ha tunga rett i munnen",
+    "meaning": "å være konsentrert og nøye",
+    "key": "å ha tunga rett i munnen"
+   },
+   {
+    "expr": "å gi blaffen",
+    "meaning": "å ikke bry seg",
+    "key": "å gi blaffen"
+   },
+   {
+    "expr": "å skyte gullfuglen",
+    "meaning": "å få et stort hell",
+    "key": "å skyte gullfuglen"
+   },
+   {
+    "expr": "det er ugler i mosen",
+    "meaning": "noe mistenkelig foregår",
+    "key": "det er ugler i mosen"
+   },
+   {
+    "expr": "å ta beina fatt",
+    "meaning": "å gå til fots",
+    "key": "å ta beina fatt"
+   },
+   {
+    "expr": "å gå på limpinnen",
+    "meaning": "å bli lurt",
+    "key": "å gå på limpinnen"
+   }
+  ],
+  "takk": [
+   {
+    "word": "Arigatō",
+    "lang": "japansk",
+    "region": "asia",
+    "key": "Arigatō"
+   },
+   {
+    "word": "Xièxie",
+    "lang": "kinesisk",
+    "region": "asia",
+    "key": "Xièxie"
+   },
+   {
+    "word": "Kamsahamnida",
+    "lang": "koreansk",
+    "region": "asia",
+    "key": "Kamsahamnida"
+   },
+   {
+    "word": "Dhanyavaad",
+    "lang": "hindi",
+    "region": "asia",
+    "key": "Dhanyavaad"
+   },
+   {
+    "word": "Terima kasih",
+    "lang": "indonesisk",
+    "region": "asia",
+    "key": "Terima kasih"
+   },
+   {
+    "word": "Khop khun",
+    "lang": "thai",
+    "region": "asia",
+    "key": "Khop khun"
+   },
+   {
+    "word": "Spasibo",
+    "lang": "russisk",
+    "region": "ost",
+    "key": "Spasibo"
+   },
+   {
+    "word": "Dziękuję",
+    "lang": "polsk",
+    "region": "ost",
+    "key": "Dziękuję"
+   },
+   {
+    "word": "Děkuji",
+    "lang": "tsjekkisk",
+    "region": "ost",
+    "key": "Děkuji"
+   },
+   {
+    "word": "Köszönöm",
+    "lang": "ungarsk",
+    "region": "ost",
+    "key": "Köszönöm"
+   },
+   {
+    "word": "Mulțumesc",
+    "lang": "rumensk",
+    "region": "ost",
+    "key": "Mulțumesc"
+   },
+   {
+    "word": "Hvala",
+    "lang": "kroatisk",
+    "region": "ost",
+    "key": "Hvala"
+   },
+   {
+    "word": "Kiitos",
+    "lang": "finsk",
+    "region": "nord",
+    "key": "Kiitos"
+   },
+   {
+    "word": "Tack",
+    "lang": "svensk",
+    "region": "nord",
+    "key": "Tack"
+   },
+   {
+    "word": "Aitäh",
+    "lang": "estisk",
+    "region": "nord",
+    "key": "Aitäh"
+   },
+   {
+    "word": "Paldies",
+    "lang": "latvisk",
+    "region": "nord",
+    "key": "Paldies"
+   },
+   {
+    "word": "Ačiū",
+    "lang": "litauisk",
+    "region": "nord",
+    "key": "Ačiū"
+   },
+   {
+    "word": "Giitu",
+    "lang": "nordsamisk",
+    "region": "nord",
+    "key": "Giitu"
+   },
+   {
+    "word": "Danke",
+    "lang": "tysk",
+    "region": "vest",
+    "key": "Danke"
+   },
+   {
+    "word": "Dank je",
+    "lang": "nederlandsk",
+    "region": "vest",
+    "key": "Dank je"
+   },
+   {
+    "word": "Merci",
+    "lang": "fransk",
+    "region": "vest",
+    "key": "Merci"
+   },
+   {
+    "word": "Diolch",
+    "lang": "walisisk",
+    "region": "vest",
+    "key": "Diolch"
+   },
+   {
+    "word": "Go raibh maith agat",
+    "lang": "irsk",
+    "region": "vest",
+    "key": "Go raibh maith agat"
+   },
+   {
+    "word": "Gracias",
+    "lang": "spansk",
+    "region": "sor",
+    "key": "Gracias"
+   },
+   {
+    "word": "Grazie",
+    "lang": "italiensk",
+    "region": "sor",
+    "key": "Grazie"
+   },
+   {
+    "word": "Obrigado",
+    "lang": "portugisisk",
+    "region": "sor",
+    "key": "Obrigado"
+   },
+   {
+    "word": "Efcharistó",
+    "lang": "gresk",
+    "region": "sor",
+    "key": "Efcharistó"
+   },
+   {
+    "word": "Teşekkür ederim",
+    "lang": "tyrkisk",
+    "region": "midt",
+    "key": "Teşekkür ederim"
+   },
+   {
+    "word": "Shukran",
+    "lang": "arabisk",
+    "region": "midt",
+    "key": "Shukran"
+   },
+   {
+    "word": "Toda",
+    "lang": "hebraisk",
+    "region": "midt",
+    "key": "Toda"
+   },
+   {
+    "word": "Mamnoon",
+    "lang": "persisk",
+    "region": "midt",
+    "key": "Mamnoon"
+   },
+   {
+    "word": "Asante",
+    "lang": "swahili",
+    "region": "afrika",
+    "key": "Asante"
+   },
+   {
+    "word": "Ngiyabonga",
+    "lang": "zulu",
+    "region": "afrika",
+    "key": "Ngiyabonga"
+   },
+   {
+    "word": "Mahalo",
+    "lang": "hawaiisk",
+    "region": "oseania",
+    "key": "Mahalo"
+   }
+  ],
+  "laan": [
+   {
+    "word": "robot",
+    "lang": "tsjekkisk",
+    "key": "robot"
+   },
+   {
+    "word": "kajakk",
+    "lang": "inuittisk",
+    "key": "kajakk"
+   },
+   {
+    "word": "anorakk",
+    "lang": "inuittisk",
+    "key": "anorakk"
+   },
+   {
+    "word": "iglo",
+    "lang": "inuittisk",
+    "key": "iglo"
+   },
+   {
+    "word": "sjampo",
+    "lang": "hindi",
+    "key": "sjampo"
+   },
+   {
+    "word": "jungel",
+    "lang": "hindi",
+    "key": "jungel"
+   },
+   {
+    "word": "tsunami",
+    "lang": "japansk",
+    "key": "tsunami"
+   },
+   {
+    "word": "karaoke",
+    "lang": "japansk",
+    "key": "karaoke"
+   },
+   {
+    "word": "emoji",
+    "lang": "japansk",
+    "key": "emoji"
+   },
+   {
+    "word": "tycoon",
+    "lang": "japansk",
+    "key": "tycoon"
+   },
+   {
+    "word": "sofa",
+    "lang": "arabisk",
+    "key": "sofa"
+   },
+   {
+    "word": "algebra",
+    "lang": "arabisk",
+    "key": "algebra"
+   },
+   {
+    "word": "safari",
+    "lang": "swahili",
+    "key": "safari"
+   },
+   {
+    "word": "sjokolade",
+    "lang": "nahuatl (aztekisk)",
+    "key": "sjokolade"
+   },
+   {
+    "word": "tomat",
+    "lang": "nahuatl (aztekisk)",
+    "key": "tomat"
+   },
+   {
+    "word": "avokado",
+    "lang": "nahuatl (aztekisk)",
+    "key": "avokado"
+   },
+   {
+    "word": "sjakk",
+    "lang": "persisk",
+    "key": "sjakk"
+   },
+   {
+    "word": "pyjamas",
+    "lang": "persisk",
+    "key": "pyjamas"
+   },
+   {
+    "word": "sauna",
+    "lang": "finsk",
+    "key": "sauna"
+   },
+   {
+    "word": "ombudsmann",
+    "lang": "svensk",
+    "key": "ombudsmann"
+   },
+   {
+    "word": "moped",
+    "lang": "svensk",
+    "key": "moped"
+   },
+   {
+    "word": "slalåm",
+    "lang": "norsk",
+    "key": "slalåm"
+   },
+   {
+    "word": "fjord",
+    "lang": "norsk",
+    "key": "fjord"
+   },
+   {
+    "word": "kindergarten",
+    "lang": "tysk",
+    "key": "kindergarten"
+   },
+   {
+    "word": "ketchup",
+    "lang": "kinesisk",
+    "key": "ketchup"
+   },
+   {
+    "word": "kiosk",
+    "lang": "tyrkisk",
+    "key": "kiosk"
+   },
+   {
+    "word": "bagel",
+    "lang": "jiddisk",
+    "key": "bagel"
+   },
+   {
+    "word": "tabu",
+    "lang": "polynesisk",
+    "key": "tabu"
+   },
+   {
+    "word": "bumerang",
+    "lang": "australsk urfolksspråk",
+    "key": "bumerang"
+   },
+   {
+    "word": "kenguru",
+    "lang": "australsk urfolksspråk",
+    "key": "kenguru"
+   },
+   {
+    "word": "mammut",
+    "lang": "russisk",
+    "key": "mammut"
+   },
+   {
+    "word": "steppe",
+    "lang": "russisk",
+    "key": "steppe"
+   }
+  ],
+  "venner": [
+   {
+    "word": "rolig",
+    "lang": "svensk",
+    "meaning": "morsom",
+    "key": "svensk:rolig",
+    "adj": "svenske"
+   },
+   {
+    "word": "glass",
+    "lang": "svensk",
+    "meaning": "iskrem",
+    "key": "svensk:glass",
+    "adj": "svenske"
+   },
+   {
+    "word": "semester",
+    "lang": "svensk",
+    "meaning": "ferie",
+    "key": "svensk:semester",
+    "adj": "svenske"
+   },
+   {
+    "word": "affär",
+    "lang": "svensk",
+    "meaning": "butikk",
+    "key": "svensk:affär",
+    "adj": "svenske"
+   },
+   {
+    "word": "rar",
+    "lang": "svensk",
+    "meaning": "søt og snill",
+    "key": "svensk:rar",
+    "adj": "svenske"
+   },
+   {
+    "word": "kul",
+    "lang": "svensk",
+    "meaning": "gøy",
+    "key": "svensk:kul",
+    "adj": "svenske"
+   },
+   {
+    "word": "tyst",
+    "lang": "svensk",
+    "meaning": "stille",
+    "key": "svensk:tyst",
+    "adj": "svenske"
+   },
+   {
+    "word": "trevlig",
+    "lang": "svensk",
+    "meaning": "hyggelig",
+    "key": "svensk:trevlig",
+    "adj": "svenske"
+   },
+   {
+    "word": "dricks",
+    "lang": "svensk",
+    "meaning": "tips (driks)",
+    "key": "svensk:dricks",
+    "adj": "svenske"
+   },
+   {
+    "word": "kudde",
+    "lang": "svensk",
+    "meaning": "pute",
+    "key": "svensk:kudde",
+    "adj": "svenske"
+   },
+   {
+    "word": "byxor",
+    "lang": "svensk",
+    "meaning": "bukser",
+    "key": "svensk:byxor",
+    "adj": "svenske"
+   },
+   {
+    "word": "mössa",
+    "lang": "svensk",
+    "meaning": "lue",
+    "key": "svensk:mössa",
+    "adj": "svenske"
+   },
+   {
+    "word": "glasögon",
+    "lang": "svensk",
+    "meaning": "briller",
+    "key": "svensk:glasögon",
+    "adj": "svenske"
+   },
+   {
+    "word": "smutsig",
+    "lang": "svensk",
+    "meaning": "skitten",
+    "key": "svensk:smutsig",
+    "adj": "svenske"
+   },
+   {
+    "word": "läskig",
+    "lang": "svensk",
+    "meaning": "skummel",
+    "key": "svensk:läskig",
+    "adj": "svenske"
+   },
+   {
+    "word": "ful",
+    "lang": "svensk",
+    "meaning": "stygg",
+    "key": "svensk:ful",
+    "adj": "svenske"
+   },
+   {
+    "word": "frokost",
+    "lang": "dansk",
+    "meaning": "lunsj",
+    "key": "dansk:frokost",
+    "adj": "danske"
+   },
+   {
+    "word": "knallert",
+    "lang": "dansk",
+    "meaning": "moped",
+    "key": "dansk:knallert",
+    "adj": "danske"
+   },
+   {
+    "word": "sjov",
+    "lang": "dansk",
+    "meaning": "morsom",
+    "key": "dansk:sjov",
+    "adj": "danske"
+   },
+   {
+    "word": "tøj",
+    "lang": "dansk",
+    "meaning": "klær",
+    "key": "dansk:tøj",
+    "adj": "danske"
+   },
+   {
+    "word": "grine",
+    "lang": "dansk",
+    "meaning": "le",
+    "key": "dansk:grine",
+    "adj": "danske"
+   },
+   {
+    "word": "smuk",
+    "lang": "dansk",
+    "meaning": "vakker",
+    "key": "dansk:smuk",
+    "adj": "danske"
+   },
+   {
+    "word": "ked af det",
+    "lang": "dansk",
+    "meaning": "lei seg",
+    "key": "dansk:ked af det",
+    "adj": "danske"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "ord",
+   "name": "Hva betyr ordet?",
+   "gen": "choice",
+   "table": "ord",
+   "text": "Hva betyr «{word}»?",
+   "answer": "meaning",
+   "answerText": "{word}: {meaning}",
+   "weight": 2
+  },
+  {
+   "id": "ordtak",
+   "name": "Fullfør ordtaket",
+   "gen": "choice",
+   "table": "ordtak",
+   "text": "Fullfør ordtaket: «{start} …»",
+   "answer": "end",
+   "answerText": "{start} {end}"
+  },
+  {
+   "id": "uttrykk",
+   "name": "Hva betyr uttrykket?",
+   "gen": "choice",
+   "table": "uttrykk",
+   "text": "Hva betyr «{expr}»?",
+   "answer": "meaning"
+  },
+  {
+   "id": "takk",
+   "name": "«Takk» på mange språk",
+   "gen": "choice",
+   "table": "takk",
+   "text": "«{word}» betyr «takk». På hvilket språk?",
+   "answer": "lang",
+   "groups": [
+    "region"
+   ]
+  },
+  {
+   "id": "laan",
+   "name": "Lånord",
+   "gen": "choice",
+   "table": "laan",
+   "text": "Ordet «{word}» kommer opprinnelig fra hvilket språk?",
+   "answer": "lang"
+  },
+  {
+   "id": "venner",
+   "name": "Falske venner",
+   "gen": "choice",
+   "table": "venner",
+   "text": "Hva betyr det {adj} ordet «{word}»?",
+   "answer": "meaning",
+   "answerText": "{word} ({lang}) = {meaning}"
+  }
+ ]
+}

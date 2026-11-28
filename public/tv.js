@@ -327,7 +327,40 @@ function ytPlay(startSec, duration) {
 }
 function ytPause() { clearTimeout(ytTimer); ytPendingDur = null; if (ytReady) yt.pauseVideo(); }
 
-function reportPlaying() { socket.emit('playback', { playing: spPlaying || ytPlaying }); }
+function reportPlaying() { socket.emit('playback', { playing: spPlaying || ytPlaying || audPlaying }); }
+
+// =====================================================================
+// Lydfiler (nasjonalsanger, historiske opptak, lyder) – vanlig <audio>
+// =====================================================================
+let audPlaying = false, audTimer = null, audRepeats = 0;
+const aud = () => $('aud');
+function audLoad(src) { const a = aud(); if (a.dataset.src !== src) { a.src = src; a.dataset.src = src; a.load(); } }
+function audPlay(src, start = 0, dur = null) {
+  const a = aud();
+  audLoad(src);
+  clearTimeout(audTimer);
+  audRepeats = 0;
+  const seek = () => { try { a.currentTime = start || 0; } catch { /* ok */ } };
+  if (a.readyState >= 1) seek(); else a.addEventListener('loadedmetadata', seek, { once: true });
+  a.addEventListener('playing', () => {
+    socket.emit('clipStarted');
+    if (dur) audTimer = setTimeout(() => a.pause(), dur * 1000);
+  }, { once: true });
+  a.play()?.catch(e => status('Lyd kunne ikke spilles: ' + e.message));
+}
+function audPause() { clearTimeout(audTimer); if (!aud().paused) aud().pause(); }
+function audResume() { clearTimeout(audTimer); if (aud().src && aud().paused) aud().play()?.catch(() => {}); }
+window.addEventListener('DOMContentLoaded', () => {
+  const a = aud();
+  a.addEventListener('play', () => { audPlaying = true; reportPlaying(); render(); });
+  a.addEventListener('pause', () => { audPlaying = false; reportPlaying(); render(); });
+  a.addEventListener('ended', () => {
+    audPlaying = false; reportPlaying(); render();
+    // Korte opptak (f.eks. «Pojekhali!») spilles et par ganger til mens lagene svarer
+    if (S?.phase === 'question' && a.duration < 8 && audRepeats < 3) { audRepeats++; setTimeout(() => { if (S?.phase === 'question') { a.currentTime = 0; a.play()?.catch(() => {}); } }, 1500); }
+  });
+  a.addEventListener('error', () => status('Kunne ikke laste lydfila'));
+});
 
 // =====================================================================
 // Bilder (zoom / pikselering / uskarphet / ruter / silhuett)
@@ -473,11 +506,16 @@ function setupMedia() {
   const m = q.media || {};
   clearTimeout(ytTimer); ytPendingDur = null; ytHasPlayed = false;
   if (m.kind !== 'spotify') status(spOk() ? 'Spotify klar ✓' : useSpotify ? 'Spotify ikke tilkoblet' : 'Klar (uten Spotify) ✓', spOk() || !useSpotify);
-  if (m.kind !== 'spotify') spPause();
+  const spPart = m.kind === 'multi' ? (m.parts || []).find(p => p.kind === 'spotify') : null;
+  if (m.kind !== 'spotify' && !spPart) spPause();
   if (m.kind !== 'youtube' && ytReady) yt.stopVideo();
-  if (m.kind === 'spotify') {
+  audPause();
+  multiKey = '';
+  if (m.kind === 'audio') audLoad(m.src);
+  if (m.kind === 'multi') for (const p of m.parts || []) { if (p.kind === 'image') getImage(p.src); if (p.kind === 'audio') audLoad(p.src); }
+  if (m.kind === 'spotify' || spPart) {
     const uri = resolved[S.qIndex]?.uri;
-    if (uri) spQueue(() => spPrepare(uri, m.start || 0));
+    if (uri) spQueue(() => spPrepare(uri, (spPart || m).start || 0));
     else if (!spOk()) status(useSpotify ? 'Spotify er ikke klar' : 'Dette spørsmålet trenger Spotify (kjører uten)');
   }
   if (m.kind === 'youtube' && ytReady) {
@@ -493,10 +531,29 @@ function doStep(k) {
   const m = q.media || {};
   if (m.kind === 'spotify') spQueue(() => spPlay(resolved[S.qIndex]?.uri, m.start || 0, q.steps[k]));
   if (m.kind === 'youtube') ytPlay(m.start || 0, q.steps[k]);
-  // bilder tegnes ut fra tilstanden i render()
+  if (m.kind === 'audio') audPlay(m.src, m.start || 0, q.steps[k]);
+  // bilder og flerstegs-hint tegnes/spilles ut fra tilstanden (se multiStep)
+}
+// Tidsmaskinen o.l.: når et nytt hint blir synlig, spilles lyden i det
+let multiKey = '';
+function multiStep() {
+  const q = S?.question;
+  if (!started || q?.mediaKind !== 'multi' || S.step < 0 || !['question', 'closed'].includes(S.phase)) return;
+  const key = S.qIndex + ':' + S.step;
+  if (key === multiKey) return;
+  multiKey = key;
+  const p = q.media.parts?.[S.step];
+  if (p?.kind === 'spotify') spQueue(() => spPlay(resolved[S.qIndex]?.uri, p.start || 0, p.clip || null));
+  if (p?.kind === 'audio') audPlay(p.src, p.start || 0, p.clip || null);
 }
 function doReveal() {
   const m = S?.question?.media || {};
+  if (m.kind === 'audio') audResume();
+  if (m.kind === 'multi') {
+    const sp = (m.parts || []).find(p => p.kind === 'spotify');
+    if (sp) spQueue(async () => { if (spPrepared) spResume(); else await spPlay(resolved[S.qIndex]?.uri, sp.start || 0, null); });
+    else if ((m.parts || []).some(p => p.kind === 'audio')) audResume();
+  }
   if (m.kind === 'spotify') spQueue(async () => { if (spPrepared) spResume(); else await spPlay(resolved[S.qIndex]?.uri, m.start || 0, null); });
   if (m.kind === 'youtube' && ytReady) {
     if (m.mute && m.unmuteOnReveal !== false) yt.unMute();
@@ -512,16 +569,18 @@ socket.on('cmd', (c) => {
   if (c.type === 'load') needSetup = true;
   if (c.type === 'step') doStep(c.step);
   if (c.type === 'reveal') setTimeout(doReveal, 50);
-  if (c.type === 'pause') { spPause(); ytPause(); }
-  if (c.type === 'resume') { if (m.kind === 'spotify') spResume(); if (m.kind === 'youtube' && ytReady) yt.playVideo(); }
+  if (c.type === 'pause') { spPause(); ytPause(); audPause(); }
+  if (c.type === 'resume') { if (m.kind === 'spotify' || m.kind === 'multi') spResume(); if (m.kind === 'youtube' && ytReady) yt.playVideo(); if (m.kind === 'audio' || m.kind === 'multi') audResume(); }
   if (c.type === 'playFull') {
     if (m.kind === 'spotify') spQueue(() => spPlay(resolved[S.qIndex]?.uri, m.start || 0, null));
     if (m.kind === 'youtube') ytPlay(m.start || 0, null);
+    if (m.kind === 'audio') audPlay(m.src, m.start || 0, null);
   }
 });
 socket.on('state', (s) => {
   S = s; clockOffset = s.serverNow - Date.now();
   if (started && (needSetup || s.qIndex !== lastQ)) { lastQ = s.qIndex; needSetup = false; setupMedia(); }
+  multiStep();
   render();
 });
 socket.on('spotifyTracks', (t) => { spotifyTracks = t; resolveTracks(); });
@@ -562,6 +621,10 @@ function render() {
   const kind = q?.mediaKind || 'none';
   const inQuestion = q && !['lobby', 'roundIntro', 'end'].includes(phase);
   const showAnswerGrid = ['answers', 'reveal'].includes(phase) && q && ['choice', 'text', 'number'].includes(q.mode);
+  // Flerstegs-hint: siste synlige bilde og overskrift
+  const parts = kind === 'multi' ? (q.media?.parts || []).slice(0, Math.max(0, phase === 'reveal' ? q.media.parts.length : S.step + 1)) : [];
+  const multiImg = [...parts].reverse().find(p => p.kind === 'image');
+  const multiSat = [...parts].reverse().find(p => p.kind === 'satellite');
 
   // Kartsvar: resultatkartet tar over scenen når svarene vises / ved fasit
   const mapResults = inQuestion && q.mode === 'map' && ['answers', 'reveal'].includes(phase);
@@ -571,24 +634,28 @@ function render() {
   $('ytWrap').classList.toggle('hidden', !showYt);
   $('ytMask').classList.toggle('hidden', phase === 'reveal');
   $('ytCurtain').classList.toggle('hidden', ytPlaying || ytHasPlayed || phase === 'reveal');
-  const showImg = inQuestion && kind === 'image' && phase !== 'answers' && !mapResults;
+  const showImg = inQuestion && (kind === 'image' || (kind === 'multi' && multiImg && !multiSat)) && phase !== 'answers' && !mapResults;
   $('imgCanvas').classList.toggle('hidden', !showImg);
-  if (showImg) drawImageStage(q.media, Math.max(0, S.step), q.steps.length, phase === 'reveal');
-  renderSatellite(q, inQuestion && kind === 'satellite' && phase !== 'answers' && !mapResults, phase === 'reveal');
+  if (showImg) kind === 'multi' ? drawImageStage({ ...multiImg, reveal: 'none' }, 0, 1, true) : drawImageStage(q.media, Math.max(0, S.step), q.steps.length, phase === 'reveal');
+  if (kind === 'multi') renderSatellite({ media: { zoomFrom: 15, zoomTo: 15, ...multiSat }, steps: [1] }, inQuestion && !!multiSat && phase !== 'answers' && !mapResults, false);
+  else renderSatellite(q, inQuestion && kind === 'satellite' && phase !== 'answers' && !mapResults, phase === 'reveal');
+  $('ytCurtain').textContent = q?.media?.audioOnly ? '🔊' : '▶';
+  if (q?.media?.audioOnly && phase !== 'reveal' && kind === 'youtube') $('ytCurtain').classList.remove('hidden');
   renderResults(q, mapResults);
-  $('stage').classList.toggle('compact', inQuestion && (kind === 'none' || kind === 'spotify') && !showAnswerGrid && !mapResults);
+  const noVisual = kind === 'none' || kind === 'spotify' || kind === 'audio' || (kind === 'multi' && !multiImg && !multiSat);
+  $('stage').classList.toggle('compact', inQuestion && noVisual && !showAnswerGrid && !mapResults && q?.mode !== 'order');
 
   // Bygg innholdet i midlertidige strenger og bytt bare ut det som faktisk endres
   // (ellers starter animasjoner på nytt ved hver oppdatering)
   const out = { head: '', dyn: '', foot: '' };
   const H = { set innerHTML(v) { out.head = v; } }, D = { set innerHTML(v) { out.dyn = v; } }, F = { set innerHTML(v) { out.foot = v; } };
-  renderContent(q, phase, kind, showAnswerGrid, H, D, F);
+  renderContent(q, phase, kind, showAnswerGrid, H, D, F, parts);
   for (const [k, el] of [['head', head], ['dyn', dyn], ['foot', foot]]) if (el.dataset.html !== out[k]) { el.innerHTML = out[k]; el.dataset.html = out[k]; }
 
   renderBoardEtc(q, phase, inQuestion);
 }
 
-function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot) {
+function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = []) {
 
   if (phase === 'lobby' || !q) {
     dyn.innerHTML = `
@@ -596,13 +663,15 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot) {
       <img class="qr" src="${S.joinQr}" alt="QR-kode">
       <div class="join-url">${esc(S.joinUrl)}</div>
       <p class="muted" style="font-size:1.4vw">Skann koden og skriv lagnavn – én mobil per lag</p>
+      ${S.bankMode && S.categories ? `<div class="cat-chips">${S.categories.map(c => `<span class="${(S.setup.cats || S.categories.map(x => x.id)).includes(c.id) ? 'on' : ''}">${c.icon} ${esc(c.name)}</span>`).join('')}</div>
+        <div class="muted" style="font-size:1.2vw">${S.building ? '⏳ Lager quiz …' : `${S.setup.perRound} spørsmål per kategori · velg kategorier ${S.autopilot ? 'på mobilen' : 'hos quizmaster'}`}</div>` : ''}
       ${S.playlistInfo ? `<div class="playlist-info">${esc(S.playlistInfo)}</div>` : ''}
       ${S.autopilot ? `<div class="auto-note">${S.teams.length ? '▶ Trykk <b>Start quiz</b> på en mobil når alle lag er med' : 'Ingen quizmaster – alle svarer på mobilen. Raske riktige svar gir mest poeng!'}</div>` : ''}`;
   } else if (phase === 'roundIntro') {
     const jokers = S.teams.filter(t => t.jokerRound === q.roundIndex);
     dyn.innerHTML = `
       <div class="tv-qnum">Runde ${q.roundNo} av ${q.roundCount}</div>
-      <h1 class="tv-title">${esc(q.round)}</h1>
+      <h1 class="tv-title">${q.roundIcon ? q.roundIcon + ' ' : ''}${esc(q.round)}</h1>
       ${q.roundInfo ? `<div class="tv-roundinfo">${esc(q.roundInfo)}</div>` : ''}
       <div class="joker-call">🃏 Vil dere doble poengene i denne runden? Bruk jokeren på mobilen <b>nå</b>!</div>
       ${jokers.length ? `<div class="joker-list">${jokers.map(t => `<span>🃏 ${esc(t.name)}</span>`).join('')}</div>` : ''}
@@ -618,13 +687,23 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot) {
   } else {
     // ---------- Spørsmål ----------
     head.innerHTML = `
-      <div class="tv-round">${esc(q.round)}</div>
+      <div class="tv-round">${q.roundIcon ? q.roundIcon + ' ' : ''}${esc(q.round)}${q.variant && q.variant !== q.round ? ' · ' + esc(q.variant) : ''}</div>
       <div class="tv-qnum">Spørsmål ${S.qIndex + 1} av ${S.qCount}</div>
       ${q.text ? `<div class="tv-qtext ${kind === 'none' && !q.choices ? ([...q.text].length <= 12 ? 'huge' : 'large') : ''}">${esc(q.text)}</div>` : ''}`;
 
-    const visual = kind === 'image' || kind === 'youtube' || kind === 'satellite';
+    const visual = kind === 'image' || kind === 'youtube' || kind === 'satellite' || kind === 'multi';
     if (showAnswerGrid && !(phase === 'reveal' && visual)) {
       dyn.innerHTML = answerGrid(q);
+    } else if (q.mode === 'order') {
+      dyn.innerHTML = orderView(q, phase);
+    } else if (kind === 'multi' && phase !== 'reveal') {
+      const text = [...parts].reverse().find(p => p.kind === 'text');
+      const hasVisual = parts.some(p => p.kind === 'image' || p.kind === 'satellite');
+      dyn.innerHTML = `<div class="multi-wrap ${hasVisual ? 'over' : ''}"><div class="hints">${(q.media.parts || []).map((p, i) => `<span class="${i <= S.step ? 'on' : ''}">${{ spotify: '🎵', audio: '🔊', image: '🖼️', text: '📰', satellite: '🛰️' }[p.kind] || '•'}</span>`).join('')}</div>
+        ${!hasVisual && !text ? `<div class="eq ${spPlaying || audPlaying ? 'on' : ''}">${'<span></span>'.repeat(7)}</div>` : ''}
+        ${text ? `<div class="headline">${esc(text.text)}</div>` : ''}</div>`;
+    } else if ((kind === 'spotify' || kind === 'audio') && phase !== 'reveal') {
+      dyn.innerHTML = `<div class="eq ${spPlaying || audPlaying ? 'on' : ''}">${'<span></span>'.repeat(7)}</div>`;
     } else if (kind === 'spotify' && phase !== 'reveal') {
       dyn.innerHTML = `<div class="eq ${spPlaying ? 'on' : ''}">${'<span></span>'.repeat(7)}</div>`;
     }
@@ -632,10 +711,10 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot) {
     if (phase === 'reveal') {
       const r = q.resolved;
       const cover = kind === 'spotify' && r?.image ? `<img class="cover" src="${esc(r.image)}" alt="">` : '';
-      if (!showAnswerGrid && kind !== 'youtube' && kind !== 'image') dyn.innerHTML = cover;
-      foot.innerHTML = `<div class="answer">${esc(q.answer)}</div>
+      if (!showAnswerGrid && q.mode !== 'order' && kind !== 'youtube' && kind !== 'image') dyn.innerHTML = cover;
+      foot.innerHTML = `<div class="answer">${q.mode === 'order' ? 'Riktig rekkefølge' : esc(q.answer)}</div>
         ${kind === 'spotify' && r && q.mode !== 'number' ? `<div class="muted" style="font-size:1.4vw">${esc(r.artist)} – ${esc(r.name)} (${esc(r.year)})</div>` : ''}
-        ${(showAnswerGrid && visual) || q.mode === 'map' ? resultChips(q) : awardLine(q)}
+        ${q.mode === 'order' ? orderChips(q) : (showAnswerGrid && visual) || q.mode === 'map' ? resultChips(q) : awardLine(q)}
         ${S.autoNextAt ? `<div class="auto-count">${S.qIndex + 1 < S.qCount ? 'Neste spørsmål' : 'Resultat'} om <span data-countdown></span> s</div>` : ''}`;
     } else if (q.mode === 'buzz') {
       const levels = kind === 'image' || kind === 'satellite';
@@ -645,6 +724,8 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot) {
     } else if (q.mode === 'choice' && phase !== 'answers') {
       foot.innerHTML = `<div class="choices">${q.choices.map((c, i) => `<div class="choice c${i}"><b>${LETTERS[i]}</b> ${esc(c)}</div>`).join('')}</div>
         <div class="answered">${S.answeredBy.length} av ${S.teams.length} lag har svart</div>`;
+    } else if (q.mode === 'order' && phase !== 'answers') {
+      foot.innerHTML = `<div class="answered">${phase === 'closed' ? '🔒 Svarene er låst' : '📱 Trykk i riktig rekkefølge på mobilen'} · ${S.answeredBy.length} av ${S.teams.length} lag har svart</div>`;
     } else if (q.mode === 'text' || q.mode === 'number' || q.mode === 'map') {
       foot.innerHTML = phase === 'answers' ? '' : `<div class="answered">${phase === 'closed' ? '🔒 Svarene er låst' : q.mode === 'map' ? '📍 Sett en nål på kartet på mobilen' : '📱 Svar på mobilen'} · ${S.answeredBy.length} av ${S.teams.length} lag har svart</div>`;
     } else if (q.mode === 'oral') {
@@ -697,6 +778,19 @@ function answerGrid(q) {
     if (S.phase === 'reveal') cls = q.mode === 'number' ? ((q.winners || []).includes(id) ? 'right' : 'wrong') : (a.correct ? 'right' : 'wrong');
     return `<div class="acard ${cls}"><div class="aname">${esc(teamName(id))}</div><div class="aval">${esc(fmtAnswer(q, a.value))}</div></div>`;
   }).join('')}</div>`;
+}
+// Sortering: liste over hendelsene (riktig rekkefølge med årstall ved fasit)
+function orderView(q, phase) {
+  const items = (q.items || []).map((x, i) => ({ ...x, i }));
+  if (phase === 'reveal') items.sort((a, b) => a.value - b.value);
+  return `<ol class="order-list ${phase === 'reveal' ? 'revealed' : ''}">${items.map(x => `
+    <li><b>${LETTERS[x.i]}</b><span>${esc(x.text)}</span>${x.value != null ? `<em>${Number(x.value).toLocaleString('nb-NO')}${q.unit ? ' ' + esc(q.unit) : ''}</em>` : ''}</li>`).join('')}</ol>`;
+}
+function orderChips(q) {
+  const ans = q.answers || {}, aw = q.awarded || {};
+  const ids = S.teams.map(t => t.id).filter(id => ans[id]).sort((a, b) => (ans[b].frac ?? 0) - (ans[a].frac ?? 0));
+  if (!ids.length) return '';
+  return `<div class="awards">${ids.map(id => `<span class="${ans[id].frac === 1 ? 'chip-right' : 'chip-wrong'}">${esc(teamName(id))}: ${ans[id].value.map(i => LETTERS[i]).join('')}${aw[id] ? ` <b>+${aw[id]}</b>` : ''}</span>`).join('')}</div>`;
 }
 // Kompakt resultatlinje under bilde/video ved fasit
 function resultChips(q) {

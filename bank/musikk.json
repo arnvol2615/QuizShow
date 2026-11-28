@@ -341,6 +341,482 @@
     "artist": "Coldplay",
     "decade": 2000,
     "key": "oversatt-Viva la Vida"
+   },
+   {
+    "text": "Jaktbikkje",
+    "title": "Hound Dog",
+    "artist": "Elvis Presley",
+    "decade": 1950,
+    "key": "oversatt-Hound Dog"
+   },
+   {
+    "text": "Steinmusikk i kasjotten",
+    "title": "Jailhouse Rock",
+    "artist": "Elvis Presley",
+    "decade": 1950,
+    "key": "oversatt-Jailhouse Rock"
+   },
+   {
+    "text": "Johnny B. Flink",
+    "title": "Johnny B. Goode",
+    "artist": "Chuck Berry",
+    "decade": 1950,
+    "key": "oversatt-Johnny B. Goode"
+   },
+   {
+    "text": "Stein rundt uret",
+    "title": "Rock Around the Clock",
+    "artist": "Bill Haley & His Comets",
+    "decade": 1950,
+    "key": "oversatt-Rock Around the Clock"
+   },
+   {
+    "text": "Enorme kuler av flammer",
+    "title": "Great Balls of Fire",
+    "artist": "Jerry Lee Lewis",
+    "decade": 1950,
+    "key": "oversatt-Great Balls of Fire"
+   },
+   {
+    "text": "Gult dykkerfartøy",
+    "title": "Yellow Submarine",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "key": "oversatt-Yellow Submarine"
+   },
+   {
+    "text": "Her ankommer stjernen vår",
+    "title": "Here Comes the Sun",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "key": "oversatt-Here Comes the Sun"
+   },
+   {
+    "text": "Bestryk den med sort",
+    "title": "Paint It Black",
+    "artist": "The Rolling Stones",
+    "decade": 1960,
+    "key": "oversatt-Paint It Black"
+   },
+   {
+    "text": "Boligen til det stigende himmellegemet",
+    "title": "House of the Rising Sun",
+    "artist": "The Animals",
+    "decade": 1960,
+    "key": "oversatt-House of the Rising Sun"
+   },
+   {
+    "text": "Gode skjelvinger",
+    "title": "Good Vibrations",
+    "artist": "The Beach Boys",
+    "decade": 1960,
+    "key": "oversatt-Good Vibrations"
+   },
+   {
+    "text": "Aktelse",
+    "title": "Respect",
+    "artist": "Aretha Franklin",
+    "decade": 1960,
+    "key": "oversatt-Respect"
+   },
+   {
+    "text": "For en fantastisk klode",
+    "title": "What a Wonderful World",
+    "artist": "Louis Armstrong",
+    "decade": 1960,
+    "key": "oversatt-What a Wonderful World"
+   },
+   {
+    "text": "Blåsende i lufta",
+    "title": "Blowin' in the Wind",
+    "artist": "Bob Dylan",
+    "decade": 1960,
+    "key": "oversatt-Blowin' in the Wind"
+   },
+   {
+    "text": "Sukkersøte Karoline",
+    "title": "Sweet Caroline",
+    "artist": "Neil Diamond",
+    "decade": 1960,
+    "key": "oversatt-Sweet Caroline"
+   },
+   {
+    "text": "Os over sjøen",
+    "title": "Smoke on the Water",
+    "artist": "Deep Purple",
+    "decade": 1970,
+    "key": "oversatt-Smoke on the Water"
+   },
+   {
+    "text": "Forestill deg",
+    "title": "Imagine",
+    "artist": "John Lennon",
+    "decade": 1970,
+    "key": "oversatt-Imagine"
+   },
+   {
+    "text": "Viadukt over urolig vann",
+    "title": "Bridge over Troubled Water",
+    "artist": "Simon & Garfunkel",
+    "decade": 1970,
+    "key": "oversatt-Bridge over Troubled Water"
+   },
+   {
+    "text": "Fjernsynet tok livet av kringkastingsstjernen",
+    "title": "Video Killed the Radio Star",
+    "artist": "The Buggles",
+    "decade": 1970,
+    "key": "oversatt-Video Killed the Radio Star"
+   },
+   {
+    "text": "Noen å være glad i",
+    "title": "Somebody to Love",
+    "artist": "Queen",
+    "decade": 1970,
+    "key": "oversatt-Somebody to Love"
+   },
+   {
+    "text": "Vær så god, risiker meg",
+    "title": "Take a Chance on Me",
+    "artist": "ABBA",
+    "decade": 1970,
+    "key": "oversatt-Take a Chance on Me"
+   },
+   {
+    "text": "Holder seg i live",
+    "title": "Stayin' Alive",
+    "artist": "Bee Gees",
+    "decade": 1970,
+    "key": "oversatt-Stayin' Alive"
+   },
+   {
+    "text": "Jeg skal klare meg",
+    "title": "I Will Survive",
+    "artist": "Gloria Gaynor",
+    "decade": 1970,
+    "key": "oversatt-I Will Survive"
+   },
+   {
+    "text": "Spenningsroman",
+    "title": "Thriller",
+    "artist": "Michael Jackson",
+    "decade": 1980,
+    "key": "oversatt-Thriller"
+   },
+   {
+    "text": "Bank det",
+    "title": "Beat It",
+    "artist": "Michael Jackson",
+    "decade": 1980,
+    "key": "oversatt-Beat It"
+   },
+   {
+    "text": "Glattbarbert lovbryter",
+    "title": "Smooth Criminal",
+    "artist": "Michael Jackson",
+    "decade": 1980,
+    "key": "oversatt-Smooth Criminal"
+   },
+   {
+    "text": "Stoffjente",
+    "title": "Material Girl",
+    "artist": "Madonna",
+    "decade": 1980,
+    "key": "oversatt-Material Girl"
+   },
+   {
+    "text": "Sukrede drømmer",
+    "title": "Sweet Dreams (Are Made of This)",
+    "artist": "Eurythmics",
+    "decade": 1980,
+    "key": "oversatt-Sweet Dreams (Are Made of This)"
+   },
+   {
+    "text": "Jeg ønsker å bryte meg løs",
+    "title": "I Want to Break Free",
+    "artist": "Queen",
+    "decade": 1980,
+    "key": "oversatt-I Want to Break Free"
+   },
+   {
+    "text": "Enda en biter i støvet",
+    "title": "Another One Bites the Dust",
+    "artist": "Queen",
+    "decade": 1980,
+    "key": "oversatt-Another One Bites the Dust"
+   },
+   {
+    "text": "Sulten i likhet med ulven",
+    "title": "Hungry Like the Wolf",
+    "artist": "Duran Duran",
+    "decade": 1980,
+    "key": "oversatt-Hungry Like the Wolf"
+   },
+   {
+    "text": "Ikke stans troen",
+    "title": "Don't Stop Believin'",
+    "artist": "Journey",
+    "decade": 1980,
+    "key": "oversatt-Don't Stop Believin'"
+   },
+   {
+    "text": "Bør jeg bli eller bør jeg gå",
+    "title": "Should I Stay or Should I Go",
+    "artist": "The Clash",
+    "decade": 1980,
+    "key": "oversatt-Should I Stay or Should I Go"
+   },
+   {
+    "text": "Hoppe",
+    "title": "Jump",
+    "artist": "Van Halen",
+    "decade": 1980,
+    "key": "oversatt-Jump"
+   },
+   {
+    "text": "Lynrammet",
+    "title": "Thunderstruck",
+    "artist": "AC/DC",
+    "decade": 1990,
+    "key": "oversatt-Thunderstruck"
+   },
+   {
+    "text": "Kom inn, Jon Blund",
+    "title": "Enter Sandman",
+    "artist": "Metallica",
+    "decade": 1990,
+    "key": "oversatt-Enter Sandman"
+   },
+   {
+    "text": "Forandringens bris",
+    "title": "Wind of Change",
+    "artist": "Scorpions",
+    "decade": 1990,
+    "key": "oversatt-Wind of Change"
+   },
+   {
+    "text": "Ikke kikk bakover i raseri",
+    "title": "Don't Look Back in Anger",
+    "artist": "Oasis",
+    "decade": 1990,
+    "key": "oversatt-Don't Look Back in Anger"
+   },
+   {
+    "text": "Revet i filler",
+    "title": "Torn",
+    "artist": "Natalie Imbruglia",
+    "decade": 1990,
+    "key": "oversatt-Torn"
+   },
+   {
+    "text": "Gjenganger",
+    "title": "Zombie",
+    "artist": "The Cranberries",
+    "decade": 1990,
+    "key": "oversatt-Zombie"
+   },
+   {
+    "text": "Mitt hjerte vil fortsette",
+    "title": "My Heart Will Go On",
+    "artist": "Céline Dion",
+    "decade": 1990,
+    "key": "oversatt-My Heart Will Go On"
+   },
+   {
+    "text": "Jeg vil ha det på den måten",
+    "title": "I Want It That Way",
+    "artist": "Backstreet Boys",
+    "decade": 1990,
+    "key": "oversatt-I Want It That Way"
+   },
+   {
+    "text": "Ønsker-å-være",
+    "title": "Wannabe",
+    "artist": "Spice Girls",
+    "decade": 1990,
+    "key": "oversatt-Wannabe"
+   },
+   {
+    "text": "Ingen tapere",
+    "title": "No Scrubs",
+    "artist": "TLC",
+    "decade": 1990,
+    "key": "oversatt-No Scrubs"
+   },
+   {
+    "text": "Herr Lysside",
+    "title": "Mr. Brightside",
+    "artist": "The Killers",
+    "decade": 2000,
+    "key": "oversatt-Mr. Brightside"
+   },
+   {
+    "text": "Gul",
+    "title": "Yellow",
+    "artist": "Coldplay",
+    "decade": 2000,
+    "key": "oversatt-Yellow"
+   },
+   {
+    "text": "Reparere deg",
+    "title": "Fix You",
+    "artist": "Coldplay",
+    "decade": 2000,
+    "key": "oversatt-Fix You"
+   },
+   {
+    "text": "Jager kjøretøy",
+    "title": "Chasing Cars",
+    "artist": "Snow Patrol",
+    "decade": 2000,
+    "key": "oversatt-Chasing Cars"
+   },
+   {
+    "text": "Hæren til sju nasjoner",
+    "title": "Seven Nation Army",
+    "artist": "The White Stripes",
+    "decade": 2000,
+    "key": "oversatt-Seven Nation Army"
+   },
+   {
+    "text": "Kortspillansikt",
+    "title": "Poker Face",
+    "artist": "Lady Gaga",
+    "decade": 2000,
+    "key": "oversatt-Poker Face"
+   },
+   {
+    "text": "Glorie",
+    "title": "Halo",
+    "artist": "Beyoncé",
+    "decade": 2000,
+    "key": "oversatt-Halo"
+   },
+   {
+    "text": "Sinnssyk",
+    "title": "Crazy",
+    "artist": "Gnarls Barkley",
+    "decade": 2000,
+    "key": "oversatt-Crazy"
+   },
+   {
+    "text": "Ildverk",
+    "title": "Firework",
+    "artist": "Katy Perry",
+    "decade": 2010,
+    "key": "oversatt-Firework"
+   },
+   {
+    "text": "Brøl",
+    "title": "Roar",
+    "artist": "Katy Perry",
+    "decade": 2010,
+    "key": "oversatt-Roar"
+   },
+   {
+    "text": "Fornøyd",
+    "title": "Happy",
+    "artist": "Pharrell Williams",
+    "decade": 2010,
+    "key": "oversatt-Happy"
+   },
+   {
+    "text": "Få flaks",
+    "title": "Get Lucky",
+    "artist": "Daft Punk",
+    "decade": 2010,
+    "key": "oversatt-Get Lucky"
+   },
+   {
+    "text": "Langsomt",
+    "title": "Despacito",
+    "artist": "Luis Fonsi og Daddy Yankee",
+    "decade": 2010,
+    "key": "oversatt-Despacito"
+   },
+   {
+    "text": "Rist det av",
+    "title": "Shake It Off",
+    "artist": "Taylor Swift",
+    "decade": 2010,
+    "key": "oversatt-Shake It Off"
+   },
+   {
+    "text": "Goddag",
+    "title": "Hello",
+    "artist": "Adele",
+    "decade": 2010,
+    "key": "oversatt-Hello"
+   },
+   {
+    "text": "En som ligner deg",
+    "title": "Someone Like You",
+    "artist": "Adele",
+    "decade": 2010,
+    "key": "oversatt-Someone Like You"
+   },
+   {
+    "text": "Edelstener",
+    "title": "Diamonds",
+    "artist": "Rihanna",
+    "decade": 2010,
+    "key": "oversatt-Diamonds"
+   },
+   {
+    "text": "Gammelbyveien",
+    "title": "Old Town Road",
+    "artist": "Lil Nas X",
+    "decade": 2010,
+    "key": "oversatt-Old Town Road"
+   },
+   {
+    "text": "La det gå",
+    "title": "Let It Go",
+    "artist": "Idina Menzel",
+    "decade": 2010,
+    "key": "oversatt-Let It Go"
+   },
+   {
+    "text": "Svevende",
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "decade": 2020,
+    "key": "oversatt-Levitating"
+   },
+   {
+    "text": "Blomster",
+    "title": "Flowers",
+    "artist": "Miley Cyrus",
+    "decade": 2020,
+    "key": "oversatt-Flowers"
+   },
+   {
+    "text": "Slik det var",
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "decade": 2020,
+    "key": "oversatt-As It Was"
+   },
+   {
+    "text": "Førerkort",
+    "title": "drivers license",
+    "artist": "Olivia Rodrigo",
+    "decade": 2020,
+    "key": "oversatt-drivers license"
+   },
+   {
+    "text": "Spar på tårene",
+    "title": "Save Your Tears",
+    "artist": "The Weeknd",
+    "decade": 2020,
+    "key": "oversatt-Save Your Tears"
+   },
+   {
+    "text": "Løpe opp den åsen",
+    "title": "Running Up That Hill",
+    "artist": "Kate Bush",
+    "decade": 1980,
+    "key": "oversatt-Running Up That Hill"
    }
   ],
   "handling": [
@@ -772,10 +1248,10 @@
      "choices": [
       "Somebody to Love",
       "We Are the Champions",
-      "Bohemian Rhapsody",
-      "Don't Stop Me Now"
+      "Don't Stop Me Now",
+      "Bohemian Rhapsody"
      ],
-     "correct": 2,
+     "correct": 3,
      "answer": "Bohemian Rhapsody"
     },
     {
@@ -786,12 +1262,12 @@
       "start": 20
      },
      "choices": [
-      "Happy",
       "Uptown Funk",
-      "Can’t Hold Us",
-      "Thrift Shop"
+      "Happy",
+      "Thrift Shop",
+      "Can’t Hold Us"
      ],
-     "correct": 3,
+     "correct": 2,
      "answer": "Thrift Shop"
     },
     {
@@ -802,9 +1278,9 @@
       "start": 20
      },
      "choices": [
+      "Call Me Maybe",
       "Shake It Off",
       "Royals",
-      "Call Me Maybe",
       "All About That Bass"
      ],
      "correct": 3,
@@ -818,12 +1294,12 @@
       "start": 20
      },
      "choices": [
-      "Karma Police",
       "Zombie",
-      "Wonderwall",
-      "Creep"
+      "Karma Police",
+      "Creep",
+      "Wonderwall"
      ],
-     "correct": 3,
+     "correct": 2,
      "answer": "Creep"
     },
     {
@@ -834,12 +1310,12 @@
       "start": 20
      },
      "choices": [
-      "Back in Black",
-      "Highway to Hell",
+      "T.N.T.",
       "Thunderstruck",
-      "T.N.T."
+      "Highway to Hell",
+      "Back in Black"
      ],
-     "correct": 1,
+     "correct": 2,
      "answer": "Highway to Hell"
     },
     {
@@ -850,12 +1326,12 @@
       "start": 20
      },
      "choices": [
-      "Sweet Child O’ Mine",
-      "Stairway to Heaven",
+      "Bohemian Rhapsody",
       "Hotel California",
-      "Bohemian Rhapsody"
+      "Stairway to Heaven",
+      "Sweet Child O’ Mine"
      ],
-     "correct": 3,
+     "correct": 0,
      "answer": "Bohemian Rhapsody"
     },
     {
@@ -866,12 +1342,12 @@
       "start": 20
      },
      "choices": [
-      "Fix You",
       "Viva la Vida",
       "Clocks",
-      "Yellow"
+      "Yellow",
+      "Fix You"
      ],
-     "correct": 1,
+     "correct": 0,
      "answer": "Viva la Vida"
     },
     {
@@ -882,9 +1358,9 @@
       "start": 20
      },
      "choices": [
+      "Umbrella",
       "Bad Romance",
       "Oops!... I Did It Again",
-      "Umbrella",
       "Toxic"
      ],
      "correct": 3,
@@ -898,12 +1374,12 @@
       "start": 20
      },
      "choices": [
-      "Summer of ’69",
-      "The Sun Always Shines on T.V.",
+      "Take On Me",
       "Hunting High and Low",
-      "Take On Me"
+      "The Sun Always Shines on T.V.",
+      "Summer of ’69"
      ],
-     "correct": 3,
+     "correct": 0,
      "answer": "Take On Me"
     }
    ]

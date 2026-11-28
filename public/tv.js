@@ -389,12 +389,19 @@ function drawImageStage(media, level, total, full) {
   if (!img.complete || !img.naturalWidth) return;
 
   // Plasser bildet så stort som mulig i scenen
-  const r = Math.min(cv.width / img.naturalWidth, cv.height / img.naturalHeight);
+  // bg: bildet får et lyst kort bak seg (logoer med gjennomsiktig bakgrunn forsvinner ellers mot den mørke TV-en)
+  const fit = media.bg ? 0.7 : 1;
+  const r = Math.min(cv.width / img.naturalWidth, cv.height / img.naturalHeight) * fit;
   const w = img.naturalWidth * r, h = img.naturalHeight * r;
   const x = (cv.width - w) / 2, y = (cv.height - h) / 2;
   const mode = full ? 'none' : (media.reveal || 'none');
   const t = total > 1 ? level / (total - 1) : 1;  // 0 = mest skjult, 1 = siste nivå før fasit
 
+  if (media.bg) {
+    const pad = Math.min(cv.width, cv.height) * 0.06;
+    ctx.fillStyle = media.bg;
+    ctx.beginPath(); ctx.roundRect(x - pad, y - pad, w + 2 * pad, h + 2 * pad, pad * 0.6); ctx.fill();
+  }
   ctx.save();
   if (mode === 'zoom') {
     const Z = media.zoom || 8;

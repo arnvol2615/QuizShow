@@ -1,0 +1,1702 @@
+{
+ "id": "logoer",
+ "name": "Logoer og merker",
+ "icon": "™️",
+ "order": 13,
+ "info": "Kjenner dere igjen logoen før den er helt skarp?",
+ "tables": {
+  "merker": [
+   {
+    "name": "Volvo",
+    "wiki": "Volvo Cars",
+    "group": "bil",
+    "country": "Sverige",
+    "year": 1927,
+    "slogan": null,
+    "region": "norden",
+    "key": "Volvo",
+    "logo": null
+   },
+   {
+    "name": "BMW",
+    "wiki": "BMW",
+    "group": "bil",
+    "country": "Tyskland",
+    "year": 1916,
+    "slogan": "Freude am Fahren",
+    "region": "europa",
+    "key": "BMW",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Logo_BMW_Group_2021.svg/960px-Logo_BMW_Group_2021.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Mercedes-Benz",
+    "wiki": "Mercedes-Benz",
+    "group": "bil",
+    "country": "Tyskland",
+    "year": 1926,
+    "slogan": "The best or nothing",
+    "region": "europa",
+    "key": "Mercedes-Benz",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Mercedes-Benz_free_logo.svg/960px-Mercedes-Benz_free_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Audi",
+    "wiki": "Audi",
+    "group": "bil",
+    "country": "Tyskland",
+    "year": 1909,
+    "slogan": "Vorsprung durch Technik",
+    "region": "europa",
+    "key": "Audi",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Audi_logo_detail.svg/960px-Audi_logo_detail.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Volkswagen",
+    "wiki": "Volkswagen",
+    "group": "bil",
+    "country": "Tyskland",
+    "year": 1937,
+    "slogan": "Das Auto",
+    "region": "europa",
+    "key": "Volkswagen",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Volkswagen_logo_2019.svg/960px-Volkswagen_logo_2019.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Porsche",
+    "wiki": "Porsche",
+    "group": "bil",
+    "country": "Tyskland",
+    "year": 1931,
+    "slogan": null,
+    "region": "europa",
+    "key": "Porsche",
+    "logo": null
+   },
+   {
+    "name": "Opel",
+    "wiki": "Opel",
+    "group": "bil",
+    "country": "Tyskland",
+    "year": 1862,
+    "slogan": null,
+    "region": "europa",
+    "key": "Opel",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Opel_logo_2023.svg/960px-Opel_logo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Ferrari",
+    "wiki": "Ferrari",
+    "group": "bil",
+    "country": "Italia",
+    "year": 1939,
+    "slogan": null,
+    "region": "europa",
+    "key": "Ferrari",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ferrari_logo_on_458_Speciale.jpg/960px-Ferrari_logo_on_458_Speciale.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Lamborghini",
+    "wiki": "Lamborghini",
+    "group": "bil",
+    "country": "Italia",
+    "year": 1963,
+    "slogan": null,
+    "region": "europa",
+    "key": "Lamborghini",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Lamborghini_-_logo_wordmark%2Bpayoff_%28Italy%2C_1963-%29.svg/960px-Lamborghini_-_logo_wordmark%2Bpayoff_%28Italy%2C_1963-%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Fiat",
+    "wiki": "Fiat Automobiles",
+    "group": "bil",
+    "country": "Italia",
+    "year": 1899,
+    "slogan": null,
+    "region": "europa",
+    "key": "Fiat",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/FIAT_logo_%282020%29.svg/960px-FIAT_logo_%282020%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Alfa Romeo",
+    "wiki": "Alfa Romeo",
+    "group": "bil",
+    "country": "Italia",
+    "year": 1910,
+    "slogan": null,
+    "region": "europa",
+    "key": "Alfa Romeo",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/ALFA_ROMEO_badge_on_a_car_%28cropped%29.jpg/960px-ALFA_ROMEO_badge_on_a_car_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Maserati",
+    "wiki": "Maserati",
+    "group": "bil",
+    "country": "Italia",
+    "year": 1914,
+    "slogan": null,
+    "region": "europa",
+    "key": "Maserati",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Maserati_logo_2.svg/960px-Maserati_logo_2.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Toyota",
+    "wiki": "Toyota",
+    "group": "bil",
+    "country": "Japan",
+    "year": 1937,
+    "slogan": null,
+    "region": "asia",
+    "key": "Toyota",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/43/Toyota_logo_3D.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Honda",
+    "wiki": "Honda",
+    "group": "bil",
+    "country": "Japan",
+    "year": 1948,
+    "slogan": null,
+    "region": "asia",
+    "key": "Honda",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Honda_logo.svg/960px-Honda_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Nissan",
+    "wiki": "Nissan",
+    "group": "bil",
+    "country": "Japan",
+    "year": 1933,
+    "slogan": null,
+    "region": "asia",
+    "key": "Nissan",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Nissan_2020_logo.svg/960px-Nissan_2020_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Mazda",
+    "wiki": "Mazda",
+    "group": "bil",
+    "country": "Japan",
+    "year": 1920,
+    "slogan": null,
+    "region": "asia",
+    "key": "Mazda",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Mazda_logo_2024_%28vertical%29.svg/960px-Mazda_logo_2024_%28vertical%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Subaru",
+    "wiki": "Subaru",
+    "group": "bil",
+    "country": "Japan",
+    "year": 1953,
+    "slogan": null,
+    "region": "asia",
+    "key": "Subaru",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Subaru_logo_%28transparent%29.svg/960px-Subaru_logo_%28transparent%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Mitsubishi",
+    "wiki": "Mitsubishi Motors",
+    "group": "bil",
+    "country": "Japan",
+    "year": 1970,
+    "slogan": null,
+    "region": "asia",
+    "key": "Mitsubishi",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Mitsubishi_motors_new_logo.svg/960px-Mitsubishi_motors_new_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Hyundai",
+    "wiki": "Hyundai Motor Company",
+    "group": "bil",
+    "country": "Sør-Korea",
+    "year": 1967,
+    "slogan": null,
+    "region": "asia",
+    "key": "Hyundai",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Hyundai_Motor_Company_logo.svg/960px-Hyundai_Motor_Company_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Kia",
+    "wiki": "Kia",
+    "group": "bil",
+    "country": "Sør-Korea",
+    "year": 1944,
+    "slogan": null,
+    "region": "asia",
+    "key": "Kia",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/KIA_logo2.svg/960px-KIA_logo2.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Tesla",
+    "wiki": "Tesla, Inc.",
+    "group": "bil",
+    "country": "USA",
+    "year": 2003,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Tesla",
+    "logo": null
+   },
+   {
+    "name": "Ford",
+    "wiki": "Ford Motor Company",
+    "group": "bil",
+    "country": "USA",
+    "year": 1903,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Ford",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Ford_Motor_Company_Logo.svg/960px-Ford_Motor_Company_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Chevrolet",
+    "wiki": "Chevrolet",
+    "group": "bil",
+    "country": "USA",
+    "year": 1911,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Chevrolet",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Chevrolet_1943_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Peugeot",
+    "wiki": "Peugeot",
+    "group": "bil",
+    "country": "Frankrike",
+    "year": 1810,
+    "slogan": null,
+    "region": "europa",
+    "key": "Peugeot",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Wordmark_Peugeot_2021.svg/960px-Wordmark_Peugeot_2021.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Renault",
+    "wiki": "Renault",
+    "group": "bil",
+    "country": "Frankrike",
+    "year": 1899,
+    "slogan": null,
+    "region": "europa",
+    "key": "Renault",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2021_Renault_Group_logo.svg/960px-2021_Renault_Group_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Citroën",
+    "wiki": "Citroën",
+    "group": "bil",
+    "country": "Frankrike",
+    "year": 1919,
+    "slogan": null,
+    "region": "europa",
+    "key": "Citroën",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Citro%C3%ABn_Logo.svg/960px-Citro%C3%ABn_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Škoda",
+    "wiki": "Škoda Auto",
+    "group": "bil",
+    "country": "Tsjekkia",
+    "year": 1895,
+    "slogan": "Simply clever",
+    "region": "europa",
+    "key": "Škoda",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Skoda_Auto_Logo_from_1991.jpg/960px-Skoda_Auto_Logo_from_1991.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Saab",
+    "wiki": "Saab Automobile",
+    "group": "bil",
+    "country": "Sverige",
+    "year": 1945,
+    "slogan": null,
+    "region": "norden",
+    "key": "Saab",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Saab_wordmark_grey.svg/960px-Saab_wordmark_grey.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Jaguar",
+    "wiki": "Jaguar Cars",
+    "group": "bil",
+    "country": "Storbritannia",
+    "year": 1922,
+    "slogan": null,
+    "region": "europa",
+    "key": "Jaguar",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jaguar_2024.svg/960px-Jaguar_2024.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Land Rover",
+    "wiki": "Land Rover",
+    "group": "bil",
+    "country": "Storbritannia",
+    "year": 1948,
+    "slogan": null,
+    "region": "europa",
+    "key": "Land Rover",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Land_Rover_logo_2.jpg/960px-Land_Rover_logo_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Coca-Cola",
+    "wiki": "Coca-Cola",
+    "group": "mat",
+    "country": "USA",
+    "year": 1886,
+    "slogan": "Open happiness",
+    "region": "amerika",
+    "key": "Coca-Cola",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Coca-Cola_logo.svg/960px-Coca-Cola_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Pepsi",
+    "wiki": "Pepsi",
+    "group": "mat",
+    "country": "USA",
+    "year": 1893,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Pepsi",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/PepsiCo_%282025%2C_wordmark%29.svg/960px-PepsiCo_%282025%2C_wordmark%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Fanta",
+    "wiki": "Fanta",
+    "group": "mat",
+    "country": "Tyskland",
+    "year": 1940,
+    "slogan": null,
+    "region": "europa",
+    "key": "Fanta",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Fanta_logo_%282009%29.svg/960px-Fanta_logo_%282009%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "McDonald's",
+    "wiki": "McDonald's",
+    "group": "mat",
+    "country": "USA",
+    "year": 1940,
+    "slogan": "I'm lovin' it",
+    "region": "amerika",
+    "key": "McDonald's",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/McDonald%27s_logo.svg/960px-McDonald%27s_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Burger King",
+    "wiki": "Burger King",
+    "group": "mat",
+    "country": "USA",
+    "year": 1954,
+    "slogan": "Have it your way",
+    "region": "amerika",
+    "key": "Burger King",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Burger_King_1969_logo.svg/960px-Burger_King_1969_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "KFC",
+    "wiki": "KFC",
+    "group": "mat",
+    "country": "USA",
+    "year": 1952,
+    "slogan": "Finger lickin' good",
+    "region": "amerika",
+    "key": "KFC",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/KFC_2026_%28wordmark%29.svg/960px-KFC_2026_%28wordmark%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Starbucks",
+    "wiki": "Starbucks",
+    "group": "mat",
+    "country": "USA",
+    "year": 1971,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Starbucks",
+    "logo": null
+   },
+   {
+    "name": "Subway",
+    "wiki": "Subway (restaurant)",
+    "group": "mat",
+    "country": "USA",
+    "year": 1965,
+    "slogan": "Eat fresh",
+    "region": "amerika",
+    "key": "Subway",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Alternative_subway_logo.svg/960px-Alternative_subway_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Domino's",
+    "wiki": "Domino's",
+    "group": "mat",
+    "country": "USA",
+    "year": 1960,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Domino's",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Dominos_pizza_logo.svg/960px-Dominos_pizza_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Pizza Hut",
+    "wiki": "Pizza Hut",
+    "group": "mat",
+    "country": "USA",
+    "year": 1958,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Pizza Hut",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Pizza_Hut_international_logo%2C_2008%E2%80%932016.svg/960px-Pizza_Hut_international_logo%2C_2008%E2%80%932016.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Dunkin'",
+    "wiki": "Dunkin' Donuts",
+    "group": "mat",
+    "country": "USA",
+    "year": 1950,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Dunkin'",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Dunkin-donuts-1-logo-png-transparent.png/960px-Dunkin-donuts-1-logo-png-transparent.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Red Bull",
+    "wiki": "Red Bull",
+    "group": "mat",
+    "country": "Østerrike",
+    "year": 1987,
+    "slogan": "Red Bull gir deg vinger",
+    "region": "europa",
+    "key": "Red Bull",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Logo_of_Red_bull.svg/960px-Logo_of_Red_bull.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Nestlé",
+    "wiki": "Nestlé",
+    "group": "mat",
+    "country": "Sveits",
+    "year": 1866,
+    "slogan": null,
+    "region": "europa",
+    "key": "Nestlé",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Nestle_logo_1938.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Toblerone",
+    "wiki": "Toblerone",
+    "group": "mat",
+    "country": "Sveits",
+    "year": 1908,
+    "slogan": null,
+    "region": "europa",
+    "key": "Toblerone",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Toblerone_logo22.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Heineken",
+    "wiki": "Heineken",
+    "group": "mat",
+    "country": "Nederland",
+    "year": 1864,
+    "slogan": null,
+    "region": "europa",
+    "key": "Heineken",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Heineken_Logo.svg/960px-Heineken_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Carlsberg",
+    "wiki": "Carlsberg Group",
+    "group": "mat",
+    "country": "Danmark",
+    "year": 1847,
+    "slogan": "Probably the best beer in the world",
+    "region": "norden",
+    "key": "Carlsberg",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Carlsberg_Ukraine_logo.png/960px-Carlsberg_Ukraine_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Haribo",
+    "wiki": "Haribo",
+    "group": "mat",
+    "country": "Tyskland",
+    "year": 1920,
+    "slogan": "Haribo macht Kinder froh",
+    "region": "europa",
+    "key": "Haribo",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Haribo_Logo_2024.svg/960px-Haribo_Logo_2024.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Kellogg's",
+    "wiki": "Kellogg's",
+    "group": "mat",
+    "country": "USA",
+    "year": 1906,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Kellogg's",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Kellogg%27s-Logo.svg/960px-Kellogg%27s-Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Heinz",
+    "wiki": "Heinz",
+    "group": "mat",
+    "country": "USA",
+    "year": 1869,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Heinz",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/H._J._Heinz_Company_-_Logo.svg/960px-H._J._Heinz_Company_-_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "KitKat",
+    "wiki": "Kit Kat",
+    "group": "mat",
+    "country": "Storbritannia",
+    "year": 1935,
+    "slogan": "Have a break, have a KitKat",
+    "region": "europa",
+    "key": "KitKat",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Logo_of_the_KitKat.svg/960px-Logo_of_the_KitKat.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Freia",
+    "wiki": "no:Freia",
+    "group": "mat",
+    "country": "Norge",
+    "year": 1889,
+    "slogan": "Et lite stykke Norge",
+    "region": "norden",
+    "key": "Freia",
+    "logo": null
+   },
+   {
+    "name": "Tine",
+    "wiki": "no:Tine",
+    "group": "mat",
+    "country": "Norge",
+    "year": 1881,
+    "slogan": null,
+    "region": "norden",
+    "key": "Tine",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Tine_company_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Nike",
+    "wiki": "Nike, Inc.",
+    "group": "klær",
+    "country": "USA",
+    "year": 1964,
+    "slogan": "Just do it",
+    "region": "amerika",
+    "key": "Nike",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Logo_NIKE.svg/960px-Logo_NIKE.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Adidas",
+    "wiki": "Adidas",
+    "group": "klær",
+    "country": "Tyskland",
+    "year": 1949,
+    "slogan": "Impossible is nothing",
+    "region": "europa",
+    "key": "Adidas",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Adidas_2022_logo.svg/960px-Adidas_2022_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Puma",
+    "wiki": "Puma (brand)",
+    "group": "klær",
+    "country": "Tyskland",
+    "year": 1948,
+    "slogan": null,
+    "region": "europa",
+    "key": "Puma",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Puma-logo-%28text%29.svg/960px-Puma-logo-%28text%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Reebok",
+    "wiki": "Reebok",
+    "group": "klær",
+    "country": "Storbritannia",
+    "year": 1958,
+    "slogan": null,
+    "region": "europa",
+    "key": "Reebok",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Reebok_International_logo.svg/960px-Reebok_International_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Lacoste",
+    "wiki": "Lacoste",
+    "group": "klær",
+    "country": "Frankrike",
+    "year": 1933,
+    "slogan": null,
+    "region": "europa",
+    "key": "Lacoste",
+    "logo": null
+   },
+   {
+    "name": "Under Armour",
+    "wiki": "Under Armour",
+    "group": "klær",
+    "country": "USA",
+    "year": 1996,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Under Armour",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Under_armour_logo.svg/960px-Under_armour_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "New Balance",
+    "wiki": "New Balance",
+    "group": "klær",
+    "country": "USA",
+    "year": 1906,
+    "slogan": null,
+    "region": "amerika",
+    "key": "New Balance",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/New_Balance_logo.svg/960px-New_Balance_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "ASICS",
+    "wiki": "Asics",
+    "group": "klær",
+    "country": "Japan",
+    "year": 1949,
+    "slogan": null,
+    "region": "asia",
+    "key": "ASICS",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Asics_Logo.svg/960px-Asics_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Converse",
+    "wiki": "Converse (shoe company)",
+    "group": "klær",
+    "country": "USA",
+    "year": 1908,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Converse",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Converse_logo.svg/960px-Converse_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Vans",
+    "wiki": "Vans",
+    "group": "klær",
+    "country": "USA",
+    "year": 1966,
+    "slogan": "Off the wall",
+    "region": "amerika",
+    "key": "Vans",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Vans_%28brand%29_logo.svg/960px-Vans_%28brand%29_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "The North Face",
+    "wiki": "The North Face",
+    "group": "klær",
+    "country": "USA",
+    "year": 1966,
+    "slogan": "Never stop exploring",
+    "region": "amerika",
+    "key": "The North Face",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/The_North_Face_logo.svg/960px-The_North_Face_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Levi's",
+    "wiki": "Levi Strauss & Co.",
+    "group": "klær",
+    "country": "USA",
+    "year": 1853,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Levi's",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Levis-logo-quer.svg/960px-Levis-logo-quer.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "H&M",
+    "wiki": "H&M",
+    "group": "klær",
+    "country": "Sverige",
+    "year": 1947,
+    "slogan": null,
+    "region": "norden",
+    "key": "H&M",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/H%26M-Logo.svg/960px-H%26M-Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Zara",
+    "wiki": "Zara (retailer)",
+    "group": "klær",
+    "country": "Spania",
+    "year": 1975,
+    "slogan": null,
+    "region": "europa",
+    "key": "Zara",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Zara_Logo.svg/960px-Zara_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Gucci",
+    "wiki": "Gucci",
+    "group": "klær",
+    "country": "Italia",
+    "year": 1921,
+    "slogan": null,
+    "region": "europa",
+    "key": "Gucci",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Gucci_Logo.svg/960px-Gucci_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Louis Vuitton",
+    "wiki": "Louis Vuitton",
+    "group": "klær",
+    "country": "Frankrike",
+    "year": 1854,
+    "slogan": null,
+    "region": "europa",
+    "key": "Louis Vuitton",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Louis_Vuitton_logo.svg/960px-Louis_Vuitton_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Chanel",
+    "wiki": "Chanel",
+    "group": "klær",
+    "country": "Frankrike",
+    "year": 1910,
+    "slogan": null,
+    "region": "europa",
+    "key": "Chanel",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Chanel_logo.svg/960px-Chanel_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Fila",
+    "wiki": "Fila (company)",
+    "group": "klær",
+    "country": "Italia",
+    "year": 1911,
+    "slogan": null,
+    "region": "europa",
+    "key": "Fila",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Fila_logo_%283%29.svg/960px-Fila_logo_%283%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Umbro",
+    "wiki": "Umbro",
+    "group": "klær",
+    "country": "Storbritannia",
+    "year": 1924,
+    "slogan": null,
+    "region": "europa",
+    "key": "Umbro",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Umbro_2024_logo.svg/960px-Umbro_2024_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Helly Hansen",
+    "wiki": "Helly Hansen",
+    "group": "klær",
+    "country": "Norge",
+    "year": 1877,
+    "slogan": null,
+    "region": "norden",
+    "key": "Helly Hansen",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/3/33/Hellyhansen_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Bergans",
+    "wiki": "no:Bergans",
+    "group": "klær",
+    "country": "Norge",
+    "year": 1908,
+    "slogan": null,
+    "region": "norden",
+    "key": "Bergans",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Bergans_logo.svg/960px-Bergans_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Rolex",
+    "wiki": "Rolex",
+    "group": "klær",
+    "country": "Sveits",
+    "year": 1905,
+    "slogan": null,
+    "region": "europa",
+    "key": "Rolex",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Logo_da_Rolex.png/960px-Logo_da_Rolex.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "L'Oréal",
+    "wiki": "L'Oréal",
+    "group": "klær",
+    "country": "Frankrike",
+    "year": 1909,
+    "slogan": "Because you're worth it",
+    "region": "europa",
+    "key": "L'Oréal",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/L%27Or%C3%A9al_logo.svg/960px-L%27Or%C3%A9al_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Gillette",
+    "wiki": "Gillette",
+    "group": "klær",
+    "country": "USA",
+    "year": 1901,
+    "slogan": "The best a man can get",
+    "region": "amerika",
+    "key": "Gillette",
+    "logo": null
+   },
+   {
+    "name": "Apple",
+    "wiki": "Apple Inc.",
+    "group": "tek",
+    "country": "USA",
+    "year": 1976,
+    "slogan": "Think different",
+    "region": "amerika",
+    "key": "Apple",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/960px-Apple_logo_black.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Microsoft",
+    "wiki": "Microsoft",
+    "group": "tek",
+    "country": "USA",
+    "year": 1975,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Microsoft",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Microsoft_logo_%282012%29.svg/960px-Microsoft_logo_%282012%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Google",
+    "wiki": "Google",
+    "group": "tek",
+    "country": "USA",
+    "year": 1998,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Google",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Google_2026_logo.svg/960px-Google_2026_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Amazon",
+    "wiki": "Amazon (company)",
+    "group": "tek",
+    "country": "USA",
+    "year": 1994,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Amazon",
+    "logo": null
+   },
+   {
+    "name": "Facebook",
+    "wiki": "Facebook",
+    "group": "tek",
+    "country": "USA",
+    "year": 2004,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Facebook",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Facebook_logo_and_wordmark.svg/960px-Facebook_logo_and_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Instagram",
+    "wiki": "Instagram",
+    "group": "tek",
+    "country": "USA",
+    "year": 2010,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Instagram",
+    "logo": null
+   },
+   {
+    "name": "Snapchat",
+    "wiki": "Snapchat",
+    "group": "tek",
+    "country": "USA",
+    "year": 2011,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Snapchat",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Snapchat-logo-svgrepo-com.svg/960px-Snapchat-logo-svgrepo-com.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "WhatsApp",
+    "wiki": "WhatsApp",
+    "group": "tek",
+    "country": "USA",
+    "year": 2009,
+    "slogan": null,
+    "region": "amerika",
+    "key": "WhatsApp",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/WhatsApp_Logo_green.svg/960px-WhatsApp_Logo_green.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "TikTok",
+    "wiki": "TikTok",
+    "group": "tek",
+    "country": "Kina",
+    "year": 2016,
+    "slogan": null,
+    "region": "asia",
+    "key": "TikTok",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/TikTok_logo.svg/960px-TikTok_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Spotify",
+    "wiki": "Spotify",
+    "group": "tek",
+    "country": "Sverige",
+    "year": 2006,
+    "slogan": null,
+    "region": "norden",
+    "key": "Spotify",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/2024_Spotify_Logo.svg/960px-2024_Spotify_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Netflix",
+    "wiki": "Netflix",
+    "group": "tek",
+    "country": "USA",
+    "year": 1997,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Netflix",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Netflix_2015_logo.svg/960px-Netflix_2015_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "YouTube",
+    "wiki": "YouTube",
+    "group": "tek",
+    "country": "USA",
+    "year": 2005,
+    "slogan": "Broadcast yourself",
+    "region": "amerika",
+    "key": "YouTube",
+    "logo": null
+   },
+   {
+    "name": "Samsung",
+    "wiki": "Samsung",
+    "group": "tek",
+    "country": "Sør-Korea",
+    "year": 1938,
+    "slogan": null,
+    "region": "asia",
+    "key": "Samsung",
+    "logo": null
+   },
+   {
+    "name": "Sony",
+    "wiki": "Sony",
+    "group": "tek",
+    "country": "Japan",
+    "year": 1946,
+    "slogan": null,
+    "region": "asia",
+    "key": "Sony",
+    "logo": null
+   },
+   {
+    "name": "Nintendo",
+    "wiki": "Nintendo",
+    "group": "tek",
+    "country": "Japan",
+    "year": 1889,
+    "slogan": null,
+    "region": "asia",
+    "key": "Nintendo",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Nintendo_gray_logo.svg/960px-Nintendo_gray_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "PlayStation",
+    "wiki": "PlayStation",
+    "group": "tek",
+    "country": "Japan",
+    "year": 1994,
+    "slogan": null,
+    "region": "asia",
+    "key": "PlayStation",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/PlayStation_Studios_logo_with_a_black_center_frame.svg/960px-PlayStation_Studios_logo_with_a_black_center_frame.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Xbox",
+    "wiki": "Xbox",
+    "group": "tek",
+    "country": "USA",
+    "year": 2001,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Xbox",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/75/XBOX_logo_%282026%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Nokia",
+    "wiki": "Nokia",
+    "group": "tek",
+    "country": "Finland",
+    "year": 1865,
+    "slogan": "Connecting people",
+    "region": "norden",
+    "key": "Nokia",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Nokia_wordmark.svg/960px-Nokia_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "IBM",
+    "wiki": "IBM",
+    "group": "tek",
+    "country": "USA",
+    "year": 1911,
+    "slogan": null,
+    "region": "amerika",
+    "key": "IBM",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/IBM_logo.svg/960px-IBM_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Intel",
+    "wiki": "Intel",
+    "group": "tek",
+    "country": "USA",
+    "year": 1968,
+    "slogan": "Intel inside",
+    "region": "amerika",
+    "key": "Intel",
+    "logo": null
+   },
+   {
+    "name": "Android",
+    "wiki": "Android (operating system)",
+    "group": "tek",
+    "country": "USA",
+    "year": 2008,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Android",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Android_2023_3D_logo_and_wordmark.svg/960px-Android_2023_3D_logo_and_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Canon",
+    "wiki": "Canon Inc.",
+    "group": "tek",
+    "country": "Japan",
+    "year": 1937,
+    "slogan": null,
+    "region": "asia",
+    "key": "Canon",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Canon_wordmark.svg/960px-Canon_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Atari",
+    "wiki": "Atari",
+    "group": "tek",
+    "country": "USA",
+    "year": 1972,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Atari",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Atari_Logo2.svg/960px-Atari_Logo2.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Sega",
+    "wiki": "Sega",
+    "group": "tek",
+    "country": "Japan",
+    "year": 1960,
+    "slogan": null,
+    "region": "asia",
+    "key": "Sega",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/SEGA_logo.svg/960px-SEGA_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Disney",
+    "wiki": "The Walt Disney Company",
+    "group": "tek",
+    "country": "USA",
+    "year": 1923,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Disney",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/The_Walt_Disney_company_logo.svg/960px-The_Walt_Disney_company_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Warner Bros.",
+    "wiki": "Warner Bros.",
+    "group": "tek",
+    "country": "USA",
+    "year": 1923,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Warner Bros.",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Warner_Bros._logo_2023.svg/960px-Warner_Bros._logo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Pixar",
+    "wiki": "Pixar",
+    "group": "tek",
+    "country": "USA",
+    "year": 1986,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Pixar",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Pixar_logo.svg/960px-Pixar_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "NRK",
+    "wiki": "NRK",
+    "group": "tek",
+    "country": "Norge",
+    "year": 1933,
+    "slogan": null,
+    "region": "norden",
+    "key": "NRK",
+    "logo": null
+   },
+   {
+    "name": "TV 2",
+    "wiki": "TV 2 (Norway)",
+    "group": "tek",
+    "country": "Norge",
+    "year": 1992,
+    "slogan": null,
+    "region": "norden",
+    "key": "TV 2",
+    "logo": null
+   },
+   {
+    "name": "Telenor",
+    "wiki": "Telenor",
+    "group": "tek",
+    "country": "Norge",
+    "year": 1855,
+    "slogan": null,
+    "region": "norden",
+    "key": "Telenor",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Telenor_Logo.svg/960px-Telenor_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "IKEA",
+    "wiki": "IKEA",
+    "group": "annet",
+    "country": "Sverige",
+    "year": 1943,
+    "slogan": null,
+    "region": "norden",
+    "key": "IKEA",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Ikea_logo.svg/960px-Ikea_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "LEGO",
+    "wiki": "The Lego Group",
+    "group": "annet",
+    "country": "Danmark",
+    "year": 1932,
+    "slogan": "Det beste er ikke for godt",
+    "region": "norden",
+    "key": "LEGO",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/LEGO_logo.svg/960px-LEGO_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Shell",
+    "wiki": "Shell plc",
+    "group": "annet",
+    "country": "Storbritannia",
+    "year": 1907,
+    "slogan": null,
+    "region": "europa",
+    "key": "Shell",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Shell_wordmark_2019.svg/960px-Shell_wordmark_2019.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "BP",
+    "wiki": "BP",
+    "group": "annet",
+    "country": "Storbritannia",
+    "year": 1909,
+    "slogan": null,
+    "region": "europa",
+    "key": "BP",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Bp_logo89.svg/960px-Bp_logo89.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Equinor",
+    "wiki": "Equinor",
+    "group": "annet",
+    "country": "Norge",
+    "year": 1972,
+    "slogan": null,
+    "region": "norden",
+    "key": "Equinor",
+    "logo": null
+   },
+   {
+    "name": "Michelin",
+    "wiki": "Michelin",
+    "group": "annet",
+    "country": "Frankrike",
+    "year": 1889,
+    "slogan": null,
+    "region": "europa",
+    "key": "Michelin",
+    "logo": null
+   },
+   {
+    "name": "Lufthansa",
+    "wiki": "Lufthansa",
+    "group": "annet",
+    "country": "Tyskland",
+    "year": 1953,
+    "slogan": null,
+    "region": "europa",
+    "key": "Lufthansa",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Lufthansa_Logo_2018.svg/960px-Lufthansa_Logo_2018.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "SAS",
+    "wiki": "Scandinavian Airlines",
+    "group": "annet",
+    "country": "Sverige",
+    "year": 1946,
+    "slogan": null,
+    "region": "norden",
+    "key": "SAS",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/SAS_1980s_logo.svg/960px-SAS_1980s_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Norwegian",
+    "wiki": "Norwegian Air Shuttle",
+    "group": "annet",
+    "country": "Norge",
+    "year": 1993,
+    "slogan": null,
+    "region": "norden",
+    "key": "Norwegian",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Norwegian_Logo_2024.svg/960px-Norwegian_Logo_2024.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Visa",
+    "wiki": "Visa Inc.",
+    "group": "annet",
+    "country": "USA",
+    "year": 1958,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Visa",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Visa_Inc._logo_%282021%E2%80%93present%29.svg/960px-Visa_Inc._logo_%282021%E2%80%93present%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Mastercard",
+    "wiki": "Mastercard",
+    "group": "annet",
+    "country": "USA",
+    "year": 1966,
+    "slogan": "Priceless",
+    "region": "amerika",
+    "key": "Mastercard",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/MasterCard_Logo.svg/960px-MasterCard_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "PayPal",
+    "wiki": "PayPal",
+    "group": "annet",
+    "country": "USA",
+    "year": 1998,
+    "slogan": null,
+    "region": "amerika",
+    "key": "PayPal",
+    "logo": null
+   },
+   {
+    "name": "FedEx",
+    "wiki": "FedEx",
+    "group": "annet",
+    "country": "USA",
+    "year": 1971,
+    "slogan": null,
+    "region": "amerika",
+    "key": "FedEx",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/FedEx_Corporation_-_2016_Logo.svg/960px-FedEx_Corporation_-_2016_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "DHL",
+    "wiki": "DHL",
+    "group": "annet",
+    "country": "Tyskland",
+    "year": 1969,
+    "slogan": null,
+    "region": "europa",
+    "key": "DHL",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/DHL_Logo.svg/960px-DHL_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "UPS",
+    "wiki": "United Parcel Service",
+    "group": "annet",
+    "country": "USA",
+    "year": 1907,
+    "slogan": null,
+    "region": "amerika",
+    "key": "UPS",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/UPS_logo_%281961-2003%29.svg/960px-UPS_logo_%281961-2003%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Mattel",
+    "wiki": "Mattel",
+    "group": "annet",
+    "country": "USA",
+    "year": 1945,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Mattel",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Mattel_logo.svg/960px-Mattel_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Rema 1000",
+    "wiki": "no:Rema 1000",
+    "group": "annet",
+    "country": "Norge",
+    "year": 1979,
+    "slogan": null,
+    "region": "norden",
+    "key": "Rema 1000",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Rema_1000_logo.svg/960px-Rema_1000_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Norsk Hydro",
+    "wiki": "Norsk Hydro",
+    "group": "annet",
+    "country": "Norge",
+    "year": 1905,
+    "slogan": null,
+    "region": "norden",
+    "key": "Norsk Hydro",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Norsk_Hydro_logo.svg/960px-Norsk_Hydro_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Kongsberg",
+    "wiki": "Kongsberg Gruppen",
+    "group": "annet",
+    "country": "Norge",
+    "year": 1814,
+    "slogan": null,
+    "region": "norden",
+    "key": "Kongsberg",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Kongsberg_logo.svg/960px-Kongsberg_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Jordan",
+    "wiki": "no:Jordan (firma)",
+    "group": "annet",
+    "country": "Norge",
+    "year": 1837,
+    "slogan": null,
+    "region": "norden",
+    "key": "Jordan",
+    "logo": null
+   }
+  ],
+  "navn": [
+   {
+    "name": "LEGO",
+    "meaning": "Leg godt (dansk)",
+    "key": "navn-LEGO"
+   },
+   {
+    "name": "IKEA",
+    "meaning": "Ingvar Kamprad Elmtaryd Agunnaryd",
+    "key": "navn-IKEA"
+   },
+   {
+    "name": "BMW",
+    "meaning": "Bayerische Motoren Werke",
+    "key": "navn-BMW"
+   },
+   {
+    "name": "H&M",
+    "meaning": "Hennes & Mauritz",
+    "key": "navn-H&M"
+   },
+   {
+    "name": "ASICS",
+    "meaning": "Anima sana in corpore sano – en sunn sjel i et sunt legeme",
+    "key": "navn-ASICS"
+   },
+   {
+    "name": "Fiat",
+    "meaning": "Fabbrica Italiana Automobili Torino",
+    "key": "navn-Fiat"
+   },
+   {
+    "name": "Adidas",
+    "meaning": "Grunnleggerens navn: Adi Dassler",
+    "key": "navn-Adidas"
+   },
+   {
+    "name": "Haribo",
+    "meaning": "Hans Riegel, Bonn",
+    "key": "navn-Haribo"
+   },
+   {
+    "name": "Volvo",
+    "meaning": "«Jeg ruller» på latin",
+    "key": "navn-Volvo"
+   },
+   {
+    "name": "Audi",
+    "meaning": "«Hør!» på latin – oversatt fra grunnleggerens etternavn Horch",
+    "key": "navn-Audi"
+   },
+   {
+    "name": "Nike",
+    "meaning": "Den greske seiersgudinnen",
+    "key": "navn-Nike"
+   },
+   {
+    "name": "Samsung",
+    "meaning": "«Tre stjerner» på koreansk",
+    "key": "navn-Samsung"
+   },
+   {
+    "name": "Subaru",
+    "meaning": "Stjernehopen Pleiadene (Syvstjernen) på japansk",
+    "key": "navn-Subaru"
+   },
+   {
+    "name": "Mitsubishi",
+    "meaning": "«Tre diamanter» på japansk",
+    "key": "navn-Mitsubishi"
+   },
+   {
+    "name": "Mazda",
+    "meaning": "En persisk gud for visdom og lys",
+    "key": "navn-Mazda"
+   },
+   {
+    "name": "Google",
+    "meaning": "En feilstaving av googol – tallet 1 med 100 nuller",
+    "key": "navn-Google"
+   },
+   {
+    "name": "Amazon",
+    "meaning": "Verdens største elv (målt i vannmengde)",
+    "key": "navn-Amazon"
+   },
+   {
+    "name": "Starbucks",
+    "meaning": "Styrmannen i romanen Moby Dick",
+    "key": "navn-Starbucks"
+   },
+   {
+    "name": "Pepsi",
+    "meaning": "Fordøyelsesplager (dyspepsi) – drikken skulle hjelpe magen",
+    "key": "navn-Pepsi"
+   },
+   {
+    "name": "Canon",
+    "meaning": "Kwanon, den buddhistiske gudinnen for barmhjertighet",
+    "key": "navn-Canon"
+   },
+   {
+    "name": "Nokia",
+    "meaning": "En by og en elv i Finland",
+    "key": "navn-Nokia"
+   },
+   {
+    "name": "Sony",
+    "meaning": "Fra latin sonus (lyd) og engelsk «sonny»",
+    "key": "navn-Sony"
+   },
+   {
+    "name": "Tesla",
+    "meaning": "Oppfinneren Nikola Tesla",
+    "key": "navn-Tesla"
+   },
+   {
+    "name": "Skype",
+    "meaning": "«Sky peer-to-peer»",
+    "key": "navn-Skype"
+   },
+   {
+    "name": "Häagen-Dazs",
+    "meaning": "Ingenting – oppdiktet for å høres skandinavisk ut",
+    "key": "navn-Häagen-Dazs"
+   },
+   {
+    "name": "Kodak",
+    "meaning": "Ingenting – valgt fordi K var grunnleggerens favorittbokstav",
+    "key": "navn-Kodak"
+   },
+   {
+    "name": "Twitter",
+    "meaning": "En kort strøm av fuglekvitter",
+    "key": "navn-Twitter"
+   },
+   {
+    "name": "Wikipedia",
+    "meaning": "Hawaiisk «wiki» (rask) + encyclopedia",
+    "key": "navn-Wikipedia"
+   },
+   {
+    "name": "Lufthansa",
+    "meaning": "«Luft» + Hansaforbundet av handelsbyer",
+    "key": "navn-Lufthansa"
+   },
+   {
+    "name": "Rema 1000",
+    "meaning": "Reitan Mat, og 1000 varer i sortimentet",
+    "key": "navn-Rema 1000"
+   },
+   {
+    "name": "Freia",
+    "meaning": "Gudinnen Frøya i norrøn mytologi",
+    "key": "navn-Freia"
+   },
+   {
+    "name": "Tine",
+    "meaning": "Et gammelt trekar til å bære mat og melk i",
+    "key": "navn-Tine"
+   }
+  ]
+ },
+ "variants": [
+  {
+   "id": "piksel",
+   "name": "Pikselert logo",
+   "gen": "choice",
+   "table": "merker",
+   "requires": [
+    "logo"
+   ],
+   "text": "Hvilket merke er dette?",
+   "media": {
+    "kind": "image",
+    "src": "{logo}",
+    "bg": "#ffffff",
+    "reveal": "pixelate",
+    "levels": 5
+   },
+   "answer": "name",
+   "groups": [
+    "group",
+    "country"
+   ],
+   "weight": 2
+  },
+  {
+   "id": "detalj",
+   "name": "Logo-detaljen",
+   "gen": "choice",
+   "table": "merker",
+   "requires": [
+    "logo"
+   ],
+   "text": "Et lite utsnitt – hvilken logo?",
+   "media": {
+    "kind": "image",
+    "src": "{logo}",
+    "bg": "#ffffff",
+    "reveal": "zoom",
+    "levels": 5,
+    "zoom": 6
+   },
+   "answer": "name",
+   "groups": [
+    "group"
+   ]
+  },
+  {
+   "id": "uskarp",
+   "name": "Uskarp logo",
+   "gen": "choice",
+   "table": "merker",
+   "requires": [
+    "logo"
+   ],
+   "text": "Hvilket merke er dette?",
+   "media": {
+    "kind": "image",
+    "src": "{logo}",
+    "bg": "#ffffff",
+    "reveal": "blur",
+    "levels": 5
+   },
+   "answer": "name",
+   "groups": [
+    "group"
+   ]
+  },
+  {
+   "id": "slagord",
+   "name": "Slagordet",
+   "gen": "choice",
+   "table": "merker",
+   "requires": [
+    "slogan"
+   ],
+   "text": "«{slogan}» – hvilket merke?",
+   "answer": "name",
+   "groups": [
+    "group"
+   ]
+  },
+  {
+   "id": "land",
+   "name": "Hvor kommer merket fra?",
+   "gen": "choice",
+   "table": "merker",
+   "requires": [
+    "logo"
+   ],
+   "text": "Fra hvilket land kommer {name}?",
+   "media": {
+    "kind": "image",
+    "src": "{logo}",
+    "bg": "#ffffff"
+   },
+   "answer": "country",
+   "groups": [
+    "region"
+   ]
+  },
+  {
+   "id": "aar",
+   "name": "Når ble det grunnlagt?",
+   "gen": "number",
+   "table": "merker",
+   "requires": [
+    "logo",
+    "year"
+   ],
+   "text": "Hvilket år ble {name} grunnlagt?",
+   "media": {
+    "kind": "image",
+    "src": "{logo}",
+    "bg": "#ffffff"
+   },
+   "answer": "year",
+   "unit": "",
+   "answerText": "{name}: {year}"
+  },
+  {
+   "id": "tidslinje",
+   "name": "Eldst først",
+   "gen": "order",
+   "table": "merker",
+   "requires": [
+    "year"
+   ],
+   "text": "Sorter merkene – eldst først!",
+   "label": "{name}",
+   "value": "year",
+   "count": 4,
+   "minRatio": 1.004
+  },
+  {
+   "id": "navn",
+   "name": "Hva betyr navnet?",
+   "gen": "choice",
+   "table": "navn",
+   "text": "Hva betyr – eller står – navnet «{name}» for?",
+   "answer": "meaning",
+   "answerText": "{name}: {meaning}"
+  }
+ ]
+}

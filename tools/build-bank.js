@@ -16,6 +16,7 @@ const art = require('./content/art');
 const { landmarks, cities } = require('./content/places');
 const lang = require('./content/language');
 const S = require('./content/static');
+const { brands, names: brandNames, badLogos } = require('./content/brands');
 const audioClips = (() => { try { return require('./content/audio'); } catch { return { speeches: [], oldPhotos: [] }; } })();
 
 const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:1990-1999', 'year:2000-2009', 'year:2010-2019', 'year:2020-2025'];
@@ -225,6 +226,26 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
       { id: 'uskarp', name: 'Uskarpt', gen: 'choice', table: 'personer', text: 'Hvem er dette?', media: { kind: 'image', src: '{image}', reveal: 'blur', levels: 5 }, answer: 'name', groups: ['group'] },
     ],
   });
+  // ---------- Logoer og merker ----------
+  // Logoene slås opp av tools/build-logos.js (frie filer fra Commons) -> out/logos.json
+  const logos = read('logos.json', {});
+  const LOGO = (reveal, extra = {}) => ({ kind: 'image', src: '{logo}', bg: '#ffffff', ...(reveal ? { reveal, levels: 5 } : {}), ...extra });
+  const brandRows = brands.map(b => ({ ...b, key: b.name, logo: badLogos.includes(b.name) ? null : logos[b.wiki]?.url || null }));
+  write('logoer', {
+    id: 'logoer', name: 'Logoer og merker', icon: '™️', order: 13, info: 'Kjenner dere igjen logoen før den er helt skarp?',
+    tables: { merker: brandRows, navn: brandNames },
+    variants: [
+      { id: 'piksel', name: 'Pikselert logo', gen: 'choice', table: 'merker', requires: ['logo'], text: 'Hvilket merke er dette?', media: LOGO('pixelate'), answer: 'name', groups: ['group', 'country'], weight: 2 },
+      { id: 'detalj', name: 'Logo-detaljen', gen: 'choice', table: 'merker', requires: ['logo'], text: 'Et lite utsnitt – hvilken logo?', media: LOGO('zoom', { zoom: 6 }), answer: 'name', groups: ['group'] },
+      { id: 'uskarp', name: 'Uskarp logo', gen: 'choice', table: 'merker', requires: ['logo'], text: 'Hvilket merke er dette?', media: LOGO('blur'), answer: 'name', groups: ['group'] },
+      { id: 'slagord', name: 'Slagordet', gen: 'choice', table: 'merker', requires: ['slogan'], text: '«{slogan}» – hvilket merke?', answer: 'name', groups: ['group'] },
+      { id: 'land', name: 'Hvor kommer merket fra?', gen: 'choice', table: 'merker', requires: ['logo'], text: 'Fra hvilket land kommer {name}?', media: LOGO(null), answer: 'country', groups: ['region'] },
+      { id: 'aar', name: 'Når ble det grunnlagt?', gen: 'number', table: 'merker', requires: ['logo', 'year'], text: 'Hvilket år ble {name} grunnlagt?', media: LOGO(null), answer: 'year', unit: '', answerText: '{name}: {year}' },
+      { id: 'tidslinje', name: 'Eldst først', gen: 'order', table: 'merker', requires: ['year'], text: 'Sorter merkene – eldst først!', label: '{name}', value: 'year', count: 4, minRatio: 1.004 },
+      { id: 'navn', name: 'Hva betyr navnet?', gen: 'choice', table: 'navn', text: 'Hva betyr – eller står – navnet «{name}» for?', answer: 'meaning', answerText: '{name}: {meaning}' },
+    ],
+  });
+
   const n = (t) => t.length;
   console.log(`Rader: hendelser ${n(evRows)} (med bilde ${evRows.filter(e => e.photo).length}), tidsmaskin ${n(tmRows)}, personer ${n(pplRows)}, malerier ${n(artRows)}, landemerker ${lmRows.filter(l => l.image).length}/${n(lmRows)}, land ${n(countries)} (sang ${countries.filter(c => c.anthem).length}), videoer ${n(videos)}`);
 })();

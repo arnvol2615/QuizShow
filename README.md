@@ -43,6 +43,7 @@ av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, leg
 | 💬 Språk og ordtak | Hva betyr ordet? · Fullfør ordtaket · Hva betyr uttrykket? · «Takk» på mange språk · Lånord · Svenske/danske falske venner |
 | 🏳️ Flagg og nasjonalsanger | Hvilket land? · Flagget bit for bit · Hovedstaden · Hvor ligger landet? · Nasjonalsang (70 land) |
 | 🕵️ Kjente ansikter | Pikselert · Bit for bit · Uskarpt |
+| ™️ Logoer og merker | Pikselert logo · Logo-detaljen · Uskarp logo · Slagordet · Hvor kommer merket fra? · Når ble det grunnlagt? · Eldst først · Hva betyr navnet? |
 
 Uten Spotify hoppes de Spotify-avhengige variantene over automatisk (Musikk-kategorien faller bort, resten virker).
 
@@ -50,7 +51,7 @@ Uten Spotify hoppes de Spotify-avhengige variantene over automatisk (Musikk-kate
 og *lyd* (nasjonalsanger og historiske opptak spilles direkte på TV-en).
 
 **Endre/utvide banken:** innholdet ligger i `tools/content/*.js` (tabeller med land, hendelser, personer, ord …).
-Kjør så `node tools/build-bank.js` – den henter bilder fra Wikipedia og skriver `bank/*.json`.
+Nye merker i `tools/content/brands.js`: kjør først `node tools/build-logos.js` (finner frie logoer på Wikimedia Commons; sjekk resultatet og legg feil i `badLogos`). Kjør så `node tools/build-bank.js` – den henter bilder fra Wikipedia og skriver `bank/*.json`.
 (`tools/build-countries.js` henter flagg og nasjonalsanger, `tools/check-videos.js` sjekker YouTube-id-er.)
 Man kan også redigere `bank/*.json` direkte – se kommentaren øverst i `bank.js` for formatet.
 

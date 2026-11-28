@@ -75,7 +75,7 @@ Kjør `npm start` og åpne **http://localhost:8080/** på PC-en. Der velger du s
 |---|---|
 | 🎤 **Quiz med quizmaster** | En quizmaster styrer fra `/host` (mobil eller PC) og velger kategorier |
 | 🤖 **Quiz uten quizmaster** | Autopilot: fire alternativer, raske svar gir mest poeng. Kategoriene velges på TV-en (med mus) eller av 👑-laget på mobilen |
-| 🤥 **Bløff** | Lagene skriver troverdige løgner, og alle stemmer på det de tror er sant. Velg tema (Rare fakta / Rare ord) |
+| 🤥 **Bløff** | Lagene skriver troverdige løgner, og alle stemmer på det de tror er sant. Velg tema (Rare fakta / Rare ord / Musikkfakta) |
 
 Du kan gå tilbake til landingssiden («⇄ Bytt spill» på TV-en) og bytte spill når som helst mellom to spill.
 
@@ -94,7 +94,7 @@ av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, leg
 
 | Kategori | Varianter |
 |---|---|
-| 🎵 Musikk (Spotify) | Hvilken låt? · Hvem synger? · Når kom den? · Norske låter · Intro 1–3–5 (quizmaster) · Forkledd |
+| 🎵 Musikk | Hvilken låt? · Hvem synger? · Når kom den? · Norske låter · Intro 1–3–5 (quizmaster) · Forkledd (Spotify) · Gjennom Google Translate · Hva handler låta om? (uten Spotify) |
 | 🎬 Musikkvideoer | Uten lyd · Hvem er artisten? · Bare lyd |
 | 🍿 Film og TV | Filmsitater · Film- og TV-kunnskap · Kjenningsmelodi |
 | 🤔 Emoji-rebus | Film · Sang · Uttrykk |
@@ -108,7 +108,7 @@ av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, leg
 | 🕵️ Kjente ansikter | Pikselert · Bit for bit · Uskarpt |
 | ™️ Logoer og merker | Pikselert logo · Logo-detaljen · Uskarp logo · Slagordet · Hvor kommer merket fra? · Når ble det grunnlagt? · Eldst først · Hva betyr navnet? |
 
-Uten Spotify hoppes de Spotify-avhengige variantene over automatisk (Musikk-kategorien faller bort, resten virker).
+Uten Spotify hoppes de Spotify-avhengige variantene over automatisk – Musikk får da bare «Gjennom Google Translate» og «Hva handler låta om?».
 
 **Nye svartyper:** *bløff* (`"mode": "bluff"`, `answer`, `accept`, `fakes`: hvert lag skriver en løgn, så stemmer alle blant løgnene + sannheten. Poeng for å finne sannheten og for hvert lag man lurer; `fakes` fyller opp når det er få lag), *sortering* (trykk alternativene i riktig rekkefølge på mobilen – poeng for hvert par som står riktig)
 og *lyd* (nasjonalsanger og historiske opptak spilles direkte på TV-en).

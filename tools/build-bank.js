@@ -18,6 +18,7 @@ const lang = require('./content/language');
 const S = require('./content/static');
 const { brands, names: brandNames, badLogos } = require('./content/brands');
 const bluff = require('./content/bluff');
+const music = require('./content/music');
 const audioClips = (() => { try { return require('./content/audio'); } catch { return { speeches: [], oldPhotos: [] }; } })();
 
 const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:1990-1999', 'year:2000-2009', 'year:2010-2019', 'year:2020-2025'];
@@ -49,8 +50,12 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
 
   // ---------- Musikk ----------
   write('musikk', {
-    id: 'musikk', name: 'Musikk', icon: '🎵', order: 1, info: 'Låter fra Spotify – nye hver gang. Gjett tittel, artist eller år.',
+    id: 'musikk', name: 'Musikk', icon: '🎵', order: 1, info: 'Låter fra Spotify, forvridde titler og hva låta handler om. Gjett tittel, artist eller år.',
+    // Uten Spotify: forvridde titler og handlingen i låta (egne formuleringer, ingen sangtekst)
+    tables: { oversatt: music.mangled, handling: music.plots },
     variants: [
+      { id: 'oversatt', name: 'Gjennom Google Translate', gen: 'choice', table: 'oversatt', text: '«{text}» – hvilken låt er dette, oversatt fram og tilbake?', answer: 'title', answerText: '{title} – {artist}', groups: ['decade'] },
+      { id: 'handling', name: 'Hva handler låta om?', gen: 'choice', table: 'handling', text: '{text}', answer: 'answer', groups: ['decade'] },
       { id: 'tittel', name: 'Hvilken låt?', gen: 'spotify', search: DECADES, ask: 'title', start: 30, weight: 2 },
       { id: 'artist', name: 'Hvem synger?', gen: 'spotify', search: DECADES, ask: 'artist', start: 40 },
       { id: 'aar', name: 'Når kom den?', gen: 'spotify', search: DECADES, ask: 'year', start: 30 },
@@ -254,6 +259,11 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
     id: 'bloff-fakta', game: 'bloff', name: 'Rare fakta', icon: '🤯', order: 1,
     info: 'Sant eller oppspinn? Skriv en troverdig løgn – og finn sannheten blant de andres!',
     variants: [{ id: 'fakta', name: 'Rare fakta', gen: 'static', questions: bluff.facts.map(f => bq(f[0], f)) }],
+  });
+  write('bloff-musikk', {
+    id: 'bloff-musikk', game: 'bloff', name: 'Musikkfakta', icon: '🎸', order: 3,
+    info: 'Rare historier om artister og låter – hva er sant?',
+    variants: [{ id: 'musikk', name: 'Musikkfakta', gen: 'static', questions: bluff.music.map(f => bq(f[0], f)) }],
   });
   write('bloff-ord', {
     id: 'bloff-ord', game: 'bloff', name: 'Rare ord', icon: '📖', order: 2,

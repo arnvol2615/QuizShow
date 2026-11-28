@@ -80,4 +80,31 @@ const words = [
   ['kakorrhaphiophobia', 'Frykt for å mislykkes', ['frykt for nederlag', 'frykt for å feile'], ['Frykt for kaker', 'Frykt for høyder', 'Frykt for kakerlakker']],
 ];
 
-module.exports = { facts, words };
+// Musikkfakta: sanne, men lite kjente historier om artister og låter
+const music = [
+  ['Hva het The Beatles før de ble The Beatles?', 'The Quarrymen', ['quarrymen', 'the quarry men'], ['The Silver Bugs', 'Johnny and the Lads', 'The Liverpool Four']],
+  ['Hva er Freddie Mercurys egentlige navn?', 'Farrokh Bulsara', ['farrokh', 'bulsara', 'farokh bulsara'], ['Frederick Merriweather', 'Fahim Mercurio', 'Fred Bulger']],
+  ['Hva het Elton John egentlig?', 'Reginald Dwight', ['reginald kenneth dwight', 'reg dwight'], ['Edward Johnson', 'Elliot Jameson', 'Roger Elton']],
+  ['Hvorfor fikk Sting kallenavnet sitt?', 'Han gikk med en svart- og gulstripet genser', ['stripete genser', 'genser som en bie', 'gulsvart genser', 'han lignet en bie'], ['Han ble stukket av en veps på scenen', 'Han spilte i et band som het The Stingers', 'Han hadde en skarp tunge']],
+  ['«Smells Like Teen Spirit» fikk navnet sitt fra …?', 'En deodorant', ['deodorant', 'en deodorant for jenter', 'deo'], ['En parfyme fra Seattle', 'En skolefest', 'En tyggegummi']],
+  ['Hvem måtte ABBA spørre om lov før de kunne bruke navnet sitt?', 'Et svensk fiskehermetikkfirma', ['fiskefirma', 'et fiskebrukt', 'abba seafood', 'et hermetikkfirma'], ['Den svenske kirken', 'En svensk bilprodusent', 'Kongehuset i Sverige']],
+  ['Hvorfor valgte a-ha nettopp navnet «a-ha»?', 'Det forstås på mange språk', ['fordi alle språk har det', 'det er internasjonalt', 'forstås overalt'], ['Det var lyden av en jublende tilskuer', 'Det er initialene til tre bestemødre', 'Det var et ord fra en tegneserie']],
+  ['Pink Floyd har navnet sitt etter …?', 'To bluesmusikere', ['bluesmusikere', 'pink anderson og floyd council', 'to musikere'], ['En rosa katt', 'En gate i London', 'En cocktail']],
+  ['Led Zeppelin fikk navnet sitt fra en spøk om at bandet ville …?', 'Gå ned som en ballong av bly', ['synke som en blyballong', 'flyte som bly', 'gå ned som en blyballong'], ['Fly høyere enn alle andre', 'Eksplodere på første konsert', 'Lande i Tyskland']],
+  ['Radiohead er oppkalt etter …?', 'En låt av Talking Heads', ['talking heads', 'en sang av talking heads'], ['Et radioprogram på BBC', 'En hodetelefon-reklame', 'En skole i Oxford']],
+  ['Hva het Coldplay før de ble Coldplay?', 'Starfish', ['starfish', 'pectoralz'], ['The Rainmakers', 'Blue Planet', 'Paper Kites']],
+  ['Lady Gaga har artistnavnet sitt fra …?', 'En Queen-låt', ['radio ga ga', 'queen', 'en sang av queen'], ['En fransk parfyme', 'En tegnefilmfigur', 'Bestemoren sin']],
+  ['Hvilken kjent sang måtte man betale for å bruke i filmer helt fram til 2016?', 'Happy Birthday to You', ['happy birthday', 'bursdagssangen', 'hurra for deg'], ['Jingle Bells', 'Auld Lang Syne', 'Twinkle, Twinkle, Little Star']],
+  ['Hvilken låt fikk Jahn Teigen null poeng for i Eurovision i 1978?', 'Mil etter mil', ['mil etter mil'], ['Glasnost', 'Optimist', 'Det vakreste som fins']],
+  ['Hva var den første YouTube-videoen som fikk én milliard visninger?', 'Gangnam Style', ['gangnam style', 'psy gangnam style'], ['Baby med Justin Bieber', 'Charlie Bit My Finger', 'Despacito']],
+  ['Ylvis laget «The Fox» egentlig for å …?', 'Reklamere for sitt eget TV-program', ['reklame for talkshowet', 'promotere i kveld med ylvis', 'reklame for tv-showet'], ['Vinne Melodi Grand Prix', 'Hjelpe et rødrevprosjekt', 'Lage en barnebok']],
+  ['Hvilken teknikk ble brukt i musikkvideoen til «Take On Me»?', 'Rotoskopi – tegning over filmopptak', ['rotoskopi', 'rotoscoping', 'tegnet over film'], ['Leireanimasjon', 'Stop-motion med papir', 'Undervannsfilming']],
+  ['Hvilket instrument spilte Albert Einstein?', 'Fiolin', ['fiolin', 'violin', 'fela'], ['Piano', 'Cello', 'Trompet']],
+  ['Hvilken hårfarge hadde Elvis Presley egentlig?', 'Blond', ['lys', 'lyst', 'mørk blond', 'brunblond'], ['Rødt', 'Kullsvart', 'Grått']],
+  ['Hva het The Beach Boys først?', 'The Pendletones', ['pendletones'], ['The Surf Kings', 'The Wave Riders', 'The Sunshine Boys']],
+  ['Hva er Kygos egentlige navn?', 'Kyrre Gørvell-Dahll', ['kyrre', 'kyrre gørvell dahll'], ['Kristian Gyrstad', 'Kygo Olsen', 'Karl Ygvar Olsen']],
+  ['Hvilket land vant det aller første Eurovision i 1956?', 'Sveits', ['sveits', 'switzerland'], ['Nederland', 'Frankrike', 'Italia']],
+  ['Hva er Eminems egentlige navn?', 'Marshall Mathers', ['marshall bruce mathers', 'marshall'], ['Michael Emmerson', 'Martin Eminger', 'Mark Manning']],
+];
+
+module.exports = { facts, words, music };

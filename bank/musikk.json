@@ -3,8 +3,653 @@
  "name": "Musikk",
  "icon": "🎵",
  "order": 1,
- "info": "Låter fra Spotify – nye hver gang. Gjett tittel, artist eller år.",
+ "info": "Låter fra Spotify, forvridde titler og hva låta handler om. Gjett tittel, artist eller år.",
+ "tables": {
+  "oversatt": [
+   {
+    "text": "Den løsslupne kunstnerens lovsang",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "decade": 1970,
+    "key": "oversatt-Bohemian Rhapsody"
+   },
+   {
+    "text": "Dufter av ungdommelig sjelekraft",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "decade": 1990,
+    "key": "oversatt-Smells Like Teen Spirit"
+   },
+   {
+    "text": "Overnattingssted i Den gylne delstat",
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "decade": 1970,
+    "key": "oversatt-Hotel California"
+   },
+   {
+    "text": "Himmelske etasjer, trinn for trinn",
+    "title": "Stairway to Heaven",
+    "artist": "Led Zeppelin",
+    "decade": 1970,
+    "key": "oversatt-Stairway to Heaven"
+   },
+   {
+    "text": "Lille Vilhelm Jens",
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "decade": 1980,
+    "key": "oversatt-Billie Jean"
+   },
+   {
+    "text": "Mitt sukrede avkom",
+    "title": "Sweet Child O' Mine",
+    "artist": "Guns N' Roses",
+    "decade": 1980,
+    "key": "oversatt-Sweet Child O' Mine"
+   },
+   {
+    "text": "I likhet med en trillende småstein",
+    "title": "Like a Rolling Stone",
+    "artist": "Bob Dylan",
+    "decade": 1960,
+    "key": "oversatt-Like a Rolling Stone"
+   },
+   {
+    "text": "Ikke stans meg i øyeblikket",
+    "title": "Don't Stop Me Now",
+    "artist": "Queen",
+    "decade": 1970,
+    "key": "oversatt-Don't Stop Me Now"
+   },
+   {
+    "text": "Undermur",
+    "title": "Wonderwall",
+    "artist": "Oasis",
+    "decade": 1990,
+    "key": "oversatt-Wonderwall"
+   },
+   {
+    "text": "Min hengivenhet er tidløs",
+    "title": "I Will Always Love You",
+    "artist": "Whitney Houston",
+    "decade": 1990,
+    "key": "oversatt-I Will Always Love You"
+   },
+   {
+    "text": "Bosatt på en bønn",
+    "title": "Livin' on a Prayer",
+    "artist": "Bon Jovi",
+    "decade": 1980,
+    "key": "oversatt-Livin' on a Prayer"
+   },
+   {
+    "text": "Fiolett nedbør",
+    "title": "Purple Rain",
+    "artist": "Prince",
+    "decade": 1980,
+    "key": "oversatt-Purple Rain"
+   },
+   {
+    "text": "Uheldig kjærlighetsaffære",
+    "title": "Bad Romance",
+    "artist": "Lady Gaga",
+    "decade": 2000,
+    "key": "oversatt-Bad Romance"
+   },
+   {
+    "text": "Velter rundt i dypet",
+    "title": "Rolling in the Deep",
+    "artist": "Adele",
+    "decade": 2010,
+    "key": "oversatt-Rolling in the Deep"
+   },
+   {
+    "text": "Din geometriske form",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "decade": 2010,
+    "key": "oversatt-Shape of You"
+   },
+   {
+    "text": "Funky stemning oppe i byen",
+    "title": "Uptown Funk",
+    "artist": "Mark Ronson og Bruno Mars",
+    "decade": 2010,
+    "key": "oversatt-Uptown Funk"
+   },
+   {
+    "text": "Helseskadelig",
+    "title": "Toxic",
+    "artist": "Britney Spears",
+    "decade": 2000,
+    "key": "oversatt-Toxic"
+   },
+   {
+    "text": "Halloen, Judas",
+    "title": "Hey Jude",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "key": "oversatt-Hey Jude"
+   },
+   {
+    "text": "Ikke rør det",
+    "title": "Let It Be",
+    "artist": "The Beatles",
+    "decade": 1970,
+    "key": "oversatt-Let It Be"
+   },
+   {
+    "text": "Døgnet før i dag",
+    "title": "Yesterday",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "key": "oversatt-Yesterday"
+   },
+   {
+    "text": "Født for å jogge",
+    "title": "Born to Run",
+    "artist": "Bruce Springsteen",
+    "decade": 1970,
+    "key": "oversatt-Born to Run"
+   },
+   {
+    "text": "Motorvei til underverdenen",
+    "title": "Highway to Hell",
+    "artist": "AC/DC",
+    "decade": 1970,
+    "key": "oversatt-Highway to Hell"
+   },
+   {
+    "text": "Tilbake i mørk drakt",
+    "title": "Back in Black",
+    "artist": "AC/DC",
+    "decade": 1980,
+    "key": "oversatt-Back in Black"
+   },
+   {
+    "text": "Ytterligere en tegl i veggen",
+    "title": "Another Brick in the Wall",
+    "artist": "Pink Floyd",
+    "decade": 1970,
+    "key": "oversatt-Another Brick in the Wall"
+   },
+   {
+    "text": "Stripekattens øye",
+    "title": "Eye of the Tiger",
+    "artist": "Survivor",
+    "decade": 1980,
+    "key": "oversatt-Eye of the Tiger"
+   },
+   {
+    "text": "Samtlige åndedrag du foretar deg",
+    "title": "Every Breath You Take",
+    "artist": "The Police",
+    "decade": 1980,
+    "key": "oversatt-Every Breath You Take"
+   },
+   {
+    "text": "Damer ønsker utelukkende moro",
+    "title": "Girls Just Want to Have Fun",
+    "artist": "Cyndi Lauper",
+    "decade": 1980,
+    "key": "oversatt-Girls Just Want to Have Fun"
+   },
+   {
+    "text": "Vekk meg før du går-går",
+    "title": "Wake Me Up Before You Go-Go",
+    "artist": "Wham!",
+    "decade": 1980,
+    "key": "oversatt-Wake Me Up Before You Go-Go"
+   },
+   {
+    "text": "Påta deg meg",
+    "title": "Take On Me",
+    "artist": "a-ha",
+    "decade": 1980,
+    "key": "oversatt-Take On Me"
+   },
+   {
+    "text": "Danseregent",
+    "title": "Dancing Queen",
+    "artist": "ABBA",
+    "decade": 1970,
+    "key": "oversatt-Dancing Queen"
+   },
+   {
+    "text": "Spedbarn, én gang til",
+    "title": "...Baby One More Time",
+    "artist": "Britney Spears",
+    "decade": 1990,
+    "key": "oversatt-...Baby One More Time"
+   },
+   {
+    "text": "Uff da, jeg gjentok det",
+    "title": "Oops!... I Did It Again",
+    "artist": "Britney Spears",
+    "decade": 2000,
+    "key": "oversatt-Oops!... I Did It Again"
+   },
+   {
+    "text": "Regnbeskytter",
+    "title": "Umbrella",
+    "artist": "Rihanna",
+    "decade": 2000,
+    "key": "oversatt-Umbrella"
+   },
+   {
+    "text": "Sinnssyk av forelskelse",
+    "title": "Crazy in Love",
+    "artist": "Beyoncé",
+    "decade": 2000,
+    "key": "oversatt-Crazy in Love"
+   },
+   {
+    "text": "Ugifte damer",
+    "title": "Single Ladies",
+    "artist": "Beyoncé",
+    "decade": 2000,
+    "key": "oversatt-Single Ladies"
+   },
+   {
+    "text": "Sør-for-elva-mote",
+    "title": "Gangnam Style",
+    "artist": "PSY",
+    "decade": 2010,
+    "key": "oversatt-Gangnam Style"
+   },
+   {
+    "text": "Fullstendig utilfreds",
+    "title": "(I Can’t Get No) Satisfaction",
+    "artist": "The Rolling Stones",
+    "decade": 1960,
+    "key": "oversatt-(I Can’t Get No) Satisfaction"
+   },
+   {
+    "text": "Med trykk ovenfra",
+    "title": "Under Pressure",
+    "artist": "Queen og David Bowie",
+    "decade": 1980,
+    "key": "oversatt-Under Pressure"
+   },
+   {
+    "text": "Vi er vinnerlaget",
+    "title": "We Are the Champions",
+    "artist": "Queen",
+    "decade": 1970,
+    "key": "oversatt-We Are the Champions"
+   },
+   {
+    "text": "Taper min gudstro",
+    "title": "Losing My Religion",
+    "artist": "R.E.M.",
+    "decade": 1990,
+    "key": "oversatt-Losing My Religion"
+   },
+   {
+    "text": "Blendende lamper",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "decade": 2010,
+    "key": "oversatt-Blinding Lights"
+   },
+   {
+    "text": "Slem fyr",
+    "title": "Bad Guy",
+    "artist": "Billie Eilish",
+    "decade": 2010,
+    "key": "oversatt-Bad Guy"
+   },
+   {
+    "text": "Rakettkar",
+    "title": "Rocket Man",
+    "artist": "Elton John",
+    "decade": 1970,
+    "key": "oversatt-Rocket Man"
+   },
+   {
+    "text": "Hoftene forteller sannheten",
+    "title": "Hips Don't Lie",
+    "artist": "Shakira",
+    "decade": 2000,
+    "key": "oversatt-Hips Don't Lie"
+   },
+   {
+    "text": "Sommeren i året nitten hundre og sekstini",
+    "title": "Summer of ’69",
+    "artist": "Bryan Adams",
+    "decade": 1980,
+    "key": "oversatt-Summer of ’69"
+   },
+   {
+    "text": "Gå den veien",
+    "title": "Walk This Way",
+    "artist": "Aerosmith",
+    "decade": 1970,
+    "key": "oversatt-Walk This Way"
+   },
+   {
+    "text": "Underlig mann i rommet",
+    "title": "Space Oddity",
+    "artist": "David Bowie",
+    "decade": 1960,
+    "key": "oversatt-Space Oddity"
+   },
+   {
+    "text": "Lenge leve tilværelsen",
+    "title": "Viva la Vida",
+    "artist": "Coldplay",
+    "decade": 2000,
+    "key": "oversatt-Viva la Vida"
+   }
+  ],
+  "handling": [
+   {
+    "text": "En mann nekter for at han er far til en kvinnes barn.",
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "decade": 1980,
+    "answer": "Billie Jean – Michael Jackson",
+    "key": "handling-Billie Jean"
+   },
+   {
+    "text": "En sliten reisende sjekker inn på et luksushotell som han aldri får forlatt.",
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "decade": 1970,
+    "answer": "Hotel California – Eagles",
+    "key": "handling-Hotel California"
+   },
+   {
+    "text": "En ung mann har drept noen og må fortelle det til moren sin.",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "decade": 1970,
+    "answer": "Bohemian Rhapsody – Queen",
+    "key": "handling-Bohemian Rhapsody"
+   },
+   {
+    "text": "En kvinne ber en vakrere kvinne om å la være å ta mannen hennes.",
+    "title": "Jolene",
+    "artist": "Dolly Parton",
+    "decade": 1970,
+    "answer": "Jolene – Dolly Parton",
+    "key": "handling-Jolene"
+   },
+   {
+    "text": "En krigsveteran kommer hjem og blir sviktet av sitt eget land.",
+    "title": "Born in the U.S.A.",
+    "artist": "Bruce Springsteen",
+    "decade": 1980,
+    "answer": "Born in the U.S.A. – Bruce Springsteen",
+    "key": "handling-Born in the U.S.A."
+   },
+   {
+    "text": "En besatt person følger med på alt en tidligere kjæreste gjør.",
+    "title": "Every Breath You Take",
+    "artist": "The Police",
+    "decade": 1980,
+    "answer": "Every Breath You Take – The Police",
+    "key": "handling-Every Breath You Take"
+   },
+   {
+    "text": "To menn lurer på hvilken lyd ett bestemt dyr lager.",
+    "title": "The Fox",
+    "artist": "Ylvis",
+    "decade": 2010,
+    "answer": "The Fox – Ylvis",
+    "key": "handling-The Fox"
+   },
+   {
+    "text": "En mann kan ikke slutte å tenke på at kjæresten er sammen med en annen.",
+    "title": "Mr. Brightside",
+    "artist": "The Killers",
+    "decade": 2000,
+    "answer": "Mr. Brightside – The Killers",
+    "key": "handling-Mr. Brightside"
+   },
+   {
+    "text": "Et tidligere par er uenige om hvem som var slem da de slo opp.",
+    "title": "Somebody That I Used to Know",
+    "artist": "Gotye",
+    "decade": 2010,
+    "answer": "Somebody That I Used to Know – Gotye",
+    "key": "handling-Somebody That I Used to Know"
+   },
+   {
+    "text": "En forsmådd kvinne lover at eksen kommer til å angre.",
+    "title": "Rolling in the Deep",
+    "artist": "Adele",
+    "decade": 2010,
+    "answer": "Rolling in the Deep – Adele",
+    "key": "handling-Rolling in the Deep"
+   },
+   {
+    "text": "En fan skriver stadig mer desperate brev til artisten han beundrer.",
+    "title": "Stan",
+    "artist": "Eminem",
+    "decade": 2000,
+    "answer": "Stan – Eminem",
+    "key": "handling-Stan"
+   },
+   {
+    "text": "En kvinne sitter på en kafé og beskriver hva hun ser rundt seg.",
+    "title": "Tom's Diner",
+    "artist": "Suzanne Vega",
+    "decade": 1980,
+    "answer": "Tom's Diner – Suzanne Vega",
+    "key": "handling-Tom's Diner"
+   },
+   {
+    "text": "En ensom kvinne dør, og ingen kommer i begravelsen hennes.",
+    "title": "Eleanor Rigby",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "answer": "Eleanor Rigby – The Beatles",
+    "key": "handling-Eleanor Rigby"
+   },
+   {
+    "text": "En kvinne klarer ikke å holde seg unna en mann som har vært utro mot henne.",
+    "title": "Mamma Mia",
+    "artist": "ABBA",
+    "decade": 1970,
+    "answer": "Mamma Mia – ABBA",
+    "key": "handling-Mamma Mia"
+   },
+   {
+    "text": "En mann skryter av den fine livsstilen sin i et rikt nabolag i Seoul.",
+    "title": "Gangnam Style",
+    "artist": "PSY",
+    "decade": 2010,
+    "answer": "Gangnam Style – PSY",
+    "key": "handling-Gangnam Style"
+   },
+   {
+    "text": "En venn oppmuntrer en annen til å tørre å satse på kjærligheten.",
+    "title": "Hey Jude",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "answer": "Hey Jude – The Beatles",
+    "key": "handling-Hey Jude"
+   },
+   {
+    "text": "En kvinne vet at hun er avhengig av noen som er dårlig for henne.",
+    "title": "Toxic",
+    "artist": "Britney Spears",
+    "decade": 2000,
+    "answer": "Toxic – Britney Spears",
+    "key": "handling-Toxic"
+   },
+   {
+    "text": "Et par blir skremt av zombier og andre monstre en natt.",
+    "title": "Thriller",
+    "artist": "Michael Jackson",
+    "decade": 1980,
+    "answer": "Thriller – Michael Jackson",
+    "key": "handling-Thriller"
+   },
+   {
+    "text": "Noen lurer på hvor en mann kom fra – og hvor han ble av.",
+    "title": "Cotton Eye Joe",
+    "artist": "Rednex",
+    "decade": 1990,
+    "answer": "Cotton Eye Joe – Rednex",
+    "key": "handling-Cotton Eye Joe"
+   },
+   {
+    "text": "En plastdukke og en dukkegutt flørter i en verden av plast.",
+    "title": "Barbie Girl",
+    "artist": "Aqua",
+    "decade": 1990,
+    "answer": "Barbie Girl – Aqua",
+    "key": "handling-Barbie Girl"
+   },
+   {
+    "text": "En mann er forelsket i en jente som knuste hjertet hans.",
+    "title": "Fairytale",
+    "artist": "Alexander Rybak",
+    "decade": 2000,
+    "answer": "Fairytale – Alexander Rybak",
+    "key": "handling-Fairytale"
+   },
+   {
+    "text": "En kvinne sammenligner det å gi seg for kjærligheten med et berømt slag.",
+    "title": "Waterloo",
+    "artist": "ABBA",
+    "decade": 1970,
+    "answer": "Waterloo – ABBA",
+    "key": "handling-Waterloo"
+   },
+   {
+    "text": "En astronaut mister kontakten med bakkekontrollen.",
+    "title": "Space Oddity",
+    "artist": "David Bowie",
+    "decade": 1960,
+    "answer": "Space Oddity – David Bowie",
+    "key": "handling-Space Oddity"
+   },
+   {
+    "text": "En astronaut ser på romferd som en vanlig jobb og savner kona.",
+    "title": "Rocket Man",
+    "artist": "Elton John",
+    "decade": 1970,
+    "answer": "Rocket Man – Elton John",
+    "key": "handling-Rocket Man"
+   },
+   {
+    "text": "En kvinne gjør narr av ryktet om at hun bytter kjæreste hele tiden.",
+    "title": "Blank Space",
+    "artist": "Taylor Swift",
+    "decade": 2010,
+    "answer": "Blank Space – Taylor Swift",
+    "key": "handling-Blank Space"
+   },
+   {
+    "text": "En kvinne håner en fyr som prøver å virke farlig.",
+    "title": "Bad Guy",
+    "artist": "Billie Eilish",
+    "decade": 2010,
+    "answer": "Bad Guy – Billie Eilish",
+    "key": "handling-Bad Guy"
+   },
+   {
+    "text": "En mann møter en kvinne på en bar og blir betatt av kroppen hennes.",
+    "title": "Shape of You",
+    "artist": "Ed Sheeran",
+    "decade": 2010,
+    "answer": "Shape of You – Ed Sheeran",
+    "key": "handling-Shape of You"
+   },
+   {
+    "text": "En avsatt konge minnes tiden da han styrte verden.",
+    "title": "Viva la Vida",
+    "artist": "Coldplay",
+    "decade": 2000,
+    "answer": "Viva la Vida – Coldplay",
+    "key": "handling-Viva la Vida"
+   },
+   {
+    "text": "Et ungt arbeiderpar sliter med pengene, men holder sammen.",
+    "title": "Livin' on a Prayer",
+    "artist": "Bon Jovi",
+    "decade": 1980,
+    "answer": "Livin' on a Prayer – Bon Jovi",
+    "key": "handling-Livin' on a Prayer"
+   },
+   {
+    "text": "Venninner forklarer at man må godta vennene hennes for å bli kjæresten.",
+    "title": "Wannabe",
+    "artist": "Spice Girls",
+    "decade": 1990,
+    "answer": "Wannabe – Spice Girls",
+    "key": "handling-Wannabe"
+   },
+   {
+    "text": "En pianist på en bar beskriver stamgjestene en lørdagskveld.",
+    "title": "Piano Man",
+    "artist": "Billy Joel",
+    "decade": 1970,
+    "answer": "Piano Man – Billy Joel",
+    "key": "handling-Piano Man"
+   },
+   {
+    "text": "En ung mann mimrer om sommeren han fikk sin første gitar og kjæreste.",
+    "title": "Summer of ’69",
+    "artist": "Bryan Adams",
+    "decade": 1980,
+    "answer": "Summer of ’69 – Bryan Adams",
+    "key": "handling-Summer of ’69"
+   },
+   {
+    "text": "En bokser gjør seg klar til å kjempe seg tilbake til toppen.",
+    "title": "Eye of the Tiger",
+    "artist": "Survivor",
+    "decade": 1980,
+    "answer": "Eye of the Tiger – Survivor",
+    "key": "handling-Eye of the Tiger"
+   },
+   {
+    "text": "En kvinne drømmer om å rømme fra fattigdommen i en rask bil sammen med kjæresten.",
+    "title": "Fast Car",
+    "artist": "Tracy Chapman",
+    "decade": 1980,
+    "answer": "Fast Car – Tracy Chapman",
+    "key": "handling-Fast Car"
+   },
+   {
+    "text": "En 17 år gammel jente har det gøy på dansegulvet en fredagskveld.",
+    "title": "Dancing Queen",
+    "artist": "ABBA",
+    "decade": 1970,
+    "answer": "Dancing Queen – ABBA",
+    "key": "handling-Dancing Queen"
+   }
+  ]
+ },
  "variants": [
+  {
+   "id": "oversatt",
+   "name": "Gjennom Google Translate",
+   "gen": "choice",
+   "table": "oversatt",
+   "text": "«{text}» – hvilken låt er dette, oversatt fram og tilbake?",
+   "answer": "title",
+   "answerText": "{title} – {artist}",
+   "groups": [
+    "decade"
+   ]
+  },
+  {
+   "id": "handling",
+   "name": "Hva handler låta om?",
+   "gen": "choice",
+   "table": "handling",
+   "text": "{text}",
+   "answer": "answer",
+   "groups": [
+    "decade"
+   ]
+  },
   {
    "id": "tittel",
    "name": "Hvilken låt?",
@@ -110,8 +755,8 @@
      },
      "choices": [
       "Smells Like Teen Spirit",
-      "Lithium",
       "Come as You Are",
+      "Lithium",
       "Heart-Shaped Box"
      ],
      "correct": 0,
@@ -125,12 +770,12 @@
       "start": 20
      },
      "choices": [
+      "Somebody to Love",
       "We Are the Champions",
       "Bohemian Rhapsody",
-      "Don't Stop Me Now",
-      "Somebody to Love"
+      "Don't Stop Me Now"
      ],
-     "correct": 1,
+     "correct": 2,
      "answer": "Bohemian Rhapsody"
     },
     {
@@ -142,11 +787,11 @@
      },
      "choices": [
       "Happy",
-      "Thrift Shop",
       "Uptown Funk",
-      "Can’t Hold Us"
+      "Can’t Hold Us",
+      "Thrift Shop"
      ],
-     "correct": 1,
+     "correct": 3,
      "answer": "Thrift Shop"
     },
     {
@@ -157,12 +802,12 @@
       "start": 20
      },
      "choices": [
-      "All About That Bass",
-      "Call Me Maybe",
       "Shake It Off",
-      "Royals"
+      "Royals",
+      "Call Me Maybe",
+      "All About That Bass"
      ],
-     "correct": 0,
+     "correct": 3,
      "answer": "All About That Bass"
     },
     {
@@ -173,12 +818,12 @@
       "start": 20
      },
      "choices": [
-      "Creep",
       "Karma Police",
       "Zombie",
-      "Wonderwall"
+      "Wonderwall",
+      "Creep"
      ],
-     "correct": 0,
+     "correct": 3,
      "answer": "Creep"
     },
     {
@@ -189,10 +834,10 @@
       "start": 20
      },
      "choices": [
-      "Thunderstruck",
+      "Back in Black",
       "Highway to Hell",
-      "T.N.T.",
-      "Back in Black"
+      "Thunderstruck",
+      "T.N.T."
      ],
      "correct": 1,
      "answer": "Highway to Hell"
@@ -205,9 +850,9 @@
       "start": 20
      },
      "choices": [
-      "Hotel California",
-      "Stairway to Heaven",
       "Sweet Child O’ Mine",
+      "Stairway to Heaven",
+      "Hotel California",
       "Bohemian Rhapsody"
      ],
      "correct": 3,
@@ -221,12 +866,12 @@
       "start": 20
      },
      "choices": [
-      "Viva la Vida",
-      "Yellow",
       "Fix You",
-      "Clocks"
+      "Viva la Vida",
+      "Clocks",
+      "Yellow"
      ],
-     "correct": 0,
+     "correct": 1,
      "answer": "Viva la Vida"
     },
     {
@@ -238,8 +883,8 @@
      },
      "choices": [
       "Bad Romance",
-      "Umbrella",
       "Oops!... I Did It Again",
+      "Umbrella",
       "Toxic"
      ],
      "correct": 3,

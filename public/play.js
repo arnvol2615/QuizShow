@@ -52,7 +52,8 @@ function categoryPicker(editable) {
   const sel = selectedCats();
   return `<div class="pcats">${(S.categories || []).map(c => `
       <label class="${sel.includes(c.id) ? '' : 'off'}"><input type="checkbox" data-cat="${c.id}" ${sel.includes(c.id) ? 'checked' : ''} ${editable ? '' : 'disabled'}>${c.icon} ${esc(c.name)}</label>`).join('')}</div>
-    ${editable ? `<div class="perround"><span class="muted">Spørsmål per kategori:</span>${[3, 5, 8].map(n => `<button data-per="${n}" class="${S.setup.perRound === n ? 'on' : ''}">${n}</button>`).join('')}</div>` : ''}`;
+    ${editable ? `<div class="perround"><span class="muted">Spørsmål per kategori:</span>${[3, 5, 8].map(n => `<button data-per="${n}" class="${!S.setup.total && S.setup.perRound === n ? 'on' : ''}">${n}</button>`).join('')}</div>
+    <div class="perround"><span class="muted">…eller totalt:</span>${[15, 20, 30, 40].map(n => `<button data-total="${n}" class="${S.setup.total === n ? 'on' : ''}">${n}</button>`).join('')}</div>` : ''}`;
 }
 function bindPicker() {
   document.querySelectorAll('[data-cat]').forEach(cb => cb.onchange = () => {
@@ -61,6 +62,7 @@ function bindPicker() {
     socket.emit('setup', { cats: S.categories.map(c => c.id).filter(id => set.has(id)) });
   });
   document.querySelectorAll('[data-per]').forEach(b => b.onclick = () => socket.emit('setup', { perRound: Number(b.dataset.per) }));
+  document.querySelectorAll('[data-total]').forEach(b => b.onclick = () => socket.emit('setup', { total: Number(b.dataset.total) }));
 }
 
 function send(value) {

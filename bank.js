@@ -164,15 +164,26 @@ function variantSequence(sources, n) {
   return seq;
 }
 
-// Lager rundene for et spill. setup = { cats: [id…], perRound }, ctx = { auto, spotifyQuestions }
+// Fordeler totalt antall spørsmål jevnt på n kategorier; resten går til tilfeldige kategorier
+function spread(total, n) {
+  const base = Math.floor(total / n), extra = new Set(shuffle([...Array(n).keys()]).slice(0, total % n));
+  return [...Array(n).keys()].map(i => base + (extra.has(i) ? 1 : 0));
+}
+
+// Lager rundene for et spill. setup = { cats: [id…], perRound, total? }, ctx = { auto, spotifyQuestions }
+// Med total fordeles spørsmålene jevnt på de valgte kategoriene. Går en kategori tom, får de andre resten.
 async function makeRounds(setup, ctx) {
   const bank = loadBank();
+  const cats = setup.cats.map(id => bank.find(c => c.id === id)).filter(Boolean);
+  const total = setup.total ? Math.max(1, Math.min(200, Number(setup.total))) : 0;
   const perRound = Math.max(1, Math.min(15, Number(setup.perRound) || 5));
-  ctx = { ...ctx, perRound };
-  const rounds = [], notes = [], usedKeys = new Set();
-  for (const id of setup.cats) {
-    const cat = bank.find(c => c.id === id);
-    if (!cat) continue;
+  // Spotify-varianter henter låter på forhånd: nok til den største runden vi kan få
+  ctx = { ...ctx, perRound: total ? Math.min(30, Math.ceil(total / Math.max(1, cats.length)) + 2) : perRound };
+  const notes = [], usedKeys = new Set();
+
+  // 1. Kilder per kategori
+  const live = [];
+  for (const cat of cats) {
     const sources = [];
     let needSpotify = false;
     for (const v of cat.variants || []) {
@@ -183,22 +194,52 @@ async function makeRounds(setup, ctx) {
       catch (e) { notes.push(`${cat.name} – ${v.name || v.id}: ${e.message}`); }
     }
     if (!sources.length) { notes.push(`${cat.name} hoppet over${needSpotify ? ' (trenger Spotify)' : ''}`); continue; }
-    const questions = [];
-    const seq = variantSequence(sources, perRound);
-    const dead = new Set();
-    for (const i of seq) {
-      if (questions.length >= perRound || dead.size === sources.length) break;
-      if (dead.has(i)) continue;
+    live.push({ cat, sources, dead: new Set(), seq: [], questions: [], empty: false });
+  }
+
+  // Henter k spørsmål til fra en kategori, blandet på tvers av variantene. Returnerer hvor mange den fikk.
+  const take = (c, k) => {
+    let got = 0;
+    while (got < k && c.dead.size < c.sources.length) {
+      if (!c.seq.length) c.seq = variantSequence(c.sources, 1);
+      const i = c.seq.shift();
+      if (c.dead.has(i)) continue;
       // Samme person/hendelse/land skal ikke komme to ganger i ett spill (selv om to varianter bruker samme tabell)
-      let q = sources[i].src.next();
-      while (q && (q._keys || []).some(k => usedKeys.has(k))) q = sources[i].src.next();
-      if (!q) { dead.add(i); continue; }
-      for (const k of q._keys || []) usedKeys.add(k);
-      q.variant = sources[i].v.name || '';
-      questions.push(q);
+      let q = c.sources[i].src.next();
+      while (q && (q._keys || []).some(key => usedKeys.has(key))) q = c.sources[i].src.next();
+      if (!q) { c.dead.add(i); continue; }
+      for (const key of q._keys || []) usedKeys.add(key);
+      q.variant = c.sources[i].v.name || '';
+      c.questions.push(q);
+      got++;
     }
-    if (!questions.length) { notes.push(`${cat.name}: fant ingen spørsmål`); continue; }
-    const now = Date.now();
+    if (got < k) c.empty = true;
+    return got;
+  };
+
+  // 2. Fyll rundene
+  if (total) {
+    const targets = spread(total, Math.max(1, live.length));
+    let missing = 0;
+    live.forEach((c, i) => { missing += targets[i] - take(c, targets[i]); });
+    // Kategorier som gikk tomme: fordel det som mangler på de andre, så totalen stemmer
+    while (missing > 0) {
+      const open = live.filter(c => !c.empty);
+      if (!open.length) break;
+      const add = spread(missing, open.length);
+      missing = 0;
+      open.forEach((c, i) => { if (add[i]) missing += add[i] - take(c, add[i]); });
+    }
+    if (missing > 0) notes.push(`Fant bare ${total - missing} av ${total} spørsmål`);
+  } else {
+    for (const c of live) take(c, perRound);
+  }
+
+  const rounds = [];
+  const now = Date.now();
+  for (const { cat, questions, empty } of live) {
+    // Færre spørsmål totalt enn kategorier: noen kategorier får 0 – det er ikke en feil
+    if (!questions.length) { if (empty) notes.push(`${cat.name}: fant ingen spørsmål`); continue; }
     for (const q of questions) { for (const k of q._keys || []) history[k] = now; delete q._keys; }
     rounds.push({ name: cat.name, info: cat.info || '', icon: cat.icon || '', questions });
   }

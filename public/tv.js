@@ -664,7 +664,7 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
       <div class="join-url">${esc(S.joinUrl)}</div>
       <p class="muted" style="font-size:1.4vw">Skann koden og skriv lagnavn – én mobil per lag</p>
       ${S.bankMode && S.categories ? `<div class="cat-chips">${S.categories.map(c => `<span class="${(S.setup.cats || S.categories.map(x => x.id)).includes(c.id) ? 'on' : ''}">${c.icon} ${esc(c.name)}</span>`).join('')}</div>
-        <div class="muted" style="font-size:1.2vw">${S.building ? '⏳ Lager quiz …' : `${S.setup.perRound} spørsmål per kategori · velg kategorier ${S.autopilot ? 'på mobilen' : 'hos quizmaster'}`}</div>` : ''}
+        <div class="muted" style="font-size:1.2vw">${S.building ? '⏳ Lager quiz …' : `${S.setup.total ? `${S.setup.total} spørsmål fordelt på kategoriene` : `${S.setup.perRound} spørsmål per kategori`} · velg kategorier ${S.autopilot ? 'på mobilen' : 'hos quizmaster'}`}</div>` : ''}
       ${S.playlistInfo ? `<div class="playlist-info">${esc(S.playlistInfo)}</div>` : ''}
       ${S.autopilot ? `<div class="auto-note">${S.teams.length ? '▶ Trykk <b>Start quiz</b> på en mobil når alle lag er med' : 'Ingen quizmaster – alle svarer på mobilen. Raske riktige svar gir mest poeng!'}</div>` : ''}`;
   } else if (phase === 'roundIntro') {

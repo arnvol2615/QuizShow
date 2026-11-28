@@ -33,8 +33,20 @@ function categoryPicker() {
     <div class="row" style="margin-top:.5rem;gap:.4rem">
       <button data-all="1">Alle</button><button data-all="0">Ingen</button>
       <span class="muted" style="margin-left:.6rem">Spørsmål per kategori:</span>
-      ${[3, 5, 8, 10].map(n => `<button data-per="${n}" class="${S.setup.perRound === n ? 'primary' : ''}">${n}</button>`).join('')}
+      ${[3, 5, 8, 10].map(n => `<button data-per="${n}" class="${!S.setup.total && S.setup.perRound === n ? 'primary' : ''}">${n}</button>`).join('')}
+    </div>
+    <div class="row" style="margin-top:.4rem;gap:.4rem">
+      <span class="muted">…eller totalt:</span>
+      ${[15, 20, 30, 40, 50].map(n => `<button data-total="${n}" class="${S.setup.total === n ? 'primary' : ''}">${n}</button>`).join('')}
+      <span class="muted" style="margin-left:.4rem">${setupSummary(sel.length)}</span>
     </div>`;
+}
+// «20 spørsmål · 4–5 per kategori»
+function setupSummary(n) {
+  if (!n) return 'Velg minst én kategori';
+  if (!S.setup.total) return `${n * S.setup.perRound} spørsmål totalt`;
+  const lo = Math.floor(S.setup.total / n), hi = Math.ceil(S.setup.total / n);
+  return `${S.setup.total} spørsmål · ${lo === hi ? lo : `${lo}–${hi}`} per kategori`;
 }
 function bindPicker() {
   document.querySelectorAll('[data-cat]').forEach(cb => cb.onchange = () => {
@@ -44,6 +56,7 @@ function bindPicker() {
   });
   document.querySelectorAll('[data-all]').forEach(b => b.onclick = () => send('setup', { cats: b.dataset.all === '1' ? S.categories.map(c => c.id) : [] }));
   document.querySelectorAll('[data-per]').forEach(b => b.onclick = () => send('setup', { perRound: Number(b.dataset.per) }));
+  document.querySelectorAll('[data-total]').forEach(b => b.onclick = () => send('setup', { total: Number(b.dataset.total) }));
 }
 
 function nextStep() {

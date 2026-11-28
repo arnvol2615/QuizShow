@@ -1,4 +1,4 @@
-﻿// Partyquiz – server
+// Partyquiz – server
 // Holder spilltilstanden (lag, poeng, svar, buzzer, gjeldende spørsmål) og videresender
 // kommandoer fra quizmasteren til TV-siden, som spiller Spotify/YouTube og viser bilder.
 
@@ -217,7 +217,7 @@ const state = {
   autoNextAt: 0,      // autopilot: når neste skjerm kommer (for nedtelling)
   waitingMedia: false,
   playlistInfo: '',   // status for spilleliste-/søkerunder
-  setup: { cats: null, perRound: 5 },   // startskjerm: valgte kategorier og antall spørsmål per runde
+  setup: { cats: null, perRound: 5, total: null },   // startskjerm: valgte kategorier, spørsmål per runde – eller totalt (fordeles jevnt)
   building: false,
 };
 const cur = () => quiz.questions[state.qIndex];
@@ -542,7 +542,8 @@ function applySetup(s) {
   if (!BANK_MODE || !['lobby', 'end'].includes(state.phase) || !s) return;
   const ids = new Set(categoriesCache.map(c => c.id));
   if (Array.isArray(s.cats)) state.setup.cats = s.cats.filter(id => ids.has(id));
-  if (s.perRound != null) state.setup.perRound = Math.max(3, Math.min(10, Number(s.perRound) || 5));
+  if (s.perRound != null) { state.setup.perRound = Math.max(3, Math.min(10, Number(s.perRound) || 5)); state.setup.total = null; }
+  if (s.total != null) state.setup.total = Math.max(5, Math.min(100, Number(s.total) || 20));
   broadcast();
 }
 async function startBankGame() {

@@ -3,7 +3,7 @@
  "name": "Allmennkunnskap",
  "icon": "🧠",
  "order": 5,
- "info": "Geografi, natur, sport og mat.",
+ "info": "Geografi, natur, sport, mat, verdensrommet, kroppen, Norge og teknologi.",
  "variants": [
   {
    "id": "geografi",
@@ -229,6 +229,266 @@
       "Irland"
      ],
      "correct": 1
+    },
+    {
+     "text": "Hva er hovedstaden i Brasil?",
+     "choices": [
+      "Rio de Janeiro",
+      "São Paulo",
+      "Brasília",
+      "Salvador"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken elv regnes tradisjonelt som verdens lengste?",
+     "choices": [
+      "Amazonas",
+      "Nilen",
+      "Yangtze",
+      "Mississippi"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er verdens høyeste fjell?",
+     "choices": [
+      "K2",
+      "Mount Everest",
+      "Kangchenjunga",
+      "Mont Blanc"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land er formet som en støvel?",
+     "choices": [
+      "Hellas",
+      "Italia",
+      "Spania",
+      "Portugal"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er verdens minste land?",
+     "choices": [
+      "Monaco",
+      "Vatikanstaten",
+      "San Marino",
+      "Liechtenstein"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er hovedstaden i Japan?",
+     "choices": [
+      "Kyoto",
+      "Osaka",
+      "Tokyo",
+      "Yokohama"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket land er størst i areal?",
+     "choices": [
+      "Canada",
+      "Kina",
+      "USA",
+      "Russland"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket kontinent er størst i areal?",
+     "choices": [
+      "Afrika",
+      "Asia",
+      "Nord-Amerika",
+      "Europa"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er hovedstaden på Island?",
+     "choices": [
+      "Akureyri",
+      "Reykjavík",
+      "Keflavík",
+      "Húsavík"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land har flest innsjøer?",
+     "choices": [
+      "Finland",
+      "Canada",
+      "Russland",
+      "Sverige"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er hovedstaden i Sveits?",
+     "choices": [
+      "Zürich",
+      "Genève",
+      "Bern",
+      "Basel"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket hav ligger mellom Europa og Afrika?",
+     "choices": [
+      "Middelhavet",
+      "Rødehavet",
+      "Svartehavet",
+      "Kaspihavet"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken fjellkjede regnes som grensen mellom Europa og Asia i Russland?",
+     "choices": [
+      "Alpene",
+      "Pyreneene",
+      "Uralfjellene",
+      "Karpatene"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva er hovedstaden i Egypt?",
+     "choices": [
+      "Alexandria",
+      "Kairo",
+      "Luxor",
+      "Giza"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Lima er hovedstaden i …",
+     "choices": [
+      "Chile",
+      "Peru",
+      "Bolivia",
+      "Ecuador"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken delstat i USA er størst i areal?",
+     "choices": [
+      "Texas",
+      "California",
+      "Alaska",
+      "Montana"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "I hvilket land ligger Taj Mahal?",
+     "choices": [
+      "Pakistan",
+      "India",
+      "Bangladesh",
+      "Nepal"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Dødehavet grenser til Israel, Vestbredden og …",
+     "choices": [
+      "Egypt",
+      "Jordan",
+      "Syria",
+      "Libanon"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land i Afrika har flest innbyggere?",
+     "choices": [
+      "Egypt",
+      "Etiopia",
+      "Nigeria",
+      "Sør-Afrika"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva er hovedstaden i Argentina?",
+     "choices": [
+      "Buenos Aires",
+      "Santiago",
+      "Montevideo",
+      "Córdoba"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva er verdens største innsjø målt i areal?",
+     "choices": [
+      "Superiorsjøen",
+      "Kaspihavet",
+      "Victoriasjøen",
+      "Bajkalsjøen"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er verdens dypeste innsjø?",
+     "choices": [
+      "Tanganyikasjøen",
+      "Bajkalsjøen",
+      "Superiorsjøen",
+      "Titicacasjøen"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Niagarafallene ligger på grensen mellom …",
+     "choices": [
+      "USA og Mexico",
+      "USA og Canada",
+      "Brasil og Argentina",
+      "Zambia og Zimbabwe"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er hovedstaden i Polen?",
+     "choices": [
+      "Kraków",
+      "Gdańsk",
+      "Warszawa",
+      "Wrocław"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "I hvilket land ligger vulkanen Etna?",
+     "choices": [
+      "Hellas",
+      "Italia",
+      "Island",
+      "Spania"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land består hovedsakelig av Nordøya og Sørøya?",
+     "choices": [
+      "Japan",
+      "New Zealand",
+      "Filippinene",
+      "Irland"
+     ],
+     "correct": 1
     }
    ]
   },
@@ -436,6 +696,246 @@
       "Natrium"
      ],
      "correct": 1
+    },
+    {
+     "text": "Hva er den kjemiske formelen for vann?",
+     "choices": [
+      "CO₂",
+      "H₂O",
+      "O₂",
+      "NaCl"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er den minste delen av et grunnstoff som fortsatt er det samme stoffet?",
+     "choices": [
+      "Molekyl",
+      "Atom",
+      "Celle",
+      "Krystall"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket grunnstoff har symbolet O?",
+     "choices": [
+      "Osmium",
+      "Oksygen",
+      "Nitrogen",
+      "Karbon"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket grunnstoff har symbolet Na?",
+     "choices": [
+      "Nitrogen",
+      "Natrium",
+      "Neon",
+      "Nikkel"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken gass er det mest av i lufta vi puster?",
+     "choices": [
+      "Oksygen",
+      "Nitrogen",
+      "Karbondioksid",
+      "Argon"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket av disse dyrene er et pattedyr?",
+     "choices": [
+      "Hai",
+      "Delfin",
+      "Laks",
+      "Blekksprut"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange armer har en åttearmet blekksprut?",
+     "choices": [
+      "6",
+      "8",
+      "10",
+      "12"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange hjerter har en blekksprut?",
+     "choices": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva kalles et dyr som spiser både planter og kjøtt?",
+     "choices": [
+      "Herbivor",
+      "Karnivor",
+      "Omnivor",
+      "Insektivor"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken fugl kan fly baklengs?",
+     "choices": [
+      "Kolibri",
+      "Spurv",
+      "Ørn",
+      "Svale"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Omtrent hvor fort går lyset?",
+     "choices": [
+      "300 km/s",
+      "3 000 km/s",
+      "300 000 km/s",
+      "3 millioner km/s"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvem utviklet relativitetsteorien?",
+     "choices": [
+      "Isaac Newton",
+      "Albert Einstein",
+      "Niels Bohr",
+      "Stephen Hawking"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem forbindes med tyngdeloven og et eple som falt?",
+     "choices": [
+      "Galileo Galilei",
+      "Isaac Newton",
+      "Johannes Kepler",
+      "Albert Einstein"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter prosessen der planter lager sukker ved hjelp av sollys?",
+     "choices": [
+      "Fotosyntese",
+      "Respirasjon",
+      "Fordøyelse",
+      "Osmose"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket bartre mister nålene om høsten?",
+     "choices": [
+      "Gran",
+      "Furu",
+      "Lerk",
+      "Einer"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva er pH-verdien til rent vann?",
+     "choices": [
+      "0",
+      "5",
+      "7",
+      "14"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva er diamant laget av?",
+     "choices": [
+      "Silisium",
+      "Karbon",
+      "Kvarts",
+      "Jern"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva måles med Richters skala?",
+     "choices": [
+      "Vindstyrke",
+      "Jordskjelv",
+      "Lydstyrke",
+      "Temperatur"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken enhet måles elektrisk strøm i?",
+     "choices": [
+      "Volt",
+      "Watt",
+      "Ampere",
+      "Ohm"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket pattedyr kan virkelig fly?",
+     "choices": [
+      "Flygeekorn",
+      "Flaggermus",
+      "Flygefisk",
+      "Lemen"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket landdyr er hvalenes nærmeste nålevende slektning?",
+     "choices": [
+      "Hest",
+      "Flodhest",
+      "Elefant",
+      "Sel"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket grunnstoff er det mest av i universet?",
+     "choices": [
+      "Helium",
+      "Hydrogen",
+      "Oksygen",
+      "Karbon"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva kalles oversikten over alle grunnstoffene?",
+     "choices": [
+      "Periodesystemet",
+      "Stamtavlen",
+      "Atomkartet",
+      "Grunnstoffhjulet"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket dyr er verdens største fisk?",
+     "choices": [
+      "Hvithai",
+      "Hvalhai",
+      "Blåhval",
+      "Brugde"
+     ],
+     "correct": 1
     }
    ]
   },
@@ -603,6 +1103,256 @@
       "Badminton"
      ],
      "correct": 0
+    },
+    {
+     "text": "Hvor mange spillere har et håndballag på banen (med keeper)?",
+     "choices": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvem har vunnet flest OL-gull gjennom tidene?",
+     "choices": [
+      "Usain Bolt",
+      "Michael Phelps",
+      "Marit Bjørgen",
+      "Carl Lewis"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem har flest medaljer fra vinter-OL?",
+     "choices": [
+      "Ole Einar Bjørndalen",
+      "Marit Bjørgen",
+      "Bjørn Dæhlie",
+      "Johannes Thingnes Bø"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange sett må en mannlig spiller vinne for å vinne en Grand Slam-kamp i tennis?",
+     "choices": [
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land kommer judo fra?",
+     "choices": [
+      "Kina",
+      "Japan",
+      "Korea",
+      "Thailand"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor ofte arrangeres sommer-OL?",
+     "choices": [
+      "Hvert 2. år",
+      "Hvert 3. år",
+      "Hvert 4. år",
+      "Hvert 5. år"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken farge har trøya til sammenlagtlederen i Tour de France?",
+     "choices": [
+      "Grønn",
+      "Gul",
+      "Rosa",
+      "Hvit"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "I hvilken idrett bruker man fjærball?",
+     "choices": [
+      "Tennis",
+      "Badminton",
+      "Squash",
+      "Bordtennis"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange spillere har et basketballag på banen?",
+     "choices": [
+      "4",
+      "5",
+      "6",
+      "7"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken nordmann ble verdensmester i sjakk i 2013?",
+     "choices": [
+      "Magnus Carlsen",
+      "Simen Agdestein",
+      "Aryan Tari",
+      "Jon Ludvig Hammer"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken fotballklubb har Anfield som hjemmebane?",
+     "choices": [
+      "Everton",
+      "Liverpool",
+      "Manchester United",
+      "Arsenal"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken klubb gikk Erling Braut Haaland til i 2022?",
+     "choices": [
+      "Real Madrid",
+      "Manchester City",
+      "Liverpool",
+      "Bayern München"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor ble de første moderne olympiske lekene holdt i 1896?",
+     "choices": [
+      "Paris",
+      "Athen",
+      "London",
+      "Roma"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem har verdensrekorden på 100 meter for menn?",
+     "choices": [
+      "Carl Lewis",
+      "Usain Bolt",
+      "Tyson Gay",
+      "Yohan Blake"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva kalles det når en spiller scorer tre mål i samme kamp?",
+     "choices": [
+      "Hattrick",
+      "Trippel",
+      "Grand slam",
+      "Treer"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken idrett spilles i NHL?",
+     "choices": [
+      "Basketball",
+      "Ishockey",
+      "Baseball",
+      "Amerikansk fotball"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor ble vinter-OL 1994 arrangert?",
+     "choices": [
+      "Oslo",
+      "Lillehammer",
+      "Trondheim",
+      "Calgary"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land vant fotball-VM for menn i 2018?",
+     "choices": [
+      "Kroatia",
+      "Frankrike",
+      "Tyskland",
+      "Brasil"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange ruter har et sjakkbrett?",
+     "choices": [
+      "36",
+      "49",
+      "64",
+      "81"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter det store etapperittet i sykkel i Italia?",
+     "choices": [
+      "Vuelta a España",
+      "Giro d'Italia",
+      "Tour de Suisse",
+      "Milano–Sanremo"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange poeng gir blinken helt i midten av en dartskive?",
+     "choices": [
+      "25",
+      "50",
+      "60",
+      "100"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken idrett er Jakob Ingebrigtsen kjent for?",
+     "choices": [
+      "Langrenn",
+      "Mellomdistanseløp",
+      "Skiskyting",
+      "Sykling"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange spillere har et volleyballag på banen?",
+     "choices": [
+      "5",
+      "6",
+      "7",
+      "8"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Super Bowl er finalen i hvilken idrett?",
+     "choices": [
+      "Baseball",
+      "Basketball",
+      "Amerikansk fotball",
+      "Ishockey"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket land arrangerte fotball-VM for menn i 2014?",
+     "choices": [
+      "Russland",
+      "Brasil",
+      "Sør-Afrika",
+      "Tyskland"
+     ],
+     "correct": 1
     }
    ]
   },
@@ -748,6 +1498,1314 @@
       "Flatbrød-lignende bakst",
       "Pølse",
       "Grøt"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land kommer pizza Margherita fra?",
+     "choices": [
+      "Hellas",
+      "Italia",
+      "Frankrike",
+      "USA"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva lages tofu av?",
+     "choices": [
+      "Ris",
+      "Soyabønner",
+      "Kikerter",
+      "Mais"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket krydder gir karri den gule fargen?",
+     "choices": [
+      "Safran",
+      "Gurkemeie",
+      "Paprika",
+      "Kanel"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva lages tzatziki av?",
+     "choices": [
+      "Yoghurt og agurk",
+      "Tomat og løk",
+      "Avokado og lime",
+      "Kikerter og sesam"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket land er kjent for kimchi?",
+     "choices": [
+      "Japan",
+      "Kina",
+      "Sør-Korea",
+      "Thailand"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva er fårikål laget av?",
+     "choices": [
+      "Svin og kål",
+      "Får og kål",
+      "Lam og poteter",
+      "Storfe og kål"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land kommer tacos fra?",
+     "choices": [
+      "Spania",
+      "Mexico",
+      "Brasil",
+      "Peru"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva lages lutefisk av?",
+     "choices": [
+      "Laks",
+      "Tørrfisk",
+      "Sild",
+      "Makrell"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva kalles rå fisk i skiver, servert uten ris, på japansk?",
+     "choices": [
+      "Sushi",
+      "Sashimi",
+      "Tempura",
+      "Ramen"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land kommer fetaost fra?",
+     "choices": [
+      "Italia",
+      "Hellas",
+      "Tyrkia",
+      "Kypros"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er hovedingrediensen i klassisk pesto?",
+     "choices": [
+      "Basilikum",
+      "Persille",
+      "Spinat",
+      "Koriander"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva lages popcorn av?",
+     "choices": [
+      "Ris",
+      "Mais",
+      "Hvete",
+      "Bygg"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land kommer wienerschnitzel fra?",
+     "choices": [
+      "Tyskland",
+      "Østerrike",
+      "Sveits",
+      "Ungarn"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er brie?",
+     "choices": [
+      "En pølse",
+      "En ost",
+      "Et brød",
+      "En vin"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land kommer gulasj fra?",
+     "choices": [
+      "Polen",
+      "Ungarn",
+      "Tsjekkia",
+      "Romania"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken «nøtt» er egentlig en belgfrukt?",
+     "choices": [
+      "Mandel",
+      "Peanøtt",
+      "Valnøtt",
+      "Hasselnøtt"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er sake?",
+     "choices": [
+      "Japansk risvin",
+      "Kinesisk te",
+      "Koreansk øl",
+      "Thailandsk brennevin"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva er svisker?",
+     "choices": [
+      "Tørkede druer",
+      "Tørkede plommer",
+      "Tørkede fiken",
+      "Tørkede aprikoser"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva lages sjokolade av?",
+     "choices": [
+      "Kaffebønner",
+      "Kakaobønner",
+      "Vaniljestenger",
+      "Johannesbrød"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land kommer suppen pho fra?",
+     "choices": [
+      "Thailand",
+      "Vietnam",
+      "Kina",
+      "Laos"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land er bratwurst fra?",
+     "choices": [
+      "Østerrike",
+      "Tyskland",
+      "Polen",
+      "Sveits"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken farge har en moden pistasjnøtt inni?",
+     "choices": [
+      "Gul",
+      "Grønn",
+      "Brun",
+      "Hvit"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land kommer croissanten fra slik vi kjenner den i dag?",
+     "choices": [
+      "Belgia",
+      "Frankrike",
+      "Italia",
+      "Sveits"
+     ],
+     "correct": 1
+    }
+   ]
+  },
+  {
+   "id": "rommet",
+   "name": "Verdensrommet",
+   "gen": "static",
+   "questions": [
+    {
+     "text": "Hvem var det første mennesket som gikk på månen?",
+     "choices": [
+      "Buzz Aldrin",
+      "Neil Armstrong",
+      "Jurij Gagarin",
+      "Michael Collins"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket år landet Apollo 11 på månen?",
+     "choices": [
+      "1965",
+      "1969",
+      "1972",
+      "1975"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem var det første mennesket i verdensrommet?",
+     "choices": [
+      "Neil Armstrong",
+      "Jurij Gagarin",
+      "John Glenn",
+      "Valentina Teresjkova"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken planet kalles «den røde planeten»?",
+     "choices": [
+      "Venus",
+      "Mars",
+      "Jupiter",
+      "Merkur"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken planet er mest kjent for ringene sine?",
+     "choices": [
+      "Jupiter",
+      "Saturn",
+      "Uranus",
+      "Neptun"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Omtrent hvor lang tid bruker lyset fra sola til jorda?",
+     "choices": [
+      "8 sekunder",
+      "8 minutter",
+      "8 timer",
+      "8 dager"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken planet har høyest temperatur på overflaten?",
+     "choices": [
+      "Merkur",
+      "Venus",
+      "Mars",
+      "Jupiter"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter galaksen vi bor i?",
+     "choices": [
+      "Andromeda",
+      "Melkeveien",
+      "Triangelgalaksen",
+      "Sombrerogalaksen"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken klode ble omklassifisert til dvergplanet i 2006?",
+     "choices": [
+      "Pluto",
+      "Ceres",
+      "Eris",
+      "Neptun"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter de to månene til Mars?",
+     "choices": [
+      "Fobos og Deimos",
+      "Io og Europa",
+      "Titan og Rhea",
+      "Castor og Pollux"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket stort romteleskop ble skutt opp i 2021?",
+     "choices": [
+      "Hubble",
+      "James Webb",
+      "Kepler",
+      "Spitzer"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er et lysår?",
+     "choices": [
+      "En tidsenhet",
+      "En avstand",
+      "En lysstyrke",
+      "En hastighet"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken planet ligger lengst fra sola?",
+     "choices": [
+      "Uranus",
+      "Neptun",
+      "Saturn",
+      "Jupiter"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er forkortelsen for Den internasjonale romstasjonen?",
+     "choices": [
+      "ISS",
+      "ESA",
+      "NASA",
+      "MIR"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvem var den første kvinnen i verdensrommet?",
+     "choices": [
+      "Sally Ride",
+      "Valentina Teresjkova",
+      "Svetlana Savitskaja",
+      "Mae Jemison"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter den største månen i solsystemet?",
+     "choices": [
+      "Titan",
+      "Ganymedes",
+      "Io",
+      "Kallisto"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken planet roterer nesten liggende på siden?",
+     "choices": [
+      "Neptun",
+      "Uranus",
+      "Saturn",
+      "Venus"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva het hunden som var det første dyret i bane rundt jorda?",
+     "choices": [
+      "Lajka",
+      "Belka",
+      "Strelka",
+      "Sputnik"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken komet kommer tilbake omtrent hvert 76. år?",
+     "choices": [
+      "Hale-Bopp",
+      "Halleys komet",
+      "Enckes komet",
+      "Shoemaker-Levy 9"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva består sola hovedsakelig av?",
+     "choices": [
+      "Helium og karbon",
+      "Hydrogen og helium",
+      "Oksygen og nitrogen",
+      "Jern og nikkel"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva kalles et sted i rommet der ikke engang lys slipper ut?",
+     "choices": [
+      "Nøytronstjerne",
+      "Sort hull",
+      "Supernova",
+      "Kvasar"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket selskap grunnla Elon Musk for å skyte opp raketter?",
+     "choices": [
+      "Blue Origin",
+      "SpaceX",
+      "Virgin Galactic",
+      "Rocket Lab"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er det latinske navnet på nordlyset?",
+     "choices": [
+      "Aurora borealis",
+      "Aurora australis",
+      "Via lactea",
+      "Stella polaris"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket land skjøt opp Sputnik 1, den første satellitten, i 1957?",
+     "choices": [
+      "USA",
+      "Sovjetunionen",
+      "Kina",
+      "Frankrike"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "På hvilken planet finner vi stormen «Den store røde flekken»?",
+     "choices": [
+      "Saturn",
+      "Jupiter",
+      "Neptun",
+      "Mars"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange mennesker har gått på månen?",
+     "choices": [
+      "6",
+      "12",
+      "18",
+      "24"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter NASAs program for å sende mennesker tilbake til månen?",
+     "choices": [
+      "Apollo",
+      "Artemis",
+      "Gemini",
+      "Mercury"
+     ],
+     "correct": 1
+    }
+   ]
+  },
+  {
+   "id": "kroppen",
+   "name": "Kroppen",
+   "gen": "static",
+   "questions": [
+    {
+     "text": "Hvor mange bein har et voksent menneske?",
+     "choices": [
+      "106",
+      "206",
+      "306",
+      "406"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er det lengste beinet i kroppen?",
+     "choices": [
+      "Overarmsbeinet",
+      "Lårbeinet",
+      "Skinnebeinet",
+      "Ryggraden"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor sitter kroppens minste bein?",
+     "choices": [
+      "I tåa",
+      "I øret",
+      "I nesa",
+      "I fingeren"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket organ renser blodet og lager urin?",
+     "choices": [
+      "Leveren",
+      "Nyrene",
+      "Milten",
+      "Lungene"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Omtrent hvor mange liter blod har en voksen?",
+     "choices": [
+      "2",
+      "5",
+      "8",
+      "12"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er kroppens største indre organ?",
+     "choices": [
+      "Lungene",
+      "Leveren",
+      "Hjertet",
+      "Hjernen"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva gjør blodplatene?",
+     "choices": [
+      "Frakter oksygen",
+      "Får blodet til å levre seg",
+      "Bekjemper virus",
+      "Lager hormoner"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket vitamin lager huden når den får sollys?",
+     "choices": [
+      "A-vitamin",
+      "C-vitamin",
+      "D-vitamin",
+      "K-vitamin"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor mange melketenner har et barn?",
+     "choices": [
+      "16",
+      "20",
+      "24",
+      "28"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter den fargede delen av øyet?",
+     "choices": [
+      "Pupillen",
+      "Regnbuehinnen (iris)",
+      "Netthinnen",
+      "Hornhinnen"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket organ lagrer galle?",
+     "choices": [
+      "Leveren",
+      "Galleblæren",
+      "Milten",
+      "Magesekken"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er normal kroppstemperatur hos et menneske?",
+     "choices": [
+      "Ca. 35 °C",
+      "Ca. 37 °C",
+      "Ca. 39 °C",
+      "Ca. 40 °C"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Venstre hjernehalvdel styrer hovedsakelig hvilken side av kroppen?",
+     "choices": [
+      "Venstre",
+      "Høyre",
+      "Begge like mye",
+      "Bare ansiktet"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter senen bak på hælen?",
+     "choices": [
+      "Akillessenen",
+      "Hasesenen",
+      "Kneskålsenen",
+      "Rotatormansjetten"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter stoffet som gir huden farge?",
+     "choices": [
+      "Keratin",
+      "Melanin",
+      "Kollagen",
+      "Hemoglobin"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Omtrent hvor lang er tynntarmen hos en voksen?",
+     "choices": [
+      "1 meter",
+      "6 meter",
+      "15 meter",
+      "30 meter"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er det hardeste stoffet i kroppen?",
+     "choices": [
+      "Bein",
+      "Tannemalje",
+      "Brusk",
+      "Negler"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Omtrent hvor mange ganger slår hjertet i minuttet når du hviler?",
+     "choices": [
+      "20–30",
+      "60–80",
+      "120–140",
+      "180–200"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken blodtype er vanligst i Norge?",
+     "choices": [
+      "0",
+      "A",
+      "B",
+      "AB"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva frakter hemoglobinet i blodet?",
+     "choices": [
+      "Sukker",
+      "Oksygen",
+      "Fett",
+      "Vann"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange kromosomer har et menneske vanligvis?",
+     "choices": [
+      "23",
+      "46",
+      "48",
+      "64"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter muskelen foran på overarmen?",
+     "choices": [
+      "Triceps",
+      "Biceps",
+      "Deltamuskelen",
+      "Quadriceps"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Omtrent hvor mye av kroppen består av vann?",
+     "choices": [
+      "30 %",
+      "60 %",
+      "80 %",
+      "95 %"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter de hvite blodcellene på fagspråket?",
+     "choices": [
+      "Erytrocytter",
+      "Leukocytter",
+      "Trombocytter",
+      "Neuroner"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor i kroppen finner du hammeren, ambolten og stigbøylen?",
+     "choices": [
+      "I kneet",
+      "I øret",
+      "I hånda",
+      "I foten"
+     ],
+     "correct": 1
+    }
+   ]
+  },
+  {
+   "id": "norge",
+   "name": "Norge",
+   "gen": "static",
+   "questions": [
+    {
+     "text": "Hva er Norges høyeste fjell?",
+     "choices": [
+      "Glittertind",
+      "Galdhøpiggen",
+      "Snøhetta",
+      "Store Skagastølstind"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket år ble unionen med Sverige oppløst?",
+     "choices": [
+      "1814",
+      "1905",
+      "1945",
+      "1884"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket år fikk Norge grunnloven?",
+     "choices": [
+      "1814",
+      "1905",
+      "1789",
+      "1830"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvem ble Norges konge i 1905?",
+     "choices": [
+      "Olav V",
+      "Haakon VII",
+      "Harald V",
+      "Oscar II"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter Norges nordligste punkt på fastlandet?",
+     "choices": [
+      "Nordkapp",
+      "Kinnarodden",
+      "Knivskjelodden",
+      "Vardø"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken by er Norges nest største?",
+     "choices": [
+      "Trondheim",
+      "Bergen",
+      "Stavanger",
+      "Drammen"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er Norges lengste elv?",
+     "choices": [
+      "Glomma",
+      "Numedalslågen",
+      "Tana",
+      "Otra"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket år arrangerte Oslo vinter-OL?",
+     "choices": [
+      "1948",
+      "1952",
+      "1956",
+      "1964"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem skrev «Et dukkehjem»?",
+     "choices": [
+      "Bjørnstjerne Bjørnson",
+      "Henrik Ibsen",
+      "Knut Hamsun",
+      "Sigrid Undset"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem skrev teksten til «Ja, vi elsker»?",
+     "choices": [
+      "Henrik Ibsen",
+      "Bjørnstjerne Bjørnson",
+      "Henrik Wergeland",
+      "Edvard Grieg"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem ledet den første ekspedisjonen som nådde Sydpolen?",
+     "choices": [
+      "Fridtjof Nansen",
+      "Roald Amundsen",
+      "Thor Heyerdahl",
+      "Otto Sverdrup"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva het flåten Thor Heyerdahl krysset Stillehavet med i 1947?",
+     "choices": [
+      "Fram",
+      "Kon-Tiki",
+      "Gjøa",
+      "Maud"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er Norges største øy (utenom Svalbard)?",
+     "choices": [
+      "Senja",
+      "Hinnøya",
+      "Sørøya",
+      "Langøya"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket fylke er størst i areal etter 2024?",
+     "choices": [
+      "Innlandet",
+      "Finnmark",
+      "Nordland",
+      "Troms"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem komponerte «I Dovregubbens hall»?",
+     "choices": [
+      "Johan Svendsen",
+      "Edvard Grieg",
+      "Rikard Nordraak",
+      "Ole Bull"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken fugl er Norges nasjonalfugl?",
+     "choices": [
+      "Havørn",
+      "Fossekall",
+      "Lunde",
+      "Rype"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter Norges nasjonalforsamling?",
+     "choices": [
+      "Riksdagen",
+      "Stortinget",
+      "Folketinget",
+      "Alltinget"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken by var Norges viktigste kongesete på 1200-tallet?",
+     "choices": [
+      "Trondheim",
+      "Bergen",
+      "Stavanger",
+      "Tønsberg"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket år ble oljefeltet Ekofisk funnet?",
+     "choices": [
+      "1959",
+      "1969",
+      "1979",
+      "1989"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem var Norges første kvinnelige statsminister?",
+     "choices": [
+      "Erna Solberg",
+      "Gro Harlem Brundtland",
+      "Siv Jensen",
+      "Kristin Halvorsen"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er Norges største flyplass?",
+     "choices": [
+      "Bergen lufthavn Flesland",
+      "Oslo lufthavn Gardermoen",
+      "Trondheim lufthavn Værnes",
+      "Stavanger lufthavn Sola"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "I hvilket fylke ligger Preikestolen?",
+     "choices": [
+      "Rogaland",
+      "Vestland",
+      "Møre og Romsdal",
+      "Agder"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter Norges kronprins?",
+     "choices": [
+      "Haakon",
+      "Sverre Magnus",
+      "Olav",
+      "Harald"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken norsk tunnel er verdens lengste veitunnel?",
+     "choices": [
+      "Lærdalstunnelen",
+      "Ryfast",
+      "Atlanterhavstunnelen",
+      "Gudvangatunnelen"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket hav ligger utenfor kysten av Midt-Norge?",
+     "choices": [
+      "Østersjøen",
+      "Norskehavet",
+      "Kattegat",
+      "Skagerrak"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Omtrent hvor mange kommuner har Norge (2024)?",
+     "choices": [
+      "257",
+      "357",
+      "428",
+      "156"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem malte «Skrik»?",
+     "choices": [
+      "Edvard Munch",
+      "Adolph Tidemand",
+      "J.C. Dahl",
+      "Harald Sohlberg"
+     ],
+     "correct": 0
+    }
+   ]
+  },
+  {
+   "id": "teknologi",
+   "name": "Teknologi",
+   "gen": "static",
+   "questions": [
+    {
+     "text": "Hvem grunnla Microsoft sammen med Paul Allen?",
+     "choices": [
+      "Steve Jobs",
+      "Bill Gates",
+      "Larry Page",
+      "Mark Zuckerberg"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket år kom den første iPhonen?",
+     "choices": [
+      "2005",
+      "2007",
+      "2009",
+      "2010"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva står «www» for?",
+     "choices": [
+      "World Wide Web",
+      "Wide World Web",
+      "Web World Wide",
+      "World Web Wire"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvem regnes som oppfinneren av World Wide Web?",
+     "choices": [
+      "Bill Gates",
+      "Tim Berners-Lee",
+      "Vint Cerf",
+      "Steve Wozniak"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva står «USB» for?",
+     "choices": [
+      "Universal Serial Bus",
+      "United System Board",
+      "Universal Storage Bank",
+      "Ultra Speed Bus"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket selskap står bak operativsystemet Android?",
+     "choices": [
+      "Apple",
+      "Google",
+      "Samsung",
+      "Microsoft"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange bit er det i en byte?",
+     "choices": [
+      "4",
+      "8",
+      "16",
+      "32"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva endret Facebook-selskapet navn til i 2021?",
+     "choices": [
+      "Alphabet",
+      "Meta",
+      "X",
+      "Horizon"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket år ble Google grunnlagt?",
+     "choices": [
+      "1994",
+      "1998",
+      "2001",
+      "2004"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter Apples stemmeassistent?",
+     "choices": [
+      "Alexa",
+      "Siri",
+      "Cortana",
+      "Bixby"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem fikk patent på telefonen i 1876?",
+     "choices": [
+      "Thomas Edison",
+      "Alexander Graham Bell",
+      "Nikola Tesla",
+      "Guglielmo Marconi"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem fikk lyspæra til å bli en kommersiell suksess på 1870-tallet?",
+     "choices": [
+      "Alexander Graham Bell",
+      "Thomas Edison",
+      "Nikola Tesla",
+      "Michael Faraday"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket selskap lager PlayStation?",
+     "choices": [
+      "Nintendo",
+      "Sony",
+      "Microsoft",
+      "Sega"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket dataspill har solgt flest eksemplarer gjennom tidene?",
+     "choices": [
+      "Tetris",
+      "Minecraft",
+      "GTA V",
+      "Mario Kart 8"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter Nintendos rørlegger med rød lue?",
+     "choices": [
+      "Luigi",
+      "Mario",
+      "Wario",
+      "Link"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken videotjeneste ble grunnlagt i 2005?",
+     "choices": [
+      "Vimeo",
+      "YouTube",
+      "Twitch",
+      "TikTok"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Nettleseren Opera ble opprinnelig laget i hvilket land?",
+     "choices": [
+      "Sverige",
+      "Norge",
+      "Finland",
+      "Danmark"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva kalles et skadelig program som sprer seg mellom datamaskiner?",
+     "choices": [
+      "Brannmur",
+      "Virus",
+      "Informasjonskapsel",
+      "Hurtigbuffer"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Omtrent når ble den første e-posten sendt?",
+     "choices": [
+      "1961",
+      "1971",
+      "1981",
+      "1991"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem grunnla Amazon?",
+     "choices": [
+      "Elon Musk",
+      "Jeff Bezos",
+      "Jack Ma",
+      "Larry Ellison"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva står «GPS» for?",
+     "choices": [
+      "Global Positioning System",
+      "General Position Service",
+      "Global Phone Signal",
+      "Geo Path System"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken Apple-maskin ble lansert med en berømt Super Bowl-reklame i 1984?",
+     "choices": [
+      "Apple II",
+      "Macintosh",
+      "iMac",
+      "Newton"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange tegn kunne en melding på Twitter ha da tjenesten startet?",
+     "choices": [
+      "100",
+      "140",
+      "160",
+      "280"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land kommer Nokia fra?",
+     "choices": [
+      "Sverige",
+      "Finland",
+      "Norge",
+      "Danmark"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land kommer Spotify fra?",
+     "choices": [
+      "Norge",
+      "Sverige",
+      "Danmark",
+      "USA"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva står «AI» for på engelsk?",
+     "choices": [
+      "Automatic Input",
+      "Artificial Intelligence",
+      "Advanced Internet",
+      "Analog Interface"
      ],
      "correct": 1
     }

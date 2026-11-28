@@ -16,6 +16,7 @@ const art = require('./content/art');
 const { landmarks, cities } = require('./content/places');
 const lang = require('./content/language');
 const S = require('./content/static');
+const K = require('./content/knowledge');
 const { brands, names: brandNames, badLogos } = require('./content/brands');
 const bluff = require('./content/bluff');
 const music = require('./content/music');
@@ -108,12 +109,16 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
 
   // ---------- Allmennkunnskap ----------
   write('kunnskap', {
-    id: 'kunnskap', name: 'Allmennkunnskap', icon: '🧠', order: 5, info: 'Geografi, natur, sport og mat.',
+    id: 'kunnskap', name: 'Allmennkunnskap', icon: '🧠', order: 5, info: 'Geografi, natur, sport, mat, verdensrommet, kroppen, Norge og teknologi.',
     variants: [
-      { id: 'geografi', name: 'Geografi', gen: 'static', questions: S.geografi },
-      { id: 'vitenskap', name: 'Natur og vitenskap', gen: 'static', questions: S.vitenskap },
-      { id: 'sport', name: 'Sport', gen: 'static', questions: S.sport },
-      { id: 'mat', name: 'Mat og drikke', gen: 'static', questions: S.mat },
+      { id: 'geografi', name: 'Geografi', gen: 'static', questions: [...S.geografi, ...K.geografi] },
+      { id: 'vitenskap', name: 'Natur og vitenskap', gen: 'static', questions: [...S.vitenskap, ...K.vitenskap] },
+      { id: 'sport', name: 'Sport', gen: 'static', questions: [...S.sport, ...K.sport] },
+      { id: 'mat', name: 'Mat og drikke', gen: 'static', questions: [...S.mat, ...K.mat] },
+      { id: 'rommet', name: 'Verdensrommet', gen: 'static', questions: K.rommet },
+      { id: 'kroppen', name: 'Kroppen', gen: 'static', questions: K.kroppen },
+      { id: 'norge', name: 'Norge', gen: 'static', questions: K.norge },
+      { id: 'teknologi', name: 'Teknologi', gen: 'static', questions: K.teknologi },
     ],
   });
 

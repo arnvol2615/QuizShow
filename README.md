@@ -98,7 +98,7 @@ av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, leg
 | 🎬 Musikkvideoer | Uten lyd · Hvem er artisten? · Bare lyd |
 | 🍿 Film og TV | Filmsitater · Film- og TV-kunnskap · Kjenningsmelodi |
 | 🤔 Emoji-rebus | Film · Sang · Uttrykk |
-| 🧠 Allmennkunnskap | Geografi · Natur og vitenskap · Sport · Mat og drikke |
+| 🧠 Allmennkunnskap | Geografi · Natur og vitenskap · Sport · Mat og drikke · Verdensrommet · Kroppen · Norge · Teknologi |
 | 📏 Gjett tallet | Gjett tallet · Luftlinje mellom byer · Folketall · Sorter land etter folketall |
 | 🎨 Kunst | Hvilket maleri? (pikselert) · Hvem malte? · Detaljen (zoom) · Når ble det malt? |
 | 🗺️ Kjente steder | Bit for bit · Fra lufta (satellitt) · Hvor ligger det? (kartnål) · Hvor i verden? · Hvilken by? |

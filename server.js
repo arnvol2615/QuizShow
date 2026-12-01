@@ -265,7 +265,11 @@ function targetValue(q, i = state.qIndex) {
   return q.answer;
 }
 function displayAnswer(q, i = state.qIndex) {
-  if (q.mode === 'choice' && q.choices) return q.choices[q.correct] ?? '';
+  if (q.mode === 'choice' && q.choices) {
+    // Utvidet fasit (f.eks. «Estland (59,6° N) – så Latvia …» eller «Hound Dog – Elvis Presley») når den inneholder riktig svar
+    const right = q.choices[q.correct] ?? '';
+    return typeof q.answer === 'string' && q.answer.length > right.length && norm(q.answer).includes(norm(right)) ? q.answer : right;
+  }
   if (q.mode === 'order' && q.items) return [...q.items].sort((a, b) => a.value - b.value).map(x => `${x.text} (${x.value.toLocaleString('nb-NO')})`).join(' → ');
   if (q.mode === 'number' && q.answerText) return q.answerText;
   if (q.mode === 'map') return q.answer || (q.location ? q.location.map(x => x.toFixed(3)).join(', ') : '?');

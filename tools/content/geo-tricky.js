@@ -1,0 +1,38 @@
+// Finurlig geografi – håndplukkede overraskelser. Kort form: [spørsmål, [alternativer], indeks for riktig]
+// (I tillegg lager build-bank.js «lengst nord/sør/øst/vest»-spørsmål automatisk fra kartdataene.)
+const C = (rows) => rows.map(([text, choices, correct]) => ({ text, choices, correct }));
+
+module.exports = C([
+  ['Hvilken delstat i USA ligger nærmest Afrika?', ['Florida', 'Maine', 'Massachusetts', 'North Carolina'], 1],
+  ['Frankrikes lengste landegrense er mot hvilket land?', ['Spania', 'Belgia', 'Brasil', 'Sveits'], 2],
+  ['Hvilken av disse byene ligger lengst vest?', ['Los Angeles', 'Reno', 'Las Vegas', 'San Diego'], 1],
+  ['Hvor krysser ekvator og nullmeridianen hverandre?', ['I Ghana', 'I Gabon', 'Ute i Atlanterhavet (Guineabukta)', 'I Kongo'], 2],
+  ['Hvilket land er helt omsluttet av Sør-Afrika?', ['Lesotho', 'Eswatini', 'Botswana', 'Malawi'], 0],
+  ['Hvilken kanadisk by ligger sør for Detroit i USA?', ['Windsor', 'Toronto', 'Montréal', 'Ottawa'], 0],
+  ['Omtrent hvor langt er det mellom Russland og USA der de er nærmest hverandre?', ['Ca. 4 km', 'Ca. 80 km', 'Ca. 400 km', 'Ca. 1000 km'], 0],
+  ['Hvilken av disse hovedstedene ligger høyest over havet?', ['Quito', 'Bogotá', 'Mexico by', 'Addis Abeba'], 0],
+  ['Hvilken av disse hovedstedene ligger nærmest ekvator?', ['Quito', 'Kampala', 'Nairobi', 'Singapore'], 0],
+  ['Hvilket land har verdens lengste kystlinje?', ['Norge', 'Canada', 'Russland', 'Indonesia'], 1],
+  ['Hvilket afrikansk land har landegrense mot Spania?', ['Marokko', 'Algerie', 'Tunisia', 'Mauritania'], 0],
+  ['Hvilken landegrense er verdens lengste?', ['USA–Canada', 'Russland–Kasakhstan', 'Argentina–Chile', 'Kina–Mongolia'], 0],
+  ['Hvilken hovedstad i et selvstendig land ligger lengst nord?', ['Reykjavík', 'Oslo', 'Helsinki', 'Tallinn'], 0],
+  ['Hvilken hovedstad i et selvstendig land ligger lengst sør?', ['Canberra', 'Wellington', 'Buenos Aires', 'Montevideo'], 1],
+  ['Hvilken av disse byene ligger lengst nord?', ['New York', 'Roma', 'Madrid', 'Barcelona'], 1],
+  ['Hvilken av disse hovedstedene ligger lengst sør?', ['Oslo', 'Stockholm', 'Helsinki', 'Tallinn'], 1],
+  ['Hvilken av disse byene ligger lengst vest?', ['Bergen', 'Oslo', 'Amsterdam', 'Roma'], 2],
+  ['Hvilken av disse byene ligger lengst nord?', ['London', 'Calgary', 'Berlin', 'Kyiv'], 2],
+  ['Hvilken europeisk hovedstad ligger lengst vest?', ['Lisboa', 'Dublin', 'Reykjavík', 'Madrid'], 2],
+  ['Hvilket fjell har toppen lengst fra jordas sentrum (fordi jorda er bredest ved ekvator)?', ['Mount Everest', 'Chimborazo', 'Kilimanjaro', 'K2'], 1],
+  ['Hvilket fjell er verdens høyeste målt fra foten på havbunnen?', ['Mount Everest', 'Mauna Kea', 'Denali', 'Aconcagua'], 1],
+  ['Hvilket land i Sør-Amerika grenser til flest andre land?', ['Brasil', 'Argentina', 'Peru', 'Bolivia'], 0],
+  ['Hvilket land er det eneste som ligger på alle fire halvkuler (nord, sør, øst og vest)?', ['Kiribati', 'Ecuador', 'Indonesia', 'Gabon'], 0],
+  ['Hvilken storby ligger på to kontinenter?', ['Istanbul', 'Kairo', 'Moskva', 'Athen'], 0],
+  ['Hvilket naboland har Norge lengst landegrense mot?', ['Sverige', 'Finland', 'Russland', 'Danmark'], 0],
+  ['Hvilket av disse landene har ingen kystlinje?', ['Uruguay', 'Paraguay', 'Peru', 'Chile'], 1],
+  ['Hvilket land er omgitt bare av land som heller ikke har kyst («dobbelt innlandsstat»)?', ['Liechtenstein', 'Sveits', 'Østerrike', 'Luxembourg'], 0],
+  ['Hvor mange land grenser til Tyskland?', ['7', '8', '9', '10'], 2],
+  ['Hvilket land har flest aktive vulkaner?', ['Indonesia', 'Island', 'Japan', 'Italia'], 0],
+  ['Lindesnes–Nordkapp i luftlinje er omtrent like langt som Lindesnes til …', ['København', 'London', 'Roma', 'Kairo'], 2],
+  ['Hvilken av disse byene ligger lengst øst?', ['Oslo', 'Napoli', 'Kristiansand', 'Hamburg'], 1],
+  ['Hvilket land har flest innbyggere som bor nord for polarsirkelen?', ['Norge', 'Russland', 'Sverige', 'Finland'], 1],
+]);

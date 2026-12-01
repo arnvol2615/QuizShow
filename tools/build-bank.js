@@ -17,6 +17,8 @@ const { landmarks, cities } = require('./content/places');
 const lang = require('./content/language');
 const S = require('./content/static');
 const K = require('./content/knowledge');
+const geoTricky = require('./content/geo-tricky');
+const { geoExtremes } = require('./geo-extremes');
 const norway = require('./content/norway');
 const sport = require('./content/sport');
 const covers = require('./content/covers');
@@ -126,6 +128,9 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
       { id: 'geografi', name: 'Geografi', gen: 'static', questions: [...S.geografi, ...K.geografi] },
       { id: 'vitenskap', name: 'Natur og vitenskap', gen: 'static', questions: [...S.vitenskap, ...K.vitenskap] },
       { id: 'mat', name: 'Mat og drikke', gen: 'static', questions: [...S.mat, ...K.mat] },
+      { id: 'finurlig', name: 'Finurlig geografi', gen: 'static', questions: geoTricky },
+      // «Hvilket lands nordligste punkt ligger lengst sør?» – regnet ut fra kartdata (tools/build-outlines.js → extents.json)
+      { id: 'ytterpunkter', name: 'Lengst nord, sør, øst og vest', gen: 'static', questions: geoExtremes(read('countries.json', []), read('extents.json', {})) },
       { id: 'rommet', name: 'Verdensrommet', gen: 'static', questions: K.rommet },
       { id: 'kroppen', name: 'Kroppen', gen: 'static', questions: K.kroppen },
       { id: 'norge', name: 'Norge', gen: 'static', questions: K.norge },

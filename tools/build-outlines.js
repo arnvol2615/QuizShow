@@ -23,15 +23,18 @@ const slug = (s) => strip(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, 
 const ringArea = (r) => { let a = 0; for (let i = 0, j = r.length - 1; i < r.length; j = i++) a += (r[j][0] + r[i][0]) * (r[j][1] - r[i][1]); return Math.abs(a / 2); };
 const bbox = (r) => r.reduce((b, [x, y]) => [Math.min(b[0], x), Math.min(b[1], y), Math.max(b[2], x), Math.max(b[3], y)], [Infinity, Infinity, -Infinity, -Infinity]);
 
-function outline(feature) {
+// Hoveddelen av landet + øyer i nærheten. Fjerne biter (Alaska, Svalbard, Fransk Guyana …) tas bort.
+function mainland(feature) {
   const g = feature.geometry;
   const polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
-  // Hoveddelen av landet + øyer i nærheten. Fjerne biter (Alaska, Svalbard, Fransk Guyana …) tas bort.
   const main = polys.reduce((a, p) => ringArea(p[0]) > ringArea(a[0]) ? p : a);
   const mb = bbox(main[0]);
   const padX = Math.max(2, (mb[2] - mb[0]) * 0.25), padY = Math.max(2, (mb[3] - mb[1]) * 0.25);
   const near = (b) => b[2] >= mb[0] - padX && b[0] <= mb[2] + padX && b[3] >= mb[1] - padY && b[1] <= mb[3] + padY;
-  const keep = polys.filter(p => near(bbox(p[0])));
+  return polys.filter(p => near(bbox(p[0])));
+}
+function outline(feature) {
+  const keep = mainland(feature);
   // Enkel projeksjon: lengdegrader krympes med cos(midtbredde), så formen ikke strekkes
   const all = keep.flatMap(p => p[0]);
   const b = bbox(all);
@@ -56,15 +59,21 @@ function outline(feature) {
   // ADMIN først – ellers kan f.eks. «US Minor Outlying Islands» (SOVEREIGNT = USA) ta plassen til USA
   for (const key of ['ADMIN', 'NAME', 'NAME_EN']) for (const f of geo.features) { const n = f.properties[key]; if (n && !byName.has(n)) byName.set(n, f); }
   fs.mkdirSync(OUT, { recursive: true });
-  const index = {}, missing = [];
+  const index = {}, extents = {}, missing = [];
   for (const c of countries) {
-    if (SKIP.has(c.en)) continue;
     const f = byName.get(ALIAS[c.en] || strip(c.en));
     if (!f) { missing.push(c.en); continue; }
+    // Ytterpunkter (grader) for «finurlig geografi» – hele landet slik Natural Earth har det.
+    // Land med fjerne territorier (Svalbard, Kanariøyene …) holdes utenfor spørsmålene i build-bank.js.
+    const g = f.geometry, polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+    const [w, s, e, n] = bbox(polys.flatMap(p => p[0]));
+    extents[c.en] = { n: +n.toFixed(2), s: +s.toFixed(2), e: +e.toFixed(2), w: +w.toFixed(2) };
+    if (SKIP.has(c.en)) continue;
     const file = slug(c.en) + '.svg';
     fs.writeFileSync(path.join(OUT, file), outline(f));
     index[c.en] = '/outlines/' + file;
   }
   fs.writeFileSync(path.join(__dirname, 'out', 'outlines.json'), JSON.stringify(index, null, 1));
+  fs.writeFileSync(path.join(__dirname, 'out', 'extents.json'), JSON.stringify(extents, null, 1));
   console.log(`Omriss: ${Object.keys(index).length} land${missing.length ? ' – mangler: ' + missing.join(', ') : ''}`);
 })().catch(e => { console.error(e.message); process.exit(1); });

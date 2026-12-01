@@ -783,7 +783,10 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
       const r = q.resolved;
       const cover = kind === 'spotify' && r?.image ? `<img class="cover" src="${esc(r.image)}" alt="">` : '';
       if (!showAnswerGrid && q.mode !== 'order' && q.mode !== 'bluff' && kind !== 'youtube' && kind !== 'image') dyn.innerHTML = cover;
-      foot.innerHTML = `<div class="answer">${q.mode === 'order' ? 'Riktig rekkefølge' : q.mode === 'bluff' ? '✅ ' + esc(q.answer) : esc(q.answer)}</div>
+      // Fasit: første linje stort, resten (etter linjeskift) som liten forklaring
+      const [ansMain, ...ansNote] = String(q.answer ?? '').split(String.fromCharCode(10));
+      foot.innerHTML = `<div class="answer">${q.mode === 'order' ? 'Riktig rekkefølge' : q.mode === 'bluff' ? '✅ ' + esc(ansMain) : esc(ansMain)}</div>
+        ${ansNote.length ? `<div class="answer-note">${esc(ansNote.join(' '))}</div>` : ''}
         ${kind === 'spotify' && r && q.mode !== 'number' ? `<div class="muted" style="font-size:1.4vw">${esc(r.artist)} – ${esc(r.name)} (${esc(r.year)})</div>` : ''}
         ${q.mode === 'order' ? orderChips(q) : (showAnswerGrid && visual) || q.mode === 'map' ? resultChips(q) : awardLine(q)}
         ${S.autoNextAt ? `<div class="auto-count">${S.qIndex + 1 < S.qCount ? 'Neste spørsmål' : 'Resultat'} om <span data-countdown></span> s</div>` : ''}`;

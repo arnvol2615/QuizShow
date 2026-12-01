@@ -85,6 +85,7 @@ body.tv { height: 100vh; overflow: hidden; }
 .dyn { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; width: 100%; }
 .tv-foot { text-align: center; width: 100%; }
 .tv-foot .answer { margin-top: .4vw; }
+.answer-note { font-size: 1.5vw; color: var(--muted); margin-top: .3vw; }
 .timer-bar { position: fixed; left: 0; right: 0; bottom: 0; height: 1.2vw; background: var(--panel2); }
 .timer-bar span { display: block; height: 100%; background: var(--gold); transition: width .25s linear; }
 .timer-bar::after { content: attr(data-secs); position: fixed; right: 2vw; bottom: 2vw; font-size: 4vw; font-weight: 900; color: var(--gold); }

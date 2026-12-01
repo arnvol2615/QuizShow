@@ -98,7 +98,7 @@ av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, leg
 | 🎬 Musikkvideoer | Uten lyd · Hvem er artisten? · Bare lyd (115 videoer fra 60-tallet til i dag) |
 | 🍿 Film og TV | Filmsitater · Film- og TV-kunnskap · Kjenningsmelodi |
 | 🤔 Emoji-rebus | Film · Sang · Uttrykk |
-| 🧠 Allmennkunnskap | Geografi · Natur og vitenskap · Mat og drikke · Verdensrommet · Kroppen · Norge · Teknologi |
+| 🧠 Allmennkunnskap | Geografi · Natur og vitenskap · Mat og drikke · Finurlig geografi · Lengst nord, sør, øst og vest · Verdensrommet · Kroppen · Norge · Teknologi |
 | ⚽ Sport | Fotballklubber (hvilken by?) · Ishockeyklubber · Hvilken idrett? (lag i USA og Canada) · Klubben på kartet · Hjemmebanen · Hvilken idrett? (utøvere) · Sportsquiz |
 | 📏 Gjett tallet | Gjett tallet · Luftlinje mellom byer · Folketall · Sorter land etter folketall |
 | 🎨 Kunst | Hvilket maleri? (pikselert) · Hvem malte? · Detaljen (zoom) · Når ble det malt? |
@@ -119,7 +119,7 @@ og *lyd* (nasjonalsanger og historiske opptak spilles direkte på TV-en).
 
 **Obs:** Spotify sperrer appen i flere timer ved for mange kall – og da virker heller ikke avspillingen på TV-en. Kjør oppslagsverktøyene sjelden, og ikke rett før en quizkveld. Nye musikkvideoer legges i `tools/content/videos.js` og sjekkes med `node tools/check-videos.js`.
 
-Klubber og utøvere ligger i `tools/content/sport.js` (by med koordinater, hjemmebane). Steder til «Hvor i Norge?» ligger i `tools/content/norway.js` (navn, hint og koordinater). Omriss av land lages av `node tools/build-outlines.js` (laster ned Natural Earth én gang og skriver `public/outlines/*.svg`) – kjør den før `build-bank.js` hvis det kommer nye land.
+Klubber og utøvere ligger i `tools/content/sport.js` (by med koordinater, hjemmebane). Steder til «Hvor i Norge?» ligger i `tools/content/norway.js` (navn, hint og koordinater). Omriss av land og ytterpunktene til «Lengst nord, sør, øst og vest» lages av `node tools/build-outlines.js` (laster ned Natural Earth én gang og skriver `public/outlines/*.svg`) – kjør den før `build-bank.js` hvis det kommer nye land.
 
 Nye merker i `tools/content/brands.js`: kjør først `node tools/build-logos.js` (finner frie logoer på Wikimedia Commons; sjekk resultatet og legg feil i `badLogos`). Kjør så `node tools/build-bank.js` – den henter bilder fra Wikipedia og skriver `bank/*.json`.
 (`tools/build-countries.js` henter flagg og nasjonalsanger, `tools/check-videos.js` sjekker YouTube-id-er.)

@@ -4891,15 +4891,6 @@
      ]
     },
     {
-     "text": "Hva heter vulkanen som lammet flytrafikken i Europa i 2010?",
-     "mode": "text",
-     "answer": "Eyjafjallajökull",
-     "accept": [
-      "Eyjafjallajokull",
-      "Eyjafjalla"
-     ]
-    },
-    {
      "text": "Hvilket kontinent er det eneste uten fast befolkning?",
      "mode": "text",
      "answer": "Antarktis",
@@ -5507,6 +5498,886 @@
      "answer": "29",
      "accept": [
       "tjueni"
+     ]
+    },
+    {
+     "text": "I hvilket land ligger Taj Mahal?",
+     "mode": "text",
+     "answer": "India",
+     "accept": []
+    },
+    {
+     "text": "Hvilken elv renner gjennom London?",
+     "mode": "text",
+     "answer": "Themsen",
+     "accept": [
+      "Thames",
+      "Temsen"
+     ]
+    },
+    {
+     "text": "Hvilken elv renner gjennom Paris?",
+     "mode": "text",
+     "answer": "Seinen",
+     "accept": [
+      "Seine"
+     ]
+    },
+    {
+     "text": "Hvilket land har flest innsjøer i verden?",
+     "mode": "text",
+     "answer": "Canada",
+     "accept": []
+    },
+    {
+     "text": "Hvilken norsk by kalles «Ishavsbyen»?",
+     "mode": "text",
+     "answer": "Tromsø",
+     "accept": []
+    },
+    {
+     "text": "Hva heter de berømte fossene på grensen mellom USA og Canada?",
+     "mode": "text",
+     "answer": "Niagara",
+     "accept": [
+      "Niagarafallene",
+      "Niagara Falls"
+     ]
+    },
+    {
+     "text": "Hva heter verdens største øy?",
+     "mode": "text",
+     "answer": "Grønland",
+     "accept": [
+      "Greenland"
+     ]
+    },
+    {
+     "text": "Hvilket hav ligger mellom Europa og Afrika?",
+     "mode": "text",
+     "answer": "Middelhavet",
+     "accept": [
+      "Mediterranean"
+     ]
+    },
+    {
+     "text": "Hva kalles det lange byggverket som slynger seg gjennom Nord-Kina?",
+     "mode": "text",
+     "answer": "Den kinesiske mur",
+     "accept": [
+      "Kinesiske muren",
+      "Den kinesiske muren",
+      "Great Wall"
+     ]
+    },
+    {
+     "text": "Hvilken norsk øygruppe er kjent for rorbuer, Henningsvær og Reine?",
+     "mode": "text",
+     "answer": "Lofoten",
+     "accept": []
+    },
+    {
+     "text": "Hva heter Japans høyeste fjell?",
+     "mode": "text",
+     "answer": "Fuji",
+     "accept": [
+      "Fujiyama",
+      "Fujisan",
+      "Fuji-san"
+     ]
+    },
+    {
+     "text": "I hvilken by står Frihetsgudinnen?",
+     "mode": "text",
+     "answer": "New York",
+     "accept": [
+      "NYC",
+      "NY"
+     ]
+    },
+    {
+     "text": "Hvilket lite land ligger i Pyreneene mellom Spania og Frankrike?",
+     "mode": "text",
+     "answer": "Andorra",
+     "accept": []
+    },
+    {
+     "text": "Hva heter fjorden Oslo ligger innerst i?",
+     "mode": "text",
+     "answer": "Oslofjorden",
+     "accept": [
+      "Oslofjord"
+     ]
+    },
+    {
+     "text": "Hvilket land består av over 17 000 øyer og har hovedstad Jakarta?",
+     "mode": "text",
+     "answer": "Indonesia",
+     "accept": []
+    },
+    {
+     "text": "Hva heter havet som ligger nord for Norge og Russland?",
+     "mode": "text",
+     "answer": "Barentshavet",
+     "accept": [
+      "Barents",
+      "Barentshav"
+     ]
+    },
+    {
+     "text": "Hvilket kontinent ligger Argentina i?",
+     "mode": "text",
+     "answer": "Sør-Amerika",
+     "accept": [
+      "Sor-Amerika",
+      "South America"
+     ]
+    },
+    {
+     "text": "Hvilken by kalles «Det store eplet» (The Big Apple)?",
+     "mode": "text",
+     "answer": "New York",
+     "accept": [
+      "NYC",
+      "NY"
+     ]
+    },
+    {
+     "text": "Hva er H₂O?",
+     "mode": "text",
+     "answer": "Vann",
+     "accept": [
+      "Water"
+     ]
+    },
+    {
+     "text": "Hvilket grunnstoff har kjemisk symbol Ag?",
+     "mode": "text",
+     "answer": "Sølv",
+     "accept": [
+      "Silver"
+     ]
+    },
+    {
+     "text": "Hvilken planet har de tydeligste ringene?",
+     "mode": "text",
+     "answer": "Saturn",
+     "accept": []
+    },
+    {
+     "text": "Hva heter stjernen som er nærmest jorda?",
+     "mode": "text",
+     "answer": "Sola",
+     "accept": [
+      "Solen",
+      "Sun",
+      "Sol"
+     ]
+    },
+    {
+     "text": "Hvor mange planeter er det i solsystemet? (skriv tallet)",
+     "mode": "text",
+     "answer": "8",
+     "accept": [
+      "åtte"
+     ]
+    },
+    {
+     "text": "Hvilket organ pumper blodet rundt i kroppen?",
+     "mode": "text",
+     "answer": "Hjertet",
+     "accept": [
+      "Hjerte",
+      "Heart"
+     ]
+    },
+    {
+     "text": "Hvilket organ renser blodet og lager urin?",
+     "mode": "text",
+     "answer": "Nyrene",
+     "accept": [
+      "Nyre",
+      "Nyrer",
+      "Nyren",
+      "Kidney"
+     ]
+    },
+    {
+     "text": "Hvor mange tenner har et voksent menneske, med visdomstenner? (skriv tallet)",
+     "mode": "text",
+     "answer": "32",
+     "accept": []
+    },
+    {
+     "text": "Hva heter verdens største fugl?",
+     "mode": "text",
+     "answer": "Struts",
+     "accept": [
+      "Strutsen",
+      "Ostrich"
+     ]
+    },
+    {
+     "text": "Hvilket krypdyr er kjent for å skifte farge?",
+     "mode": "text",
+     "answer": "Kameleon",
+     "accept": [
+      "Kameleonen",
+      "Chameleon"
+     ]
+    },
+    {
+     "text": "Hva heter verdens høyeste dyr?",
+     "mode": "text",
+     "answer": "Sjiraff",
+     "accept": [
+      "Giraff",
+      "Sjiraffen",
+      "Giraffe"
+     ]
+    },
+    {
+     "text": "Hvilket hoppende pungdyr er Australias kjenningsmerke?",
+     "mode": "text",
+     "answer": "Kenguru",
+     "accept": [
+      "Kenguruen",
+      "Kangaroo"
+     ]
+    },
+    {
+     "text": "Hvor mange bein har et insekt? (skriv tallet)",
+     "mode": "text",
+     "answer": "6",
+     "accept": [
+      "seks"
+     ]
+    },
+    {
+     "text": "Ved hvor mange grader Celsius koker vann ved havnivå? (skriv tallet)",
+     "mode": "text",
+     "answer": "100",
+     "accept": []
+    },
+    {
+     "text": "Hva heter lysfenomenet som danser på himmelen i Nord-Norge om vinteren?",
+     "mode": "text",
+     "answer": "Nordlys",
+     "accept": [
+      "Nordlyset",
+      "Aurora borealis",
+      "Aurora"
+     ]
+    },
+    {
+     "text": "Hva kalles smeltet stein som renner ut av en vulkan?",
+     "mode": "text",
+     "answer": "Lava",
+     "accept": []
+    },
+    {
+     "text": "Hvilket insekt lager honning?",
+     "mode": "text",
+     "answer": "Bie",
+     "accept": [
+      "Bier",
+      "Bien",
+      "Honningbie",
+      "Bee"
+     ]
+    },
+    {
+     "text": "Hva kalles stadiet mellom larve og sommerfugl?",
+     "mode": "text",
+     "answer": "Puppe",
+     "accept": [
+      "Puppen",
+      "Kokong",
+      "Kokongen"
+     ]
+    },
+    {
+     "text": "Hvem var USAs første president?",
+     "mode": "text",
+     "answer": "George Washington",
+     "accept": [
+      "Washington"
+     ]
+    },
+    {
+     "text": "Hvilket land ga Frihetsgudinnen i gave til USA?",
+     "mode": "text",
+     "answer": "Frankrike",
+     "accept": [
+      "France"
+     ]
+    },
+    {
+     "text": "Hvilken fransk keiser tapte slaget ved Waterloo?",
+     "mode": "text",
+     "answer": "Napoleon",
+     "accept": [
+      "Napoleon Bonaparte",
+      "Bonaparte"
+     ]
+    },
+    {
+     "text": "Hvilket år landet de første menneskene på månen? (skriv årstallet)",
+     "mode": "text",
+     "answer": "1969",
+     "accept": []
+    },
+    {
+     "text": "Hvilket år startet andre verdenskrig? (skriv årstallet)",
+     "mode": "text",
+     "answer": "1939",
+     "accept": []
+    },
+    {
+     "text": "Hvilket år sluttet andre verdenskrig? (skriv årstallet)",
+     "mode": "text",
+     "answer": "1945",
+     "accept": []
+    },
+    {
+     "text": "Hva het Norges konge under andre verdenskrig?",
+     "mode": "text",
+     "answer": "Haakon VII",
+     "accept": [
+      "Haakon",
+      "Kong Haakon",
+      "Haakon 7",
+      "Håkon"
+     ]
+    },
+    {
+     "text": "Hvilken dato er Norges nasjonaldag?",
+     "mode": "text",
+     "answer": "17. mai",
+     "accept": [
+      "17 mai",
+      "Syttende mai"
+     ]
+    },
+    {
+     "text": "Hva kalles sjøfolkene fra Norden som plyndret klostre rundt år 800?",
+     "mode": "text",
+     "answer": "Vikinger",
+     "accept": [
+      "Vikingene",
+      "Viking",
+      "Vikings"
+     ]
+    },
+    {
+     "text": "Hvem skrev «Romeo og Julie»?",
+     "mode": "text",
+     "answer": "William Shakespeare",
+     "accept": [
+      "Shakespeare"
+     ]
+    },
+    {
+     "text": "Hvem komponerte «I Dovregubbens hall»?",
+     "mode": "text",
+     "answer": "Edvard Grieg",
+     "accept": [
+      "Grieg"
+     ]
+    },
+    {
+     "text": "Hvem malte «Solsikker»?",
+     "mode": "text",
+     "answer": "Vincent van Gogh",
+     "accept": [
+      "van Gogh",
+      "Gogh"
+     ]
+    },
+    {
+     "text": "Hva het det første mennesket i verdensrommet?",
+     "mode": "text",
+     "answer": "Jurij Gagarin",
+     "accept": [
+      "Gagarin",
+      "Yuri Gagarin"
+     ]
+    },
+    {
+     "text": "I hvilket land ligger pyramidene i Giza?",
+     "mode": "text",
+     "answer": "Egypt",
+     "accept": []
+    },
+    {
+     "text": "Hvilken romersk by ble begravd av vulkanen Vesuv i år 79?",
+     "mode": "text",
+     "answer": "Pompeii",
+     "accept": [
+      "Pompei",
+      "Pompeji"
+     ]
+    },
+    {
+     "text": "Hvem regnes som telefonens oppfinner?",
+     "mode": "text",
+     "answer": "Alexander Graham Bell",
+     "accept": [
+      "Graham Bell",
+      "Bell"
+     ]
+    },
+    {
+     "text": "Hva het den greske dikteren som skrev «Odysseen»?",
+     "mode": "text",
+     "answer": "Homer",
+     "accept": [
+      "Homeros"
+     ]
+    },
+    {
+     "text": "Hvilken by var hovedstaden i Romerriket?",
+     "mode": "text",
+     "answer": "Roma",
+     "accept": [
+      "Rome",
+      "Rom"
+     ]
+    },
+    {
+     "text": "Hva heter kjæresten til Mikke Mus?",
+     "mode": "text",
+     "answer": "Minni",
+     "accept": [
+      "Minni Mus",
+      "Minnie"
+     ]
+    },
+    {
+     "text": "Hva heter Donald Ducks kjæreste?",
+     "mode": "text",
+     "answer": "Dolly",
+     "accept": [
+      "Dolly Duck",
+      "Daisy"
+     ]
+    },
+    {
+     "text": "Hva heter den gule svampen som bor i en ananas under havet?",
+     "mode": "text",
+     "answer": "Svampebob",
+     "accept": [
+      "SpongeBob",
+      "Svampebob Firkant",
+      "Svampe Bob"
+     ]
+    },
+    {
+     "text": "Hva heter den gule tegnefilmfamilien fra Springfield?",
+     "mode": "text",
+     "answer": "Simpson",
+     "accept": [
+      "Simpsons",
+      "The Simpsons",
+      "Familien Simpson"
+     ]
+    },
+    {
+     "text": "Hvilken by passer Batman på?",
+     "mode": "text",
+     "answer": "Gotham",
+     "accept": [
+      "Gotham City"
+     ]
+    },
+    {
+     "text": "Hva heter Supermans hjemplanet?",
+     "mode": "text",
+     "answer": "Krypton",
+     "accept": []
+    },
+    {
+     "text": "Hva heter hobbiten som bærer ringen til Mordor?",
+     "mode": "text",
+     "answer": "Frodo",
+     "accept": [
+      "Frodo Lommelun",
+      "Frodo Baggins"
+     ]
+    },
+    {
+     "text": "Hva heter skolen Harry Potter går på?",
+     "mode": "text",
+     "answer": "Galtvort",
+     "accept": [
+      "Hogwarts"
+     ]
+    },
+    {
+     "text": "Hva heter klovnefisken som blir borte i en Pixar-film?",
+     "mode": "text",
+     "answer": "Nemo",
+     "accept": []
+    },
+    {
+     "text": "Hvilken artist ble kalt «The King of Pop»?",
+     "mode": "text",
+     "answer": "Michael Jackson",
+     "accept": [
+      "Jackson",
+      "MJ"
+     ]
+    },
+    {
+     "text": "Hva heter bandet til Mick Jagger?",
+     "mode": "text",
+     "answer": "The Rolling Stones",
+     "accept": [
+      "Rolling Stones",
+      "Stones"
+     ]
+    },
+    {
+     "text": "Hva heter agenten med kodenavnet 007?",
+     "mode": "text",
+     "answer": "James Bond",
+     "accept": [
+      "Bond"
+     ]
+    },
+    {
+     "text": "Hvilken norsk DJ laget «Firestone»?",
+     "mode": "text",
+     "answer": "Kygo",
+     "accept": []
+    },
+    {
+     "text": "Hva heter den norske dukkefilmen fra 1975 med Reodor Felgen og Solan?",
+     "mode": "text",
+     "answer": "Flåklypa Grand Prix",
+     "accept": [
+      "Flåklypa",
+      "Flaklypa"
+     ]
+    },
+    {
+     "text": "Hva heter NRK-serien fra 2015 om elever på Hartvig Nissens skole?",
+     "mode": "text",
+     "answer": "Skam",
+     "accept": []
+    },
+    {
+     "text": "Hva heter den grønne frosken i «Muppet Show»?",
+     "mode": "text",
+     "answer": "Kermit",
+     "accept": [
+      "Kermit frosken",
+      "Kermit the Frog"
+     ]
+    },
+    {
+     "text": "Hva heter Elsas søster i «Frost»?",
+     "mode": "text",
+     "answer": "Anna",
+     "accept": []
+    },
+    {
+     "text": "Hvilken nøtt er hovedingrediensen i Nutella?",
+     "mode": "text",
+     "answer": "Hasselnøtt",
+     "accept": [
+      "Hasselnøtter",
+      "Hasselnot",
+      "Hazelnut"
+     ]
+    },
+    {
+     "text": "Hva heter den italienske retten med lag av pastaplater, kjøttsaus og ostesaus?",
+     "mode": "text",
+     "answer": "Lasagne",
+     "accept": [
+      "Lasagna"
+     ]
+    },
+    {
+     "text": "Hva lages popcorn av?",
+     "mode": "text",
+     "answer": "Mais",
+     "accept": [
+      "Maiskorn",
+      "Corn"
+     ]
+    },
+    {
+     "text": "Hva heter Norges nasjonalrett med kål og fårekjøtt?",
+     "mode": "text",
+     "answer": "Fårikål",
+     "accept": [
+      "Farikal"
+     ]
+    },
+    {
+     "text": "Hva heter julematen av saltet og tørket saueribbe, dampet over bjørkepinner?",
+     "mode": "text",
+     "answer": "Pinnekjøtt",
+     "accept": [
+      "Pinnekjott"
+     ]
+    },
+    {
+     "text": "Hva er hovedingrediensen i en omelett?",
+     "mode": "text",
+     "answer": "Egg",
+     "accept": []
+    },
+    {
+     "text": "Hva kalles japansk risvin?",
+     "mode": "text",
+     "answer": "Sake",
+     "accept": [
+      "Saké"
+     ]
+    },
+    {
+     "text": "Hvilket land kommer retten tacos fra?",
+     "mode": "text",
+     "answer": "Mexico",
+     "accept": [
+      "Mexiko"
+     ]
+    },
+    {
+     "text": "Hvilket rødt bær lager amerikanerne saus av til kalkunen på Thanksgiving?",
+     "mode": "text",
+     "answer": "Tranebær",
+     "accept": [
+      "Tranebar",
+      "Cranberry"
+     ]
+    },
+    {
+     "text": "Hvilken grønnsak lages pommes frites av?",
+     "mode": "text",
+     "answer": "Potet",
+     "accept": [
+      "Poteter",
+      "Potato"
+     ]
+    },
+    {
+     "text": "Hvor mange ringer er det i OL-symbolet? (skriv tallet)",
+     "mode": "text",
+     "answer": "5",
+     "accept": [
+      "fem"
+     ]
+    },
+    {
+     "text": "Hva heter tennisturneringen som spilles på gress i London?",
+     "mode": "text",
+     "answer": "Wimbledon",
+     "accept": []
+    },
+    {
+     "text": "I hvilken idrett snakker man om «strike» og «spare»?",
+     "mode": "text",
+     "answer": "Bowling",
+     "accept": []
+    },
+    {
+     "text": "Hvor mange hull har en vanlig golfrunde? (skriv tallet)",
+     "mode": "text",
+     "answer": "18",
+     "accept": [
+      "atten"
+     ]
+    },
+    {
+     "text": "Hva heter idretten som kombinerer langrenn og skyting?",
+     "mode": "text",
+     "answer": "Skiskyting",
+     "accept": [
+      "Biathlon"
+     ]
+    },
+    {
+     "text": "Hvilken idrett er Therese Johaug kjent for?",
+     "mode": "text",
+     "answer": "Langrenn",
+     "accept": [
+      "Ski",
+      "Cross country"
+     ]
+    },
+    {
+     "text": "Hvor mange kilometer er et maratonløp, avrundet til hele? (skriv tallet)",
+     "mode": "text",
+     "answer": "42",
+     "accept": [
+      "førtito"
+     ]
+    },
+    {
+     "text": "Hva heter det store sykkelrittet i Frankrike hver sommer?",
+     "mode": "text",
+     "answer": "Tour de France",
+     "accept": [
+      "Touren"
+     ]
+    },
+    {
+     "text": "Hvor mange spillere har et håndballag på banen samtidig? (skriv tallet)",
+     "mode": "text",
+     "answer": "7",
+     "accept": [
+      "sju",
+      "syv"
+     ]
+    },
+    {
+     "text": "Hvilket land vant fotball-VM for herrer i 2022?",
+     "mode": "text",
+     "answer": "Argentina",
+     "accept": []
+    },
+    {
+     "text": "Hva er det motsatte av «varm»?",
+     "mode": "text",
+     "answer": "Kald",
+     "accept": [
+      "Kaldt"
+     ]
+    },
+    {
+     "text": "Hva heter «takk» på tysk?",
+     "mode": "text",
+     "answer": "Danke",
+     "accept": []
+    },
+    {
+     "text": "Hva heter «hei» på spansk?",
+     "mode": "text",
+     "answer": "Hola",
+     "accept": []
+    },
+    {
+     "text": "Hva kalles en unge av en sau?",
+     "mode": "text",
+     "answer": "Lam",
+     "accept": [
+      "Lammet"
+     ]
+    },
+    {
+     "text": "Hva kalles en unge av en hund?",
+     "mode": "text",
+     "answer": "Valp",
+     "accept": [
+      "Valpen"
+     ]
+    },
+    {
+     "text": "Hva er flertall av «bok»?",
+     "mode": "text",
+     "answer": "Bøker",
+     "accept": [
+      "Boker"
+     ]
+    },
+    {
+     "text": "Hvilket språk snakkes i Østerrike?",
+     "mode": "text",
+     "answer": "Tysk",
+     "accept": [
+      "German"
+     ]
+    },
+    {
+     "text": "Hvor mange dager har et skuddår? (skriv tallet)",
+     "mode": "text",
+     "answer": "366",
+     "accept": []
+    },
+    {
+     "text": "Hvor mange minutter er det i et døgn? (skriv tallet)",
+     "mode": "text",
+     "answer": "1440",
+     "accept": []
+    },
+    {
+     "text": "Hvor mange kort er det i en vanlig kortstokk uten jokere? (skriv tallet)",
+     "mode": "text",
+     "answer": "52",
+     "accept": []
+    },
+    {
+     "text": "Hvor mange ruter har et sjakkbrett? (skriv tallet)",
+     "mode": "text",
+     "answer": "64",
+     "accept": []
+    },
+    {
+     "text": "Hvilken farge får du hvis du blander blått og gult?",
+     "mode": "text",
+     "answer": "Grønn",
+     "accept": [
+      "Grønt",
+      "Gronn",
+      "Green"
+     ]
+    },
+    {
+     "text": "Hvor mange strenger har en vanlig gitar? (skriv tallet)",
+     "mode": "text",
+     "answer": "6",
+     "accept": [
+      "seks"
+     ]
+    },
+    {
+     "text": "Hvilket selskap lager iPhone?",
+     "mode": "text",
+     "answer": "Apple",
+     "accept": []
+    },
+    {
+     "text": "Fra hvilket land kommer IKEA?",
+     "mode": "text",
+     "answer": "Sverige",
+     "accept": [
+      "Sweden"
+     ]
+    },
+    {
+     "text": "Fra hvilket land kommer LEGO?",
+     "mode": "text",
+     "answer": "Danmark",
+     "accept": [
+      "Denmark"
+     ]
+    },
+    {
+     "text": "Hva står «www» for i nettadresser?",
+     "mode": "text",
+     "answer": "World Wide Web",
+     "accept": []
+    },
+    {
+     "text": "Hvem grunnla Microsoft sammen med Paul Allen?",
+     "mode": "text",
+     "answer": "Bill Gates",
+     "accept": [
+      "Gates"
+     ]
+    },
+    {
+     "text": "Hvilken farge har en smaragd?",
+     "mode": "text",
+     "answer": "Grønn",
+     "accept": [
+      "Grønt",
+      "Gronn",
+      "Green"
      ]
     }
    ],

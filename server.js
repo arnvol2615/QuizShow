@@ -31,7 +31,7 @@ const GAMES = [
     desc: 'En quizmaster styrer fra mobil eller PC: spiller klipp, avslører hint og deler ut poeng. Lagene buzzer og svarer på mobilen.' },
   { id: 'auto', name: 'Quiz uten quizmaster', icon: '🤖', auto: true, bank: 'quiz', title: 'Partyquiz', unit: 'kategori',
     tagline: 'Ingen quizmaster – alle svarer på mobilen. Raske riktige svar gir mest poeng!',
-    desc: 'Alt går av seg selv. Fire svaralternativer – jo raskere riktig svar, jo flere poeng. Alle spiller.' },
+    desc: 'Alt går av seg selv. Svar på mobilen – jo raskere riktig svar, jo flere poeng. Alle spiller.' },
   { id: 'bloff', name: 'Bløff', icon: '🤥', auto: true, bank: 'bloff', title: 'Bløff', unit: 'tema',
     tagline: 'Skriv en troverdig løgn på mobilen – og finn sannheten blant de andres!',
     desc: 'Skriv en troverdig løgn på mobilen, og finn sannheten blant de andres løgner. Poeng for å finne sannheten – og for hvert lag dere lurer.' },
@@ -136,7 +136,7 @@ const asArray = (p, fallback) => Array.isArray(p) ? p.map(Number) : (p != null ?
 function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
   const media = { kind: 'none', ...(q.media || {}) };
   let steps = [];
-  const autoFree = auto && ['number', 'map', 'order', 'bluff'].includes(q.mode || (q.items ? 'order' : ''));   // fritt svar i autopilot
+  const autoFree = auto && ['text', 'number', 'map', 'order', 'bluff'].includes(q.mode || (q.items ? 'order' : ''));   // fritt svar i autopilot
   const autoTimer = auto ? (Number(q.timer) || (q.mode === 'bluff' ? 60 : autoFree ? Math.max(30, auto.timer) : auto.timer)) : 0;
   if (media.kind === 'spotify') steps = asArray(media.steps, [auto ? autoTimer : 10]);
   else if (media.kind === 'youtube') {
@@ -177,6 +177,7 @@ function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
     correct: q.correct ?? null,         // indeks for flervalg
     answer: q.answer ?? '',             // fasit (tekst / tall / "auto:year")
     accept: q.accept || [],
+    deny: q.deny || [],                 // skrivesvar: andre gyldige svar som ligner (Island ≠ Irland)
     unit: q.unit || '',
     points: auto ? [auto.maxPoints] : asArray(q.points, mode === 'buzz' && steps.length > 1 ? Array.from({ length: nPts }, (_, i) => nPts - i) : mode === 'order' ? [3] : [2]),
     speedBonus: q.speedBonus ?? (mode === 'choice'),
@@ -253,13 +254,18 @@ const youtubeIds = () => quiz.questions.map((q, i) => q.media.kind === 'youtube'
 // ---------- Fasit / retting ----------
 const norm = (s) => String(s ?? '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '')
   .replace(/^(the|a|an)\s+/, '').replace(/[^a-z0-9æøå]+/g, ' ').trim();
+// Redigeringsavstand der ombytte av to nabobokstaver («Olso») teller som én feil
 function lev(a, b) {
   const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
   for (let j = 1; j <= b.length; j++) d[0][j] = j;
-  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++)
+  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) {
     d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+    if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
+  }
   return d[a.length][b.length];
 }
+// Fyllord som kan stå foran svaret uten at det blir feil («det er Oslo», «byen Bergen»)
+const FILLER = new Set(['det', 'er', 'den', 'de', 'en', 'et', 'ei', 'vi', 'jeg', 'tror', 'kanskje', 'svaret', 'byen', 'landet', 'mr', 'the', 'a', 'an', 'it', 'is']);
 function targetValue(q, i = state.qIndex) {
   if (q.answer === 'auto:year') return Number(state.resolved[i]?.year) || null;
   return q.answer;
@@ -271,7 +277,7 @@ function displayAnswer(q, i = state.qIndex) {
     return typeof q.answer === 'string' && q.answer.length > right.length && norm(q.answer).includes(norm(right)) ? q.answer : right;
   }
   if (q.mode === 'order' && q.items) return [...q.items].sort((a, b) => a.value - b.value).map(x => `${x.text} (${x.value.toLocaleString('nb-NO')})`).join(' → ');
-  if (q.mode === 'number' && q.answerText) return q.answerText;
+  if ((q.mode === 'number' || q.mode === 'text') && q.answerText) return q.answerText;
   if (q.mode === 'map') return q.answer || (q.location ? q.location.map(x => x.toFixed(3)).join(', ') : '?');
   const v = targetValue(q, i);
   const r = state.resolved[i];
@@ -279,14 +285,19 @@ function displayAnswer(q, i = state.qIndex) {
   return `${Number.isFinite(Number(v)) && v !== '' ? Number(v).toLocaleString('nb-NO') : v}${q.unit ? ' ' + q.unit : ''}`;
 }
 function autoCorrectText(q, value) {
-  const v = norm(value);
-  if (!v) return false;
-  return [q.answer, ...q.accept].some(a => {
-    const t = norm(a);
-    if (!t) return false;
-    if (v === t) return true;
-    const tol = t.length >= 12 ? 3 : t.length >= 8 ? 2 : t.length >= 5 ? 1 : 0;   // tåler små skrivefeil
-    return lev(v, t) <= tol;
+  const raw = norm(value);
+  if (!raw) return false;
+  const targets = [q.answer, ...q.accept].map(norm).filter(Boolean);
+  const words = new Set(targets.flatMap(t => t.split(' ')));
+  const v = raw.split(' ').filter(w => !FILLER.has(w) || words.has(w)).join(' ') || raw;
+  const deny = (q.deny || []).map(norm).filter(d => d && !targets.includes(d));
+  if (deny.includes(v)) return false;   // et annet gyldig svar (Irland når fasit er Island)
+  const near = Math.min(Infinity, ...deny.map(d => lev(v, d)));
+  return targets.some(t => {
+    if (v === t || v.replace(/ /g, '') === t.replace(/ /g, '')) return true;
+    const tol = /[0-9]/.test(t) ? 0 : t.length >= 12 ? 3 : t.length >= 8 ? 2 : t.length >= 4 ? 1 : 0;   // tåler små skrivefeil – men tall må være riktige
+    const dist = lev(v, t);
+    return dist <= tol && dist < near;
   });
 }
 function isCorrect(q, a) {
@@ -352,7 +363,7 @@ function scoreQuestion() {
     }
     return;
   }
-  if (quiz.auto && q.mode === 'choice') {
+  if (quiz.auto && (q.mode === 'choice' || q.mode === 'text')) {
     // Fartspoeng: fullt ved øyeblikkelig svar, halvparten når tiden er nesten ute
     const T = (q.timer || 20) * 1000;
     for (const [id, a] of Object.entries(state.answers)) {

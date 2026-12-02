@@ -7,6 +7,7 @@
 //   choice  – flervalg laget fra en tabell: fasit = rad[answer], gale alternativer fra andre rader (helst samme "group")
 //   number  – gjett tallet (f.eks. årstall) fra en tabell
 //   map     – kartnål: rad.lat/rad.lon er fasit
+//   text    – skriv svaret: fasit = rad[answer], godtatt også rad.alt; andre raders svar (deny) regnes som feil selv om de ligner
 //   order   – sett 4 rader i riktig rekkefølge etter rad[value] (f.eks. årstall)
 //   spotify – låter fra Spotify-søk/spilleliste med automatiske alternativer (gjøres av serveren)
 // Tekst og media i en variant er maler: "{felt}" byttes ut med radens verdi.
@@ -64,7 +65,7 @@ async function makeSource(cat, v, ctx) {
   const base = (r) => ({ text: fill(v.text ?? '', r), ...(v.media ? { media: fill(v.media, r) } : {}), ...(v.timer ? { timer: v.timer } : {}) });
 
   if (v.gen === 'static') {
-    const ok = (v.questions || []).filter(q => !ctx.auto || q.choices || ['number', 'map', 'order', 'bluff'].includes(q.mode));
+    const ok = (v.questions || []).filter(q => !ctx.auto || q.choices || ['text', 'number', 'map', 'order', 'bluff'].includes(q.mode));
     const key = (q) => `${cat.id}/${v.id}/${q.id ?? normKey((q.text || '') + '|' + (q.answer ?? q.choices?.[q.correct] ?? ''))}`;
     const list = freshFirst(ok, key);
     return { size: list.length, next: () => { const q = list.shift(); return q ? { ...structuredClone(q), _keys: [key(q)] } : null; } };
@@ -106,6 +107,21 @@ async function makeSource(cat, v, ctx) {
           return { ...base(r), choices, correct: choices.indexOf(ans), answer: v.answerText ? fill(v.answerText, r) : ans, _keys: [key(r)] };
         }
         return null;
+      },
+    };
+  }
+
+  if (v.gen === 'text') {
+    // Andre gyldige svar i tabellen: «Irland» skal ikke godtas som skrivefeil for «Island»
+    const all = [...new Set(rows.flatMap(x => [x[v.answer], ...(x.alt || [])].map(String)))];
+    return {
+      size: list.length,
+      next: () => {
+        const r = list.shift(); if (!r) return null;
+        const answer = String(r[v.answer]), accept = (r.alt || []).map(String);
+        const mine = new Set([answer, ...accept].map(normKey));
+        return { ...base(r), mode: 'text', answer, accept, deny: all.filter(a => !mine.has(normKey(a))),
+          ...(v.answerText ? { answerText: fill(v.answerText, r) } : {}), _keys: [key(r)] };
       },
     };
   }

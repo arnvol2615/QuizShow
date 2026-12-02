@@ -74,7 +74,7 @@ Kjør `npm start` og åpne **http://localhost:8080/** på PC-en. Der velger du s
 | Spill | Hva |
 |---|---|
 | 🎤 **Quiz med quizmaster** | En quizmaster styrer fra `/host` (mobil eller PC) og velger kategorier |
-| 🤖 **Quiz uten quizmaster** | Autopilot: fire alternativer, raske svar gir mest poeng. Kategoriene velges på TV-en (med mus) eller av 👑-laget på mobilen |
+| 🤖 **Quiz uten quizmaster** | Autopilot: alternativer eller skrivesvar, raske svar gir mest poeng. Kategoriene velges på TV-en (med mus) eller av 👑-laget på mobilen |
 | 🤥 **Bløff** | Lagene skriver troverdige løgner, og alle stemmer på det de tror er sant. Velg tema (Rare fakta / Rare ord / Musikkfakta) |
 
 Du kan gå tilbake til landingssiden («⇄ Bytt spill» på TV-en) og bytte spill når som helst mellom to spill.
@@ -98,6 +98,7 @@ av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, leg
 | 🎬 Musikkvideoer | Uten lyd · Hvem er artisten? · Bare lyd (115 videoer fra 60-tallet til i dag) |
 | 🍿 Film og TV | Filmsitater · Film- og TV-kunnskap · Kjenningsmelodi |
 | 🤔 Emoji-rebus | Film · Sang · Uttrykk |
+| ✍️ Skriv svaret | Allmennkunnskap · Hovedstaden · Hvilket land? (flagg/omriss) · Hvem er dette? · Hvilket merke? · Anagram – ingen alternativer, lagene skriver svaret |
 | 🧠 Allmennkunnskap | Geografi · Natur og vitenskap · Mat og drikke · Finurlig geografi · Lengst nord, sør, øst og vest · Verdensrommet · Kroppen · Norge · Teknologi |
 | ⚽ Sport | Fotballklubber (hvilken by?) · Ishockeyklubber · Hvilken idrett? (lag i USA og Canada) · Klubben på kartet · Hjemmebanen · Hvilken idrett? (utøvere) · Sportsquiz |
 | 📏 Gjett tallet | Gjett tallet · Luftlinje mellom byer · Folketall · Sorter land etter folketall |
@@ -170,7 +171,7 @@ Rediger fila og trykk **Last quiz.json på nytt** i quizmasterpanelet. En quiz b
 |---|---|---|
 | `buzz` (standard for Spotify) | `answer` | `points` per steg, f.eks. `[3, 2, 1]` |
 | `choice` (standard når `choices` finnes) | `choices`, `correct` (0 = første) | `points` + 1 i fartsbonus til raskeste riktige |
-| `text` | `answer`, `accept` (alternative svar) | `points`. Retting tåler små skrivefeil; quizmaster kan overstyre. |
+| `text` | `answer`, `accept` (alternative svar) | `points`, `deny` (andre svar som ligner, f.eks. Irland når fasit er Island). Retting tåler små skrivefeil (ombyttede bokstaver, manglende æøå, fyllord som «det er»), men tall må være eksakte; quizmaster kan overstyre. |
 | `number` | `answer` (tall eller `"auto:year"` = Spotify-utgivelsesår), `unit` | Nærmeste lag får `points`, eksakt svar +1 |
 | `map` (kartnål) | `answer` (stedsnavn), `location`: [lat, lon] (utelates for satellitt – da brukes bildets sted), `mapView`: `{ "center": [65, 14], "zoom": 4 }` (startutsnitt på mobilen, f.eks. Norge) | Lagene setter en nål på et kart på mobilen. TV-en viser alle nålene, fasit og avstand i km. Nærmeste lag får `points` (autopilot: etter plassering) |
 | `oral` | `answer` | Gis manuelt |

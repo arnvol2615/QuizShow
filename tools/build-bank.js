@@ -28,6 +28,7 @@ const read8bit = () => { try { return require('./content/8bit.json'); } catch { 
 const { brands, names: brandNames, badLogos } = require('./content/brands');
 const bluff = require('./content/bluff');
 const music = require('./content/music');
+const W = require('./content/write');
 const audioClips = (() => { try { return require('./content/audio'); } catch { return { speeches: [], oldPhotos: [] }; } })();
 
 const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:1990-1999', 'year:2000-2009', 'year:2010-2019', 'year:2020-2025'];
@@ -294,6 +295,29 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
   });
 
   // ---------- Bløff (skriv en løgn, finn sannheten) ----------
+  // ---------- Skriv svaret ----------
+  // Lagene skriver svaret på mobilen. Små skrivefeil godtas, og andre svar i samme tabell (Irland/Island) regnes som feil.
+  const enName = (c) => String(c.key).replace(/^the /, '');
+  write('skriv', {
+    id: 'skriv', name: 'Skriv svaret', icon: '✍️', order: 4.5, info: 'Ingen alternativer – skriv svaret på mobilen! Små skrivefeil er lov.',
+    tables: {
+      land: countries.map(c => ({ ...c, alt: [...new Set([enName(c), ...(W.countryAlt[c.name] || [])])].filter(a => a !== c.name) })),
+      hovedsteder: countries.filter(c => c.capital !== c.name).map(c => ({ ...c, alt: W.capitalAlt[c.capital] || [] })),
+      personer: W.personAlts(pplRows),
+      merker: brandRows.filter(b => b.logo).map(b => ({ ...b, alt: [] })),
+      anagram: W.anagrams(),
+    },
+    variants: [
+      { id: 'kunnskap', name: 'Allmennkunnskap', gen: 'static', questions: W.questions, weight: 2 },
+      { id: 'hovedstad', name: 'Hovedstaden', gen: 'text', table: 'hovedsteder', requires: ['flag'], text: 'Hva er hovedstaden i {name}?', media: { kind: 'image', src: '{flag}' }, answer: 'capital', answerText: '{capital} ({name})' },
+      { id: 'flagg', name: 'Hvilket land? (flagg)', gen: 'text', table: 'land', requires: ['flag'], text: 'Hvilket land har dette flagget?', media: { kind: 'image', src: '{flag}' }, answer: 'name' },
+      { id: 'omriss', name: 'Hvilket land? (omriss)', gen: 'text', table: 'land', requires: ['outline'], text: 'Hvilket land har denne formen?', media: { kind: 'image', src: '{outline}' }, answer: 'name' },
+      { id: 'ansikt', name: 'Hvem er dette?', gen: 'text', table: 'personer', text: 'Hvem er dette? (etternavn holder)', media: { kind: 'image', src: '{image}', reveal: 'blur', levels: 5 }, answer: 'name' },
+      { id: 'logo', name: 'Hvilket merke?', gen: 'text', table: 'merker', text: 'Hvilket merke er dette?', media: LOGO('pixelate'), answer: 'name' },
+      { id: 'anagram', name: 'Anagram', gen: 'text', table: 'anagram', text: 'Stokk om bokstavene – det er {kind}:  {mixed}', answer: 'word' },
+    ],
+  });
+
   const bq = (text, [, answer, accept, fakes]) => ({ text, mode: 'bluff', answer, accept, fakes });
   // Bløff er en egen spillvariant (velges på landingssiden): kategoriene har game: 'bloff'
   write('bloff-fakta', {

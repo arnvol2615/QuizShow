@@ -23,6 +23,12 @@
     .foot a { color: var(--text); }
     #msg { margin-top: 1.2rem; min-height: 1.4em; color: var(--gold); text-align: center; }
     #busy { margin-top: 1rem; }
+    .ipbox { margin-top: 1.6rem; background: var(--panel); border-radius: 14px; padding: 1rem 1.3rem; width: min(640px, 100%); line-height: 1.5; }
+    .ipbox.warn { border: 2px solid var(--gold); }
+    .ipbox summary { cursor: pointer; color: var(--muted); }
+    .ipbox .row { display: flex; gap: .6rem; margin-top: .7rem; flex-wrap: wrap; }
+    .ipbox input { flex: 1; min-width: 10em; font-size: 1.05rem; }
+    .ipbox small { color: var(--muted); }
   </style>
 </head>
 <body>
@@ -31,6 +37,7 @@
   <div class="games" id="games"></div>
   <div id="msg"></div>
   <div id="busy" class="hidden"><button class="danger" id="force">Avbryt spillet og bytt</button></div>
+  <div id="ipbox"></div>
   <div class="foot">
     Quizmaster-panel (mobil eller PC): <a id="hostLink" href="/host">/host</a> · Deltakere: skann QR-koden på TV-en<br>
     Du kan komme tilbake hit når som helst for å bytte spill.
@@ -56,6 +63,33 @@ async function load() {
       <span class="go">Start – åpne TV ▶</span>
     </button>`).join('');
   document.querySelectorAll('[data-id]').forEach(b => b.onclick = () => choose(b.dataset.id));
+  showIp(r.ip);
+}
+
+// Adressen i QR-koden. På Chromebook finner ikke serveren riktig adresse selv (Linux kjører i en egen boks),
+// så da må den skrives inn – den huskes til neste gang.
+function showIp(ip) {
+  if (!ip) return;
+  const warn = ip.chromebook && !ip.saved && !ip.fromArg;
+  const form = `
+    <div class="row"><input id="ipIn" placeholder="f.eks. 192.168.1.50" value="${esc(ip.saved || '')}" inputmode="decimal" ${ip.fromArg ? 'disabled' : ''}>
+      <button class="primary" id="ipSave" ${ip.fromArg ? 'disabled' : ''}>Lagre</button>
+      ${ip.saved ? '<button id="ipReset">Finn selv</button>' : ''}</div>
+    <small>${ip.fromArg ? 'Adressen er satt med --ip når serveren ble startet.' : ip.chromebook
+      ? 'Finn adressen under Innstillinger → Nettverk → Wifi → nettverket ditt. Slå også på viderekobling av port ' + (location.port || 80) + ' under Linux-innstillingene.'
+      : 'Windows: skriv <code>ipconfig</code> i terminalen og se etter IPv4-adresse.'}</small>`;
+  $('ipbox').innerHTML = warn
+    ? `<div class="ipbox warn">⚠ <b>Chromebook:</b> mobilene kommer ikke inn via ${esc(ip.detected)}. Skriv inn Chromebookens wifi-adresse, så blir QR-koden riktig:${form}</div>`
+    : `<details class="ipbox"><summary>Mobilene kommer ikke inn? QR-koden bruker <b>${esc(ip.current)}</b> – endre adressen</summary>${form}</details>`;
+  const save = async (value) => {
+    const r = await fetch('/api/ip', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ip: value }) }).then(r => r.json());
+    if (r.error) { $('msg').textContent = '⚠ ' + r.error; return; }
+    $('msg').textContent = '✔ QR-koden bruker nå ' + r.current;
+    load();
+  };
+  if ($('ipSave')) $('ipSave').onclick = () => save($('ipIn').value);
+  if ($('ipIn')) $('ipIn').onkeydown = (e) => { if (e.key === 'Enter') save($('ipIn').value); };
+  if ($('ipReset')) $('ipReset').onclick = () => save('');
 }
 
 async function choose(id, force = false) {

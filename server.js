@@ -107,7 +107,18 @@ app.delete('/api/spotify', (req, res) => {
 });
 // Landingssiden: velg spillvariant (bare med spørsmålsbanken – en fast quizfil går rett til quizmasteren)
 app.get('/', (req, res) => BANK_MODE ? res.sendFile(path.join(__dirname, 'public', 'index.html')) : res.redirect('/host'));
-app.get('/api/games', (req, res) => res.json({ games: GAMES.map(({ id, name, icon, desc }) => ({ id, name, icon, desc })), current: gameId, busy: !['lobby', 'end'].includes(state.phase), port: PORT, hostUrl: `http://${lanAddress()}:${PORT}/host` }));
+app.get('/api/games', (req, res) => res.json({ games: GAMES.map(({ id, name, icon, desc }) => ({ id, name, icon, desc })), current: gameId, busy: !['lobby', 'end'].includes(state.phase), port: PORT, hostUrl: `http://${joinHost()}:${PORT}/host`,
+  ip: { current: joinHost(), detected: detectedIp, saved: savedIp, fromArg: validIp(ipArg), chromebook } }));
+// Lagre adressen mobilene skal bruke (tom = finn selv). Brukes fra startsiden, f.eks. på Chromebook.
+app.post('/api/ip', express.json(), async (req, res) => {
+  const ip = String(req.body?.ip || '').trim();
+  if (ip && !validIp(ip)) return res.json({ error: 'Skriv en IP-adresse som 192.168.1.50' });
+  savedIp = ip || null;
+  try { if (savedIp) fs.writeFileSync(IP_FILE, JSON.stringify({ ip: savedIp })); else fs.rmSync(IP_FILE, { force: true }); } catch { /* ok */ }
+  await updateJoin();
+  broadcast();
+  res.json({ ok: true, current: joinHost() });
+});
 app.post('/api/game', express.json(), (req, res) => {
   const r = switchGame(String(req.body?.id || ''), !!req.body?.force);
   res.status(r.ok ? 200 : 409).json(r);
@@ -126,9 +137,24 @@ function lanAddress() {
   const pick = real.find(x => /^192\.168\./.test(x.address)) || real.find(x => /^(10\.|172\.)/.test(x.address)) || real[0] || c[0];
   return pick ? pick.address : '127.0.0.1';
 }
-const JOIN_URL = `http://${lanAddress()}:${PORT}/play`;
-let joinQr = '';
-QRCode.toDataURL(JOIN_URL, { margin: 1, width: 360 }).then(d => { joinQr = d; });
+// Adressen mobilene skal bruke. Kan overstyres – nødvendig på Chromebook, der Linux kjører i en egen virtuell maskin
+// med intern adresse (100.115.92.x) som mobilene ikke når. Rekkefølge: --ip 192.168.1.50 / QUIZ_IP / lagret i ip.json / funnet selv.
+const IP_FILE = path.join(__dirname, 'ip.json');
+const IPV4 = /^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/;
+const validIp = (s) => { const m = IPV4.exec(String(s || '').trim()); return !!m && m.slice(1).every(n => Number(n) <= 255); };
+const ipArg = (() => { const i = ARGS.indexOf('--ip'); const v = i >= 0 ? ARGS[i + 1] : ARGS.find(a => a.startsWith('--ip='))?.slice(5); return v || process.env.QUIZ_IP || null; })();
+if (ipArg && !validIp(ipArg)) console.log(`  ⚠ Ugyldig IP-adresse «${ipArg}» – bruker den som blir funnet automatisk`);
+let savedIp = null;
+try { const s = JSON.parse(fs.readFileSync(IP_FILE, 'utf8')).ip; if (validIp(s)) savedIp = s; } catch { /* ingen lagret adresse */ }
+const detectedIp = lanAddress();
+const chromebook = /^100\.115\.92\./.test(detectedIp);   // Linux på ChromeOS (Crostini)
+const joinHost = () => (validIp(ipArg) ? ipArg : null) || savedIp || detectedIp;
+let JOIN_URL = '', joinQr = '';
+function updateJoin() {
+  JOIN_URL = `http://${joinHost()}:${PORT}/play`;
+  return QRCode.toDataURL(JOIN_URL, { margin: 1, width: 360 }).then(d => { joinQr = d; });
+}
+updateJoin();
 
 // ---------- Quiz ----------
 const asArray = (p, fallback) => Array.isArray(p) ? p.map(Number) : (p != null ? [Number(p)] : fallback);
@@ -440,7 +466,7 @@ function publicState(forTv) {
     autopilot: !!quiz.auto, autoNextAt: state.autoNextAt, waitingMedia: state.waitingMedia, playlistInfo: state.playlistInfo,
     bankMode: BANK_MODE, categories: BANK_MODE ? categoriesCache : null,
     game: BANK_MODE ? { id: game().id, name: game().name, icon: game().icon, tagline: game().tagline || '', unit: game().unit || 'kategori' } : null,
-    hostUrl: `http://${lanAddress()}:${PORT}/host`, setup: state.setup, building: state.building,
+    hostUrl: `http://${joinHost()}:${PORT}/host`, setup: state.setup, building: state.building,
     leader: quiz.auto ? leaderId() : null,
     question: null,
   };
@@ -1063,6 +1089,8 @@ server.listen(PORT, () => {
   console.log(`\n  Partyquiz kjører! (${BANK_MODE ? `spørsmålsbank – ${game().name}` : path.basename(QUIZ_FILE)}${!BANK_MODE && quiz.auto ? ' – autopilot, ingen quizmaster' : ''})\n`);
   if (BANK_MODE) console.log(`  Start her (velg spill, på PC-en):  http://localhost:${PORT}/`);
   console.log(`  TV (åpne på PC-en, koble til TV):  http://localhost:${PORT}/tv`);
-  console.log(`  Quizmaster (PC eller mobil):       http://${lanAddress()}:${PORT}/host`);
+  console.log(`  Quizmaster (PC eller mobil):       http://${joinHost()}:${PORT}/host`);
   console.log(`  Deltakere (QR-kode vises på TV):   ${JOIN_URL}\n`);
+  if (chromebook && joinHost() === detectedIp) console.log(`  ⚠ Chromebook: mobilene når ikke ${detectedIp}. Skriv inn Chromebookens wifi-adresse på startsiden,
+    eller start med:  npm start -- --ip 192.168.x.x   (og slå på viderekobling av port ${PORT} under Linux-innstillingene)\n`);
 });

@@ -40,6 +40,20 @@ Første gang spør TV-siden om Spotify – trykk **«Fortsett uten Spotify»** h
 **7. Bli med**
 Lagene skanner QR-koden på TV-en med mobilkameraet og skriver et lagnavn. Ferdig! 🎉
 
+### Chromebook
+
+1. Slå på Linux: Innstillinger → Om ChromeOS → Utviklere → **Linux-utviklingsmiljø**.
+2. I Linux-terminalen: `sudo apt update && sudo apt install -y curl git`, deretter
+   `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/master/install.sh | bash`, lukk og åpne terminalen, og `nvm install --lts`.
+3. Hent quizen med `git clone https://github.com/arnvol2615/QuizShow.git` (eller flytt den utpakkede ZIP-mappa til **Linux-filer** i Filer-appen),
+   gå inn i mappa med `cd` og kjør `npm install` og `npm start`.
+4. Innstillinger → Linux → **Viderekobling av porter**: legg til port **8080** og slå den på – ellers når ikke mobilene fram.
+5. Åpne `http://localhost:8080/`. Linux på Chromebook kjører i en egen boks med en intern adresse, så startsiden ber deg
+   skrive inn Chromebookens wifi-adresse (Innstillinger → Nettverk → Wifi → nettverket ditt). Den huskes til neste gang.
+   Alternativt: `npm start -- --ip 192.168.1.50`.
+
+Bare USB-C? En USB-C-til-HDMI-overgang virker på de fleste Chromebooker.
+
 ### Spotify (valgfritt – bare for musikkspørsmål)
 
 Krever Spotify **Premium**. Uten Spotify virker alt annet (YouTube, bilder, Bløff …) – musikkspørsmålene hoppes bare over.
@@ -57,7 +71,7 @@ må du logge inn på nytt. Samme app og Client ID kan brukes på flere PC-er.
 | Problem | Løsning |
 |---|---|
 | `npm` er ukjent kommando | Node.js er ikke installert – eller terminalen ble åpnet før installasjonen. Lukk terminalen og åpne en ny. |
-| Mobilene får ikke opp siden | Sjekk at mobilene er på samme wifi som PC-en (ikke gjestenett eller mobildata). Tillat Node.js i brannmuren: Windows-søk → «Tillat en app gjennom Windows-brannmuren» → kryss av for Node.js under *Privat*. Sjekk at wifi-nettverket er satt til *Privat* i Windows. |
+| Mobilene får ikke opp siden | Sjekk at adressen under QR-koden er PC-ens wifi-adresse – den kan endres nederst på startsiden. Sjekk at mobilene er på samme wifi som PC-en (ikke gjestenett eller mobildata). Tillat Node.js i brannmuren: Windows-søk → «Tillat en app gjennom Windows-brannmuren» → kryss av for Node.js under *Privat*. Sjekk at wifi-nettverket er satt til *Privat* i Windows. |
 | «Port 8080 er i bruk» / `EADDRINUSE` | Quizen kjører allerede i et annet terminalvindu – lukk det, eller bruk det som kjører. |
 | YouTube-videoer vil ikke spille | Åpne TV-siden via `http://localhost:8080/` (ikke IP-adressen). |
 | Ingen lyd fra musikk | Logg inn med Spotify Premium på TV-siden, og klikk én gang på TV-siden (nettleseren krever et klikk før lyd). |

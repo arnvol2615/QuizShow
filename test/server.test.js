@@ -1,0 +1,325 @@
+// Integrasjonstest: starter en ekte server med en liten testquiz og spiller den med quizmaster og mobiler (Socket.IO).
+// Bruker en midlertidig datamappe, så played.json, ip.json og Spotify-innloggingen ikke røres.
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const { spawn } = require('child_process');
+const fs = require('fs');
+const os = require('os');
+const net = require('net');
+const path = require('path');
+const { io } = require('socket.io-client');
+
+const ROOT = path.join(__dirname, '..');
+const DATA = fs.mkdtempSync(path.join(os.tmpdir(), 'partyquiz-server-'));
+const QUIZ = path.join(DATA, 'testquiz.json');
+fs.writeFileSync(QUIZ, JSON.stringify({
+  title: 'Testquiz',
+  rounds: [{
+    name: 'Runde 1',
+    questions: [
+      { text: 'Hovedstaden i Norge?', mode: 'text', answer: 'Oslo', deny: ['Oslofjorden'] },
+      { text: 'Hva er 2 + 2?', choices: ['3', '4', '5'], correct: 1 },
+      { text: 'Gjett tallet', mode: 'number', answer: 100 },
+      { text: 'Sorter etter verdi', items: [{ text: 'A', value: 3 }, { text: 'B', value: 1 }, { text: 'C', value: 2 }] },
+    ],
+  }],
+}));
+
+const freePort = () => new Promise((res) => { const s = net.createServer().listen(0, () => { const p = s.address().port; s.close(() => res(p)); }); });
+
+function startServer(port, extraEnv = {}, args = [QUIZ]) {
+  const child = spawn(process.execPath, ['server.js', ...args], {
+    cwd: ROOT, env: { ...process.env, PORT: String(port), QUIZ_DATA_DIR: DATA, PUBLIC_HOST: '', QUIZ_IP: '', ...extraEnv },
+  });
+  let out = '';
+  child.stdout.on('data', d => { out += d; });
+  child.stderr.on('data', d => { out += d; });
+  child.output = () => out;
+  child.ready = new Promise((res, rej) => {
+    const t = setTimeout(() => rej(new Error('serveren startet ikke:\n' + out)), 15000);
+    child.stdout.on('data', () => { if (out.includes('Deltakere')) { clearTimeout(t); res(); } });
+    child.on('exit', (code) => { clearTimeout(t); rej(new Error(`serveren avsluttet (${code}):\n${out}`)); });
+  });
+  return child;
+}
+
+let port, server, url;
+const sockets = [];
+function connect(role) {
+  const s = io(url, { query: { role }, transports: ['websocket'], forceNew: true, reconnection: false });
+  s.last = null;
+  s.on(role === 'host' ? 'hostState' : 'state', (st) => { s.last = st; });
+  sockets.push(s);
+  return new Promise((res, rej) => { s.once('connect', () => res(s)); s.once('connect_error', rej); });
+}
+// Sender og venter på svar (ack) fra serveren
+const call = (s, ev, ...args) => new Promise((res, rej) => {
+  const t = setTimeout(() => rej(new Error(`ingen svar på «${ev}»`)), 3000);
+  s.emit(ev, ...args, (r) => { clearTimeout(t); res(r); });
+});
+// Venter til siste tilstand oppfyller et krav
+const until = (s, pred, what = 'tilstand') => new Promise((res, rej) => {
+  if (s.last && pred(s.last)) return res(s.last);
+  const t = setTimeout(() => rej(new Error(`ventet forgjeves på ${what}: ${JSON.stringify(s.last && { phase: s.last.phase, qIndex: s.last.qIndex, teams: s.last.teams })}`)), 3000);
+  const on = (st) => { if (pred(st)) { clearTimeout(t); s.off('state', on); s.off('hostState', on); res(st); } };
+  s.on('state', on); s.on('hostState', on);
+});
+const pause = (ms) => new Promise(r => setTimeout(r, ms));
+const team = (st, name) => st.teams.find(t => t.name === name);
+// Serveren lever og svarer fortsatt
+async function alive() {
+  const r = await fetch(url + '/api/games').then(r => r.json());
+  assert.equal(r.port, port);
+  assert.equal(server.exitCode, null, 'serveren har stoppet');
+}
+
+test.before(async () => {
+  port = await freePort();
+  url = `http://127.0.0.1:${port}`;
+  server = startServer(port);
+  await server.ready;
+});
+test.after(() => {
+  for (const s of sockets) s.close();
+  server?.kill();
+  fs.rmSync(DATA, { recursive: true, force: true });
+});
+
+test('mobil blir med som lag og vises i lista', async () => {
+  const p = await connect('player');
+  const r = await call(p, 'join', { name: '  Løvene  ' });
+  assert.equal(r.name, 'Løvene');
+  assert.ok(r.teamId);
+  const st = await until(p, s => team(s, 'Løvene'), 'laget i lista');
+  assert.equal(team(st, 'Løvene').connected, true);
+  p.close();
+});
+
+test('tomt lagnavn avvises', async () => {
+  const p = await connect('player');
+  assert.ok((await call(p, 'join', { name: '   ' })).error);
+  p.close();
+});
+
+test('samme lagnavn (store/små bokstaver) gir samme lag', async () => {
+  const a = await connect('player'), b = await connect('player');
+  const ra = await call(a, 'join', { name: 'Tigrene' });
+  const rb = await call(b, 'join', { name: 'TIGRENE' });
+  assert.equal(ra.teamId, rb.teamId);
+  a.close(); b.close();
+});
+
+test('rare meldinger fra en mobil stopper ikke serveren', async () => {
+  const p = await connect('player');
+  p.emit('join', null);
+  p.emit('join');
+  p.emit('join', 'tekst', 'ikke en funksjon');
+  p.emit('join', { name: { toString: null } });
+  p.emit('answer', { a: 1 }, 42);
+  p.emit('answer');
+  p.emit('joker', 'x');
+  p.emit('removeTeam', { evil: true });
+  p.emit('setup', null);
+  p.emit('giveLeader', undefined);
+  p.emit('leave', 1, 2, 3);
+  p.emit('finnes-ikke', 1);
+  await pause(300);
+  await alive();
+  const r = await call(p, 'join', { name: 'Etter kaoset' });
+  assert.equal(r.name, 'Etter kaoset');
+  p.close();
+});
+
+test('svar før man har blitt med avvises', async () => {
+  const p = await connect('player');
+  assert.ok((await call(p, 'answer', 'Oslo')).error);
+  p.close();
+});
+
+test('«Bytt lag» fjerner laget – men ikke hvis en annen mobil fortsatt er med', async () => {
+  const a = await connect('player'), b = await connect('player');
+  await call(a, 'join', { name: 'Ørnene' });
+  a.emit('leave');
+  await until(a, s => !team(s, 'Ørnene'), 'at Ørnene forsvant');
+
+  await call(a, 'join', { name: 'Ulvene' });
+  await call(b, 'join', { name: 'Ulvene' });
+  a.emit('leave');
+  await pause(200);
+  assert.ok(team(b.last, 'Ulvene'), 'Ulvene skal finnes så lenge b er med');
+  b.emit('leave');
+  await until(b, s => !team(s, 'Ulvene'), 'at Ulvene forsvant');
+  a.close(); b.close();
+});
+
+test('en hel runde med quizmaster: skrivesvar, flervalg, tall og sortering gir riktige poeng', async () => {
+  const host = await connect('host');
+  await until(host, s => s.questions?.length === 4, 'hostState');
+  // Rydd bort lag fra tidligere tester
+  for (const t of host.last.teams) host.emit('removeTeam', t.id);
+  await until(host, s => s.teams.length === 0, 'tom lagliste');
+
+  const p1 = await connect('player'), p2 = await connect('player');
+  await call(p1, 'join', { name: 'Lag 1' });
+  await call(p2, 'join', { name: 'Lag 2' });
+
+  // Spørsmål 1: skrivesvar (rundens første → rundeintro først)
+  host.emit('load', 0);
+  await until(host, s => s.phase === 'roundIntro' && s.qIndex === 0, 'rundeintro');
+  host.emit('startRound');
+  await until(host, s => s.phase === 'question', 'spørsmål 1');
+  assert.deepEqual(await call(p1, 'answer', 'Olso'), { ok: true });            // skrivefeil – godtas
+  assert.deepEqual(await call(p2, 'answer', 'Oslofjorden'), { ok: true });     // feil (deny)
+  assert.ok((await call(p2, 'answer', '   ')).error, 'tomt svar avvises');
+  host.emit('closeAnswers');
+  host.emit('reveal');
+  let st = await until(host, s => s.phase === 'reveal', 'fasit 1');
+  assert.equal(team(st, 'Lag 1').score, 2);
+  assert.equal(team(st, 'Lag 2').score, 0);
+
+  // Spørsmål 2: flervalg – ugyldig indeks ignoreres, riktig gir poeng + fartsbonus til den første
+  host.emit('next');
+  await until(host, s => s.phase === 'question' && s.qIndex === 1, 'spørsmål 2');
+  p1.emit('answer', 99);
+  p1.emit('answer', -1);
+  await pause(100);
+  assert.equal(host.last.answeredBy.length, 0, 'ugyldige flervalg skal ikke registreres');
+  await call(p1, 'answer', 1);
+  await pause(20);
+  await call(p2, 'answer', 1);
+  host.emit('reveal');
+  st = await until(host, s => s.phase === 'reveal' && s.qIndex === 1, 'fasit 2');
+  assert.equal(team(st, 'Lag 1').score, 2 + 3);   // 2 + fartsbonus
+  assert.equal(team(st, 'Lag 2').score, 2);
+
+  // Spørsmål 3: tall – nærmest vinner, tomt og tekst avvises
+  host.emit('next');
+  await until(host, s => s.phase === 'question' && s.qIndex === 2, 'spørsmål 3');
+  assert.ok((await call(p1, 'answer', '')).error, 'tomt tall avvises');
+  assert.ok((await call(p1, 'answer', 'hundre')).error, 'tekst avvises');
+  await call(p1, 'answer', '1 00');     // mellomrom fjernes → 100 (eksakt: +1)
+  await call(p2, 'answer', '90,5');
+  host.emit('reveal');
+  st = await until(host, s => s.phase === 'reveal' && s.qIndex === 2, 'fasit 3');
+  assert.equal(team(st, 'Lag 1').score, 5 + 3);
+  assert.equal(team(st, 'Lag 2').score, 2);
+
+  // Spørsmål 4: sortering – desimaltall og duplikater avvises (krasjet tidligere poengberegningen)
+  host.emit('next');
+  await until(host, s => s.phase === 'question' && s.qIndex === 3, 'spørsmål 4');
+  assert.ok((await call(p1, 'answer', [0.5, 1, 2])).error);
+  assert.ok((await call(p1, 'answer', [0, 0, 1])).error);
+  assert.ok((await call(p1, 'answer', [0, 1])).error);
+  assert.deepEqual(await call(p1, 'answer', [1, 2, 0]), { ok: true });   // B(1) C(2) A(3) – helt riktig
+  assert.deepEqual(await call(p2, 'answer', ['0', '2', '1']), { ok: true }); // helt feil
+  host.emit('reveal');
+  st = await until(host, s => s.phase === 'reveal' && s.qIndex === 3, 'fasit 4');
+  assert.equal(team(st, 'Lag 1').score, 8 + 3);
+  assert.equal(team(st, 'Lag 2').score, 2);
+
+  // Etter siste spørsmål: slutt
+  host.emit('next');
+  await until(host, s => s.phase === 'end', 'slutt');
+  await alive();
+  p1.close(); p2.close(); host.close();
+});
+
+test('rare kommandoer fra quizmaster ødelegger ikke tilstanden', async () => {
+  const host = await connect('host');
+  await until(host, s => s.questions, 'hostState');
+  const before = host.last.qIndex;
+  host.emit('load', 'abc');
+  host.emit('load', 999.5);
+  host.emit('load', -3);
+  host.emit('load', null);
+  host.emit('score', null);
+  host.emit('score', { teamId: 'finnes-ikke', delta: 5 });
+  host.emit('override', null);
+  host.emit('playStep', 'x');
+  host.emit('judge');
+  await pause(300);
+  await alive();
+  const st = await until(host, s => s, 'hostState');
+  assert.equal(st.qIndex, before, 'qIndex skal ikke endres av ugyldig load');
+  assert.ok(Number.isInteger(st.qIndex));
+
+  // Poeng: uendelig og tekst ignoreres
+  const p = await connect('player');
+  const { teamId } = await call(p, 'join', { name: 'Poenglaget' });
+  host.emit('score', { teamId, delta: 'Infinity' });
+  host.emit('score', { teamId, delta: 'mye' });
+  host.emit('score', { teamId, delta: 3 });
+  const s2 = await until(host, s => team(s, 'Poenglaget')?.score === 3, 'poeng 3');
+  assert.ok(Number.isFinite(team(s2, 'Poenglaget').score));
+  p.close(); host.close();
+});
+
+test('svært langt skrivesvar avkortes og serveren svarer fortsatt', async () => {
+  const host = await connect('host');
+  await until(host, s => s.questions, 'hostState');
+  const p = await connect('player');
+  await call(p, 'join', { name: 'Langt svar' });
+  host.emit('load', 0);
+  host.emit('startRound');
+  await until(host, s => s.qIndex === 0 && s.phase === 'question', 'spørsmål 1');
+  const t = Date.now();
+  assert.deepEqual(await call(p, 'answer', 'x'.repeat(500_000)), { ok: true });
+  assert.ok(Date.now() - t < 2000);
+  const st = await until(host, s => Object.values(s.hostAnswers || {}).length, 'svaret');
+  const v = Object.values(st.hostAnswers)[0].value;
+  assert.ok(v.length <= 80, `lagret ${v.length} tegn`);
+  await alive();
+  p.close(); host.close();
+});
+
+test('/api/ip: ugyldig avvises, gyldig lagres (også IPv6) og havner i QR-adressen', async () => {
+  const post = (ip) => fetch(url + '/api/ip', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ip }) }).then(r => r.json());
+  assert.ok((await post('999.1.1.1')).error);
+  assert.ok((await post('ikke en ip')).error);
+  assert.equal((await post('192.168.50.7')).current, '192.168.50.7');
+  assert.deepEqual(JSON.parse(fs.readFileSync(path.join(DATA, 'ip.json'), 'utf8')), { ip: '192.168.50.7', v: 2 });
+  let g = await fetch(url + '/api/games').then(r => r.json());
+  assert.equal(g.hostUrl, `http://192.168.50.7:${port}/host`);
+
+  assert.equal((await post('[2a01::5]')).current, '2a01::5');
+  g = await fetch(url + '/api/games').then(r => r.json());
+  assert.equal(g.hostUrl, `http://[2a01::5]:${port}/host`);
+
+  await post('');   // «Finn selv»
+  assert.equal(fs.existsSync(path.join(DATA, 'ip.json')), false);
+});
+
+test('PUBLIC_HOST styrer adressen i utskrift og QR-kode', async () => {
+  const p2 = await freePort();
+  const s = startServer(p2, { PUBLIC_HOST: 'quiz.local' });
+  try {
+    await s.ready;
+    assert.match(s.output(), new RegExp(`http://quiz\\.local:${p2}/play`));
+    const g = await fetch(`http://127.0.0.1:${p2}/api/games`).then(r => r.json());
+    assert.equal(g.ip.current, 'quiz.local');
+  } finally { s.kill(); }
+});
+
+test('opptatt port gir en forståelig melding i stedet for en lang feilmelding', { timeout: 15000 }, async () => {
+  const s = startServer(port);   // samme port som hovedserveren
+  s.ready.catch(() => {});        // den skal ikke starte
+  const code = await Promise.race([new Promise((res) => s.on('exit', res)), pause(10000).then(() => { s.kill(); return 'startet likevel'; })]);
+  assert.equal(code, 1);
+  assert.match(s.output(), /Port \d+ er allerede i bruk/);
+  assert.doesNotMatch(s.output(), /at Server\.setupListenHandle/);
+});
+
+test('vanlig oppstart med spørsmålsbanken: tre spillvarianter og kategorier', { timeout: 20000 }, async () => {
+  const p = await freePort();
+  const s = startServer(p, {}, []);
+  try {
+    await s.ready;
+    const g = await fetch(`http://127.0.0.1:${p}/api/games`).then(r => r.json());
+    assert.deepEqual(g.games.map(x => x.id), ['host', 'auto', 'bloff']);
+    const tv = io(`http://127.0.0.1:${p}`, { query: { role: 'tv' }, transports: ['websocket'], forceNew: true, reconnection: false });
+    sockets.push(tv);
+    const st = await new Promise((res) => tv.once('state', res));
+    assert.equal(st.bankMode, true);
+    assert.ok(st.categories.length >= 10, `bare ${st.categories.length} kategorier`);
+  } finally { s.kill(); }
+});

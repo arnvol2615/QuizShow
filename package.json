@@ -10,12 +10,16 @@
     "bloff": "node server.js --bloff",
     "fast": "node server.js quiz.json",
     "fast-auto": "node server.js quiz-auto.json",
-    "quiz": "node server.js"
+    "quiz": "node server.js",
+    "test": "node --test --test-timeout=120000"
   },
   "dependencies": {
     "express": "^4.21.2",
     "leaflet": "^1.9.4",
     "qrcode": "^1.5.4",
     "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "socket.io-client": "^4.8.1"
   }
 }

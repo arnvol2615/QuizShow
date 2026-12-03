@@ -1,0 +1,105 @@
+// Spørsmålsbanken: alle kategorier kan lages, og hvert spørsmål er gyldig (fasit finnes, alternativer gir mening,
+// skrivesvar godtar sin egen fasit, bilder finnes). Historikk skrives til en midlertidig mappe – ikke played.json.
+const test = require('node:test');
+const assert = require('node:assert/strict');
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+
+process.env.QUIZ_DATA_DIR = fs.mkdtempSync(path.join(os.tmpdir(), 'partyquiz-bank-'));
+const bank = require('../bank');
+const { norm, autoCorrectText, validOrder } = require('../lib/answer');
+
+const PUBLIC = path.join(__dirname, '..', 'public');
+const cats = bank.loadBank();
+const offline = (c) => !(c.variants || []).every(v => v.gen === 'spotify' || v.spotify);
+
+test('alle filer i bank/ er gyldig JSON med id, navn og varianter', () => {
+  const files = fs.readdirSync(path.join(__dirname, '..', 'bank')).filter(f => f.endsWith('.json'));
+  assert.equal(cats.length, files.length, 'en fil kunne ikke leses');
+  const ids = new Set();
+  for (const c of cats) {
+    assert.ok(c.id && c.name, `${c.file}: mangler id/navn`);
+    assert.ok(!ids.has(c.id), `${c.file}: id «${c.id}» brukes to ganger`); ids.add(c.id);
+    assert.ok(Array.isArray(c.variants) && c.variants.length, `${c.file}: ingen varianter`);
+  }
+});
+
+test('categoryList: alle spillvarianter har kategorier', () => {
+  for (const [auto, game] of [[false, 'quiz'], [true, 'quiz'], [true, 'bloff']]) {
+    const list = bank.categoryList(auto, game);
+    assert.ok(list.length > 0, `${game} (auto=${auto})`);
+    for (const c of list) assert.ok(c.variants.length, c.id);
+  }
+});
+
+// Lokale bilder (/img/…) må finnes – ellers blir det et tomt bilde på TV-en
+function checkMedia(where, media) {
+  for (const m of [media, ...(media?.parts || [])]) {
+    const src = m?.src;
+    if (typeof src === 'string' && src.startsWith('/')) {
+      assert.ok(fs.existsSync(path.join(PUBLIC, decodeURIComponent(src.split('?')[0]))), `${where}: mangler fil ${src}`);
+    }
+  }
+}
+
+function checkQuestion(where, q, auto) {
+  assert.ok(q.text || q.media, `${where}: verken tekst eller media`);
+  checkMedia(where, q.media);
+  const mode = q.mode || (q.items ? 'order' : q.choices ? 'choice' : 'other');
+  if (q.choices) {
+    assert.ok(Array.isArray(q.choices) && q.choices.length >= 2, `${where}: for få alternativer`);
+    assert.ok(Number.isInteger(q.correct) && q.correct >= 0 && q.correct < q.choices.length, `${where}: correct utenfor alternativene`);
+    const keys = q.choices.map(c => norm(c));
+    assert.equal(new Set(keys).size, keys.length, `${where}: like alternativer ${JSON.stringify(q.choices)}`);
+  }
+  if (mode === 'text') {
+    const a = norm(q.answer);
+    assert.ok(a.length >= 2 || /^[0-9]$/.test(a), `${where}: fasit «${q.answer}» er én bokstav (å blir a)`);
+    assert.ok(autoCorrectText(q, q.answer), `${where}: fasit «${q.answer}» godtas ikke av seg selv (deny: ${JSON.stringify(q.deny)})`);
+    for (const alt of q.accept || []) if (norm(alt)) assert.ok(autoCorrectText(q, alt), `${where}: alternativ «${alt}» for «${q.answer}» godtas ikke`);
+  }
+  if (mode === 'number') assert.ok(Number.isFinite(Number(q.answer)), `${where}: tallfasit «${q.answer}»`);
+  if (mode === 'map') assert.ok(Array.isArray(q.location) && q.location.length === 2 && q.location.every(Number.isFinite), `${where}: mangler sted`);
+  if (mode === 'order') {
+    assert.ok(Array.isArray(q.items) && q.items.length >= 2, `${where}: for få elementer`);
+    assert.ok(q.items.every(x => x.text && Number.isFinite(x.value)), `${where}: element uten tekst/verdi`);
+    assert.ok(validOrder(q.items.map((_, i) => i), q.items.length));
+  }
+  if (mode === 'bluff') assert.ok(q.answer, `${where}: bløff uten sannhet`);
+  if (auto && q.mode === 'choice') assert.ok(q.choices, `${where}: autopilot trenger alternativer`);
+}
+
+for (const cat of cats.filter(offline)) {
+  for (const auto of [false, true]) {
+    if (!(cat.variants || []).some(v => auto ? v.auto !== false : v.host !== false)) continue;
+    test(`${cat.id} (${auto ? 'uten' : 'med'} quizmaster): spørsmålene er gyldige`, async () => {
+      // Flere omganger, så historikken skyver fram nye spørsmål hver gang og vi ser mesteparten av banken
+      let seen = 0;
+      for (let round = 0; round < 4; round++) {
+        const { rounds } = await bank.makeRounds({ cats: [cat.id], total: 200 }, { auto, spotifyOk: false });
+        for (const r of rounds) for (const q of r.questions) { checkQuestion(`${cat.id}/${q.variant || '?'} «${String(q.text).slice(0, 50)}»`, q, auto); seen++; }
+      }
+      assert.ok(seen > 0, 'ingen spørsmål ble laget');
+    });
+  }
+}
+
+test('makeRounds: perRound og total respekteres, ingen duplikater i ett spill', async () => {
+  const ids = cats.filter(offline).filter(c => (c.game || 'quiz') === 'quiz').slice(0, 3).map(c => c.id);
+  const per = await bank.makeRounds({ cats: ids, perRound: 4 }, { auto: true, spotifyOk: false });
+  assert.equal(per.rounds.length, ids.length);
+  for (const r of per.rounds) assert.ok(r.questions.length <= 4);
+  const tot = await bank.makeRounds({ cats: ids, total: 9 }, { auto: true, spotifyOk: false });
+  const all = tot.rounds.flatMap(r => r.questions);
+  assert.equal(all.length, 9);
+  const keys = all.map(q => q.text + '|' + JSON.stringify(q.media || null) + '|' + q.answer + '|' + JSON.stringify(q.choices));
+  assert.equal(new Set(keys).size, keys.length, 'samme spørsmål to ganger');
+});
+
+test('makeRounds: ukjente kategorier og rare tall krasjer ikke', async () => {
+  const r = await bank.makeRounds({ cats: ['finnes-ikke'], perRound: 'mange' }, { auto: true, spotifyOk: false });
+  assert.deepEqual(r.rounds, []);
+  const r2 = await bank.makeRounds({ cats: [cats.find(offline).id], perRound: -5 }, { auto: false, spotifyOk: false });
+  assert.ok(r2.rounds[0].questions.length >= 1);
+});

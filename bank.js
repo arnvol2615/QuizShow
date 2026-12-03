@@ -15,7 +15,7 @@ const fs = require('fs');
 const path = require('path');
 
 const BANK_DIR = path.join(__dirname, 'bank');
-const HISTORY_FILE = path.join(__dirname, 'played.json');
+const HISTORY_FILE = path.join(process.env.QUIZ_DATA_DIR || __dirname, 'played.json');   // testene bruker egen mappe
 
 function loadBank() {
   const cats = [];

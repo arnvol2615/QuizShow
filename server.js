@@ -5,14 +5,17 @@
 const express = require('express');
 const http = require('http');
 const os = require('os');
-const net = require('net');
 const fs = require('fs');
 const path = require('path');
 const QRCode = require('qrcode');
+const { norm, autoCorrectText, haversine, orderFrac, validOrder, MAX_ANSWER } = require('./lib/answer');
+const addr = require('./lib/address');
 const { Server } = require('socket.io');
 
 // 8080: Windows-brannmuren på denne PC-en slipper allerede Node.js gjennom på 8080–8082 (private nettverk)
 const PORT = Number(process.env.PORT) || 8080;
+// Hvor lokale filer lagres (Spotify-innlogging, lagret IP, historikk). Testene bruker en egen mappe.
+const DATA_DIR = process.env.QUIZ_DATA_DIR || __dirname;
 // Modus:
 //   node server.js            – spørsmålsbanken (bank/*.json). Spillvarianten velges på landingssiden (http://localhost:8080/)
 //   node server.js --auto     – samme, men starter med «Quiz uten quizmaster» valgt
@@ -52,7 +55,7 @@ app.use('/leaflet', express.static(path.join(__dirname, 'node_modules', 'leaflet
 // Spotify krever redirect til 127.0.0.1, mens YouTube blokkerer mange videoer på IP-adresser
 // og bare godtar "localhost". TV-siden kjører derfor på localhost og henter innloggingen her.
 // Kun tilgjengelig fra PC-en selv (ikke fra andre enheter på nettet).
-const TOKEN_FILE = path.join(__dirname, 'spotify-token.json');
+const TOKEN_FILE = path.join(DATA_DIR, 'spotify-token.json');
 let spotifyAuth = null;
 try { spotifyAuth = JSON.parse(fs.readFileSync(TOKEN_FILE, 'utf8')); } catch { /* ingen lagret innlogging */ }
 const isLoopback = (req) => ['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(req.socket.remoteAddress);
@@ -113,8 +116,8 @@ app.get('/api/games', (req, res) => res.json({ games: GAMES.map(({ id, name, ico
 // Lagre adressen mobilene skal bruke (tom = finn selv). Brukes fra startsiden, f.eks. på Chromebook.
 app.post('/api/ip', express.json(), async (req, res) => {
   const ip = String(req.body?.ip || '').trim();
-  if (ip && !validIp(ip)) return res.json({ error: 'Skriv en IP-adresse som 192.168.1.50' });
-  savedIp = unbracket(ip) || null; savedNew = !!savedIp;
+  if (ip && !addr.validIp(ip)) return res.json({ error: 'Skriv en IP-adresse som 192.168.1.50' });
+  savedIp = addr.unbracket(ip) || null; savedNew = !!savedIp;
   try { if (savedIp) fs.writeFileSync(IP_FILE, JSON.stringify({ ip: savedIp, v: 2 })); else fs.rmSync(IP_FILE, { force: true }); } catch { /* ok */ }
   await updateJoin();
   broadcast();
@@ -137,41 +140,20 @@ function dropTeam(teamId) {
 }
 
 // ---------- Nettverk / QR ----------
-function lanAddress() {
-  const c = [];
-  for (const [name, list] of Object.entries(os.networkInterfaces())) {
-    for (const a of list || []) if (a.family === 'IPv4' && !a.internal) c.push({ name, address: a.address });
-  }
-  const real = c.filter(x => !/vEthernet|VirtualBox|VMware|WSL|Hyper-V/i.test(x.name));
-  const pick = real.find(x => /^192\.168\./.test(x.address)) || real.find(x => /^(10\.|172\.)/.test(x.address)) || real[0] || c[0];
-  return pick ? pick.address : '127.0.0.1';
-}
-// Første globale IPv6-adresse (2000::/3 – ikke intern, ikke fe80::). Foretrekker den faste (…ff:fe…) framfor midlertidige.
-function globalIPv6() {
-  const c = [];
-  for (const list of Object.values(os.networkInterfaces())) {
-    for (const a of list || []) if ((a.family === 'IPv6' || a.family === 6) && !a.internal && /^[23]/i.test(a.address)) c.push(a.address);
-  }
-  return c.find(a => /ff:fe/i.test(a)) || c[0] || null;
-}
 // Adressen mobilene skal bruke. Kan overstyres – nødvendig på Chromebook, der Linux kjører i en egen virtuell maskin
 // med intern adresse (100.115.92.x) som mobilene ikke når, og der viderekobling av IPv4-porter ofte svikter.
-// Rekkefølge: PUBLIC_HOST / --ip / QUIZ_IP → lagret på startsiden → (Chromebook: global IPv6) → IPv4 funnet selv.
-// (ip.json fra før IPv6-støtten – uten v: 2 – brukes bare når det ikke finnes noen IPv6-adresse.)
-const IP_FILE = path.join(__dirname, 'ip.json');
-const unbracket = (s) => String(s || '').trim().replace(/^\[(.*)\]$/, '$1');
-const validIp = (s) => net.isIP(unbracket(s)) !== 0;
-const ipArg = (() => { const i = ARGS.indexOf('--ip'); const v = i >= 0 ? ARGS[i + 1] : ARGS.find(a => a.startsWith('--ip='))?.slice(5); return v || process.env.QUIZ_IP || null; })();
-if (ipArg && !validIp(ipArg)) console.log(`  ⚠ Ugyldig IP-adresse «${ipArg}» – bruker den som blir funnet automatisk`);
-const publicHost = unbracket(process.env.PUBLIC_HOST) || (validIp(ipArg) ? unbracket(ipArg) : null);   // PUBLIC_HOST kan også være et vertsnavn
+// Rekkefølge: se chooseHost() i lib/address.js. (ip.json uten v: 2 er fra før IPv6-støtten og går etter IPv6.)
+const IP_FILE = path.join(DATA_DIR, 'ip.json');
+const ipArg = addr.ipFromArgs(ARGS) || process.env.QUIZ_IP || null;
+if (ipArg && !addr.validIp(ipArg)) console.log(`  ⚠ Ugyldig IP-adresse «${ipArg}» – bruker den som blir funnet automatisk`);
+const publicHost = addr.unbracket(process.env.PUBLIC_HOST) || (addr.validIp(ipArg) ? addr.unbracket(ipArg) : null);   // PUBLIC_HOST kan også være et vertsnavn
 let savedIp = null, savedNew = false;
-try { const j = JSON.parse(fs.readFileSync(IP_FILE, 'utf8')); if (validIp(j.ip)) { savedIp = unbracket(j.ip); savedNew = j.v === 2; } } catch { /* ingen lagret adresse */ }
-const detectedIp = lanAddress();
-const chromebook = /^100\.115\.92\./.test(detectedIp);   // Linux på ChromeOS (Crostini)
-const ipv6 = chromebook ? globalIPv6() : null;
-const joinHost = () => publicHost || (savedNew && savedIp) || ipv6 || savedIp || detectedIp;
-// Felles: den offentlige adressen til en side (IPv6 i hakeparenteser).
-const publicUrl = (page) => { const h = joinHost(); return `http://${net.isIPv6(h) ? `[${h}]` : h}:${PORT}${page}`; };
+try { const j = JSON.parse(fs.readFileSync(IP_FILE, 'utf8')); if (addr.validIp(j.ip)) { savedIp = addr.unbracket(j.ip); savedNew = j.v === 2; } } catch { /* ingen lagret adresse */ }
+const detectedIp = addr.lanAddress(os.networkInterfaces());
+const chromebook = addr.isChromebook(detectedIp);
+const ipv6 = chromebook ? addr.globalIPv6(os.networkInterfaces()) : null;
+const joinHost = () => addr.chooseHost({ publicHost, savedIp, savedNew, ipv6, detected: detectedIp });
+const publicUrl = (page) => addr.hostUrl(joinHost(), PORT, page);
 let JOIN_URL = '', joinQr = '';
 function updateJoin() {
   JOIN_URL = publicUrl('/play');
@@ -301,20 +283,6 @@ const cur = () => quiz.questions[state.qIndex];
 const youtubeIds = () => quiz.questions.map((q, i) => q.media.kind === 'youtube' ? { i, id: q.media.id } : null).filter(Boolean);
 
 // ---------- Fasit / retting ----------
-const norm = (s) => String(s ?? '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '')
-  .replace(/^(the|a|an)\s+/, '').replace(/[^a-z0-9æøå]+/g, ' ').trim();
-// Redigeringsavstand der ombytte av to nabobokstaver («Olso») teller som én feil
-function lev(a, b) {
-  const d = Array.from({ length: a.length + 1 }, (_, i) => [i]);
-  for (let j = 1; j <= b.length; j++) d[0][j] = j;
-  for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) {
-    d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
-    if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d[i][j] = Math.min(d[i][j], d[i - 2][j - 2] + 1);
-  }
-  return d[a.length][b.length];
-}
-// Fyllord som kan stå foran svaret uten at det blir feil («det er Oslo», «byen Bergen»)
-const FILLER = new Set(['det', 'er', 'den', 'de', 'en', 'et', 'ei', 'vi', 'jeg', 'tror', 'kanskje', 'svaret', 'byen', 'landet', 'mr', 'the', 'a', 'an', 'it', 'is']);
 function targetValue(q, i = state.qIndex) {
   if (q.answer === 'auto:year') return Number(state.resolved[i]?.year) || null;
   return q.answer;
@@ -333,34 +301,12 @@ function displayAnswer(q, i = state.qIndex) {
   if (q.answer === 'auto:year') return `${v ?? '?'}${r ? ` – ${r.artist}: ${r.name}` : ''}`;
   return `${Number.isFinite(Number(v)) && v !== '' ? Number(v).toLocaleString('nb-NO') : v}${q.unit ? ' ' + q.unit : ''}`;
 }
-function autoCorrectText(q, value) {
-  const raw = norm(value);
-  if (!raw) return false;
-  const targets = [q.answer, ...q.accept].map(norm).filter(Boolean);
-  const words = new Set(targets.flatMap(t => t.split(' ')));
-  const v = raw.split(' ').filter(w => !FILLER.has(w) || words.has(w)).join(' ') || raw;
-  const deny = (q.deny || []).map(norm).filter(d => d && !targets.includes(d));
-  if (deny.includes(v)) return false;   // et annet gyldig svar (Irland når fasit er Island)
-  const near = Math.min(Infinity, ...deny.map(d => lev(v, d)));
-  return targets.some(t => {
-    if (v === t || v.replace(/ /g, '') === t.replace(/ /g, '')) return true;
-    const tol = /[0-9]/.test(t) ? 0 : t.length >= 12 ? 3 : t.length >= 8 ? 2 : t.length >= 4 ? 1 : 0;   // tåler små skrivefeil – men tall må være riktige
-    const dist = lev(v, t);
-    return dist <= tol && dist < near;
-  });
-}
 function isCorrect(q, a) {
   if (!a) return false;
   if (a.override != null) return a.override;
   if (q.mode === 'choice') return a.value === q.correct;
   if (q.mode === 'text') return autoCorrectText(q, a.value);
   return null;
-}
-// Avstand mellom to punkter på jorda i km
-function haversine([la1, lo1], [la2, lo2]) {
-  const r = Math.PI / 180;
-  const a = Math.sin((la2 - la1) * r / 2) ** 2 + Math.cos(la1 * r) * Math.cos(la2 * r) * Math.sin((lo2 - lo1) * r / 2) ** 2;
-  return 6371 * 2 * Math.asin(Math.min(1, Math.sqrt(a)));
 }
 // Hvor langt et svar bommer: tallforskjell (tall) eller km (kart). NaN hvis det ikke kan måles.
 function distanceOf(q, value, i = state.qIndex) {
@@ -378,16 +324,6 @@ function numberWinners(q) {
   return ids;
 }
 const isMeasured = (q) => q.mode === 'number' || q.mode === 'map';
-// Sortering: andel par som står i riktig innbyrdes rekkefølge (1 = helt riktig)
-function orderFrac(q, value) {
-  if (!Array.isArray(value) || !q.items) return 0;
-  let ok = 0, tot = 0;
-  for (let i = 0; i < value.length; i++) for (let j = i + 1; j < value.length; j++) {
-    tot++; if (q.items[value[i]].value < q.items[value[j]].value) ok++;
-  }
-  return tot ? ok / tot : 0;
-}
-
 function award(teamId, pts) {
   const t = state.teams[teamId]; const q = cur();
   if (!t || !q) return;
@@ -824,8 +760,10 @@ function bluffVote() {
   if (quiz.auto) startDeadline(); else broadcast();
 }
 
+// Spørsmålsnummer fra klienten: bare ekte tall (null og '' er ikke 0)
+const toIndex = (i) => typeof i === 'number' ? i : typeof i === 'string' && /^\s*\d+\s*$/.test(i) ? Number(i) : NaN;
 function loadQuestion(i, skipIntro = false) {
-  if (i < 0) return;
+  if (!Number.isInteger(i) || i < 0) return;
   // Autopilot: hopp over YouTube-videoer som TV-en har sjekket at ikke kan spilles her
   let introFromSkipped = false;
   if (quiz.auto) {
@@ -900,7 +838,25 @@ function endQuiz() {
 // ---------- Sockets ----------
 let nextTeamId = 1;
 
+// Én feil i en melding fra en mobil (rare data, fjernet lag …) skal aldri stoppe quizen for alle.
+// Hver handler kjøres med try/catch. Handlere med «ack» som siste parameter får alltid en funksjon der –
+// også når klienten sender for få, for mange eller rare argumenter.
+const takesAck = (fn) => /\back\s*\)?\s*$/.test(String(fn).split('=>')[0]);
+function guard(socket) {
+  const on = socket.on.bind(socket);
+  socket.on = (event, fn) => on(event, (...args) => {
+    try {
+      if (!takesAck(fn)) return fn(...args);
+      const ack = typeof args[args.length - 1] === 'function' ? args.pop() : () => {};
+      const data = args.slice(0, fn.length - 1);
+      while (data.length < fn.length - 1) data.push(undefined);
+      return fn(...data, ack);
+    } catch (e) { console.error(`  ⚠ Feil i «${event}»:`, e.message); }
+  });
+}
+
 io.on('connection', (socket) => {
+  guard(socket);
   const role = socket.handshake.query.role;
 
   if (role === 'tv') {
@@ -930,7 +886,7 @@ io.on('connection', (socket) => {
     socket.join('host');
     socket.emit('hostState', hostState());
 
-    socket.on('load', (i) => loadQuestion(Number(i)));
+    socket.on('load', (i) => loadQuestion(toIndex(i)));
     socket.on('next', () => loadQuestion(state.qIndex + 1));
     socket.on('prev', () => loadQuestion(state.qIndex - 1, true));
     socket.on('startRound', startRound);
@@ -963,7 +919,7 @@ io.on('connection', (socket) => {
     socket.on('reveal', reveal);
     socket.on('override', ({ teamId, value }) => {
       const a = state.answers[teamId];
-      if (a && state.phase !== 'reveal') { a.override = value; broadcast(); }
+      if (a && state.phase !== 'reveal') { a.override = value == null ? null : !!value; broadcast(); }
     });
 
     socket.on('judge', (correct) => {
@@ -982,7 +938,8 @@ io.on('connection', (socket) => {
     socket.on('clearBuzz', () => { state.buzz = null; broadcast(); });
     socket.on('score', ({ teamId, delta }) => {
       const t = state.teams[teamId];
-      if (t) { t.score += Number(delta) || 0; broadcast(); }
+      const d = Number(delta);
+      if (t && Number.isFinite(d)) { t.score += Math.max(-1000, Math.min(1000, d)); broadcast(); }
     });
     socket.on('removeTeam', (teamId) => { dropTeam(teamId); broadcast(); });
     socket.on('lobby', () => { clearDeadline(); clearAuto(); state.phase = 'lobby'; state.buzz = null; tvCmd({ type: 'pause' }); broadcast(); });
@@ -1015,8 +972,9 @@ io.on('connection', (socket) => {
   // Andre mobiler som er koblet til samme lag
   const others = (id) => [...io.of('/').sockets.values()].some(s => s !== socket && s.data.teamId === id);
 
-  socket.on('join', ({ name, teamId }, ack) => {
-    if (teamId && state.teams[teamId]) myTeam = state.teams[teamId];
+  socket.on('join', (data, ack) => {
+    const { name, teamId } = data && typeof data === 'object' ? data : {};
+    if (teamId != null && state.teams[String(teamId)]) myTeam = state.teams[String(teamId)];
     else {
       const clean = String(name || '').trim().slice(0, 24);
       if (!clean) return ack?.({ error: 'Skriv inn et lagnavn' });
@@ -1064,11 +1022,11 @@ io.on('connection', (socket) => {
       v = i;
     }
     if (q.mode === 'choice') { v = Number(value); if (!(v >= 0 && v < (q.choices?.length || 0))) return; }
-    if (q.mode === 'text') v = String(value ?? '').trim().slice(0, 80);
-    if (q.mode === 'number') { v = Number(String(value).replace(',', '.').replace(/\s/g, '')); if (!Number.isFinite(v)) return ack?.({ error: 'Skriv et tall' }); }
+    if (q.mode === 'text') { v = String(value ?? '').trim().slice(0, MAX_ANSWER); if (!v) return ack?.({ error: 'Skriv et svar' }); }
+    if (q.mode === 'number') { const s = String(value ?? '').replace(',', '.').replace(/\s/g, ''); v = s ? Number(s) : NaN; if (!Number.isFinite(v)) return ack?.({ error: 'Skriv et tall' }); }
     if (q.mode === 'order') {
       const n = q.items?.length || 0;
-      if (!Array.isArray(value) || value.length !== n || new Set(value.map(Number)).size !== n || value.some(x => !(x >= 0 && x < n))) return ack?.({ error: 'Velg alle i rekkefølge' });
+      if (!validOrder(value, n)) return ack?.({ error: 'Velg alle i rekkefølge' });
       v = value.map(Number);
     }
     if (q.mode === 'map') {
@@ -1124,6 +1082,15 @@ io.on('connection', (socket) => {
     t.connected = false; t.leftAt = Date.now(); broadcast();
     if (quiz.auto && state.leader === t.id) setTimeout(broadcast, LEADER_GRACE + 200);   // gi 👑 videre hvis laget ikke kommer tilbake
   });
+});
+
+// Siste skanse: en uventet feil i en timer skal logges, ikke stoppe quizen midt i festen
+process.on('uncaughtException', (e) => {
+  if (e.code === 'EADDRINUSE') {
+    console.error(`\n  ⚠ Port ${PORT} er allerede i bruk – kjører quizen allerede i et annet vindu?\n    Stopp den (Ctrl+C der, eller: pkill -f "node server.js"), eller start på en annen port: PORT=8081 npm start\n`);
+    process.exit(1);
+  }
+  console.error('  ⚠ Uventet feil:', e);
 });
 
 server.listen(PORT, () => {

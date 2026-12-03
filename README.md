@@ -76,7 +76,7 @@ må du logge inn på nytt. Samme app og Client ID kan brukes på flere PC-er.
 |---|---|
 | `npm` er ukjent kommando | Node.js er ikke installert – eller terminalen ble åpnet før installasjonen. Lukk terminalen og åpne en ny. |
 | Mobilene får ikke opp siden | Sjekk at adressen under QR-koden er PC-ens wifi-adresse – den kan endres nederst på startsiden. Sjekk at mobilene er på samme wifi som PC-en (ikke gjestenett eller mobildata). Tillat Node.js i brannmuren: Windows-søk → «Tillat en app gjennom Windows-brannmuren» → kryss av for Node.js under *Privat*. Sjekk at wifi-nettverket er satt til *Privat* i Windows. |
-| «Port 8080 er i bruk» / `EADDRINUSE` | Quizen kjører allerede i et annet terminalvindu – lukk det, eller bruk det som kjører. |
+| «Port 8080 er allerede i bruk» | Quizen kjører allerede i et annet terminalvindu – lukk det (Ctrl+C), eller på Chromebook/Mac: `pkill -f "node server.js"`. Eller start på en annen port: `PORT=8081 npm start`. |
 | YouTube-videoer vil ikke spille | Åpne TV-siden via `http://localhost:8080/` (ikke IP-adressen). |
 | Ingen lyd fra musikk | Logg inn med Spotify Premium på TV-siden, og klikk én gang på TV-siden (nettleseren krever et klikk før lyd). |
 
@@ -238,6 +238,27 @@ lagene blir med via QR, **TV-en (med mus) eller spilleder-laget 👑 trykker «S
 - Fasit vises med en gang alle lag har svart, ellers når tiden er ute.
 - Innstillinger øverst i fila: `"autopilot": { "intro": 8, "reveal": 8, "timer": 20, "maxPoints": 100 }`. `timer` kan også settes per spørsmål.
 - Quizmasterpanelet kan fortsatt åpnes for å hoppe over spørsmål eller justere poeng, men trengs ikke.
+
+## Tester
+
+```
+npm install
+npm test
+```
+
+Testene ligger i `test/` og bruker Node sin innebygde testløper (ingen ekstra verktøy). De tar rundt 15 sekunder:
+
+| Fil | Hva den sjekker |
+|---|---|
+| `answer.test.js` | Retting av skrivesvar (skrivefeil, fyllord, lignende svar som Island/Irland, tall), sortering og kartavstand |
+| `address.test.js` | Adressen i QR-koden: Windows, Chromebook med og uten IPv6, `PUBLIC_HOST`, `--ip` og lagret adresse |
+| `bank.test.js` | Hele spørsmålsbanken: hvert spørsmål har gyldig fasit og alternativer, skrivesvar godtar sin egen fasit, lokale bilder finnes |
+| `server.test.js` | Starter en ekte server og spiller en runde med quizmaster og mobiler – også med ødelagte og ondsinnede meldinger, opptatt port og `/api/ip` |
+
+Testene bruker en midlertidig mappe (`QUIZ_DATA_DIR`), så `played.json`, `ip.json` og Spotify-innloggingen røres ikke.
+Kjør `npm test` etter at du har endret spørsmål i `tools/content/` og bygget banken på nytt – da fanges f.eks. et skrivesvar som ikke godtar sin egen fasit.
+
+Serveren tåler feil fra mobilene: en melding med rare data blir logget og ignorert i stedet for å stoppe quizen for alle.
 
 ## Kjente begrensninger
 

@@ -75,11 +75,12 @@ function bindPicker() {
   document.querySelectorAll('[data-total]').forEach(b => b.onclick = () => socket.emit('setup', { total: Number(b.dataset.total) }));
 }
 
-// 👑 Spilleder kan gi rollen til et annet lag
+// 👑 Spilleder kan gi rollen til et annet lag – og fjerne lag som ikke skal være med lenger
 function leaderBox() {
-  const others = S.teams.filter(t => t.id !== me.teamId && t.connected !== false);
-  if (!others.length) return '';
-  return `<div class="give-leader"><span class="muted">Gi 👑 til:</span>${others.map(t => `<button data-give="${t.id}">${esc(t.name)}</button>`).join('')}</div>`;
+  const rest = S.teams.filter(t => t.id !== me.teamId);
+  const others = rest.filter(t => t.connected !== false);
+  return (others.length ? `<div class="give-leader"><span class="muted">Gi 👑 til:</span>${others.map(t => `<button data-give="${t.id}">${esc(t.name)}</button>`).join('')}</div>` : '')
+    + (rest.length ? `<div class="give-leader"><span class="muted">Fjern lag:</span>${rest.map(t => `<button data-rm="${t.id}">✕ ${esc(t.name)}${t.connected === false ? ' 💤' : ''}</button>`).join('')}</div>` : '');
 }
 function waitLeader(again = false) {
   const l = S.teams.find(t => t.id === S.leader);
@@ -87,6 +88,12 @@ function waitLeader(again = false) {
   return `<p class="muted" style="text-align:center">${count}${again ? 'Ny runde startes' : 'Quizen startes'} på TV-en${l ? ` eller av 👑 ${esc(l.name)}` : ''}</p>`;
 }
 document.addEventListener('click', (e) => {
+  const rm = e.target.closest('[data-rm]');
+  if (rm) {
+    const t = S.teams.find(x => x.id === rm.dataset.rm);
+    if (t && confirm(`Fjerne ${t.name} fra quizen? Poengene forsvinner.`)) socket.emit('removeTeam', t.id);
+    return;
+  }
   const b = e.target.closest('[data-give]');
   if (!b) return;
   const t = S.teams.find(x => x.id === b.dataset.give);

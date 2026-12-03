@@ -128,6 +128,14 @@ for (const p of ['tv', 'host', 'play']) {
   app.get('/' + p, (req, res) => res.sendFile(path.join(__dirname, 'public', p + '.html')));
 }
 
+// Fjern et lag helt (quizmaster ✕ eller 👑 på mobilen). Mobilen til laget får beskjed og kan bli med på nytt.
+function dropTeam(teamId) {
+  const id = String(teamId);
+  delete state.teams[id]; delete state.answers[id];
+  if (state.buzz === id) state.buzz = null;
+  for (const s of io.of('/').sockets.values()) if (s.data.teamId === id) s.data.teamId = null;
+}
+
 // ---------- Nettverk / QR ----------
 function lanAddress() {
   const c = [];
@@ -976,7 +984,7 @@ io.on('connection', (socket) => {
       const t = state.teams[teamId];
       if (t) { t.score += Number(delta) || 0; broadcast(); }
     });
-    socket.on('removeTeam', (teamId) => { delete state.teams[teamId]; delete state.answers[teamId]; broadcast(); });
+    socket.on('removeTeam', (teamId) => { dropTeam(teamId); broadcast(); });
     socket.on('lobby', () => { clearDeadline(); clearAuto(); state.phase = 'lobby'; state.buzz = null; tvCmd({ type: 'pause' }); broadcast(); });
     socket.on('end', endQuiz);
     socket.on('reloadQuiz', () => {
@@ -1085,6 +1093,12 @@ io.on('connection', (socket) => {
   socket.on('autoStart', () => { if (isLeader()) autoStartGame(); });
   socket.on('giveLeader', (teamId) => {
     if (isLeader() && state.teams[teamId]?.connected) { state.leader = String(teamId); broadcast(); }
+  });
+  // 👑 kan fjerne andre lag (ikke seg selv) i lobbyen og etter quizen
+  socket.on('removeTeam', (teamId) => {
+    const id = String(teamId);
+    if (!isLeader() || id === mine().id || !state.teams[id] || !['lobby', 'end'].includes(state.phase)) return;
+    dropTeam(id); broadcast();
   });
 
   socket.on('joker', (ack) => {

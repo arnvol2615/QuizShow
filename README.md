@@ -52,6 +52,10 @@ Lagene skanner QR-koden på TV-en med mobilkameraet og skriver et lagnavn. Ferdi
    skrive inn Chromebookens wifi-adresse (Innstillinger → Nettverk → Wifi → nettverket ditt). Den huskes til neste gang.
    Alternativt: `npm start -- --ip 192.168.1.50`.
 
+   Har Linux-miljøet en global IPv6-adresse (vanlig på norske bredbånd), bruker QR-koden den automatisk.
+   Da når mobilene quizen direkte, uten viderekobling av porter. Vil du styre adressen selv, start med
+   `PUBLIC_HOST=192.168.1.50 npm run quiz`. Det kan også være et vertsnavn. En adresse du lagrer på startsiden, går foran IPv6.
+
 Bare USB-C? En USB-C-til-HDMI-overgang virker på de fleste Chromebooker.
 
 ### Spotify (valgfritt – bare for musikkspørsmål)

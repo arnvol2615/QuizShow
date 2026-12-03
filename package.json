@@ -9,7 +9,8 @@
     "auto": "node server.js --auto",
     "bloff": "node server.js --bloff",
     "fast": "node server.js quiz.json",
-    "fast-auto": "node server.js quiz-auto.json"
+    "fast-auto": "node server.js quiz-auto.json",
+    "quiz": "node server.js"
   },
   "dependencies": {
     "express": "^4.21.2",

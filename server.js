@@ -5,6 +5,7 @@
 const express = require('express');
 const http = require('http');
 const os = require('os');
+const net = require('net');
 const fs = require('fs');
 const path = require('path');
 const QRCode = require('qrcode');
@@ -107,14 +108,14 @@ app.delete('/api/spotify', (req, res) => {
 });
 // Landingssiden: velg spillvariant (bare med spørsmålsbanken – en fast quizfil går rett til quizmasteren)
 app.get('/', (req, res) => BANK_MODE ? res.sendFile(path.join(__dirname, 'public', 'index.html')) : res.redirect('/host'));
-app.get('/api/games', (req, res) => res.json({ games: GAMES.map(({ id, name, icon, desc }) => ({ id, name, icon, desc })), current: gameId, busy: !['lobby', 'end'].includes(state.phase), port: PORT, hostUrl: `http://${joinHost()}:${PORT}/host`,
-  ip: { current: joinHost(), detected: detectedIp, saved: savedIp, fromArg: validIp(ipArg), chromebook } }));
+app.get('/api/games', (req, res) => res.json({ games: GAMES.map(({ id, name, icon, desc }) => ({ id, name, icon, desc })), current: gameId, busy: !['lobby', 'end'].includes(state.phase), port: PORT, hostUrl: publicUrl('/host'),
+  ip: { current: joinHost(), detected: detectedIp, saved: savedIp, fromArg: !!publicHost, ipv6, chromebook } }));
 // Lagre adressen mobilene skal bruke (tom = finn selv). Brukes fra startsiden, f.eks. på Chromebook.
 app.post('/api/ip', express.json(), async (req, res) => {
   const ip = String(req.body?.ip || '').trim();
   if (ip && !validIp(ip)) return res.json({ error: 'Skriv en IP-adresse som 192.168.1.50' });
-  savedIp = ip || null;
-  try { if (savedIp) fs.writeFileSync(IP_FILE, JSON.stringify({ ip: savedIp })); else fs.rmSync(IP_FILE, { force: true }); } catch { /* ok */ }
+  savedIp = unbracket(ip) || null; savedNew = !!savedIp;
+  try { if (savedIp) fs.writeFileSync(IP_FILE, JSON.stringify({ ip: savedIp, v: 2 })); else fs.rmSync(IP_FILE, { force: true }); } catch { /* ok */ }
   await updateJoin();
   broadcast();
   res.json({ ok: true, current: joinHost() });
@@ -137,21 +138,35 @@ function lanAddress() {
   const pick = real.find(x => /^192\.168\./.test(x.address)) || real.find(x => /^(10\.|172\.)/.test(x.address)) || real[0] || c[0];
   return pick ? pick.address : '127.0.0.1';
 }
+// Første globale IPv6-adresse (2000::/3 – ikke intern, ikke fe80::). Foretrekker den faste (…ff:fe…) framfor midlertidige.
+function globalIPv6() {
+  const c = [];
+  for (const list of Object.values(os.networkInterfaces())) {
+    for (const a of list || []) if ((a.family === 'IPv6' || a.family === 6) && !a.internal && /^[23]/i.test(a.address)) c.push(a.address);
+  }
+  return c.find(a => /ff:fe/i.test(a)) || c[0] || null;
+}
 // Adressen mobilene skal bruke. Kan overstyres – nødvendig på Chromebook, der Linux kjører i en egen virtuell maskin
-// med intern adresse (100.115.92.x) som mobilene ikke når. Rekkefølge: --ip 192.168.1.50 / QUIZ_IP / lagret i ip.json / funnet selv.
+// med intern adresse (100.115.92.x) som mobilene ikke når, og der viderekobling av IPv4-porter ofte svikter.
+// Rekkefølge: PUBLIC_HOST / --ip / QUIZ_IP → lagret på startsiden → (Chromebook: global IPv6) → IPv4 funnet selv.
+// (ip.json fra før IPv6-støtten – uten v: 2 – brukes bare når det ikke finnes noen IPv6-adresse.)
 const IP_FILE = path.join(__dirname, 'ip.json');
-const IPV4 = /^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/;
-const validIp = (s) => { const m = IPV4.exec(String(s || '').trim()); return !!m && m.slice(1).every(n => Number(n) <= 255); };
+const unbracket = (s) => String(s || '').trim().replace(/^\[(.*)\]$/, '$1');
+const validIp = (s) => net.isIP(unbracket(s)) !== 0;
 const ipArg = (() => { const i = ARGS.indexOf('--ip'); const v = i >= 0 ? ARGS[i + 1] : ARGS.find(a => a.startsWith('--ip='))?.slice(5); return v || process.env.QUIZ_IP || null; })();
 if (ipArg && !validIp(ipArg)) console.log(`  ⚠ Ugyldig IP-adresse «${ipArg}» – bruker den som blir funnet automatisk`);
-let savedIp = null;
-try { const s = JSON.parse(fs.readFileSync(IP_FILE, 'utf8')).ip; if (validIp(s)) savedIp = s; } catch { /* ingen lagret adresse */ }
+const publicHost = unbracket(process.env.PUBLIC_HOST) || (validIp(ipArg) ? unbracket(ipArg) : null);   // PUBLIC_HOST kan også være et vertsnavn
+let savedIp = null, savedNew = false;
+try { const j = JSON.parse(fs.readFileSync(IP_FILE, 'utf8')); if (validIp(j.ip)) { savedIp = unbracket(j.ip); savedNew = j.v === 2; } } catch { /* ingen lagret adresse */ }
 const detectedIp = lanAddress();
 const chromebook = /^100\.115\.92\./.test(detectedIp);   // Linux på ChromeOS (Crostini)
-const joinHost = () => (validIp(ipArg) ? ipArg : null) || savedIp || detectedIp;
+const ipv6 = chromebook ? globalIPv6() : null;
+const joinHost = () => publicHost || (savedNew && savedIp) || ipv6 || savedIp || detectedIp;
+// Felles: den offentlige adressen til en side (IPv6 i hakeparenteser).
+const publicUrl = (page) => { const h = joinHost(); return `http://${net.isIPv6(h) ? `[${h}]` : h}:${PORT}${page}`; };
 let JOIN_URL = '', joinQr = '';
 function updateJoin() {
-  JOIN_URL = `http://${joinHost()}:${PORT}/play`;
+  JOIN_URL = publicUrl('/play');
   return QRCode.toDataURL(JOIN_URL, { margin: 1, width: 360 }).then(d => { joinQr = d; });
 }
 updateJoin();
@@ -466,7 +481,7 @@ function publicState(forTv) {
     autopilot: !!quiz.auto, autoNextAt: state.autoNextAt, waitingMedia: state.waitingMedia, playlistInfo: state.playlistInfo,
     bankMode: BANK_MODE, categories: BANK_MODE ? categoriesCache : null,
     game: BANK_MODE ? { id: game().id, name: game().name, icon: game().icon, tagline: game().tagline || '', unit: game().unit || 'kategori' } : null,
-    hostUrl: `http://${joinHost()}:${PORT}/host`, setup: state.setup, building: state.building,
+    hostUrl: publicUrl('/host'), setup: state.setup, building: state.building,
     leader: quiz.auto ? leaderId() : null,
     question: null,
   };
@@ -1089,7 +1104,7 @@ server.listen(PORT, () => {
   console.log(`\n  Partyquiz kjører! (${BANK_MODE ? `spørsmålsbank – ${game().name}` : path.basename(QUIZ_FILE)}${!BANK_MODE && quiz.auto ? ' – autopilot, ingen quizmaster' : ''})\n`);
   if (BANK_MODE) console.log(`  Start her (velg spill, på PC-en):  http://localhost:${PORT}/`);
   console.log(`  TV (åpne på PC-en, koble til TV):  http://localhost:${PORT}/tv`);
-  console.log(`  Quizmaster (PC eller mobil):       http://${joinHost()}:${PORT}/host`);
+  console.log(`  Quizmaster (PC eller mobil):       ${publicUrl('/host')}`);
   console.log(`  Deltakere (QR-kode vises på TV):   ${JOIN_URL}\n`);
   if (chromebook && joinHost() === detectedIp) console.log(`  ⚠ Chromebook: mobilene når ikke ${detectedIp}. Skriv inn Chromebookens wifi-adresse på startsiden,
     eller start med:  npm start -- --ip 192.168.x.x   (og slå på viderekobling av port ${PORT} under Linux-innstillingene)\n`);

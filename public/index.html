@@ -70,12 +70,13 @@ async function load() {
 // så da må den skrives inn – den huskes til neste gang.
 function showIp(ip) {
   if (!ip) return;
-  const warn = ip.chromebook && !ip.saved && !ip.fromArg;
+  const warn = ip.chromebook && ip.current === ip.detected;
   const form = `
-    <div class="row"><input id="ipIn" placeholder="f.eks. 192.168.1.50" value="${esc(ip.saved || '')}" inputmode="decimal" ${ip.fromArg ? 'disabled' : ''}>
+    <div class="row"><input id="ipIn" placeholder="f.eks. 192.168.1.50" value="${esc(ip.saved || '')}" ${ip.fromArg ? 'disabled' : ''}>
       <button class="primary" id="ipSave" ${ip.fromArg ? 'disabled' : ''}>Lagre</button>
       ${ip.saved ? '<button id="ipReset">Finn selv</button>' : ''}</div>
-    <small>${ip.fromArg ? 'Adressen er satt med --ip når serveren ble startet.' : ip.chromebook
+    ${ip.chromebook && ip.current === ip.ipv6 ? '<small>Bruker Linux-miljøets IPv6-adresse, så viderekobling av porter trengs ikke. Virker det ikke, skriv inn wifi-adressen.</small><br>' : ''}
+    <small>${ip.fromArg ? 'Adressen er satt med PUBLIC_HOST eller --ip når serveren ble startet.' : ip.chromebook
       ? 'Finn adressen under Innstillinger → Nettverk → Wifi → nettverket ditt. Slå også på viderekobling av port ' + (location.port || 80) + ' under Linux-innstillingene.'
       : 'Windows: skriv <code>ipconfig</code> i terminalen og se etter IPv4-adresse.'}</small>`;
   $('ipbox').innerHTML = warn

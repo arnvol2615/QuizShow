@@ -33,6 +33,7 @@ $('joinBtn').onclick = () => { me = null; join($('name').value); };
 $('name').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('joinBtn').click(); });
 $('leave').onclick = () => {
   if (!confirm('Forlate laget på denne mobilen?')) return;
+  socket.emit('leave');
   localStorage.removeItem('pq_team'); me = null; showGame(false);
 };
 

@@ -1004,6 +1004,8 @@ io.on('connection', (socket) => {
   socket.emit('state', publicState(false));
   let myTeam = null;
   const mine = () => (myTeam && state.teams[myTeam.id]) || null;
+  // Andre mobiler som er koblet til samme lag
+  const others = (id) => [...io.of('/').sockets.values()].some(s => s !== socket && s.data.teamId === id);
 
   socket.on('join', ({ name, teamId }, ack) => {
     if (teamId && state.teams[teamId]) myTeam = state.teams[teamId];
@@ -1015,6 +1017,7 @@ io.on('connection', (socket) => {
       state.teams[myTeam.id] = myTeam;
     }
     myTeam.connected = true;
+    socket.data.teamId = myTeam.id;
     ack?.({ teamId: myTeam.id, name: myTeam.name, answer: state.answers[myTeam.id]?.value ?? null });
     broadcast();
   });
@@ -1092,8 +1095,18 @@ io.on('connection', (socket) => {
     broadcast();
   });
 
+  // «Bytt lag»: laget fjernes, med mindre en annen mobil fortsatt er med på det
+  socket.on('leave', () => {
+    const t = mine(); myTeam = null; socket.data.teamId = null;
+    if (!t) return;
+    if (others(t.id)) return broadcast();
+    delete state.teams[t.id]; delete state.answers[t.id];
+    if (state.buzz === t.id) state.buzz = null;
+    broadcast();
+  });
+
   socket.on('disconnect', () => {
-    const t = mine(); if (!t) return;
+    const t = mine(); if (!t || others(t.id)) return;
     t.connected = false; t.leftAt = Date.now(); broadcast();
     if (quiz.auto && state.leader === t.id) setTimeout(broadcast, LEADER_GRACE + 200);   // gi 👑 videre hvis laget ikke kommer tilbake
   });

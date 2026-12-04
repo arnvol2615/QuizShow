@@ -663,6 +663,776 @@
     "group": "naeringsliv",
     "key": "Walt Disney",
     "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Walt_Disney_1946_%28cropped2%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Leonardo da Vinci",
+    "wiki": "Leonardo da Vinci",
+    "group": "vitenskap",
+    "key": "Leonardo da Vinci",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Francesco_Melzi_-_Portrait_of_Leonardo_%28colour_correction%29.png/1280px-Francesco_Melzi_-_Portrait_of_Leonardo_%28colour_correction%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Thomas Edison",
+    "wiki": "Thomas Edison",
+    "group": "vitenskap",
+    "key": "Thomas Edison",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Thomas_Edison2.jpg/1280px-Thomas_Edison2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Alexander Graham Bell",
+    "wiki": "Alexander Graham Bell",
+    "group": "vitenskap",
+    "key": "Alexander Graham Bell",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Alexander_Graham_Bell_1895_NPG_77_363.jpg/1280px-Alexander_Graham_Bell_1895_NPG_77_363.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Louis Pasteur",
+    "wiki": "Louis Pasteur",
+    "group": "vitenskap",
+    "key": "Louis Pasteur",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Louis_Pasteur%2C_foto_av_Paul_Nadar%2C_Crisco_edit.jpg/1280px-Louis_Pasteur%2C_foto_av_Paul_Nadar%2C_Crisco_edit.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Sigmund Freud",
+    "wiki": "Sigmund Freud",
+    "group": "vitenskap",
+    "key": "Sigmund Freud",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg/1280px-Sigmund_Freud%2C_by_Max_Halberstadt_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Alan Turing",
+    "wiki": "Alan Turing",
+    "group": "vitenskap",
+    "key": "Alan Turing",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alan_turing_header.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Jane Goodall",
+    "wiki": "Jane Goodall",
+    "group": "vitenskap",
+    "key": "Jane Goodall",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/98/Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department%27s_Global_Health_Diplomacy_Director_Jordan_in_Washington_%2822365513310%29_%282%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "David Attenborough",
+    "wiki": "David Attenborough",
+    "group": "vitenskap",
+    "key": "David Attenborough",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/David_Attenborough_in_2025.jpg/1280px-David_Attenborough_in_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Kristian Birkeland",
+    "wiki": "Kristian Birkeland",
+    "group": "vitenskap",
+    "key": "Kristian Birkeland",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Asta_Norregaard_Kristian_Birkeland_1900.jpg/1280px-Asta_Norregaard_Kristian_Birkeland_1900.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Niels Bohr",
+    "wiki": "Niels Bohr",
+    "group": "vitenskap",
+    "key": "Niels Bohr",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Niels_Bohr.jpg/1280px-Niels_Bohr.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Joe Biden",
+    "wiki": "Joe Biden",
+    "group": "politikk",
+    "key": "Joe Biden",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Joe_Biden_presidential_portrait_%283x4_cropped2%29.jpg/1280px-Joe_Biden_presidential_portrait_%283x4_cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Donald Trump",
+    "wiki": "Donald Trump",
+    "group": "politikk",
+    "key": "Donald Trump",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg/1280px-Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Vladimir Putin",
+    "wiki": "Vladimir Putin",
+    "group": "politikk",
+    "key": "Vladimir Putin",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Emmanuel Macron",
+    "wiki": "Emmanuel Macron",
+    "group": "politikk",
+    "key": "Emmanuel Macron",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Emmanuel_Macron_2025_%28cropped%29.jpg/1280px-Emmanuel_Macron_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Volodymyr Zelenskyy",
+    "wiki": "Volodymyr Zelenskyy",
+    "group": "politikk",
+    "key": "Volodymyr Zelenskyy",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg/1280px-Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Jens Stoltenberg",
+    "wiki": "Jens Stoltenberg",
+    "group": "politikk",
+    "key": "Jens Stoltenberg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/67/Jens_Stoltenberg%2C_Minister_of_Finance_of_Norway%2C_at_the_Munich_Security_Conference_in_Munich%2C_Germany_on_February_14%2C_2025_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Erna Solberg",
+    "wiki": "Erna Solberg",
+    "group": "politikk",
+    "key": "Erna Solberg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Erna_Solberg%2C_EPP_Congress_2025_Valencia_Day_1_%2854484743746%2C_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Jonas Gahr Støre",
+    "wiki": "Jonas Gahr Støre",
+    "group": "politikk",
+    "key": "Jonas Gahr Støre",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Jonas_Gahr_St%C3%B8re_under_%C3%A5pningen_av_det_nye_regjeringskvartalet_130426_%28cropped%29.jpg/1280px-Jonas_Gahr_St%C3%B8re_under_%C3%A5pningen_av_det_nye_regjeringskvartalet_130426_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Margaret Thatcher",
+    "wiki": "Margaret Thatcher",
+    "group": "politikk",
+    "key": "Margaret Thatcher",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Margaret_Thatcher_stock_portrait_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Franklin D. Roosevelt",
+    "wiki": "Franklin D. Roosevelt",
+    "group": "politikk",
+    "key": "Franklin D. Roosevelt",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg/1280px-FDR-1944-Campaign-Portrait_%283x4_retouched%2C_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "George Washington",
+    "wiki": "George Washington",
+    "group": "politikk",
+    "key": "George Washington",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg/1280px-Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Napoleon Bonaparte",
+    "wiki": "Napoleon",
+    "group": "politikk",
+    "key": "Napoleon",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg/1280px-Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Mikhail Gorbatsjov",
+    "wiki": "Mikhail Gorbachev",
+    "group": "politikk",
+    "key": "Mikhail Gorbachev",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_%28crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Malala Yousafzai",
+    "wiki": "Malala Yousafzai",
+    "group": "politikk",
+    "key": "Malala Yousafzai",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Malala_Yousafzai_2023_portrait_2x3.jpg/1280px-Malala_Yousafzai_2023_portrait_2x3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Greta Thunberg",
+    "wiki": "Greta Thunberg",
+    "group": "politikk",
+    "key": "Greta Thunberg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Greta_Thunberg_in_May_2026_%28cropped_3x4%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Kong Olav V",
+    "wiki": "Olav V",
+    "group": "kongelig",
+    "key": "Olav V",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Olav_V_of_Norway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Kong Haakon VII",
+    "wiki": "Haakon VII",
+    "group": "kongelig",
+    "key": "Haakon VII",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Portrett_av_Kong_Haakon_VII_-_King_Haakon_VII%2C_1946_%286817780248%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Kronprinsesse Mette-Marit",
+    "wiki": "Crown Princess Mette-Marit",
+    "group": "kongelig",
+    "key": "Crown Princess Mette-Marit",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/Mette-Marit_av_Norge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Prins William",
+    "wiki": "William, Prince of Wales",
+    "group": "kongelig",
+    "key": "William, Prince of Wales",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Prince_of_Wales_at_State_Banquet_2025-09-17_%280.75_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Dronning Margrethe II",
+    "wiki": "Margrethe II",
+    "group": "kongelig",
+    "key": "Margrethe II",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Queen_Magrethe_II_of_Denmark%2C_2022_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Kong Carl XVI Gustaf",
+    "wiki": "Carl XVI Gustaf",
+    "group": "kongelig",
+    "key": "Carl XVI Gustaf",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/06.11.2025_%E2%80%93_Recep%C3%A7%C3%A3o_Oficial_dos_Chefes_de_Delega%C3%A7%C3%A3o_da_C%C3%BApula_do_Clima_%2854906269035%29_%28Carlos_XVI_Gustavo%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Prinsesse Ingrid Alexandra",
+    "wiki": "Princess Ingrid Alexandra of Norway",
+    "group": "kongelig",
+    "key": "Princess Ingrid Alexandra of Norway",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Prinsesse_Ingrid_Alexandra_Kadettangen_03.jpg/1280px-Prinsesse_Ingrid_Alexandra_Kadettangen_03.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Bruce Springsteen",
+    "wiki": "Bruce Springsteen",
+    "group": "musikk",
+    "key": "Bruce Springsteen",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Bruce_Springsteen_Springsteen-79_%28cropped%29.jpg/1280px-Bruce_Springsteen_Springsteen-79_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Mick Jagger",
+    "wiki": "Mick Jagger",
+    "group": "musikk",
+    "key": "Mick Jagger",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/RStonesHydePark030722_%2849_of_125%29_%2852193656268%29_%28cropped%29.jpg/1280px-RStonesHydePark030722_%2849_of_125%29_%2852193656268%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Rihanna",
+    "wiki": "Rihanna",
+    "group": "musikk",
+    "key": "Rihanna",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Rihanna_Fenty_2018.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Billie Eilish",
+    "wiki": "Billie Eilish",
+    "group": "musikk",
+    "key": "Billie Eilish",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/BillieEilishO2140725-39_-_54665577407_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Prince",
+    "wiki": "Prince (musician)",
+    "group": "musikk",
+    "key": "Prince (musician)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Prince_promo_picture_%281988%3B_cropped_and_retouched%29.png/1280px-Prince_promo_picture_%281988%3B_cropped_and_retouched%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Whitney Houston",
+    "wiki": "Whitney Houston",
+    "group": "musikk",
+    "key": "Whitney Houston",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Whitney_Houston_%28cropped3%29.JPEG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Frank Sinatra",
+    "wiki": "Frank Sinatra",
+    "group": "musikk",
+    "key": "Frank Sinatra",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Frank_Sinatra_%281957_studio_portrait_close-up%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Bob Marley",
+    "wiki": "Bob Marley",
+    "group": "musikk",
+    "key": "Bob Marley",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Bob_Marley_circa_1976_%28cropped%29.jpg/1280px-Bob_Marley_circa_1976_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Elton John",
+    "wiki": "Elton John",
+    "group": "musikk",
+    "key": "Elton John",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/61/EltonDocBFILFF101024_%284_of_17%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Kurt Cobain",
+    "wiki": "Kurt Cobain",
+    "group": "musikk",
+    "key": "Kurt Cobain",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nirvana_around_1992_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Amy Winehouse",
+    "wiki": "Amy Winehouse",
+    "group": "musikk",
+    "key": "Amy Winehouse",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Amy_Winehouse_f4962007_crop.jpg/1280px-Amy_Winehouse_f4962007_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Eminem",
+    "wiki": "Eminem",
+    "group": "musikk",
+    "key": "Eminem",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Eminem_2021_Color_Corrected.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Justin Bieber",
+    "wiki": "Justin Bieber",
+    "group": "musikk",
+    "key": "Justin Bieber",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Harry Styles",
+    "wiki": "Harry Styles",
+    "group": "musikk",
+    "key": "Harry Styles",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg/1280px-HarryStylesWembley170623_%2865_of_93%29_%2852982678051%29_%28cropped_2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Alan Walker",
+    "wiki": "Alan Walker (music producer)",
+    "group": "musikk",
+    "key": "Alan Walker (music producer)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Alan_Walker_visits_Spangdahlem.jpg/1280px-Alan_Walker_visits_Spangdahlem.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Sissel Kyrkjebø",
+    "wiki": "Sissel Kyrkjebø",
+    "group": "musikk",
+    "key": "Sissel Kyrkjebø",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Sissel_Kyrkjeb%C3%B8_2013-03-22_002.jpg/1280px-Sissel_Kyrkjeb%C3%B8_2013-03-22_002.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Alexander Rybak",
+    "wiki": "Alexander Rybak",
+    "group": "musikk",
+    "key": "Alexander Rybak",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/Alexander_Rybak_%284%29_20180510_EuroVisionary_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Astrid S",
+    "wiki": "Astrid S",
+    "group": "musikk",
+    "key": "Astrid S",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Astrid_S._02_25_2019_-6_%2832317466737%29.jpg/1280px-Astrid_S._02_25_2019_-6_%2832317466737%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Johann Sebastian Bach",
+    "wiki": "Johann Sebastian Bach",
+    "group": "musikk",
+    "key": "Johann Sebastian Bach",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Johann_Sebastian_Bach.jpg/1280px-Johann_Sebastian_Bach.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Ole Bull",
+    "wiki": "Ole Bull",
+    "group": "musikk",
+    "key": "Ole Bull",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Ole_Bull_cabinet_card_portrait.jpg/1280px-Ole_Bull_cabinet_card_portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Cher",
+    "wiki": "Cher",
+    "group": "musikk",
+    "key": "Cher",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cher_in_2019_cropped.jpg/1280px-Cher_in_2019_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Agnetha Fältskog",
+    "wiki": "Agnetha Fältskog",
+    "group": "musikk",
+    "key": "Agnetha Fältskog",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Agnetha_F%C3%A4ltskog_2013-07-22_002_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Humphrey Bogart",
+    "wiki": "Humphrey Bogart",
+    "group": "film",
+    "key": "Humphrey Bogart",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Humphrey_Bogart_by_Elmer_Fryer_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Julia Roberts",
+    "wiki": "Julia Roberts",
+    "group": "film",
+    "key": "Julia Roberts",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Julia_Roberts_2025.jpg/1280px-Julia_Roberts_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Tom Cruise",
+    "wiki": "Tom Cruise",
+    "group": "film",
+    "key": "Tom Cruise",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg/1280px-Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Denzel Washington",
+    "wiki": "Denzel Washington",
+    "group": "film",
+    "key": "Denzel Washington",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg/1280px-Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Nicole Kidman",
+    "wiki": "Nicole Kidman",
+    "group": "film",
+    "key": "Nicole Kidman",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/MKr384262_Nicole_Kidman_%28Women_In_Motion%2C_Cannes_2025%29.jpg/1280px-MKr384262_Nicole_Kidman_%28Women_In_Motion%2C_Cannes_2025%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Johnny Depp",
+    "wiki": "Johnny Depp",
+    "group": "film",
+    "key": "Johnny Depp",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Johnny_Depp_2020.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Emma Watson",
+    "wiki": "Emma Watson",
+    "group": "film",
+    "key": "Emma Watson",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Emma_Watson_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Arnold Schwarzenegger",
+    "wiki": "Arnold Schwarzenegger",
+    "group": "film",
+    "key": "Arnold Schwarzenegger",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg/1280px-Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Jennifer Lawrence",
+    "wiki": "Jennifer Lawrence",
+    "group": "film",
+    "key": "Jennifer Lawrence",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Jennifer_Lawrence%2C_Cannes_Film_Festival_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Greta Garbo",
+    "wiki": "Greta Garbo",
+    "group": "film",
+    "key": "Greta Garbo",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Garbo_in_Inspiration.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Steven Spielberg",
+    "wiki": "Steven Spielberg",
+    "group": "film",
+    "key": "Steven Spielberg",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/MKr25402_Steven_Spielberg_%28Berlinale_2023%29_%283x4_cropped%29.jpg/1280px-MKr25402_Steven_Spielberg_%28Berlinale_2023%29_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Alfred Hitchcock",
+    "wiki": "Alfred Hitchcock",
+    "group": "film",
+    "key": "Alfred Hitchcock",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Hitchcock%2C_Alfred_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Renate Reinsve",
+    "wiki": "Renate Reinsve",
+    "group": "film",
+    "key": "Renate Reinsve",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Renate_Reinsve-9937.jpg/1280px-Renate_Reinsve-9937.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Aksel Hennie",
+    "wiki": "Aksel Hennie",
+    "group": "film",
+    "key": "Aksel Hennie",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Aksel_Hennie_2012_%28cropped%29.jpg/1280px-Aksel_Hennie_2012_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Pelé",
+    "wiki": "Pelé",
+    "group": "sport",
+    "key": "Pelé",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Pele_con_brasil_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Diego Maradona",
+    "wiki": "Diego Maradona",
+    "group": "sport",
+    "key": "Diego Maradona",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Argentina_celebrando_copa_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Michael Jordan",
+    "wiki": "Michael Jordan",
+    "group": "sport",
+    "key": "Michael Jordan",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Michael_Jordan_in_2014.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Tiger Woods",
+    "wiki": "Tiger Woods",
+    "group": "sport",
+    "key": "Tiger Woods",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_%2854341713089%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Rafael Nadal",
+    "wiki": "Rafael Nadal",
+    "group": "sport",
+    "key": "Rafael Nadal",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Rafael_Nadal_en_2024_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Simone Biles",
+    "wiki": "Simone Biles",
+    "group": "sport",
+    "key": "Simone Biles",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Simone_Biles_National_Team_2024.jpg/1280px-Simone_Biles_National_Team_2024.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Michael Phelps",
+    "wiki": "Michael Phelps",
+    "group": "sport",
+    "key": "Michael Phelps",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Michael_Phelps_Rio_Olympics_2016.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Lewis Hamilton",
+    "wiki": "Lewis Hamilton",
+    "group": "sport",
+    "key": "Lewis Hamilton",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg/1280px-Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Zlatan Ibrahimović",
+    "wiki": "Zlatan Ibrahimović",
+    "group": "sport",
+    "key": "Zlatan Ibrahimović",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Zlatan_Ibrahimovi%C4%87_nyc.jpg/1280px-Zlatan_Ibrahimovi%C4%87_nyc.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Ada Hegerberg",
+    "wiki": "Ada Hegerberg",
+    "group": "sport",
+    "key": "Ada Hegerberg",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/AHegerberg.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Casper Ruud",
+    "wiki": "Casper Ruud",
+    "group": "sport",
+    "key": "Casper Ruud",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Ruud_RG22_%2858%29_%2852144535415%29.jpg/1280px-Ruud_RG22_%2858%29_%2852144535415%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Aksel Lund Svindal",
+    "wiki": "Aksel Lund Svindal",
+    "group": "sport",
+    "key": "Aksel Lund Svindal",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Aksel_Lund_Svindal_Hinterstoder_2011.jpg/1280px-Aksel_Lund_Svindal_Hinterstoder_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Petter Northug",
+    "wiki": "Petter Northug",
+    "group": "sport",
+    "key": "Petter Northug",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Petter_Northug_-_Ski_WM_2011.jpg/1280px-Petter_Northug_-_Ski_WM_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Johannes Høsflot Klæbo",
+    "wiki": "Johannes Høsflot Klæbo",
+    "group": "sport",
+    "key": "Johannes Høsflot Klæbo",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/20190301_FIS_NWSC_Seefeld_Medal_Ceremony_850_6079_%28cropped%29.jpg/1280px-20190301_FIS_NWSC_Seefeld_Medal_Ceremony_850_6079_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Viktor Hovland",
+    "wiki": "Viktor Hovland",
+    "group": "sport",
+    "key": "Viktor Hovland",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Viktor_Hovland_Ryder_Cup_2025-205_%28cropped%29.jpg/1280px-Viktor_Hovland_Ryder_Cup_2025-205_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Christopher Columbus",
+    "wiki": "Christopher Columbus",
+    "group": "eventyrer",
+    "key": "Christopher Columbus",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Portrait_of_a_Man%2C_Said_to_be_Christopher_Columbus.jpg/1280px-Portrait_of_a_Man%2C_Said_to_be_Christopher_Columbus.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Edmund Hillary",
+    "wiki": "Edmund Hillary",
+    "group": "eventyrer",
+    "key": "Edmund Hillary",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Edmund_Hillary%2C_c._1953%2C_autograph_removed.jpg/1280px-Edmund_Hillary%2C_c._1953%2C_autograph_removed.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Børge Ousland",
+    "wiki": "Børge Ousland",
+    "group": "eventyrer",
+    "key": "Børge Ousland",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/13/B%C3%B8rge_Ousland_at_Zero_2010_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Liv Arnesen",
+    "wiki": "Liv Arnesen",
+    "group": "eventyrer",
+    "key": "Liv Arnesen",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Liv_Arnesen_Portrait.jpg/1280px-Liv_Arnesen_Portrait.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Ernest Shackleton",
+    "wiki": "Ernest Shackleton",
+    "group": "eventyrer",
+    "key": "Ernest Shackleton",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Ernest_Shackleton_before_1909.jpg/1280px-Ernest_Shackleton_before_1909.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Michelangelo",
+    "wiki": "Michelangelo",
+    "group": "kunst",
+    "key": "Michelangelo",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Michelangelo_Daniele_da_Volterra_%28dettaglio%29.jpg/1280px-Michelangelo_Daniele_da_Volterra_%28dettaglio%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Rembrandt",
+    "wiki": "Rembrandt",
+    "group": "kunst",
+    "key": "Rembrandt",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg/1280px-Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Andy Warhol",
+    "wiki": "Andy Warhol",
+    "group": "kunst",
+    "key": "Andy Warhol",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Andy_Warhol_by_Bernard_Gotfryd_1980.png/1280px-Andy_Warhol_by_Bernard_Gotfryd_1980.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Claude Monet",
+    "wiki": "Claude Monet",
+    "group": "kunst",
+    "key": "Claude Monet",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Claude_Monet_1899_Nadar_crop.jpg/1280px-Claude_Monet_1899_Nadar_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Charles Dickens",
+    "wiki": "Charles Dickens",
+    "group": "kunst",
+    "key": "Charles Dickens",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Dickens_Gurney_head.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Ernest Hemingway",
+    "wiki": "Ernest Hemingway",
+    "group": "kunst",
+    "key": "Ernest Hemingway",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/ErnestHemingway.jpg/1280px-ErnestHemingway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "J.K. Rowling",
+    "wiki": "J. K. Rowling",
+    "group": "kunst",
+    "key": "J. K. Rowling",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/J._K._Rowling_2010.jpg/1280px-J._K._Rowling_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Knut Hamsun",
+    "wiki": "Knut Hamsun",
+    "group": "kunst",
+    "key": "Knut Hamsun",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Hamsun_bldsa_HA0341.jpg/1280px-Hamsun_bldsa_HA0341.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Sigrid Undset",
+    "wiki": "Sigrid Undset",
+    "group": "kunst",
+    "key": "Sigrid Undset",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Sigrid_Undset_1928.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Roald Dahl",
+    "wiki": "Roald Dahl",
+    "group": "kunst",
+    "key": "Roald Dahl",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Roald_Dahl_%281982%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Hans Christian Andersen",
+    "wiki": "Hans Christian Andersen",
+    "group": "kunst",
+    "key": "Hans Christian Andersen",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/HCA_by_Thora_Hallager_1869_crop.jpg/1280px-HCA_by_Thora_Hallager_1869_crop.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Jon Fosse",
+    "wiki": "Jon Fosse",
+    "group": "kunst",
+    "key": "Jon Fosse",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/3/31/Writer_Jon_Fosse_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Jeff Bezos",
+    "wiki": "Jeff Bezos",
+    "group": "naeringsliv",
+    "key": "Jeff Bezos",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_%283x4_cropped_on_Bezos_and_rotated%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Henry Ford",
+    "wiki": "Henry Ford",
+    "group": "naeringsliv",
+    "key": "Henry Ford",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Henry_ford_1919.jpg/1280px-Henry_ford_1919.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Coco Chanel",
+    "wiki": "Coco Chanel",
+    "group": "naeringsliv",
+    "key": "Coco Chanel",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/22/Coco_Chanel_in_Los_Angeles%2C_1931_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Warren Buffett",
+    "wiki": "Warren Buffett",
+    "group": "naeringsliv",
+    "key": "Warren Buffett",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Ingvar Kamprad",
+    "wiki": "Ingvar Kamprad",
+    "group": "naeringsliv",
+    "key": "Ingvar Kamprad",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ingvar_Kamprad_Haparanda_June_2010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Olav Thon",
+    "wiki": "Olav Thon",
+    "group": "naeringsliv",
+    "key": "Olav Thon",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Olav_Thon_2013-04-30_%283x4_cropped%29.jpg/1280px-Olav_Thon_2013-04-30_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Fredrik Skavlan",
+    "wiki": "Fredrik Skavlan",
+    "group": "tv",
+    "key": "Fredrik Skavlan",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Fredrik_Skavlan_%282012%29.jpg/1280px-Fredrik_Skavlan_%282012%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Gordon Ramsay",
+    "wiki": "Gordon Ramsay",
+    "group": "tv",
+    "key": "Gordon Ramsay",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Gordon_Ramsay_%283x4_cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Ellen DeGeneres",
+    "wiki": "Ellen DeGeneres",
+    "group": "tv",
+    "key": "Ellen DeGeneres",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Ellen_DeGeneres_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Anne-Kat. Hærland",
+    "wiki": "Anne-Kat. Hærland",
+    "group": "tv",
+    "key": "Anne-Kat. Hærland",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Anne-Kat._H%C3%A6rland.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
    }
   ]
  },

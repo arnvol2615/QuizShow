@@ -346,6 +346,326 @@
       "Martin Eminger",
       "Mark Manning"
      ]
+    },
+    {
+     "text": "Hva heter gitaren Brian May i Queen bygde selv sammen med faren?",
+     "mode": "bluff",
+     "answer": "Red Special",
+     "accept": [
+      "the red special",
+      "red special"
+     ],
+     "fakes": [
+      "The Fireplace",
+      "Old Lady",
+      "Mercury One"
+     ]
+    },
+    {
+     "text": "Hva tok Queen-gitarist Brian May doktorgrad i?",
+     "mode": "bluff",
+     "answer": "Astrofysikk",
+     "accept": [
+      "astronomi",
+      "astrofysikk",
+      "fysikk"
+     ],
+     "fakes": [
+      "Kjemi",
+      "Tannlegefag",
+      "Arkitektur"
+     ]
+    },
+    {
+     "text": "Hva heter Bob Dylan egentlig?",
+     "mode": "bluff",
+     "answer": "Robert Zimmerman",
+     "accept": [
+      "zimmerman",
+      "robert allen zimmerman"
+     ],
+     "fakes": [
+      "Robert Dillon",
+      "Bobby Fischer",
+      "Robert Thomas"
+     ]
+    },
+    {
+     "text": "Hva heter Bono i U2 egentlig?",
+     "mode": "bluff",
+     "answer": "Paul Hewson",
+     "accept": [
+      "hewson",
+      "paul david hewson"
+     ],
+     "fakes": [
+      "Paul Bonham",
+      "Patrick O'Brien",
+      "Brian O'Neill"
+     ]
+    },
+    {
+     "text": "Hva het David Bowie egentlig?",
+     "mode": "bluff",
+     "answer": "David Jones",
+     "accept": [
+      "jones",
+      "david robert jones"
+     ],
+     "fakes": [
+      "David Bowman",
+      "David Smith",
+      "Robert Stone"
+     ]
+    },
+    {
+     "text": "Hva heter Bruno Mars egentlig?",
+     "mode": "bluff",
+     "answer": "Peter Hernandez",
+     "accept": [
+      "hernandez",
+      "peter gene hernandez"
+     ],
+     "fakes": [
+      "Bruno Martinez",
+      "Marcus Lopez",
+      "Daniel Marsh"
+     ]
+    },
+    {
+     "text": "Hva heter Katy Perry egentlig?",
+     "mode": "bluff",
+     "answer": "Katheryn Hudson",
+     "accept": [
+      "hudson",
+      "katy hudson",
+      "katheryn elizabeth hudson"
+     ],
+     "fakes": [
+      "Katherine Parry",
+      "Kate Peterson",
+      "Kathy Mills"
+     ]
+    },
+    {
+     "text": "Hva heter Ringo Starr egentlig?",
+     "mode": "bluff",
+     "answer": "Richard Starkey",
+     "accept": [
+      "starkey",
+      "richard starkey"
+     ],
+     "fakes": [
+      "Ronald Stark",
+      "Richard Ringwood",
+      "Robert Starr"
+     ]
+    },
+    {
+     "text": "Hvilket kjent band het først «Feedback» og så «The Hype»?",
+     "mode": "bluff",
+     "answer": "U2",
+     "accept": [
+      "u 2"
+     ],
+     "fakes": [
+      "Coldplay",
+      "Oasis",
+      "Muse"
+     ]
+    },
+    {
+     "text": "Daft Punk fikk navnet sitt fra en dårlig anmeldelse av bandet de spilte i før. Hva kalte kritikeren musikken?",
+     "mode": "bluff",
+     "answer": "«A daft punky thrash»",
+     "accept": [
+      "daft punky thrash",
+      "a daft punky thrash"
+     ],
+     "fakes": [
+      "«Punk for dumme»",
+      "«Daft and dull»",
+      "«Punk with no point»"
+     ]
+    },
+    {
+     "text": "Hvem skrev og spilte inn «I Will Always Love You» først?",
+     "mode": "bluff",
+     "answer": "Dolly Parton",
+     "accept": [
+      "parton",
+      "dolly"
+     ],
+     "fakes": [
+      "Diana Ross",
+      "Tina Turner",
+      "Barbra Streisand"
+     ]
+    },
+    {
+     "text": "Hvem skrev «Girls Just Want to Have Fun» – før Cyndi Lauper gjorde den kjent?",
+     "mode": "bluff",
+     "answer": "Robert Hazard",
+     "accept": [
+      "hazard"
+     ],
+     "fakes": [
+      "Madonna",
+      "Bruce Springsteen",
+      "Billy Joel"
+     ]
+    },
+    {
+     "text": "Hvem spilte inn «Hurt» først – før Johnny Cash?",
+     "mode": "bluff",
+     "answer": "Nine Inch Nails",
+     "accept": [
+      "nin",
+      "trent reznor"
+     ],
+     "fakes": [
+      "Pearl Jam",
+      "Soundgarden",
+      "R.E.M."
+     ]
+    },
+    {
+     "text": "Hvem skrev og spilte inn «Respect» først – før Aretha Franklin?",
+     "mode": "bluff",
+     "answer": "Otis Redding",
+     "accept": [
+      "redding",
+      "otis"
+     ],
+     "fakes": [
+      "Ray Charles",
+      "James Brown",
+      "Marvin Gaye"
+     ]
+    },
+    {
+     "text": "Hvem spilte inn «Hound Dog» først – før Elvis?",
+     "mode": "bluff",
+     "answer": "Big Mama Thornton",
+     "accept": [
+      "thornton",
+      "willie mae thornton"
+     ],
+     "fakes": [
+      "Bessie Smith",
+      "Chuck Berry",
+      "Little Richard"
+     ]
+    },
+    {
+     "text": "Hvem sang «Tainted Love» først, i 1964?",
+     "mode": "bluff",
+     "answer": "Gloria Jones",
+     "accept": [
+      "jones"
+     ],
+     "fakes": [
+      "Dusty Springfield",
+      "Petula Clark",
+      "Diana Ross"
+     ]
+    },
+    {
+     "text": "Hvem skrev «Nothing Compares 2 U», som Sinéad O’Connor gjorde til en verdenshit?",
+     "mode": "bluff",
+     "answer": "Prince",
+     "accept": [
+      "prince rogers nelson"
+     ],
+     "fakes": [
+      "Bono",
+      "George Michael",
+      "Morrissey"
+     ]
+    },
+    {
+     "text": "Hvem ga ut «Torn» først – før Natalie Imbruglia?",
+     "mode": "bluff",
+     "answer": "Ednaswap",
+     "accept": [
+      "edna swap"
+     ],
+     "fakes": [
+      "Lisa Loeb",
+      "The Cardigans",
+      "Alanis Morissette"
+     ]
+    },
+    {
+     "text": "Hvilket instrument lærte Kygo først, med klassiske timer som barn?",
+     "mode": "bluff",
+     "answer": "Piano",
+     "accept": [
+      "klaver",
+      "piano"
+     ],
+     "fakes": [
+      "Fiolin",
+      "Trommer",
+      "Trompet"
+     ]
+    },
+    {
+     "text": "Hvilket land representerte Céline Dion da hun vant Eurovision i 1988?",
+     "mode": "bluff",
+     "answer": "Sveits",
+     "accept": [
+      "switzerland"
+     ],
+     "fakes": [
+      "Canada",
+      "Frankrike",
+      "Belgia"
+     ]
+    },
+    {
+     "text": "Hvor mange ganger har Norge fått null poeng i en Eurovision-finale?",
+     "mode": "bluff",
+     "answer": "Fire",
+     "accept": [
+      "4",
+      "fire ganger"
+     ],
+     "fakes": [
+      "To",
+      "Én",
+      "Sju"
+     ]
+    },
+    {
+     "text": "Hva studerte Mick Jagger før The Rolling Stones tok av?",
+     "mode": "bluff",
+     "answer": "Økonomi ved London School of Economics",
+     "accept": [
+      "økonomi",
+      "lse",
+      "london school of economics"
+     ],
+     "fakes": [
+      "Medisin",
+      "Jus",
+      "Kunsthistorie"
+     ]
+    },
+    {
+     "text": "Hva var Freddie Mercury utdannet som?",
+     "mode": "bluff",
+     "answer": "Grafisk designer",
+     "accept": [
+      "grafisk design",
+      "kunst og design",
+      "designer"
+     ],
+     "fakes": [
+      "Tannlege",
+      "Kokk",
+      "Pilot"
+     ]
     }
    ]
   }

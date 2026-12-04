@@ -270,6 +270,290 @@
       "Frykt for høyder",
       "Frykt for kakerlakker"
      ]
+    },
+    {
+     "text": "Hva betyr «hippopotomonstroseskvippedaliofobi»?",
+     "mode": "bluff",
+     "answer": "Frykt for lange ord",
+     "accept": [
+      "frykt for lange ord",
+      "redsel for lange ord"
+     ],
+     "fakes": [
+      "Frykt for flodhester",
+      "Frykt for store dyr",
+      "Frykt for å svelge"
+     ]
+    },
+    {
+     "text": "Hva betyr «apricity (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Varmen fra sola en kald vinterdag",
+     "accept": [
+      "vintersol",
+      "solvarme om vinteren",
+      "varme fra sola om vinteren"
+     ],
+     "fakes": [
+      "Frykt for aprikoser",
+      "Lukten av regn",
+      "Å elske våren"
+     ]
+    },
+    {
+     "text": "Hva betyr «ultracrepidarian (engelsk)»?",
+     "mode": "bluff",
+     "answer": "En som uttaler seg om ting han ikke har greie på",
+     "accept": [
+      "bedreviter",
+      "uttaler seg uten kunnskap",
+      "synser"
+     ],
+     "fakes": [
+      "En som går med høye hæler",
+      "En ekstremt sky person",
+      "En gammel ridder"
+     ]
+    },
+    {
+     "text": "Hva betyr «quidnunc (engelsk)»?",
+     "mode": "bluff",
+     "answer": "En sladrete person som vil vite alt som skjer",
+     "accept": [
+      "sladrehank",
+      "nysgjerrigper",
+      "sladrekjerring"
+     ],
+     "fakes": [
+      "En latinsk ed",
+      "Et ubetydelig beløp",
+      "En som aldri svarer"
+     ]
+    },
+    {
+     "text": "Hva betyr «pandikulasjon»?",
+     "mode": "bluff",
+     "answer": "Å strekke seg og gjespe samtidig",
+     "accept": [
+      "strekke seg og gjespe",
+      "gjespe og strekke seg",
+      "strekke seg"
+     ],
+     "fakes": [
+      "Å spise bambus",
+      "Å snakke i søvne",
+      "Å rulle med øynene"
+     ]
+    },
+    {
+     "text": "Hva betyr «agelast»?",
+     "mode": "bluff",
+     "answer": "En person som aldri ler",
+     "accept": [
+      "aldri ler",
+      "person som aldri ler"
+     ],
+     "fakes": [
+      "En som ikke eldes",
+      "En som hater alder",
+      "En gretten bonde"
+     ]
+    },
+    {
+     "text": "Hva betyr «crapulence (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Ubehaget etter å ha spist eller drukket for mye",
+     "accept": [
+      "fyllesyke",
+      "overspising",
+      "bakrus",
+      "ubehag etter for mye mat"
+     ],
+     "fakes": [
+      "Dårlig håndverk",
+      "Frykt for toaletter",
+      "Feighet"
+     ]
+    },
+    {
+     "text": "Hva betyr «tittynope (engelsk)»?",
+     "mode": "bluff",
+     "answer": "En liten rest av mat eller drikke som er igjen",
+     "accept": [
+      "rest",
+      "liten rest",
+      "smule",
+      "skvett"
+     ],
+     "fakes": [
+      "En liten fugl",
+      "Et nei uten grunn",
+      "Et barnerim"
+     ]
+    },
+    {
+     "text": "Hva betyr «nudiustertian (engelsk)»?",
+     "mode": "bluff",
+     "answer": "I forgårs",
+     "accept": [
+      "dagen før i går",
+      "forgårs",
+      "i forigårs"
+     ],
+     "fakes": [
+      "Naken på tirsdag",
+      "Hvert tredje år",
+      "En ny kalender"
+     ]
+    },
+    {
+     "text": "Hva betyr «fosfener»?",
+     "mode": "bluff",
+     "answer": "Lysglimt man ser når man gnir øynene",
+     "accept": [
+      "lysglimt",
+      "lys når man gnir øynene",
+      "stjerner i øynene"
+     ],
+     "fakes": [
+      "Selvlysende sopp",
+      "Lys i havet om natta",
+      "Blinkende stjerner"
+     ]
+    },
+    {
+     "text": "Hva betyr «hiraeth (walisisk)»?",
+     "mode": "bluff",
+     "answer": "Lengsel hjem til et sted som kanskje aldri har fantes",
+     "accept": [
+      "hjemlengsel",
+      "lengsel",
+      "savn"
+     ],
+     "fakes": [
+      "En harpe",
+      "Et fjellpass",
+      "En fest ved vintersolverv"
+     ]
+    },
+    {
+     "text": "Hva betyr «Backpfeifengesicht (tysk)»?",
+     "mode": "bluff",
+     "answer": "Et ansikt som fortjener en ørefik",
+     "accept": [
+      "ansikt som trenger en ørefik",
+      "ørefikansikt",
+      "slå-meg-fjes"
+     ],
+     "fakes": [
+      "En bakerlærling",
+      "Rynker i panna",
+      "Et sint ansikt på en kake"
+     ]
+    },
+    {
+     "text": "Hva betyr «Torschlusspanik (tysk)»?",
+     "mode": "bluff",
+     "answer": "Panikk for at tiden renner ut og mulighetene forsvinner",
+     "accept": [
+      "panikk for at tiden renner ut",
+      "tidspanikk",
+      "stengetidspanikk"
+     ],
+     "fakes": [
+      "Frykt for låste dører",
+      "Panikk i et fotballmål",
+      "Klaustrofobi i heis"
+     ]
+    },
+    {
+     "text": "Hva betyr «mamihlapinatapai (yagan)»?",
+     "mode": "bluff",
+     "answer": "Blikket mellom to som begge håper den andre tar initiativet",
+     "accept": [
+      "blikket mellom to",
+      "håper den andre tar initiativ",
+      "et blikk"
+     ],
+     "fakes": [
+      "En kanopadling",
+      "En sang til månen",
+      "En fiskekniv"
+     ]
+    },
+    {
+     "text": "Hva betyr «pochemutsjka (russisk)»?",
+     "mode": "bluff",
+     "answer": "Et barn som spør altfor mange spørsmål",
+     "accept": [
+      "spør mange spørsmål",
+      "en som spør hvorfor",
+      "spørrejørgen"
+     ],
+     "fakes": [
+      "En liten dukke",
+      "En lomme i frakken",
+      "En suppe med kål"
+     ]
+    },
+    {
+     "text": "Hva betyr «cafuné (portugisisk)»?",
+     "mode": "bluff",
+     "answer": "Å stryke fingrene gjennom håret til noen man er glad i",
+     "accept": [
+      "stryke gjennom håret",
+      "kjærtegne håret",
+      "klø i håret"
+     ],
+     "fakes": [
+      "En sterk kaffe",
+      "En dans på stranda",
+      "En slags hengekøye"
+     ]
+    },
+    {
+     "text": "Hva betyr «Fernweh (tysk)»?",
+     "mode": "bluff",
+     "answer": "Lengsel etter fjerne steder man aldri har vært",
+     "accept": [
+      "reiselyst",
+      "lengsel etter fjerne steder",
+      "utferdstrang"
+     ],
+     "fakes": [
+      "Vondt i føttene",
+      "Vind fra fjellet",
+      "Frykt for høyder"
+     ]
+    },
+    {
+     "text": "Hva betyr «kalsarikännit (finsk)»?",
+     "mode": "bluff",
+     "answer": "Å drikke alene hjemme i undertøyet",
+     "accept": [
+      "drikke i undertøyet",
+      "fyll i underbuksa",
+      "drikke alene hjemme"
+     ],
+     "fakes": [
+      "En badstueøl",
+      "Å fryse på tærne",
+      "Et elgjaktlag"
+     ]
+    },
+    {
+     "text": "Hva betyr «abibliofobi»?",
+     "mode": "bluff",
+     "answer": "Frykten for å gå tom for noe å lese",
+     "accept": [
+      "frykt for å gå tom for lesestoff",
+      "frykt for å ikke ha noe å lese"
+     ],
+     "fakes": [
+      "Frykt for bibliotek",
+      "Frykt for Bibelen",
+      "Frykt for papir"
+     ]
     }
    ]
   }

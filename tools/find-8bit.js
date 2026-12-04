@@ -35,7 +35,10 @@ async function search(q) {
 
 (async () => {
   const found = [], missing = [];
+  // Låter som allerede er funnet, gjenbrukes – da søker vi bare etter de nye (færre Spotify-kall)
+  let prev = new Map(); try { prev = new Map(JSON.parse(fs.readFileSync(path.join(__dirname, 'content', '8bit.json'), 'utf8')).map(x => [x.key, x])); } catch {}
   for (const s of songs.values()) {
+    if (prev.has('8bit-' + s.title)) { found.push(prev.get('8bit-' + s.title)); continue; }
     const items = await search(`${s.title} 8 bit`);
     const hit = items.find(t => EIGHT.test(`${t.name} ${t.artists.map(a => a.name).join(' ')} ${t.album?.name}`)
       && norm(bare(t.name)) === norm(s.title)

@@ -12,7 +12,7 @@ const countries = JSON.parse(fs.readFileSync(path.join(__dirname, 'out', 'countr
 // Navn i countries.json (engelsk fra Wikidata) → navn i Natural Earth der de er ulike
 const ALIAS = {
   'the People\'s Republic of China': 'China', 'the United States': 'United States of America', 'the United Kingdom': 'United Kingdom',
-  'the Czech Republic': 'Czechia', 'Serbia': 'Republic of Serbia', 'Côte d\'Ivoire': 'Ivory Coast', 'Tanzania': 'United Republic of Tanzania',
+  'the Czech Republic': 'Czechia', 'Serbia': 'Republic of Serbia', 'Côte d\'Ivoire': 'Ivory Coast', 'Tanzania': 'United Republic of Tanzania', 'the Republic of China': 'Taiwan',
 };
 // For små til å bli et gjenkjennelig omriss i 1:50m
 const SKIP = new Set(['Monaco', 'Malta', 'Singapore']);

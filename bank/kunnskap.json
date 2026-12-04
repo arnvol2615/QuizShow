@@ -489,6 +489,496 @@
       "Irland"
      ],
      "correct": 1
+    },
+    {
+     "text": "Hva er hovedstaden i Kenya?",
+     "choices": [
+      "Mombasa",
+      "Nairobi",
+      "Kampala",
+      "Dodoma"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er hovedstaden i Marokko?",
+     "choices": [
+      "Casablanca",
+      "Marrakech",
+      "Fès",
+      "Rabat"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva er hovedstaden i New Zealand?",
+     "choices": [
+      "Wellington",
+      "Auckland",
+      "Christchurch",
+      "Queenstown"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva er hovedstaden i Sør-Afrika (regjeringssete)?",
+     "choices": [
+      "Johannesburg",
+      "Pretoria",
+      "Durban",
+      "Cape Town"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er hovedstaden i Vietnam?",
+     "choices": [
+      "Ho Chi Minh-byen",
+      "Hanoi",
+      "Da Nang",
+      "Hue"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er hovedstaden i Nigeria?",
+     "choices": [
+      "Abuja",
+      "Lagos",
+      "Kano",
+      "Ibadan"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva er hovedstaden i Kasakhstan?",
+     "choices": [
+      "Almaty",
+      "Tasjkent",
+      "Astana",
+      "Bisjkek"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva er hovedstaden i Myanmar?",
+     "choices": [
+      "Naypyidaw",
+      "Yangon",
+      "Mandalay",
+      "Bangkok"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva er hovedstaden i Bolivia (konstitusjonell)?",
+     "choices": [
+      "Sucre",
+      "La Paz",
+      "Santa Cruz",
+      "Cochabamba"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva er hovedstaden i Skottland?",
+     "choices": [
+      "Glasgow",
+      "Aberdeen",
+      "Dundee",
+      "Edinburgh"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva er hovedstaden i Ungarn?",
+     "choices": [
+      "Bucuresti",
+      "Beograd",
+      "Budapest",
+      "Bratislava"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva er hovedstaden i Portugal?",
+     "choices": [
+      "Porto",
+      "Faro",
+      "Coimbra",
+      "Lisboa"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken elv renner gjennom Paris?",
+     "choices": [
+      "Loire",
+      "Rhône",
+      "Seinen",
+      "Themsen"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken elv renner gjennom Roma?",
+     "choices": [
+      "Tiberen",
+      "Arno",
+      "Po",
+      "Donau"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken elv renner gjennom Kairo?",
+     "choices": [
+      "Kongo",
+      "Nilen",
+      "Niger",
+      "Eufrat"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken elv renner gjennom Budapest?",
+     "choices": [
+      "Rhinen",
+      "Elben",
+      "Wisła",
+      "Donau"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken elv er lengst i Sør-Amerika?",
+     "choices": [
+      "Amazonas",
+      "Paraná",
+      "Orinoco",
+      "São Francisco"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken elv renner gjennom Bagdad?",
+     "choices": [
+      "Eufrat",
+      "Jordan",
+      "Tigris",
+      "Indus"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket av disse landene har flest vulkaner?",
+     "choices": [
+      "Island",
+      "Indonesia",
+      "Italia",
+      "Hellas"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket hav ligger mellom Saudi-Arabia og Afrika?",
+     "choices": [
+      "Rødehavet",
+      "Svartehavet",
+      "Kaspihavet",
+      "Arabiahavet"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket hav ligger nord for Tyrkia?",
+     "choices": [
+      "Middelhavet",
+      "Svartehavet",
+      "Egeerhavet",
+      "Kaspihavet"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land deler øya Hispaniola med Haiti?",
+     "choices": [
+      "Cuba",
+      "Jamaica",
+      "Den dominikanske republikk",
+      "Puerto Rico"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket land deler øya Irland med Republikken Irland?",
+     "choices": [
+      "Skottland",
+      "Storbritannia",
+      "Wales",
+      "Island"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land er helt omringet av Sør-Afrika?",
+     "choices": [
+      "Botswana",
+      "Namibia",
+      "Zimbabwe",
+      "Lesotho"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket land er helt omringet av Italia (sammen med Vatikanstaten)?",
+     "choices": [
+      "Monaco",
+      "Andorra",
+      "San Marino",
+      "Malta"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken av disse byene har flest innbyggere (storbyområde)?",
+     "choices": [
+      "New York",
+      "London",
+      "Paris",
+      "Tokyo"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket land har lengst kystlinje?",
+     "choices": [
+      "Norge",
+      "Russland",
+      "Canada",
+      "Australia"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket kontinent har flest land?",
+     "choices": [
+      "Asia",
+      "Europa",
+      "Afrika",
+      "Sør-Amerika"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket land ligger både i Europa og Asia?",
+     "choices": [
+      "Tyrkia",
+      "Hellas",
+      "Iran",
+      "Egypt"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvor ligger Kilimanjaro?",
+     "choices": [
+      "Kenya",
+      "Uganda",
+      "Etiopia",
+      "Tanzania"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter verdens største øy?",
+     "choices": [
+      "Australia",
+      "Borneo",
+      "Madagaskar",
+      "Grønland"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken stat i USA kalles «The Sunshine State»?",
+     "choices": [
+      "California",
+      "Florida",
+      "Texas",
+      "Hawaii"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land har byene Porto og Coimbra?",
+     "choices": [
+      "Portugal",
+      "Spania",
+      "Brasil",
+      "Italia"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket land har byene Kraków og Gdańsk?",
+     "choices": [
+      "Tsjekkia",
+      "Ungarn",
+      "Polen",
+      "Ukraina"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken by ligger ved foten av Table Mountain?",
+     "choices": [
+      "Durban",
+      "Nairobi",
+      "Cape Town",
+      "Perth"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken by i USA kalles «The Windy City»?",
+     "choices": [
+      "Chicago",
+      "Boston",
+      "Seattle",
+      "Denver"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter halvøya som Spania og Portugal ligger på?",
+     "choices": [
+      "Balkan",
+      "Den iberiske halvøy",
+      "Krim",
+      "Jylland"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter halvøya der det meste av Danmark ligger?",
+     "choices": [
+      "Jylland",
+      "Skåne",
+      "Fyn",
+      "Sjælland"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket land er Bali en del av?",
+     "choices": [
+      "Thailand",
+      "Indonesia",
+      "Malaysia",
+      "Filippinene"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land er Sicilia en del av?",
+     "choices": [
+      "Hellas",
+      "Malta",
+      "Spania",
+      "Italia"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket land er Kreta en del av?",
+     "choices": [
+      "Hellas",
+      "Kypros",
+      "Tyrkia",
+      "Italia"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket land er Tasmania en del av?",
+     "choices": [
+      "New Zealand",
+      "Australia",
+      "Papua Ny-Guinea",
+      "Fiji"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land er Mallorca en del av?",
+     "choices": [
+      "Spania",
+      "Italia",
+      "Frankrike",
+      "Portugal"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva kalles linjen som deler jorda i nord og sør?",
+     "choices": [
+      "Ekvator",
+      "Nullmeridianen",
+      "Krepsens vendekrets",
+      "Datolinjen"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Gjennom hvilken by går nullmeridianen?",
+     "choices": [
+      "Paris",
+      "Madrid",
+      "London",
+      "Oslo"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket land har flest innbyggere i Sør-Amerika?",
+     "choices": [
+      "Argentina",
+      "Colombia",
+      "Peru",
+      "Brasil"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket land har flest innbyggere i EU?",
+     "choices": [
+      "Frankrike",
+      "Tyskland",
+      "Italia",
+      "Spania"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter den store ørkenen i Mongolia og Kina?",
+     "choices": [
+      "Kalahari",
+      "Atacama",
+      "Namib",
+      "Gobi"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter verdens tørreste ørken (utenom polområdene)?",
+     "choices": [
+      "Sahara",
+      "Gobi",
+      "Namib",
+      "Atacama"
+     ],
+     "correct": 3
     }
    ]
   },
@@ -936,6 +1426,446 @@
       "Brugde"
      ],
      "correct": 1
+    },
+    {
+     "text": "Hvilket grunnstoff har symbolet Ag?",
+     "choices": [
+      "Sølv",
+      "Gull",
+      "Aluminium",
+      "Argon"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket grunnstoff har symbolet K?",
+     "choices": [
+      "Kalsium",
+      "Kalium",
+      "Krypton",
+      "Karbon"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket grunnstoff har symbolet C?",
+     "choices": [
+      "Kalsium",
+      "Karbon",
+      "Klor",
+      "Kobber"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket grunnstoff har symbolet Cu?",
+     "choices": [
+      "Kobber",
+      "Kurium",
+      "Kalsium",
+      "Kobolt"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket grunnstoff har symbolet Pb?",
+     "choices": [
+      "Bly",
+      "Platina",
+      "Fosfor",
+      "Palladium"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva er NaCl?",
+     "choices": [
+      "Sukker",
+      "Bordsalt",
+      "Natron",
+      "Klor"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Ved hvor mange grader Celsius koker vann ved havnivå?",
+     "choices": [
+      "90",
+      "100",
+      "110",
+      "120"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter kraften som holder oss på bakken?",
+     "choices": [
+      "Magnetisme",
+      "Friksjon",
+      "Tyngdekraften",
+      "Sentrifugalkraften"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva måles i newton?",
+     "choices": [
+      "Energi",
+      "Effekt",
+      "Kraft",
+      "Temperatur"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva måles i watt?",
+     "choices": [
+      "Spenning",
+      "Motstand",
+      "Strøm",
+      "Effekt"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva måles i volt?",
+     "choices": [
+      "Spenning",
+      "Strøm",
+      "Effekt",
+      "Motstand"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva måles i kelvin?",
+     "choices": [
+      "Temperatur",
+      "Lysstyrke",
+      "Trykk",
+      "Masse"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken farge har lys med lengst bølgelengde av disse?",
+     "choices": [
+      "Blå",
+      "Rød",
+      "Grønn",
+      "Fiolett"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva kalles det når et stoff går direkte fra fast form til gass?",
+     "choices": [
+      "Fordampning",
+      "Kondensasjon",
+      "Smelting",
+      "Sublimasjon"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter den positivt ladde partikkelen i atomkjernen?",
+     "choices": [
+      "Elektron",
+      "Nøytron",
+      "Proton",
+      "Foton"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter partikkelen uten ladning i atomkjernen?",
+     "choices": [
+      "Proton",
+      "Elektron",
+      "Nøytron",
+      "Positron"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvem laget det periodiske systemet?",
+     "choices": [
+      "Dmitrij Mendelejev",
+      "Marie Curie",
+      "Niels Bohr",
+      "Isaac Newton"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvem oppdaget radium og polonium?",
+     "choices": [
+      "Albert Einstein",
+      "Ernest Rutherford",
+      "Marie og Pierre Curie",
+      "Alfred Nobel"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva kalles læren om arv og gener?",
+     "choices": [
+      "Geologi",
+      "Økologi",
+      "Botanikk",
+      "Genetikk"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva kalles læren om bergarter og jordskorpa?",
+     "choices": [
+      "Geologi",
+      "Geografi",
+      "Meteorologi",
+      "Biologi"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter molekylet som bærer arvestoffet?",
+     "choices": [
+      "ATP",
+      "DNA",
+      "Glukose",
+      "Hemoglobin"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem regnes som genetikkens far, med forsøk på erteplanter?",
+     "choices": [
+      "Charles Darwin",
+      "Louis Pasteur",
+      "Carl von Linné",
+      "Gregor Mendel"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvem ga planter og dyr latinske navn med slekt og art?",
+     "choices": [
+      "Carl von Linné",
+      "Charles Darwin",
+      "Gregor Mendel",
+      "Aristoteles"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva kalles dyr som er aktive om natta?",
+     "choices": [
+      "Dagaktive",
+      "Vekselvarme",
+      "Planteetere",
+      "Nattaktive"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket dyr er verdens største landrovdyr?",
+     "choices": [
+      "Løve",
+      "Isbjørn",
+      "Tiger",
+      "Ulv"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter verdens største fugl?",
+     "choices": [
+      "Struts",
+      "Kondor",
+      "Albatross",
+      "Ørn"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva er en hval?",
+     "choices": [
+      "En fisk",
+      "Et pattedyr",
+      "Et reptil",
+      "Et amfibium"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er en frosk?",
+     "choices": [
+      "Et reptil",
+      "Et amfibium",
+      "Et pattedyr",
+      "En fisk"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er en skilpadde?",
+     "choices": [
+      "Et amfibium",
+      "Et pattedyr",
+      "En fisk",
+      "Et reptil"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvor mange bein har en krabbe (inkludert klørne)?",
+     "choices": [
+      "10",
+      "6",
+      "8",
+      "12"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva spiser en sommerfugllarve stort sett?",
+     "choices": [
+      "Blader",
+      "Nektar",
+      "Insekter",
+      "Jord"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter treet som gir oss lønnesirup?",
+     "choices": [
+      "Bjørk",
+      "Eik",
+      "Sukkerlønn",
+      "Furu"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket tre er det mest av i Norge?",
+     "choices": [
+      "Bjørk",
+      "Eik",
+      "Lønn",
+      "Gran"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter den delen av blomsten som lager pollen?",
+     "choices": [
+      "Støvbærer",
+      "Arr",
+      "Kronblad",
+      "Begerblad"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken bergart blir til marmor?",
+     "choices": [
+      "Granitt",
+      "Kalkstein",
+      "Sandstein",
+      "Basalt"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er det hardeste naturlige mineralet?",
+     "choices": [
+      "Diamant",
+      "Kvarts",
+      "Topas",
+      "Korund"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva er en meteoritt?",
+     "choices": [
+      "En stjerne som eksploderer",
+      "En komets hale",
+      "En liten måne",
+      "En stein fra rommet som har nådd bakken"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken type sky gir ofte torden?",
+     "choices": [
+      "Cirrus",
+      "Cumulonimbus",
+      "Stratus",
+      "Altocumulus"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva kalles et kraftig tropisk uvær i Atlanterhavet?",
+     "choices": [
+      "Tyfon",
+      "Monsun",
+      "Orkan",
+      "Tornado"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva kalles en tropisk syklon i det vestlige Stillehavet?",
+     "choices": [
+      "Orkan",
+      "Tyfon",
+      "Tornado",
+      "Sirocco"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken lyd kan ikke mennesker høre, men flaggermus bruker?",
+     "choices": [
+      "Ultralyd",
+      "Infralyd",
+      "Ekko",
+      "Bass"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket tall er pi omtrent?",
+     "choices": [
+      "3,14",
+      "2,72",
+      "1,62",
+      "3,41"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva kalles et dyr som bare spiser planter?",
+     "choices": [
+      "Rovdyr",
+      "Planteeter",
+      "Altetende",
+      "Åtseldyr"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva kalles en vulkans smeltede stein når den kommer ut?",
+     "choices": [
+      "Magma",
+      "Lava",
+      "Aske",
+      "Pimpstein"
+     ],
+     "correct": 1
     }
    ]
   },
@@ -1313,6 +2243,376 @@
       "Sveits"
      ],
      "correct": 1
+    },
+    {
+     "text": "Hvilket land kommer pasta carbonara fra?",
+     "choices": [
+      "Frankrike",
+      "Italia",
+      "Spania",
+      "Hellas"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er hovedingrediensen i falafel?",
+     "choices": [
+      "Kikerter",
+      "Linser",
+      "Poteter",
+      "Ris"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva lages risotto av?",
+     "choices": [
+      "Pasta",
+      "Ris",
+      "Bulgur",
+      "Couscous"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva lages ekte mozzarella di bufala av?",
+     "choices": [
+      "Geitemelk",
+      "Sauemelk",
+      "Soyamelk",
+      "Bøffelmelk"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken grønnsak er hovedingrediens i borsjtsj?",
+     "choices": [
+      "Kål",
+      "Gulrot",
+      "Tomat",
+      "Rødbete"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket land er kjent for smørrebrød?",
+     "choices": [
+      "Danmark",
+      "Sverige",
+      "Tyskland",
+      "Nederland"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva er wasabi?",
+     "choices": [
+      "En type sjøgress",
+      "En soyasaus",
+      "En sterk grønn rot",
+      "En risvin"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter det japanske sjøgresset rundt sushi?",
+     "choices": [
+      "Wakame",
+      "Kombu",
+      "Tofu",
+      "Nori"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvor kommer couscous opprinnelig fra?",
+     "choices": [
+      "India",
+      "Kina",
+      "Mexico",
+      "Nord-Afrika"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter den franske fiskesuppen fra Marseille?",
+     "choices": [
+      "Vichyssoise",
+      "Bouillabaisse",
+      "Ratatouille",
+      "Gazpacho"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er ratatouille?",
+     "choices": [
+      "En dessert",
+      "En fiskesuppe",
+      "En pølse",
+      "En grønnsaksrett"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter den britiske retten med fisk og pommes frites?",
+     "choices": [
+      "Bangers and mash",
+      "Fish and chips",
+      "Shepherd's pie",
+      "Full English"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er i en Bloody Mary?",
+     "choices": [
+      "Appelsinjuice og vodka",
+      "Tomatjuice og vodka",
+      "Tranebærjuice og gin",
+      "Cola og rom"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er prosecco?",
+     "choices": [
+      "Fransk konjakk",
+      "Italiensk musserende vin",
+      "Spansk øl",
+      "Tysk likør"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken frukt lages cider av?",
+     "choices": [
+      "Pære",
+      "Drue",
+      "Eple",
+      "Plomme"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva lages tequila av?",
+     "choices": [
+      "Kaktusfrukt",
+      "Mais",
+      "Agave",
+      "Sukkerrør"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva lages rom av?",
+     "choices": [
+      "Poteter",
+      "Sukkerrør",
+      "Ris",
+      "Druer"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva lages norsk akevitt hovedsakelig av?",
+     "choices": [
+      "Poteter",
+      "Korn",
+      "Druer",
+      "Epler"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket krydder smaker mest i akevitt?",
+     "choices": [
+      "Karve",
+      "Kanel",
+      "Pepper",
+      "Ingefær"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket land kommer baklava fra?",
+     "choices": [
+      "Spania",
+      "India",
+      "Russland",
+      "Tyrkia"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter den sveitsiske retten med smeltet ost skrapt over poteter?",
+     "choices": [
+      "Fondue",
+      "Raclette",
+      "Rösti",
+      "Gratin"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken ost er kjent for store hull?",
+     "choices": [
+      "Cheddar",
+      "Brie",
+      "Emmentaler",
+      "Parmesan"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket land kommer cheddar fra?",
+     "choices": [
+      "Frankrike",
+      "USA",
+      "England",
+      "Nederland"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva er kaviar?",
+     "choices": [
+      "Torskelever",
+      "Sjøpølse",
+      "Blekksprutblekk",
+      "Rogn fra stør"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva er en pavlova?",
+     "choices": [
+      "En pastarett",
+      "En marengskake",
+      "En russisk suppe",
+      "En type brød"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter den norske kaken av mandelringer stablet i et tårn?",
+     "choices": [
+      "Kransekake",
+      "Kringle",
+      "Fyrstekake",
+      "Bløtkake"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva spiser mange barn på 17. mai i Norge?",
+     "choices": [
+      "Pinnekjøtt",
+      "Lutefisk",
+      "Fårikål",
+      "Pølser og is"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva lages smalahove av?",
+     "choices": [
+      "Grisehode",
+      "Torskehode",
+      "Lammelår",
+      "Sauehode"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva er rakfisk?",
+     "choices": [
+      "Tørket torsk",
+      "Røkt laks",
+      "Gjæret ørret eller røye",
+      "Saltet sild"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva er raspeballer hovedsakelig laget av?",
+     "choices": [
+      "Poteter og mel",
+      "Ris og egg",
+      "Kjøtt og løk",
+      "Fisk og fløte"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva er sodd?",
+     "choices": [
+      "Fisk i fløte",
+      "Kjøtt og kjøttboller i kraft",
+      "Grøt med smør",
+      "Kål og bacon"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken urt brukes i klassisk pesto alla genovese?",
+     "choices": [
+      "Basilikum",
+      "Persille",
+      "Timian",
+      "Rosmarin"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilke frø lages tahini av?",
+     "choices": [
+      "Sesamfrø",
+      "Solsikkefrø",
+      "Linfrø",
+      "Gresskarfrø"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva er sriracha?",
+     "choices": [
+      "En japansk nudel",
+      "En thailandsk dessert",
+      "En sterk chilisaus",
+      "En kinesisk te"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket land er kjent for retten pad thai?",
+     "choices": [
+      "Vietnam",
+      "Kina",
+      "Thailand",
+      "Indonesia"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket land er kjent for retten biryani?",
+     "choices": [
+      "Thailand",
+      "India",
+      "Japan",
+      "Marokko"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er grunnlaget i en klassisk béarnaisesaus?",
+     "choices": [
+      "Fløte og mel",
+      "Eggeplommer og smør",
+      "Tomat og løk",
+      "Majones og sennep"
+     ],
+     "correct": 1
     }
    ]
   },
@@ -1640,6 +2940,326 @@
       "Finland"
      ],
      "correct": 1
+    },
+    {
+     "text": "Hvilken av disse byene ligger lengst nord?",
+     "choices": [
+      "Anchorage",
+      "Oslo",
+      "Stockholm",
+      "Helsingfors"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken av disse byene ligger lengst øst?",
+     "choices": [
+      "Atlanta",
+      "Detroit",
+      "Miami",
+      "Chicago"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Seiler du gjennom Panamakanalen fra Atlanterhavet til Stillehavet – hvilken retning går du stort sett?",
+     "choices": [
+      "Sørøst",
+      "Vest",
+      "Nordvest",
+      "Sørvest"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken av disse byene ligger lengst sør?",
+     "choices": [
+      "Roma",
+      "Istanbul",
+      "Madrid",
+      "New York"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "I hvilket land ligger Europas høyeste fjell, Elbrus?",
+     "choices": [
+      "Frankrike",
+      "Sveits",
+      "Italia",
+      "Russland"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken amerikansk delstat ligger både lengst vest og lengst øst (den krysser 180-meridianen)?",
+     "choices": [
+      "Hawaii",
+      "Maine",
+      "Florida",
+      "Alaska"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket land har flest pyramider?",
+     "choices": [
+      "Egypt",
+      "Mexico",
+      "Peru",
+      "Sudan"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken hovedstad (regjeringssete) ligger høyest over havet?",
+     "choices": [
+      "Quito",
+      "Bogotá",
+      "Thimphu",
+      "La Paz"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvor mange land grenser Tyskland til?",
+     "choices": [
+      "6",
+      "7",
+      "9",
+      "11"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket av disse vannene er saltest?",
+     "choices": [
+      "Rødehavet",
+      "Middelhavet",
+      "Østersjøen",
+      "Dødehavet"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken av disse øyene ligger geografisk i Asia?",
+     "choices": [
+      "Malta",
+      "Kypros",
+      "Sicilia",
+      "Kreta"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land har en tidssone med en halvtimes forskyvning (UTC+5:30)?",
+     "choices": [
+      "India",
+      "Kina",
+      "Japan",
+      "Pakistan"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvor mange offisielle tidssoner har Kina?",
+     "choices": [
+      "3",
+      "1",
+      "4",
+      "5"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken av disse byene ligger lengst sør?",
+     "choices": [
+      "Sydney",
+      "Cape Town",
+      "Buenos Aires",
+      "Santiago"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket EU-land har den nordligste hovedstaden?",
+     "choices": [
+      "Sverige",
+      "Estland",
+      "Finland",
+      "Danmark"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken by ligger nærmest Nordpolen?",
+     "choices": [
+      "Tromsø",
+      "Nuuk",
+      "Murmansk",
+      "Longyearbyen"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva er verdens største ørken, hvis kalde ørkener regnes med?",
+     "choices": [
+      "Sahara",
+      "Arktis",
+      "Gobi",
+      "Antarktis"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket kontinent ligger på alle fire halvkuler?",
+     "choices": [
+      "Asia",
+      "Afrika",
+      "Sør-Amerika",
+      "Europa"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Reykjavík er verdens nordligste hovedstad. Hvilken er nest nordligst?",
+     "choices": [
+      "Helsingfors",
+      "Oslo",
+      "Stockholm",
+      "Tallinn"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Omtrent hvor kort er det over Gibraltarstredet der det er smalest?",
+     "choices": [
+      "Ca. 14 km",
+      "Ca. 3 km",
+      "Ca. 50 km",
+      "Ca. 100 km"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken av disse byene ligger lengst øst?",
+     "choices": [
+      "Kirkenes",
+      "Istanbul",
+      "Kyiv",
+      "St. Petersburg"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket land ligger nærmest Grønland?",
+     "choices": [
+      "Island",
+      "Norge",
+      "Canada",
+      "Danmark"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "I hvilket land er verdens høyeste foss, Angel Falls?",
+     "choices": [
+      "Brasil",
+      "Colombia",
+      "Venezuela",
+      "Guyana"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken av disse byene ligger lengst vest?",
+     "choices": [
+      "Napoli",
+      "Berlin",
+      "Stockholm",
+      "Oslo"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken av disse byene ligger nord for polarsirkelen?",
+     "choices": [
+      "Mo i Rana",
+      "Bodø",
+      "Trondheim",
+      "Namsos"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "I hvilket land ligger Europas største innsjø, Ladoga?",
+     "choices": [
+      "Russland",
+      "Finland",
+      "Sverige",
+      "Estland"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva er verdens største land uten kystlinje?",
+     "choices": [
+      "Mongolia",
+      "Kasakhstan",
+      "Tsjad",
+      "Bolivia"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken av disse byene ligger lengst nord?",
+     "choices": [
+      "Edinburgh",
+      "Moskva",
+      "København",
+      "Glasgow"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken by ligger nesten på samme breddegrad som Oslo?",
+     "choices": [
+      "Moskva",
+      "Riga",
+      "St. Petersburg",
+      "København"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket land har flest innbyggere?",
+     "choices": [
+      "Pakistan",
+      "Brasil",
+      "Indonesia",
+      "Nigeria"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor er det laveste punktet på land på jorda?",
+     "choices": [
+      "I Death Valley",
+      "I Danakil-ørkenen",
+      "Ved Dødehavet",
+      "Ved Kaspihavet"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken av disse delstatene grenser ikke til Mexico?",
+     "choices": [
+      "California",
+      "Arizona",
+      "Nevada",
+      "Texas"
+     ],
+     "correct": 2
     }
    ]
   },
@@ -1651,1102 +3271,2202 @@
     {
      "text": "Hvilket av disse landene strekker seg lengst nord?",
      "choices": [
-      "Brasil",
-      "Etiopia",
-      "Singapore",
-      "Peru"
-     ],
-     "correct": 1,
-     "answer": "Etiopia (14,8° N)\nSå følger Brasil 5,3° N · Singapore 1,4° N · Peru ved ekvator"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst nord?",
-     "choices": [
-      "Romania",
-      "Tunisia",
-      "Algerie",
-      "Tyskland"
-     ],
-     "correct": 3,
-     "answer": "Tyskland (55,1° N)\nSå følger Romania 48,3° N · Tunisia 37,3° N · Algerie 37,1° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst nord?",
-     "choices": [
-      "Latvia",
-      "Estland",
-      "Ungarn",
-      "Kroatia"
-     ],
-     "correct": 1,
-     "answer": "Estland (59,6° N)\nSå følger Latvia 58,1° N · Ungarn 48,5° N · Kroatia 46,5° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst nord?",
-     "choices": [
-      "Saudi-Arabia",
-      "Egypt",
-      "Cuba",
-      "Monaco"
-     ],
-     "correct": 3,
-     "answer": "Monaco (43,8° N)\nSå følger Saudi-Arabia 32,1° N · Egypt 31,6° N · Cuba 23,2° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst nord?",
-     "choices": [
-      "Hellas",
-      "Saudi-Arabia",
-      "Egypt",
-      "Nepal"
-     ],
-     "correct": 0,
-     "answer": "Hellas (41,7° N)\nSå følger Saudi-Arabia 32,1° N · Egypt 31,6° N · Nepal 30,4° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst nord?",
-     "choices": [
-      "Tyskland",
-      "Kroatia",
-      "Tsjekkia",
-      "Italia"
-     ],
-     "correct": 0,
-     "answer": "Tyskland (55,1° N)\nSå følger Tsjekkia 51,0° N · Italia 47,1° N · Kroatia 46,5° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst nord?",
-     "choices": [
-      "Ungarn",
-      "Luxembourg",
-      "Belgia",
-      "Polen"
-     ],
-     "correct": 3,
-     "answer": "Polen (54,8° N)\nSå følger Belgia 51,5° N · Luxembourg 50,2° N · Ungarn 48,5° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst nord?",
-     "choices": [
-      "Litauen",
-      "Luxembourg",
-      "Slovakia",
-      "Slovenia"
-     ],
-     "correct": 0,
-     "answer": "Litauen (56,4° N)\nSå følger Luxembourg 50,2° N · Slovakia 49,6° N · Slovenia 46,9° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst nord?",
-     "choices": [
-      "Peru",
-      "Brasil",
-      "Singapore",
-      "Elfenbenskysten"
-     ],
-     "correct": 3,
-     "answer": "Elfenbenskysten (10,7° N)\nSå følger Brasil 5,3° N · Singapore 1,4° N · Peru ved ekvator"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst nord?",
-     "choices": [
-      "Mongolia",
-      "Tyskland",
-      "Bulgaria",
-      "Hellas"
-     ],
-     "correct": 1,
-     "answer": "Tyskland (55,1° N)\nSå følger Mongolia 52,1° N · Bulgaria 44,2° N · Hellas 41,7° N"
-    },
-    {
-     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
-     "choices": [
-      "Elfenbenskysten",
-      "Filippinene",
-      "Indonesia",
-      "Nigeria"
-     ],
-     "correct": 2,
-     "answer": "Indonesia (5,9° N)\nSå følger Elfenbenskysten 10,7° N · Nigeria 13,9° N · Filippinene 20,8° N"
-    },
-    {
-     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
-     "choices": [
-      "Brasil",
-      "Nigeria",
-      "Singapore",
-      "Ghana"
-     ],
-     "correct": 2,
-     "answer": "Singapore (1,4° N)\nSå følger Brasil 5,3° N · Ghana 11,2° N · Nigeria 13,9° N"
-    },
-    {
-     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
-     "choices": [
-      "Belgia",
-      "Sveits",
-      "Tsjekkia",
-      "Albania"
-     ],
-     "correct": 3,
-     "answer": "Albania (42,6° N)\nSå følger Sveits 47,8° N · Tsjekkia 51,0° N · Belgia 51,5° N"
-    },
-    {
-     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
-     "choices": [
-      "Albania",
-      "Tsjekkia",
-      "Tunisia",
-      "Sveits"
-     ],
-     "correct": 2,
-     "answer": "Tunisia (37,3° N)\nSå følger Albania 42,6° N · Sveits 47,8° N · Tsjekkia 51,0° N"
-    },
-    {
-     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
-     "choices": [
-      "Thailand",
-      "Nepal",
-      "Vietnam",
-      "Ghana"
-     ],
-     "correct": 3,
-     "answer": "Ghana (11,2° N)\nSå følger Thailand 20,4° N · Vietnam 23,4° N · Nepal 30,4° N"
-    },
-    {
-     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
-     "choices": [
-      "Italia",
-      "Tsjekkia",
-      "Luxembourg",
-      "Ungarn"
-     ],
-     "correct": 0,
-     "answer": "Italia (47,1° N)\nSå følger Ungarn 48,5° N · Luxembourg 50,2° N · Tsjekkia 51,0° N"
-    },
-    {
-     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
-     "choices": [
-      "Iran",
-      "Hellas",
-      "Algerie",
-      "Luxembourg"
-     ],
-     "correct": 2,
-     "answer": "Algerie (37,1° N)\nSå følger Iran 39,8° N · Hellas 41,7° N · Luxembourg 50,2° N"
-    },
-    {
-     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
-     "choices": [
-      "Italia",
-      "Kroatia",
-      "Malta",
-      "Romania"
-     ],
-     "correct": 2,
-     "answer": "Malta (36,1° N)\nSå følger Kroatia 46,5° N · Italia 47,1° N · Romania 48,3° N"
-    },
-    {
-     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
-     "choices": [
-      "Ungarn",
-      "Litauen",
-      "Luxembourg",
-      "Italia"
-     ],
-     "correct": 3,
-     "answer": "Italia (47,1° N)\nSå følger Ungarn 48,5° N · Luxembourg 50,2° N · Litauen 56,4° N"
-    },
-    {
-     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
-     "choices": [
-      "Algerie",
-      "Saudi-Arabia",
-      "Hellas",
-      "Slovenia"
-     ],
-     "correct": 1,
-     "answer": "Saudi-Arabia (32,1° N)\nSå følger Algerie 37,1° N · Hellas 41,7° N · Slovenia 46,9° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst sør?",
-     "choices": [
-      "Tanzania",
-      "Peru",
-      "Kenya",
-      "Indonesia"
-     ],
-     "correct": 1,
-     "answer": "Peru (18,4° S)\nSå følger Tanzania 11,7° S · Indonesia 10,9° S · Kenya 4,7° S"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst sør?",
-     "choices": [
-      "Tsjad",
-      "Thailand",
-      "Nigeria",
-      "Senegal"
-     ],
-     "correct": 2,
-     "answer": "Nigeria (4,3° N)\nSå følger Thailand 5,6° N · Tsjad 7,5° N · Senegal 12,3° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst sør?",
-     "choices": [
-      "Irland",
-      "Finland",
-      "Bulgaria",
-      "Latvia"
-     ],
-     "correct": 2,
-     "answer": "Bulgaria (41,2° N)\nSå følger Irland 51,5° N · Latvia 55,7° N · Finland 59,8° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst sør?",
-     "choices": [
-      "Polen",
-      "Østerrike",
-      "Canada",
-      "Albania"
-     ],
-     "correct": 3,
-     "answer": "Albania (39,6° N)\nSå følger Canada 41,7° N · Østerrike 46,4° N · Polen 49,0° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst sør?",
-     "choices": [
-      "Jamaica",
-      "Algerie",
-      "Cuba",
-      "Mexico"
-     ],
-     "correct": 3,
-     "answer": "Mexico (14,6° N)\nSå følger Jamaica 17,7° N · Algerie 19,0° N · Cuba 19,9° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst sør?",
-     "choices": [
-      "Estland",
-      "Finland",
-      "Sverige",
-      "Island"
-     ],
-     "correct": 2,
-     "answer": "Sverige (55,4° N)\nSå følger Estland 57,5° N · Finland 59,8° N · Island 63,4° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst sør?",
-     "choices": [
-      "Ungarn",
-      "Malta",
-      "Bulgaria",
-      "Tyskland"
-     ],
-     "correct": 1,
-     "answer": "Malta (35,8° N)\nSå følger Bulgaria 41,2° N · Ungarn 45,8° N · Tyskland 47,3° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst sør?",
-     "choices": [
-      "Iran",
-      "Sør-Korea",
-      "Malta",
-      "Tyrkia"
-     ],
-     "correct": 0,
-     "answer": "Iran (25,1° N)\nSå følger Sør-Korea 33,2° N · Malta 35,8° N · Tyrkia 35,8° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst sør?",
-     "choices": [
-      "Sverige",
-      "Østerrike",
-      "Romania",
-      "Finland"
-     ],
-     "correct": 2,
-     "answer": "Romania (43,7° N)\nSå følger Østerrike 46,4° N · Sverige 55,4° N · Finland 59,8° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst sør?",
-     "choices": [
-      "Kenya",
-      "Nigeria",
-      "Elfenbenskysten",
-      "Ghana"
-     ],
-     "correct": 0,
-     "answer": "Kenya (4,7° S)\nSå følger Nigeria 4,3° N · Elfenbenskysten 4,3° N · Ghana 4,8° N"
-    },
-    {
-     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
-     "choices": [
-      "Ghana",
-      "Singapore",
-      "Senegal",
-      "Nigeria"
-     ],
-     "correct": 2,
-     "answer": "Senegal (12,3° N)\nSå følger Ghana 4,8° N · Nigeria 4,3° N · Singapore 1,3° N"
-    },
-    {
-     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
-     "choices": [
-      "Finland",
-      "Latvia",
-      "Belgia",
-      "Polen"
-     ],
-     "correct": 0,
-     "answer": "Finland (59,8° N)\nSå følger Latvia 55,7° N · Belgia 49,5° N · Polen 49,0° N"
-    },
-    {
-     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
-     "choices": [
-      "Cuba",
-      "Mexico",
-      "Nepal",
-      "Algerie"
-     ],
-     "correct": 2,
-     "answer": "Nepal (26,4° N)\nSå følger Cuba 19,9° N · Algerie 19,0° N · Mexico 14,6° N"
-    },
-    {
-     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
-     "choices": [
-      "Østerrike",
-      "Italia",
-      "Tsjekkia",
-      "Albania"
-     ],
-     "correct": 2,
-     "answer": "Tsjekkia (48,6° N)\nSå følger Østerrike 46,4° N · Albania 39,6° N · Italia 36,7° N"
-    },
-    {
-     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
-     "choices": [
+      "Tadsjikistan",
+      "Libya",
       "Slovenia",
-      "Ungarn",
-      "Mongolia",
-      "Tsjekkia"
-     ],
-     "correct": 3,
-     "answer": "Tsjekkia (48,6° N)\nSå følger Ungarn 45,8° N · Slovenia 45,4° N · Mongolia 41,6° N"
-    },
-    {
-     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
-     "choices": [
-      "Slovakia",
-      "Slovenia",
-      "Latvia",
-      "Tsjekkia"
-     ],
-     "correct": 2,
-     "answer": "Latvia (55,7° N)\nSå følger Tsjekkia 48,6° N · Slovakia 47,8° N · Slovenia 45,4° N"
-    },
-    {
-     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
-     "choices": [
-      "Nepal",
-      "Cuba",
-      "Tyrkia",
-      "Jamaica"
-     ],
-     "correct": 2,
-     "answer": "Tyrkia (35,8° N)\nSå følger Nepal 26,4° N · Cuba 19,9° N · Jamaica 17,7° N"
-    },
-    {
-     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
-     "choices": [
-      "Sverige",
-      "Island",
-      "Tsjekkia",
-      "Tyskland"
-     ],
-     "correct": 1,
-     "answer": "Island (63,4° N)\nSå følger Sverige 55,4° N · Tsjekkia 48,6° N · Tyskland 47,3° N"
-    },
-    {
-     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
-     "choices": [
-      "Nepal",
-      "Sør-Korea",
-      "Malta",
-      "Jamaica"
-     ],
-     "correct": 2,
-     "answer": "Malta (35,8° N)\nSå følger Sør-Korea 33,2° N · Nepal 26,4° N · Jamaica 17,7° N"
-    },
-    {
-     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
-     "choices": [
-      "Irland",
-      "Island",
-      "Ungarn",
-      "Estland"
-     ],
-     "correct": 1,
-     "answer": "Island (63,4° N)\nSå følger Estland 57,5° N · Irland 51,5° N · Ungarn 45,8° N"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst øst?",
-     "choices": [
-      "Senegal",
-      "Island",
-      "Elfenbenskysten",
-      "Ghana"
-     ],
-     "correct": 3,
-     "answer": "Ghana (1,2° Ø)\nSå følger Elfenbenskysten 2,5° V · Senegal 11,4° V · Island 13,6° V"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst øst?",
-     "choices": [
-      "Etiopia",
-      "Tyrkia",
-      "Saudi-Arabia",
-      "Tanzania"
-     ],
-     "correct": 2,
-     "answer": "Saudi-Arabia (55,6° Ø)\nSå følger Etiopia 48,0° Ø · Tyrkia 44,8° Ø · Tanzania 40,5° Ø"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst øst?",
-     "choices": [
-      "Island",
-      "Irland",
-      "Elfenbenskysten",
-      "Senegal"
-     ],
-     "correct": 2,
-     "answer": "Elfenbenskysten (2,5° V)\nSå følger Irland 6,0° V · Senegal 11,4° V · Island 13,6° V"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst øst?",
-     "choices": [
-      "Tsjekkia",
-      "Finland",
-      "Italia",
-      "Belgia"
-     ],
-     "correct": 1,
-     "answer": "Finland (31,5° Ø)\nSå følger Tsjekkia 18,8° Ø · Italia 18,5° Ø · Belgia 6,4° Ø"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst øst?",
-     "choices": [
-      "Ghana",
-      "Monaco",
-      "Belgia",
-      "Nigeria"
-     ],
-     "correct": 3,
-     "answer": "Nigeria (14,6° Ø)\nSå følger Monaco 7,4° Ø · Belgia 6,4° Ø · Ghana 1,2° Ø"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst øst?",
-     "choices": [
-      "Kroatia",
-      "Slovakia",
-      "Belgia",
-      "Sveits"
-     ],
-     "correct": 1,
-     "answer": "Slovakia (22,5° Ø)\nSå følger Kroatia 19,4° Ø · Sveits 10,4° Ø · Belgia 6,4° Ø"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst øst?",
-     "choices": [
-      "Senegal",
-      "Irland",
-      "Ghana",
-      "Island"
-     ],
-     "correct": 2,
-     "answer": "Ghana (1,2° Ø)\nSå følger Irland 6,0° V · Senegal 11,4° V · Island 13,6° V"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst øst?",
-     "choices": [
-      "Polen",
-      "Malta",
-      "Nigeria",
-      "Tunisia"
-     ],
-     "correct": 0,
-     "answer": "Polen (24,1° Ø)\nSå følger Nigeria 14,6° Ø · Malta 14,6° Ø · Tunisia 11,5° Ø"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst øst?",
-     "choices": [
-      "Albania",
-      "Tsjad",
-      "Algerie",
-      "Tsjekkia"
-     ],
-     "correct": 1,
-     "answer": "Tsjad (24,0° Ø)\nSå følger Albania 21,0° Ø · Tsjekkia 18,8° Ø · Algerie 12,0° Ø"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst øst?",
-     "choices": [
-      "Cuba",
-      "Peru",
-      "Mexico",
-      "Jamaica"
-     ],
-     "correct": 1,
-     "answer": "Peru (68,7° V)\nSå følger Cuba 74,1° V · Jamaica 76,2° V · Mexico 86,7° V"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst vest?",
-     "choices": [
-      "Filippinene",
-      "Vietnam",
-      "Singapore",
-      "Sør-Korea"
-     ],
-     "correct": 1,
-     "answer": "Vietnam (102,1° Ø)\nSå følger Singapore 103,7° Ø · Filippinene 117,0° Ø · Sør-Korea 126,0° Ø"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst vest?",
-     "choices": [
-      "Polen",
-      "Finland",
-      "Tunisia",
-      "Slovenia"
-     ],
-     "correct": 2,
-     "answer": "Tunisia (7,5° Ø)\nSå følger Slovenia 13,4° Ø · Polen 14,1° Ø · Finland 20,6° Ø"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst vest?",
-     "choices": [
-      "Sveits",
-      "Finland",
-      "Ungarn",
-      "Litauen"
-     ],
-     "correct": 0,
-     "answer": "Sveits (6,0° Ø)\nSå følger Ungarn 16,1° Ø · Finland 20,6° Ø · Litauen 20,9° Ø"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst vest?",
-     "choices": [
-      "Hellas",
-      "Sverige",
-      "Slovakia",
-      "Finland"
-     ],
-     "correct": 1,
-     "answer": "Sverige (11,2° Ø)\nSå følger Slovakia 16,9° Ø · Hellas 19,6° Ø · Finland 20,6° Ø"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst vest?",
-     "choices": [
-      "Monaco",
-      "Hellas",
-      "Polen",
-      "Latvia"
-     ],
-     "correct": 0,
-     "answer": "Monaco (7,4° Ø)\nSå følger Polen 14,1° Ø · Hellas 19,6° Ø · Latvia 21,0° Ø"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst vest?",
-     "choices": [
-      "Elfenbenskysten",
-      "Nigeria",
-      "Sveits",
-      "Ghana"
-     ],
-     "correct": 0,
-     "answer": "Elfenbenskysten (8,6° V)\nSå følger Ghana 3,2° V · Nigeria 2,7° Ø · Sveits 6,0° Ø"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst vest?",
-     "choices": [
-      "Tsjekkia",
-      "Sverige",
-      "Luxembourg",
-      "Tsjad"
-     ],
-     "correct": 2,
-     "answer": "Luxembourg (5,7° Ø)\nSå følger Sverige 11,2° Ø · Tsjekkia 12,1° Ø · Tsjad 13,4° Ø"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst vest?",
-     "choices": [
-      "Belgia",
-      "Tsjekkia",
-      "Sverige",
-      "Malta"
-     ],
-     "correct": 0,
-     "answer": "Belgia (2,5° Ø)\nSå følger Sverige 11,2° Ø · Tsjekkia 12,1° Ø · Malta 14,2° Ø"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst vest?",
-     "choices": [
-      "Elfenbenskysten",
-      "Luxembourg",
-      "Tyskland",
-      "Ghana"
-     ],
-     "correct": 0,
-     "answer": "Elfenbenskysten (8,6° V)\nSå følger Ghana 3,2° V · Luxembourg 5,7° Ø · Tyskland 5,9° Ø"
-    },
-    {
-     "text": "Hvilket av disse landene strekker seg lengst vest?",
-     "choices": [
-      "Vietnam",
-      "Indonesia",
-      "Singapore",
       "Mongolia"
      ],
      "correct": 3,
-     "answer": "Mongolia (87,7° Ø)\nSå følger Indonesia 95,2° Ø · Vietnam 102,1° Ø · Singapore 103,7° Ø"
+     "answer": "Mongolia (52,1° N)\nSå følger Slovenia 46,9° N · Tadsjikistan 41,0° N · Libya 33,2° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Angola",
+      "Zimbabwe",
+      "Indonesia",
+      "Bolivia"
+     ],
+     "correct": 2,
+     "answer": "Indonesia (5,9° N)\nSå følger Angola 4,4° S · Bolivia 9,7° S · Zimbabwe 15,6° S"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Mauritania",
+      "Oman",
+      "Jordan",
+      "Senegal"
+     ],
+     "correct": 2,
+     "answer": "Jordan (33,4° N)\nSå følger Mauritania 27,3° N · Oman 26,4° N · Senegal 16,7° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Thailand",
+      "Panama",
+      "Egypt",
+      "Togo"
+     ],
+     "correct": 2,
+     "answer": "Egypt (31,6° N)\nSå følger Thailand 20,4° N · Togo 11,1° N · Panama 9,6° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Malawi",
+      "Madagaskar",
+      "Bolivia",
+      "Gabon"
+     ],
+     "correct": 3,
+     "answer": "Gabon (2,3° N)\nSå følger Malawi 9,4° S · Bolivia 9,7° S · Madagaskar 12,1° S"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Zimbabwe",
+      "Botswana",
+      "Namibia",
+      "Argentina"
+     ],
+     "correct": 0,
+     "answer": "Zimbabwe (15,6° S)\nSå følger Namibia 17,0° S · Botswana 17,8° S · Argentina 21,8° S"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Kenya",
+      "Nigeria",
+      "Papua Ny-Guinea",
+      "Ghana"
+     ],
+     "correct": 1,
+     "answer": "Nigeria (13,9° N)\nSå følger Ghana 11,2° N · Kenya 5,5° N · Papua Ny-Guinea 1,4° S"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Jemen",
+      "Malaysia",
+      "Panama",
+      "Sør-Sudan"
+     ],
+     "correct": 0,
+     "answer": "Jemen (19,0° N)\nSå følger Sør-Sudan 12,2° N · Panama 9,6° N · Malaysia 7,3° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Ghana",
+      "Indonesia",
+      "Sierra Leone",
+      "Filippinene"
+     ],
+     "correct": 3,
+     "answer": "Filippinene (20,8° N)\nSå følger Ghana 11,2° N · Sierra Leone 10,0° N · Indonesia 5,9° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Fiji",
+      "Mosambik",
+      "Burundi",
+      "Angola"
+     ],
+     "correct": 2,
+     "answer": "Burundi (2,3° S)\nSå følger Angola 4,4° S · Mosambik 10,5° S · Fiji 12,5° S"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Burkina Faso",
+      "Sierra Leone",
+      "Senegal",
+      "Cuba"
+     ],
+     "correct": 3,
+     "answer": "Cuba (23,2° N)\nSå følger Senegal 16,7° N · Burkina Faso 15,1° N · Sierra Leone 10,0° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Aserbajdsjan",
+      "Kuwait",
+      "Slovakia",
+      "Georgia"
+     ],
+     "correct": 2,
+     "answer": "Slovakia (49,6° N)\nSå følger Georgia 43,6° N · Aserbajdsjan 41,9° N · Kuwait 30,1° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Moldova",
+      "Bulgaria",
+      "Iran",
+      "Luxembourg"
+     ],
+     "correct": 3,
+     "answer": "Luxembourg (50,2° N)\nSå følger Moldova 48,5° N · Bulgaria 44,2° N · Iran 39,8° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Italia",
+      "Georgia",
+      "Kypros",
+      "Irak"
+     ],
+     "correct": 0,
+     "answer": "Italia (47,1° N)\nSå følger Georgia 43,6° N · Irak 37,4° N · Kypros 35,2° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Costa Rica",
+      "Jamaica",
+      "Kongo (DR)",
+      "Peru"
+     ],
+     "correct": 1,
+     "answer": "Jamaica (18,5° N)\nSå følger Costa Rica 11,2° N · Kongo (DR) 5,3° N · Peru ved ekvator"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Sierra Leone",
+      "Guinea",
+      "Costa Rica",
+      "Guatemala"
+     ],
+     "correct": 3,
+     "answer": "Guatemala (17,8° N)\nSå følger Guinea 12,7° N · Costa Rica 11,2° N · Sierra Leone 10,0° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Monaco",
+      "Ungarn",
+      "Irland",
+      "Luxembourg"
+     ],
+     "correct": 2,
+     "answer": "Irland (55,4° N)\nSå følger Luxembourg 50,2° N · Ungarn 48,5° N · Monaco 43,8° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Mauritania",
+      "Thailand",
+      "Qatar",
+      "Afghanistan"
+     ],
+     "correct": 3,
+     "answer": "Afghanistan (38,5° N)\nSå følger Mauritania 27,3° N · Qatar 26,1° N · Thailand 20,4° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Tadsjikistan",
+      "Tsjekkia",
+      "Usbekistan",
+      "Kypros"
+     ],
+     "correct": 1,
+     "answer": "Tsjekkia (51,0° N)\nSå følger Usbekistan 45,6° N · Tadsjikistan 41,0° N · Kypros 35,2° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst nord?",
+     "choices": [
+      "Burkina Faso",
+      "Niger",
+      "Kamerun",
+      "El Salvador"
+     ],
+     "correct": 1,
+     "answer": "Niger (23,5° N)\nSå følger Burkina Faso 15,1° N · El Salvador 14,4° N · Kamerun 13,1° N"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "El Salvador",
+      "Burkina Faso",
+      "Kambodsja",
+      "Malaysia"
+     ],
+     "correct": 3,
+     "answer": "Malaysia (7,3° N)\nSå følger El Salvador 14,4° N · Kambodsja 14,7° N · Burkina Faso 15,1° N"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Mongolia",
+      "Belgia",
+      "Bulgaria",
+      "Kirgisistan"
+     ],
+     "correct": 3,
+     "answer": "Kirgisistan (43,2° N)\nSå følger Bulgaria 44,2° N · Belgia 51,5° N · Mongolia 52,1° N"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Trinidad og Tobago",
+      "Cuba",
+      "Filippinene",
+      "Malaysia"
+     ],
+     "correct": 3,
+     "answer": "Malaysia (7,3° N)\nSå følger Trinidad og Tobago 11,3° N · Filippinene 20,8° N · Cuba 23,2° N"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Papua Ny-Guinea",
+      "Singapore",
+      "Bolivia",
+      "Burundi"
+     ],
+     "correct": 2,
+     "answer": "Bolivia (9,7° S)\nSå følger Burundi 2,3° S · Papua Ny-Guinea 1,4° S · Singapore 1,4° N"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Zambia",
+      "Mosambik",
+      "Tanzania",
+      "Peru"
+     ],
+     "correct": 1,
+     "answer": "Mosambik (10,5° S)\nSå følger Zambia 8,2° S · Tanzania 1,0° S · Peru ved ekvator"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Tsjekkia",
+      "Tyskland",
+      "Ungarn",
+      "Belarus"
+     ],
+     "correct": 2,
+     "answer": "Ungarn (48,5° N)\nSå følger Tsjekkia 51,0° N · Tyskland 55,1° N · Belarus 56,1° N"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Armenia",
+      "Montenegro",
+      "Liechtenstein",
+      "Kirgisistan"
+     ],
+     "correct": 0,
+     "answer": "Armenia (41,3° N)\nSå følger Kirgisistan 43,2° N · Montenegro 43,5° N · Liechtenstein 47,3° N"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Saudi-Arabia",
+      "Kypros",
+      "Mexico",
+      "Bangladesh"
+     ],
+     "correct": 3,
+     "answer": "Bangladesh (26,6° N)\nSå følger Saudi-Arabia 32,1° N · Mexico 32,7° N · Kypros 35,2° N"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Kosovo",
+      "Libanon",
+      "Aserbajdsjan",
+      "Tunisia"
+     ],
+     "correct": 1,
+     "answer": "Libanon (34,7° N)\nSå følger Tunisia 37,3° N · Aserbajdsjan 41,9° N · Kosovo 43,3° N"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Uganda",
+      "Costa Rica",
+      "Trinidad og Tobago",
+      "Singapore"
+     ],
+     "correct": 3,
+     "answer": "Singapore (1,4° N)\nSå følger Uganda 4,2° N · Costa Rica 11,2° N · Trinidad og Tobago 11,3° N"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Mongolia",
+      "Tadsjikistan",
+      "Estland",
+      "San Marino"
+     ],
+     "correct": 1,
+     "answer": "Tadsjikistan (41,0° N)\nSå følger San Marino 44,0° N · Mongolia 52,1° N · Estland 59,6° N"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Zimbabwe",
+      "Angola",
+      "Madagaskar",
+      "Mosambik"
+     ],
+     "correct": 0,
+     "answer": "Zimbabwe (15,6° S)\nSå følger Madagaskar 12,1° S · Mosambik 10,5° S · Angola 4,4° S"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Kasakhstan",
+      "Tsjekkia",
+      "Polen",
+      "Belarus"
+     ],
+     "correct": 1,
+     "answer": "Tsjekkia (51,0° N)\nSå følger Polen 54,8° N · Kasakhstan 55,4° N · Belarus 56,1° N"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Togo",
+      "Kenya",
+      "Jemen",
+      "Gabon"
+     ],
+     "correct": 3,
+     "answer": "Gabon (2,3° N)\nSå følger Kenya 5,5° N · Togo 11,1° N · Jemen 19,0° N"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Finland",
+      "Sverige",
+      "Latvia",
+      "Island"
+     ],
+     "correct": 2,
+     "answer": "Latvia (58,1° N)\nSå følger Island 66,5° N · Sverige 69,0° N · Finland 70,1° N"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Lesotho",
+      "Paraguay",
+      "Argentina",
+      "Uruguay"
+     ],
+     "correct": 3,
+     "answer": "Uruguay (30,1° S)\nSå følger Lesotho 28,6° S · Argentina 21,8° S · Paraguay 19,3° S"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Bolivia",
+      "Zambia",
+      "Tanzania",
+      "Fiji"
+     ],
+     "correct": 3,
+     "answer": "Fiji (12,5° S)\nSå følger Bolivia 9,7° S · Zambia 8,2° S · Tanzania 1,0° S"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Estland",
+      "Tsjekkia",
+      "Tyskland",
+      "Irland"
+     ],
+     "correct": 1,
+     "answer": "Tsjekkia (51,0° N)\nSå følger Tyskland 55,1° N · Irland 55,4° N · Estland 59,6° N"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Armenia",
+      "Kosovo",
+      "Italia",
+      "Nord-Korea"
+     ],
+     "correct": 0,
+     "answer": "Armenia (41,3° N)\nSå følger Nord-Korea 43,0° N · Kosovo 43,3° N · Italia 47,1° N"
+    },
+    {
+     "text": "Hvilket av disse landenes nordligste punkt ligger lengst sør?",
+     "choices": [
+      "Somalia",
+      "Laos",
+      "Togo",
+      "Gabon"
+     ],
+     "correct": 3,
+     "answer": "Gabon (2,3° N)\nSå følger Togo 11,1° N · Somalia 12,0° N · Laos 22,5° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Kambodsja",
+      "Ghana",
+      "Kamerun",
+      "Nicaragua"
+     ],
+     "correct": 2,
+     "answer": "Kamerun (1,7° N)\nSå følger Ghana 4,8° N · Kambodsja 10,4° N · Nicaragua 10,7° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Uruguay",
+      "Paraguay",
+      "Namibia",
+      "Botswana"
+     ],
+     "correct": 0,
+     "answer": "Uruguay (34,9° S)\nSå følger Namibia 28,9° S · Paraguay 27,6° S · Botswana 26,9° S"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "De forente arabiske emirater",
+      "Libya",
+      "Taiwan",
+      "Nepal"
+     ],
+     "correct": 1,
+     "answer": "Libya (19,5° N)\nSå følger Taiwan 21,9° N · De forente arabiske emirater 22,6° N · Nepal 26,4° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Irak",
+      "Israel",
+      "Bhutan",
+      "Algerie"
+     ],
+     "correct": 3,
+     "answer": "Algerie (19,0° N)\nSå følger Bhutan 26,7° N · Irak 29,1° N · Israel 29,5° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Østerrike",
+      "Nord-Korea",
+      "Slovakia",
+      "Kypros"
+     ],
+     "correct": 3,
+     "answer": "Kypros (34,6° N)\nSå følger Nord-Korea 37,7° N · Østerrike 46,4° N · Slovakia 47,8° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Bosnia-Hercegovina",
+      "Nord-Korea",
+      "Kasakhstan",
+      "Irland"
+     ],
+     "correct": 1,
+     "answer": "Nord-Korea (37,7° N)\nSå følger Kasakhstan 40,6° N · Bosnia-Hercegovina 42,6° N · Irland 51,5° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Romania",
+      "Østerrike",
+      "Montenegro",
+      "Monaco"
+     ],
+     "correct": 2,
+     "answer": "Montenegro (41,9° N)\nSå følger Romania 43,7° N · Monaco 43,7° N · Østerrike 46,4° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Mosambik",
+      "Madagaskar",
+      "Bolivia",
+      "Lesotho"
+     ],
+     "correct": 3,
+     "answer": "Lesotho (30,6° S)\nSå følger Mosambik 26,9° S · Madagaskar 25,6° S · Bolivia 22,9° S"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Malaysia",
+      "Guinea",
+      "Filippinene",
+      "Kenya"
+     ],
+     "correct": 3,
+     "answer": "Kenya (4,7° S)\nSå følger Malaysia 0,9° N · Filippinene 5,1° N · Guinea 7,2° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Myanmar",
+      "Den dominikanske republikk",
+      "Ghana",
+      "Sri Lanka"
+     ],
+     "correct": 2,
+     "answer": "Ghana (4,8° N)\nSå følger Sri Lanka 6,0° N · Myanmar 9,9° N · Den dominikanske republikk 17,6° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Georgia",
+      "Kasakhstan",
+      "Armenia",
+      "Montenegro"
+     ],
+     "correct": 2,
+     "answer": "Armenia (38,9° N)\nSå følger Kasakhstan 40,6° N · Georgia 41,1° N · Montenegro 41,9° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Peru",
+      "Fiji",
+      "Indonesia",
+      "Madagaskar"
+     ],
+     "correct": 3,
+     "answer": "Madagaskar (25,6° S)\nSå følger Fiji 21,7° S · Peru 18,4° S · Indonesia 10,9° S"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Tyskland",
+      "Nord-Makedonia",
+      "Slovakia",
+      "Tadsjikistan"
+     ],
+     "correct": 3,
+     "answer": "Tadsjikistan (36,7° N)\nSå følger Nord-Makedonia 40,9° N · Tyskland 47,3° N · Slovakia 47,8° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Tsjekkia",
+      "Albania",
+      "Kosovo",
+      "Andorra"
+     ],
+     "correct": 1,
+     "answer": "Albania (39,6° N)\nSå følger Kosovo 41,9° N · Andorra 42,4° N · Tsjekkia 48,6° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Namibia",
+      "Malawi",
+      "Lesotho",
+      "Uruguay"
+     ],
+     "correct": 3,
+     "answer": "Uruguay (34,9° S)\nSå følger Lesotho 30,6° S · Namibia 28,9° S · Malawi 17,1° S"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Burundi",
+      "Papua Ny-Guinea",
+      "Somalia",
+      "Kamerun"
+     ],
+     "correct": 1,
+     "answer": "Papua Ny-Guinea (11,6° S)\nSå følger Burundi 4,5° S · Somalia 1,7° S · Kamerun 1,7° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Zimbabwe",
+      "Malawi",
+      "Angola",
+      "Indonesia"
+     ],
+     "correct": 0,
+     "answer": "Zimbabwe (22,4° S)\nSå følger Angola 18,0° S · Malawi 17,1° S · Indonesia 10,9° S"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Jordan",
+      "De forente arabiske emirater",
+      "Cuba",
+      "Kypros"
+     ],
+     "correct": 2,
+     "answer": "Cuba (19,9° N)\nSå følger De forente arabiske emirater 22,6° N · Jordan 29,2° N · Kypros 34,6° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Syria",
+      "Tyrkia",
+      "Mongolia",
+      "Afghanistan"
+     ],
+     "correct": 3,
+     "answer": "Afghanistan (29,4° N)\nSå følger Syria 32,3° N · Tyrkia 35,8° N · Mongolia 41,6° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst sør?",
+     "choices": [
+      "Kasakhstan",
+      "Monaco",
+      "Slovenia",
+      "Montenegro"
+     ],
+     "correct": 0,
+     "answer": "Kasakhstan (40,6° N)\nSå følger Montenegro 41,9° N · Monaco 43,7° N · Slovenia 45,4° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Kroatia",
+      "Tadsjikistan",
+      "Monaco",
+      "Libanon"
+     ],
+     "correct": 2,
+     "answer": "Monaco (43,7° N)\nSå følger Kroatia 42,4° N · Tadsjikistan 36,7° N · Libanon 33,1° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Tunisia",
+      "Bhutan",
+      "Italia",
+      "Nord-Korea"
+     ],
+     "correct": 3,
+     "answer": "Nord-Korea (37,7° N)\nSå følger Italia 36,7° N · Tunisia 30,2° N · Bhutan 26,7° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Guinea",
+      "Algerie",
+      "Myanmar",
+      "Trinidad og Tobago"
+     ],
+     "correct": 1,
+     "answer": "Algerie (19,0° N)\nSå følger Trinidad og Tobago 10,1° N · Myanmar 9,9° N · Guinea 7,2° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Haiti",
+      "Kambodsja",
+      "Kuwait",
+      "Taiwan"
+     ],
+     "correct": 2,
+     "answer": "Kuwait (28,5° N)\nSå følger Taiwan 21,9° N · Haiti 18,0° N · Kambodsja 10,4° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Guatemala",
+      "Filippinene",
+      "Cuba",
+      "Saudi-Arabia"
+     ],
+     "correct": 2,
+     "answer": "Cuba (19,9° N)\nSå følger Saudi-Arabia 16,4° N · Guatemala 13,7° N · Filippinene 5,1° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Irland",
+      "Sverige",
+      "Belarus",
+      "Liechtenstein"
+     ],
+     "correct": 1,
+     "answer": "Sverige (55,4° N)\nSå følger Irland 51,5° N · Belarus 51,3° N · Liechtenstein 47,1° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Tsjekkia",
+      "Romania",
+      "Georgia",
+      "Slovenia"
+     ],
+     "correct": 0,
+     "answer": "Tsjekkia (48,6° N)\nSå følger Slovenia 45,4° N · Romania 43,7° N · Georgia 41,1° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Laos",
+      "Algerie",
+      "Bangladesh",
+      "Iran"
+     ],
+     "correct": 3,
+     "answer": "Iran (25,1° N)\nSå følger Bangladesh 20,8° N · Algerie 19,0° N · Laos 13,9° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Kongo (DR)",
+      "Zimbabwe",
+      "Bolivia",
+      "Papua Ny-Guinea"
+     ],
+     "correct": 3,
+     "answer": "Papua Ny-Guinea (11,6° S)\nSå følger Kongo (DR) 13,4° S · Zimbabwe 22,4° S · Bolivia 22,9° S"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Trinidad og Tobago",
+      "Laos",
+      "Liberia",
+      "Nigeria"
+     ],
+     "correct": 1,
+     "answer": "Laos (13,9° N)\nSå følger Trinidad og Tobago 10,1° N · Liberia 4,3° N · Nigeria 4,3° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Island",
+      "Sverige",
+      "Irland",
+      "Estland"
+     ],
+     "correct": 0,
+     "answer": "Island (63,4° N)\nSå følger Estland 57,5° N · Sverige 55,4° N · Irland 51,5° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Guinea",
+      "Maldivene",
+      "El Salvador",
+      "Ghana"
+     ],
+     "correct": 2,
+     "answer": "El Salvador (13,2° N)\nSå følger Guinea 7,2° N · Ghana 4,8° N · Maldivene 3,2° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Rwanda",
+      "Sudan",
+      "Etiopia",
+      "Burundi"
+     ],
+     "correct": 1,
+     "answer": "Sudan (8,7° N)\nSå følger Etiopia 3,5° N · Rwanda 2,8° S · Burundi 4,5° S"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Kamerun",
+      "Malaysia",
+      "Honduras",
+      "Vietnam"
+     ],
+     "correct": 2,
+     "answer": "Honduras (13,0° N)\nSå følger Vietnam 8,6° N · Kamerun 1,7° N · Malaysia 0,9° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Mongolia",
+      "Andorra",
+      "Slovenia",
+      "Belarus"
+     ],
+     "correct": 3,
+     "answer": "Belarus (51,3° N)\nSå følger Slovenia 45,4° N · Andorra 42,4° N · Mongolia 41,6° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Malta",
+      "Qatar",
+      "Iran",
+      "Mongolia"
+     ],
+     "correct": 3,
+     "answer": "Mongolia (41,6° N)\nSå følger Malta 35,8° N · Iran 25,1° N · Qatar 24,6° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Aserbajdsjan",
+      "Romania",
+      "Nord-Korea",
+      "Østerrike"
+     ],
+     "correct": 3,
+     "answer": "Østerrike (46,4° N)\nSå følger Romania 43,7° N · Aserbajdsjan 38,4° N · Nord-Korea 37,7° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Slovenia",
+      "Armenia",
+      "Tyskland",
+      "Kypros"
+     ],
+     "correct": 2,
+     "answer": "Tyskland (47,3° N)\nSå følger Slovenia 45,4° N · Armenia 38,9° N · Kypros 34,6° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Honduras",
+      "Qatar",
+      "Kamerun",
+      "Saudi-Arabia"
+     ],
+     "correct": 1,
+     "answer": "Qatar (24,6° N)\nSå følger Saudi-Arabia 16,4° N · Honduras 13,0° N · Kamerun 1,7° N"
+    },
+    {
+     "text": "Hvilket av disse landenes sørligste punkt ligger lengst nord?",
+     "choices": [
+      "Georgia",
+      "Italia",
+      "Bulgaria",
+      "Kroatia"
+     ],
+     "correct": 3,
+     "answer": "Kroatia (42,4° N)\nSå følger Bulgaria 41,2° N · Georgia 41,1° N · Italia 36,7° N"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "El Salvador",
+      "Guatemala",
+      "Nicaragua",
+      "Panama"
+     ],
+     "correct": 3,
+     "answer": "Panama (77,2° V)\nSå følger Nicaragua 83,2° V · El Salvador 87,7° V · Guatemala 88,2° V"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Maldivene",
+      "Kirgisistan",
+      "Nepal",
+      "Afghanistan"
+     ],
+     "correct": 2,
+     "answer": "Nepal (88,2° Ø)\nSå følger Kirgisistan 80,3° Ø · Afghanistan 74,9° Ø · Maldivene 73,5° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Østerrike",
+      "Moldova",
+      "Finland",
+      "Ungarn"
+     ],
+     "correct": 2,
+     "answer": "Finland (31,5° Ø)\nSå følger Moldova 30,1° Ø · Ungarn 22,9° Ø · Østerrike 17,1° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Senegal",
+      "Irland",
+      "Sierra Leone",
+      "Burkina Faso"
+     ],
+     "correct": 3,
+     "answer": "Burkina Faso (2,4° Ø)\nSå følger Irland 6,0° V · Sierra Leone 10,3° V · Senegal 11,4° V"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Slovakia",
+      "Hellas",
+      "Nigeria",
+      "Tunisia"
+     ],
+     "correct": 1,
+     "answer": "Hellas (28,2° Ø)\nSå følger Slovakia 22,5° Ø · Nigeria 14,6° Ø · Tunisia 11,5° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Kambodsja",
+      "Singapore",
+      "Mongolia",
+      "Vietnam"
+     ],
+     "correct": 2,
+     "answer": "Mongolia (119,9° Ø)\nSå følger Vietnam 109,4° Ø · Kambodsja 107,6° Ø · Singapore 104,0° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Jamaica",
+      "Den dominikanske republikk",
+      "Guatemala",
+      "Costa Rica"
+     ],
+     "correct": 1,
+     "answer": "Den dominikanske republikk (68,3° V)\nSå følger Jamaica 76,2° V · Costa Rica 82,6° V · Guatemala 88,2° V"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Niger",
+      "Ungarn",
+      "Monaco",
+      "Tsjad"
+     ],
+     "correct": 3,
+     "answer": "Tsjad (24,0° Ø)\nSå følger Ungarn 22,9° Ø · Niger 16,0° Ø · Monaco 7,4° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Sveits",
+      "Nigeria",
+      "Ghana",
+      "Togo"
+     ],
+     "correct": 1,
+     "answer": "Nigeria (14,6° Ø)\nSå følger Sveits 10,4° Ø · Togo 1,8° Ø · Ghana 1,2° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Peru",
+      "Honduras",
+      "Paraguay",
+      "Bolivia"
+     ],
+     "correct": 2,
+     "answer": "Paraguay (54,2° V)\nSå følger Bolivia 57,5° V · Peru 68,7° V · Honduras 83,2° V"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Indonesia",
+      "Papua Ny-Guinea",
+      "Nord-Korea",
+      "Sør-Korea"
+     ],
+     "correct": 1,
+     "answer": "Papua Ny-Guinea (156,0° Ø)\nSå følger Indonesia 141,0° Ø · Sør-Korea 130,9° Ø · Nord-Korea 130,7° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Malaysia",
+      "Mongolia",
+      "Thailand",
+      "Sør-Korea"
+     ],
+     "correct": 3,
+     "answer": "Sør-Korea (130,9° Ø)\nSå følger Mongolia 119,9° Ø · Malaysia 119,3° Ø · Thailand 105,6° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Trinidad og Tobago",
+      "Haiti",
+      "Canada",
+      "Argentina"
+     ],
+     "correct": 2,
+     "answer": "Canada (52,6° V)\nSå følger Argentina 53,7° V · Trinidad og Tobago 60,5° V · Haiti 71,7° V"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Sierra Leone",
+      "Benin",
+      "Guinea",
+      "Liberia"
+     ],
+     "correct": 1,
+     "answer": "Benin (3,8° Ø)\nSå følger Liberia 7,4° V · Guinea 7,7° V · Sierra Leone 10,3° V"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Elfenbenskysten",
+      "Sveits",
+      "Tunisia",
+      "Senegal"
+     ],
+     "correct": 2,
+     "answer": "Tunisia (11,5° Ø)\nSå følger Sveits 10,4° Ø · Elfenbenskysten 2,5° V · Senegal 11,4° V"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Sør-Korea",
+      "Mongolia",
+      "Indonesia",
+      "Malaysia"
+     ],
+     "correct": 2,
+     "answer": "Indonesia (141,0° Ø)\nSå følger Sør-Korea 130,9° Ø · Mongolia 119,9° Ø · Malaysia 119,3° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Tunisia",
+      "Angola",
+      "Montenegro",
+      "Benin"
+     ],
+     "correct": 1,
+     "answer": "Angola (24,1° Ø)\nSå følger Montenegro 20,4° Ø · Tunisia 11,5° Ø · Benin 3,8° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Uganda",
+      "Sverige",
+      "Syria",
+      "Tanzania"
+     ],
+     "correct": 2,
+     "answer": "Syria (42,4° Ø)\nSå følger Tanzania 40,5° Ø · Uganda 35,0° Ø · Sverige 24,2° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Monaco",
+      "Ghana",
+      "Elfenbenskysten",
+      "Liechtenstein"
+     ],
+     "correct": 3,
+     "answer": "Liechtenstein (9,6° Ø)\nSå følger Monaco 7,4° Ø · Ghana 1,2° Ø · Elfenbenskysten 2,5° V"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst øst?",
+     "choices": [
+      "Tsjad",
+      "Finland",
+      "Malawi",
+      "Gabon"
+     ],
+     "correct": 2,
+     "answer": "Malawi (35,9° Ø)\nSå følger Finland 31,5° Ø · Tsjad 24,0° Ø · Gabon 14,5° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Haiti",
+      "Panama",
+      "Bolivia",
+      "Brasil"
+     ],
+     "correct": 1,
+     "answer": "Panama (83,0° V)\nSå følger Haiti 74,5° V · Brasil 74,0° V · Bolivia 69,7° V"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Ungarn",
+      "Rwanda",
+      "Zimbabwe",
+      "Litauen"
+     ],
+     "correct": 0,
+     "answer": "Ungarn (16,1° Ø)\nSå følger Litauen 20,9° Ø · Zimbabwe 25,2° Ø · Rwanda 28,9° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Togo",
+      "Tyskland",
+      "Namibia",
+      "Kongo (DR)"
+     ],
+     "correct": 0,
+     "answer": "Togo (0,1° V)\nSå følger Tyskland 5,9° Ø · Namibia 11,7° Ø · Kongo (DR) 12,2° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Afghanistan",
+      "Usbekistan",
+      "Kuwait",
+      "Qatar"
+     ],
+     "correct": 2,
+     "answer": "Kuwait (46,5° Ø)\nSå følger Qatar 50,8° Ø · Usbekistan 56,0° Ø · Afghanistan 60,5° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Libya",
+      "Polen",
+      "San Marino",
+      "Kongo (DR)"
+     ],
+     "correct": 0,
+     "answer": "Libya (9,3° Ø)\nSå følger Kongo (DR) 12,2° Ø · San Marino 12,4° Ø · Polen 14,1° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Namibia",
+      "Albania",
+      "Sveits",
+      "Belarus"
+     ],
+     "correct": 2,
+     "answer": "Sveits (6,0° Ø)\nSå følger Namibia 11,7° Ø · Albania 19,3° Ø · Belarus 23,2° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Afghanistan",
+      "Tadsjikistan",
+      "Qatar",
+      "Usbekistan"
+     ],
+     "correct": 2,
+     "answer": "Qatar (50,8° Ø)\nSå følger Usbekistan 56,0° Ø · Afghanistan 60,5° Ø · Tadsjikistan 67,3° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Bolivia",
+      "Uruguay",
+      "Peru",
+      "Paraguay"
+     ],
+     "correct": 2,
+     "answer": "Peru (81,3° V)\nSå følger Bolivia 69,7° V · Paraguay 62,6° V · Uruguay 58,4° V"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Togo",
+      "Irland",
+      "Libya",
+      "Mali"
+     ],
+     "correct": 3,
+     "answer": "Mali (12,3° V)\nSå følger Irland 10,4° V · Togo 0,1° V · Libya 9,3° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Brasil",
+      "Costa Rica",
+      "Cuba",
+      "Jamaica"
+     ],
+     "correct": 1,
+     "answer": "Costa Rica (85,9° V)\nSå følger Cuba 84,9° V · Jamaica 78,3° V · Brasil 74,0° V"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Benin",
+      "Monaco",
+      "Sierra Leone",
+      "Tsjad"
+     ],
+     "correct": 2,
+     "answer": "Sierra Leone (13,3° V)\nSå følger Benin 0,8° Ø · Monaco 7,4° Ø · Tsjad 13,4° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Mali",
+      "Ghana",
+      "Mauritania",
+      "Burkina Faso"
+     ],
+     "correct": 2,
+     "answer": "Mauritania (17,1° V)\nSå følger Mali 12,3° V · Burkina Faso 5,5° V · Ghana 3,2° V"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Irland",
+      "Nigeria",
+      "Andorra",
+      "Guinea"
+     ],
+     "correct": 3,
+     "answer": "Guinea (15,1° V)\nSå følger Irland 10,4° V · Andorra 1,4° Ø · Nigeria 2,7° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Nigeria",
+      "Mali",
+      "Niger",
+      "Sveits"
+     ],
+     "correct": 1,
+     "answer": "Mali (12,3° V)\nSå følger Niger 0,2° Ø · Nigeria 2,7° Ø · Sveits 6,0° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Uganda",
+      "Kenya",
+      "Georgia",
+      "Madagaskar"
+     ],
+     "correct": 0,
+     "answer": "Uganda (29,6° Ø)\nSå følger Kenya 33,9° Ø · Georgia 40,0° Ø · Madagaskar 43,3° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Polen",
+      "Kosovo",
+      "Estland",
+      "Angola"
+     ],
+     "correct": 3,
+     "answer": "Angola (11,7° Ø)\nSå følger Polen 14,1° Ø · Kosovo 20,0° Ø · Estland 21,9° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Niger",
+      "Sierra Leone",
+      "Østerrike",
+      "Italia"
+     ],
+     "correct": 1,
+     "answer": "Sierra Leone (13,3° V)\nSå følger Niger 0,2° Ø · Italia 6,6° Ø · Østerrike 9,5° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Jamaica",
+      "Peru",
+      "Argentina",
+      "Honduras"
+     ],
+     "correct": 3,
+     "answer": "Honduras (89,4° V)\nSå følger Peru 81,3° V · Jamaica 78,3° V · Argentina 73,6° V"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Hellas",
+      "Tyrkia",
+      "Romania",
+      "Italia"
+     ],
+     "correct": 3,
+     "answer": "Italia (6,6° Ø)\nSå følger Hellas 19,6° Ø · Romania 20,2° Ø · Tyrkia 25,7° Ø"
+    },
+    {
+     "text": "Hvilket av disse landene strekker seg lengst vest?",
+     "choices": [
+      "Latvia",
+      "Montenegro",
+      "Kypros",
+      "Italia"
+     ],
+     "correct": 3,
+     "answer": "Italia (6,6° Ø)\nSå følger Montenegro 18,4° Ø · Latvia 21,0° Ø · Kypros 32,3° Ø"
     },
     {
      "text": "Hvilken av disse hovedstedene ligger lengst nord?",
      "choices": [
-      "Bogotá",
-      "Yamoussoukro",
       "Quito",
-      "Accra"
+      "Yaoundé",
+      "Libreville",
+      "Dodoma"
      ],
      "correct": 1,
-     "answer": "Yamoussoukro (6,8° N)\nSå følger Accra 5,6° N · Bogotá 4,7° N · Quito 0,2° S"
+     "answer": "Yaoundé (3,8° N)\nSå følger Libreville 0,4° N · Quito 0,2° S · Dodoma 6,2° S"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Canberra",
+      "Santiago",
+      "Maseru",
+      "Wellington"
+     ],
+     "correct": 2,
+     "answer": "Maseru (29,3° S)\nSå følger Santiago 33,4° S · Canberra 35,3° S · Wellington 41,3° S"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Seoul",
+      "Bagdad",
+      "Rabat",
+      "Amman"
+     ],
+     "correct": 0,
+     "answer": "Seoul (37,6° N)\nSå følger Rabat 34,0° N · Bagdad 33,3° N · Amman 31,9° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Brussel",
+      "Amsterdam",
+      "København",
+      "Sarajevo"
+     ],
+     "correct": 2,
+     "answer": "København (55,7° N)\nSå følger Amsterdam 52,4° N · Brussel 50,9° N · Sarajevo 43,9° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Doha",
+      "Hanoi",
+      "New Delhi",
+      "Abu Dhabi"
+     ],
+     "correct": 2,
+     "answer": "New Delhi (28,6° N)\nSå følger Doha 25,3° N · Abu Dhabi 24,5° N · Hanoi 21,0° N"
     },
     {
      "text": "Hvilken av disse hovedstedene ligger lengst nord?",
      "choices": [
       "Amsterdam",
-      "Paris",
-      "Vilnius",
-      "Berlin"
-     ],
-     "correct": 2,
-     "answer": "Vilnius (54,7° N)\nSå følger Berlin 52,5° N · Amsterdam 52,4° N · Paris 48,9° N"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
-     "choices": [
-      "Quito",
-      "Dodoma",
-      "Accra",
-      "Bogotá"
-     ],
-     "correct": 2,
-     "answer": "Accra (5,6° N)\nSå følger Bogotá 4,7° N · Quito 0,2° S · Dodoma 6,2° S"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
-     "choices": [
-      "Bogotá",
-      "Quito",
-      "Accra",
-      "Abuja"
-     ],
-     "correct": 3,
-     "answer": "Abuja (9,1° N)\nSå følger Accra 5,6° N · Bogotá 4,7° N · Quito 0,2° S"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
-     "choices": [
-      "Teheran",
-      "Tirana",
-      "Valletta",
-      "Washington, D.C."
+      "Minsk",
+      "Budapest",
+      "Kyiv"
      ],
      "correct": 1,
-     "answer": "Tirana (41,3° N)\nSå følger Washington, D.C. 38,9° N · Valletta 35,9° N · Teheran 35,7° N"
+     "answer": "Minsk (53,9° N)\nSå følger Amsterdam 52,4° N · Kyiv 50,5° N · Budapest 47,5° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Taipei",
+      "Kathmandu",
+      "Amman",
+      "Thimphu"
+     ],
+     "correct": 2,
+     "answer": "Amman (31,9° N)\nSå følger Kathmandu 27,7° N · Thimphu 27,5° N · Taipei 25,0° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Tegucigalpa",
+      "Sana",
+      "Phnom Penh",
+      "Port-au-Prince"
+     ],
+     "correct": 3,
+     "answer": "Port-au-Prince (18,6° N)\nSå følger Sana 15,4° N · Tegucigalpa 14,1° N · Phnom Penh 11,6° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Lusaka",
+      "Sucre",
+      "Brasília",
+      "Lima"
+     ],
+     "correct": 3,
+     "answer": "Lima (12,0° S)\nSå følger Lusaka 15,4° S · Brasília 15,8° S · Sucre 19,0° S"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Dusjanbe",
+      "Valletta",
+      "Seoul",
+      "Tbilisi"
+     ],
+     "correct": 3,
+     "answer": "Tbilisi (41,7° N)\nSå følger Dusjanbe 38,6° N · Seoul 37,6° N · Valletta 35,9° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Astana",
+      "Brussel",
+      "Minsk",
+      "Warszawa"
+     ],
+     "correct": 2,
+     "answer": "Minsk (53,9° N)\nSå følger Warszawa 52,2° N · Astana 51,2° N · Brussel 50,9° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Kabul",
+      "Pyongyang",
+      "Tokyo",
+      "New Delhi"
+     ],
+     "correct": 1,
+     "answer": "Pyongyang (39,0° N)\nSå følger Tokyo 35,7° N · Kabul 34,6° N · New Delhi 28,6° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Nouakchott",
+      "Taipei",
+      "San Salvador",
+      "Ouagadougou"
+     ],
+     "correct": 1,
+     "answer": "Taipei (25,0° N)\nSå følger Nouakchott 18,1° N · San Salvador 13,7° N · Ouagadougou 12,4° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Pretoria",
+      "Gaborone",
+      "Maseru",
+      "Windhoek"
+     ],
+     "correct": 3,
+     "answer": "Windhoek (22,6° S)\nSå følger Gaborone 24,6° S · Pretoria 25,7° S · Maseru 29,3° S"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Bern",
+      "Ljubljana",
+      "Sarajevo",
+      "Dublin"
+     ],
+     "correct": 3,
+     "answer": "Dublin (53,4° N)\nSå følger Bern 46,9° N · Ljubljana 46,1° N · Sarajevo 43,9° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Luanda",
+      "Dodoma",
+      "Jakarta",
+      "Gitega"
+     ],
+     "correct": 3,
+     "answer": "Gitega (3,4° S)\nSå følger Dodoma 6,2° S · Jakarta 6,2° S · Luanda 8,8° S"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Amsterdam",
+      "Zagreb",
+      "London",
+      "Bratislava"
+     ],
+     "correct": 0,
+     "answer": "Amsterdam (52,4° N)\nSå følger London 51,5° N · Bratislava 48,1° N · Zagreb 45,8° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Lusaka",
+      "Port Moresby",
+      "Lilongwe",
+      "Sucre"
+     ],
+     "correct": 1,
+     "answer": "Port Moresby (9,4° S)\nSå følger Lilongwe 14,0° S · Lusaka 15,4° S · Sucre 19,0° S"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
+     "choices": [
+      "Tirana",
+      "Ulan Bator",
+      "Bern",
+      "Alger"
+     ],
+     "correct": 1,
+     "answer": "Ulan Bator (47,9° N)\nSå følger Bern 46,9° N · Tirana 41,3° N · Alger 36,8° N"
     },
     {
      "text": "Hvilken av disse hovedstedene ligger lengst nord?",
      "choices": [
       "Roma",
-      "Tunis",
-      "Bratislava",
-      "Zagreb"
-     ],
-     "correct": 2,
-     "answer": "Bratislava (48,1° N)\nSå følger Zagreb 45,8° N · Roma 41,9° N · Tunis 36,8° N"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
-     "choices": [
-      "Addis Abeba",
-      "Yamoussoukro",
-      "Caracas",
-      "N'Djamena"
+      "Pristina",
+      "Beograd",
+      "Chișinău"
      ],
      "correct": 3,
-     "answer": "N'Djamena (12,1° N)\nSå følger Caracas 10,5° N · Addis Abeba 9,0° N · Yamoussoukro 6,8° N"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
-     "choices": [
-      "Kyiv",
-      "Paris",
-      "Budapest",
-      "Amsterdam"
-     ],
-     "correct": 3,
-     "answer": "Amsterdam (52,4° N)\nSå følger Kyiv 50,5° N · Paris 48,9° N · Budapest 47,5° N"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
-     "choices": [
-      "Bogotá",
-      "Singapore",
-      "Caracas",
-      "Abuja"
-     ],
-     "correct": 2,
-     "answer": "Caracas (10,5° N)\nSå følger Abuja 9,1° N · Bogotá 4,7° N · Singapore 1,3° N"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst nord?",
-     "choices": [
-      "Praha",
-      "Kyiv",
-      "Vilnius",
-      "Budapest"
-     ],
-     "correct": 2,
-     "answer": "Vilnius (54,7° N)\nSå følger Kyiv 50,5° N · Praha 50,1° N · Budapest 47,5° N"
+     "answer": "Chișinău (47,0° N)\nSå følger Beograd 44,8° N · Pristina 42,7° N · Roma 41,9° N"
     },
     {
      "text": "Hvilken av disse hovedstedene ligger lengst sør?",
      "choices": [
-      "Bern",
-      "Budapest",
-      "Brussel",
-      "Monaco"
-     ],
-     "correct": 3,
-     "answer": "Monaco (43,7° N)\nSå følger Bern 46,9° N · Budapest 47,5° N · Brussel 50,9° N"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
-     "choices": [
-      "Caracas",
-      "Accra",
-      "Addis Abeba",
-      "Abuja"
-     ],
-     "correct": 1,
-     "answer": "Accra (5,6° N)\nSå følger Addis Abeba 9,0° N · Abuja 9,1° N · Caracas 10,5° N"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
-     "choices": [
-      "New Delhi",
-      "Havanna",
-      "Riyadh",
-      "Kairo"
-     ],
-     "correct": 1,
-     "answer": "Havanna (23,1° N)\nSå følger Riyadh 24,7° N · New Delhi 28,6° N · Kairo 30,0° N"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
-     "choices": [
-      "København",
-      "Amsterdam",
-      "Tallinn",
-      "Stockholm"
-     ],
-     "correct": 1,
-     "answer": "Amsterdam (52,4° N)\nSå følger København 55,7° N · Stockholm 59,3° N · Tallinn 59,4° N"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
-     "choices": [
-      "Ottawa",
-      "Ljubljana",
-      "Praha",
-      "Roma"
-     ],
-     "correct": 3,
-     "answer": "Roma (41,9° N)\nSå følger Ottawa 45,4° N · Ljubljana 46,1° N · Praha 50,1° N"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
-     "choices": [
-      "Stockholm",
-      "Amsterdam",
-      "Tallinn",
-      "Dublin"
-     ],
-     "correct": 1,
-     "answer": "Amsterdam (52,4° N)\nSå følger Dublin 53,4° N · Stockholm 59,3° N · Tallinn 59,4° N"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
-     "choices": [
-      "Stockholm",
-      "Vilnius",
-      "Moskva",
-      "Berlin"
-     ],
-     "correct": 3,
-     "answer": "Berlin (52,5° N)\nSå følger Vilnius 54,7° N · Moskva 55,8° N · Stockholm 59,3° N"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
-     "choices": [
-      "Tokyo",
-      "Lisboa",
-      "Tunis",
-      "Madrid"
-     ],
-     "correct": 0,
-     "answer": "Tokyo (35,7° N)\nSå følger Tunis 36,8° N · Lisboa 38,7° N · Madrid 40,4° N"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
-     "choices": [
-      "Jakarta",
-      "Lima",
-      "Nairobi",
-      "Dodoma"
-     ],
-     "correct": 1,
-     "answer": "Lima (12,0° S)\nSå følger Jakarta 6,2° S · Dodoma 6,2° S · Nairobi 1,3° S"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
-     "choices": [
-      "Quito",
-      "Jakarta",
-      "Accra",
-      "Bogotá"
-     ],
-     "correct": 1,
-     "answer": "Jakarta (6,2° S)\nSå følger Quito 0,2° S · Bogotá 4,7° N · Accra 5,6° N"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
-     "choices": [
-      "Praha",
-      "Oslo",
-      "Riga",
-      "Budapest"
-     ],
-     "correct": 2,
-     "answer": "Riga (24,1° Ø)\nSå følger Budapest 19,0° Ø · Praha 14,4° Ø · Oslo 10,8° Ø"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
-     "choices": [
-      "Caracas",
-      "Ottawa",
-      "Kingston",
-      "Bogotá"
-     ],
-     "correct": 0,
-     "answer": "Caracas (66,9° V)\nSå følger Bogotá 74,1° V · Ottawa 75,7° V · Kingston 76,8° V"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
-     "choices": [
-      "Havanna",
-      "Ottawa",
-      "Quito",
-      "Lima"
-     ],
-     "correct": 1,
-     "answer": "Ottawa (75,7° V)\nSå følger Lima 77,0° V · Quito 78,5° V · Havanna 82,4° V"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
-     "choices": [
-      "Ulan Bator",
-      "Hanoi",
-      "Beijing",
-      "Jakarta"
-     ],
-     "correct": 2,
-     "answer": "Beijing (116,4° Ø)\nSå følger Ulan Bator 106,9° Ø · Jakarta 106,8° Ø · Hanoi 105,9° Ø"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
-     "choices": [
-      "Santiago",
-      "Ottawa",
-      "Kingston",
-      "Lima"
-     ],
-     "correct": 0,
-     "answer": "Santiago (70,7° V)\nSå følger Ottawa 75,7° V · Kingston 76,8° V · Lima 77,0° V"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
-     "choices": [
-      "Stockholm",
       "Wien",
-      "Tallinn",
-      "Budapest"
-     ],
-     "correct": 2,
-     "answer": "Tallinn (24,8° Ø)\nSå følger Budapest 19,0° Ø · Stockholm 18,1° Ø · Wien 16,4° Ø"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
-     "choices": [
-      "Beijing",
-      "Jakarta",
-      "Ulan Bator",
-      "Manila"
+      "Vilnius",
+      "Bratislava",
+      "Sarajevo"
      ],
      "correct": 3,
-     "answer": "Manila (121,0° Ø)\nSå følger Beijing 116,4° Ø · Ulan Bator 106,9° Ø · Jakarta 106,8° Ø"
+     "answer": "Sarajevo (43,9° N)\nSå følger Bratislava 48,1° N · Wien 48,2° N · Vilnius 54,7° N"
     },
     {
-     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
      "choices": [
-      "Tallinn",
-      "Ankara",
-      "Zagreb",
-      "Riga"
-     ],
-     "correct": 1,
-     "answer": "Ankara (32,9° Ø)\nSå følger Tallinn 24,8° Ø · Riga 24,1° Ø · Zagreb 16,0° Ø"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
-     "choices": [
-      "Zagreb",
-      "Warszawa",
-      "Berlin",
-      "Tallinn"
+      "Seoul",
+      "Andorra la Vella",
+      "Pristina",
+      "Jerusalem"
      ],
      "correct": 3,
-     "answer": "Tallinn (24,8° Ø)\nSå følger Warszawa 21,0° Ø · Zagreb 16,0° Ø · Berlin 13,4° Ø"
+     "answer": "Jerusalem (31,8° N)\nSå følger Seoul 37,6° N · Andorra la Vella 42,5° N · Pristina 42,7° N"
     },
     {
-     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
      "choices": [
-      "Riyadh",
-      "Moskva",
-      "Nairobi",
-      "Teheran"
+      "Chișinău",
+      "Astana",
+      "San Marino",
+      "Andorra la Vella"
      ],
      "correct": 3,
-     "answer": "Teheran (51,4° Ø)\nSå følger Riyadh 46,7° Ø · Moskva 37,6° Ø · Nairobi 36,8° Ø"
+     "answer": "Andorra la Vella (42,5° N)\nSå følger San Marino 43,9° N · Chișinău 47,0° N · Astana 51,2° N"
     },
     {
-     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
-     "choices": [
-      "Lima",
-      "Quito",
-      "Washington, D.C.",
-      "Bogotá"
-     ],
-     "correct": 1,
-     "answer": "Quito (78,5° V)\nSå følger Lima 77,0° V · Washington, D.C. 77,0° V · Bogotá 74,1° V"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
-     "choices": [
-      "Ulan Bator",
-      "Singapore",
-      "Beijing",
-      "Bangkok"
-     ],
-     "correct": 3,
-     "answer": "Bangkok (100,5° Ø)\nSå følger Singapore 103,9° Ø · Ulan Bator 106,9° Ø · Beijing 116,4° Ø"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
-     "choices": [
-      "Oslo",
-      "Alger",
-      "Zagreb",
-      "Brussel"
-     ],
-     "correct": 1,
-     "answer": "Alger (3,1° Ø)\nSå følger Brussel 4,4° Ø · Oslo 10,8° Ø · Zagreb 16,0° Ø"
-    },
-    {
-     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
      "choices": [
       "Helsingfors",
-      "Beograd",
-      "Warszawa",
-      "Zagreb"
+      "Tallinn",
+      "Riga",
+      "Vilnius"
      ],
      "correct": 3,
-     "answer": "Zagreb (16,0° Ø)\nSå følger Beograd 20,5° Ø · Warszawa 21,0° Ø · Helsingfors 24,9° Ø"
+     "answer": "Vilnius (54,7° N)\nSå følger Riga 57,0° N · Tallinn 59,4° N · Helsingfors 60,2° N"
     },
     {
-     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
      "choices": [
-      "Santiago",
-      "Lima",
-      "Quito",
-      "Kingston"
+      "Nikosia",
+      "Athen",
+      "Tbilisi",
+      "Pyongyang"
+     ],
+     "correct": 0,
+     "answer": "Nikosia (35,2° N)\nSå følger Athen 38,0° N · Pyongyang 39,0° N · Tbilisi 41,7° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
+     "choices": [
+      "Harare",
+      "Antananarivo",
+      "Suva",
+      "Lima"
+     ],
+     "correct": 1,
+     "answer": "Antananarivo (18,9° S)\nSå følger Suva 18,1° S · Harare 17,8° S · Lima 12,0° S"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
+     "choices": [
+      "Manila",
+      "Nouakchott",
+      "Bangkok",
+      "Conakry"
+     ],
+     "correct": 3,
+     "answer": "Conakry (9,6° N)\nSå følger Bangkok 13,8° N · Manila 14,6° N · Nouakchott 18,1° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
+     "choices": [
+      "Yaoundé",
+      "Addis Abeba",
+      "Nairobi",
+      "Monrovia"
      ],
      "correct": 2,
-     "answer": "Quito (78,5° V)\nSå følger Lima 77,0° V · Kingston 76,8° V · Santiago 70,7° V"
+     "answer": "Nairobi (1,3° S)\nSå følger Yaoundé 3,8° N · Monrovia 6,3° N · Addis Abeba 9,0° N"
     },
     {
-     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
      "choices": [
-      "Berlin",
-      "Beograd",
-      "Monaco",
-      "Praha"
+      "Dodoma",
+      "Luanda",
+      "Gitega",
+      "Libreville"
+     ],
+     "correct": 1,
+     "answer": "Luanda (8,8° S)\nSå følger Dodoma 6,2° S · Gitega 3,4° S · Libreville 0,4° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
+     "choices": [
+      "Kigali",
+      "Gitega",
+      "Mogadishu",
+      "Libreville"
+     ],
+     "correct": 1,
+     "answer": "Gitega (3,4° S)\nSå følger Kigali 1,9° S · Libreville 0,4° N · Mogadishu 2,0° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
+     "choices": [
+      "Skopje",
+      "San Marino",
+      "Tasjkent",
+      "Jerevan"
+     ],
+     "correct": 3,
+     "answer": "Jerevan (40,2° N)\nSå følger Tasjkent 41,3° N · Skopje 42,0° N · San Marino 43,9° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
+     "choices": [
+      "Dusjanbe",
+      "Pyongyang",
+      "Amman",
+      "Baku"
      ],
      "correct": 2,
-     "answer": "Monaco (7,4° Ø)\nSå følger Berlin 13,4° Ø · Praha 14,4° Ø · Beograd 20,5° Ø"
+     "answer": "Amman (31,9° N)\nSå følger Dusjanbe 38,6° N · Pyongyang 39,0° N · Baku 40,4° N"
     },
     {
-     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
      "choices": [
-      "London",
       "Brussel",
-      "Yamoussoukro",
+      "Bratislava",
+      "Dublin",
+      "Minsk"
+     ],
+     "correct": 1,
+     "answer": "Bratislava (48,1° N)\nSå følger Brussel 50,9° N · Dublin 53,4° N · Minsk 53,9° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
+     "choices": [
+      "Riyadh",
+      "Hanoi",
+      "Havanna",
+      "Santo Domingo"
+     ],
+     "correct": 3,
+     "answer": "Santo Domingo (18,5° N)\nSå følger Hanoi 21,0° N · Havanna 23,1° N · Riyadh 24,7° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
+     "choices": [
+      "Port Moresby",
+      "Lilongwe",
+      "Jakarta",
+      "Lima"
+     ],
+     "correct": 1,
+     "answer": "Lilongwe (14,0° S)\nSå følger Lima 12,0° S · Port Moresby 9,4° S · Jakarta 6,2° S"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
+     "choices": [
+      "Minsk",
+      "Moskva",
+      "Praha",
+      "Chișinău"
+     ],
+     "correct": 3,
+     "answer": "Chișinău (47,0° N)\nSå følger Praha 50,1° N · Minsk 53,9° N · Moskva 55,8° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
+     "choices": [
+      "Ottawa",
+      "București",
+      "Roma",
+      "Jerevan"
+     ],
+     "correct": 3,
+     "answer": "Jerevan (40,2° N)\nSå følger Roma 41,9° N · București 44,4° N · Ottawa 45,4° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
+     "choices": [
+      "Kuwait by",
+      "Bagdad",
+      "Beirut",
+      "Dhaka"
+     ],
+     "correct": 3,
+     "answer": "Dhaka (23,8° N)\nSå følger Kuwait by 29,4° N · Bagdad 33,3° N · Beirut 33,9° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
+     "choices": [
+      "Phnom Penh",
+      "Santo Domingo",
+      "San José",
+      "Ouagadougou"
+     ],
+     "correct": 2,
+     "answer": "San José (9,9° N)\nSå følger Phnom Penh 11,6° N · Ouagadougou 12,4° N · Santo Domingo 18,5° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst sør?",
+     "choices": [
+      "Jerusalem",
+      "Bagdad",
+      "Thimphu",
+      "Amman"
+     ],
+     "correct": 2,
+     "answer": "Thimphu (27,5° N)\nSå følger Jerusalem 31,8° N · Amman 31,9° N · Bagdad 33,3° N"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Brussel",
+      "Andorra la Vella",
+      "Oslo",
       "Accra"
      ],
      "correct": 2,
-     "answer": "Yamoussoukro (5,3° V)\nSå følger Accra 0,2° V · London 0,1° V · Brussel 4,4° Ø"
+     "answer": "Oslo (10,8° Ø)\nSå følger Brussel 4,4° Ø · Andorra la Vella 1,5° Ø · Accra 0,2° V"
     },
     {
-     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
      "choices": [
-      "Ottawa",
-      "Quito",
-      "Havanna",
-      "Washington, D.C."
+      "Wien",
+      "Budapest",
+      "Oslo",
+      "Beograd"
+     ],
+     "correct": 3,
+     "answer": "Beograd (20,5° Ø)\nSå følger Budapest 19,0° Ø · Wien 16,4° Ø · Oslo 10,8° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Taipei",
+      "Beijing",
+      "Seoul",
+      "Pyongyang"
      ],
      "correct": 2,
-     "answer": "Havanna (82,4° V)\nSå følger Quito 78,5° V · Washington, D.C. 77,0° V · Ottawa 75,7° V"
+     "answer": "Seoul (127,0° Ø)\nSå følger Pyongyang 125,8° Ø · Taipei 121,6° Ø · Beijing 116,4° Ø"
     },
     {
-     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
      "choices": [
-      "Helsingfors",
-      "Kairo",
-      "Warszawa",
-      "Zagreb"
+      "Tirana",
+      "Tunis",
+      "Tripoli",
+      "København"
+     ],
+     "correct": 0,
+     "answer": "Tirana (19,8° Ø)\nSå følger Tripoli 13,2° Ø · København 12,6° Ø · Tunis 10,2° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Tunis",
+      "N'Djamena",
+      "San Marino",
+      "Podgorica"
      ],
      "correct": 3,
-     "answer": "Zagreb (16,0° Ø)\nSå følger Warszawa 21,0° Ø · Helsingfors 24,9° Ø · Kairo 31,2° Ø"
+     "answer": "Podgorica (19,3° Ø)\nSå følger N'Djamena 15,1° Ø · San Marino 12,4° Ø · Tunis 10,2° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "San José",
+      "Kingston",
+      "Managua",
+      "Tegucigalpa"
+     ],
+     "correct": 1,
+     "answer": "Kingston (76,8° V)\nSå følger San José 84,1° V · Managua 86,2° V · Tegucigalpa 87,2° V"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Zagreb",
+      "Gaborone",
+      "Roma",
+      "Luxembourg"
+     ],
+     "correct": 1,
+     "answer": "Gaborone (25,9° Ø)\nSå følger Zagreb 16,0° Ø · Roma 12,5° Ø · Luxembourg 6,1° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Bern",
+      "Tunis",
+      "Libreville",
+      "Amsterdam"
+     ],
+     "correct": 1,
+     "answer": "Tunis (10,2° Ø)\nSå følger Libreville 9,5° Ø · Bern 7,4° Ø · Amsterdam 4,9° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Berlin",
+      "Tirana",
+      "Sofia",
+      "Roma"
+     ],
+     "correct": 2,
+     "answer": "Sofia (23,3° Ø)\nSå følger Tirana 19,8° Ø · Berlin 13,4° Ø · Roma 12,5° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Baku",
+      "Bagdad",
+      "Antananarivo",
+      "Sana"
+     ],
+     "correct": 0,
+     "answer": "Baku (49,9° Ø)\nSå følger Antananarivo 47,5° Ø · Bagdad 44,4° Ø · Sana 44,2° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Pristina",
+      "Minsk",
+      "Windhoek",
+      "Berlin"
+     ],
+     "correct": 1,
+     "answer": "Minsk (27,6° Ø)\nSå følger Pristina 21,2° Ø · Windhoek 17,1° Ø · Berlin 13,4° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Sarajevo",
+      "San Marino",
+      "Pristina",
+      "Budapest"
+     ],
+     "correct": 2,
+     "answer": "Pristina (21,2° Ø)\nSå følger Budapest 19,0° Ø · Sarajevo 18,4° Ø · San Marino 12,4° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Andorra la Vella",
+      "Lomé",
+      "Vaduz",
+      "Bern"
+     ],
+     "correct": 2,
+     "answer": "Vaduz (9,5° Ø)\nSå følger Bern 7,4° Ø · Andorra la Vella 1,5° Ø · Lomé 1,2° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Tripoli",
+      "Roma",
+      "Libreville",
+      "Bern"
+     ],
+     "correct": 0,
+     "answer": "Tripoli (13,2° Ø)\nSå følger Roma 12,5° Ø · Libreville 9,5° Ø · Bern 7,4° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Kuala Lumpur",
+      "Naypyidaw",
+      "Vientiane",
+      "Ulan Bator"
+     ],
+     "correct": 3,
+     "answer": "Ulan Bator (106,9° Ø)\nSå følger Vientiane 102,6° Ø · Kuala Lumpur 101,7° Ø · Naypyidaw 96,1° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Beograd",
+      "Kinshasa",
+      "Windhoek",
+      "Podgorica"
+     ],
+     "correct": 0,
+     "answer": "Beograd (20,5° Ø)\nSå følger Podgorica 19,3° Ø · Windhoek 17,1° Ø · Kinshasa 15,3° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Damaskus",
+      "Sana",
+      "Chișinău",
+      "Lusaka"
+     ],
+     "correct": 1,
+     "answer": "Sana (44,2° Ø)\nSå følger Damaskus 36,3° Ø · Chișinău 28,9° Ø · Lusaka 28,3° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Managua",
+      "San Salvador",
+      "Havanna",
+      "Panama by"
+     ],
+     "correct": 3,
+     "answer": "Panama by (79,5° V)\nSå følger Havanna 82,4° V · Managua 86,2° V · San Salvador 89,2° V"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Taipei",
+      "Manila",
+      "Beijing",
+      "Pyongyang"
+     ],
+     "correct": 3,
+     "answer": "Pyongyang (125,8° Ø)\nSå følger Taipei 121,6° Ø · Manila 121,0° Ø · Beijing 116,4° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst øst?",
+     "choices": [
+      "Freetown",
+      "Bamako",
+      "Lisboa",
+      "Rabat"
+     ],
+     "correct": 3,
+     "answer": "Rabat (6,8° V)\nSå følger Bamako 8,0° V · Lisboa 9,1° V · Freetown 13,2° V"
     },
     {
      "text": "Hvilken av disse hovedstedene ligger lengst vest?",
      "choices": [
-      "Riyadh",
-      "Teheran",
-      "Addis Abeba",
+      "Nouakchott",
+      "Rabat",
+      "Reykjavík",
+      "Monrovia"
+     ],
+     "correct": 2,
+     "answer": "Reykjavík (21,9° V)\nSå følger Nouakchott 16,0° V · Monrovia 10,8° V · Rabat 6,8° V"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Bamako",
+      "Monrovia",
+      "Yamoussoukro",
+      "Lisboa"
+     ],
+     "correct": 1,
+     "answer": "Monrovia (10,8° V)\nSå følger Lisboa 9,1° V · Bamako 8,0° V · Yamoussoukro 5,3° V"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Khartoum",
+      "Maseru",
+      "Lusaka",
+      "Sofia"
+     ],
+     "correct": 3,
+     "answer": "Sofia (23,3° Ø)\nSå følger Maseru 27,5° Ø · Lusaka 28,3° Ø · Khartoum 32,6° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Amman",
+      "Kairo",
+      "București",
+      "Damaskus"
+     ],
+     "correct": 2,
+     "answer": "București (26,1° Ø)\nSå følger Kairo 31,2° Ø · Amman 35,9° Ø · Damaskus 36,3° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Gaborone",
+      "Budapest",
+      "Pristina",
+      "Harare"
+     ],
+     "correct": 1,
+     "answer": "Budapest (19,0° Ø)\nSå følger Pristina 21,2° Ø · Gaborone 25,9° Ø · Harare 31,0° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Accra",
+      "Lisboa",
+      "Bern",
+      "Lomé"
+     ],
+     "correct": 1,
+     "answer": "Lisboa (9,1° V)\nSå følger Accra 0,2° V · Lomé 1,2° Ø · Bern 7,4° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Freetown",
+      "Dublin",
+      "Yamoussoukro",
+      "Dakar"
+     ],
+     "correct": 3,
+     "answer": "Dakar (17,5° V)\nSå følger Freetown 13,2° V · Dublin 6,3° V · Yamoussoukro 5,3° V"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Tripoli",
+      "Valletta",
+      "Yaoundé",
+      "Stockholm"
+     ],
+     "correct": 2,
+     "answer": "Yaoundé (11,5° Ø)\nSå følger Tripoli 13,2° Ø · Valletta 14,5° Ø · Stockholm 18,1° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Phnom Penh",
+      "Vientiane",
+      "Ulan Bator",
+      "Hanoi"
+     ],
+     "correct": 1,
+     "answer": "Vientiane (102,6° Ø)\nSå følger Phnom Penh 104,9° Ø · Hanoi 105,9° Ø · Ulan Bator 106,9° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Bamako",
+      "Accra",
+      "Freetown",
+      "Lomé"
+     ],
+     "correct": 2,
+     "answer": "Freetown (13,2° V)\nSå følger Bamako 8,0° V · Accra 0,2° V · Lomé 1,2° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Brussel",
+      "Ouagadougou",
+      "Paris",
+      "Andorra la Vella"
+     ],
+     "correct": 1,
+     "answer": "Ouagadougou (1,5° V)\nSå følger Andorra la Vella 1,5° Ø · Paris 2,4° Ø · Brussel 4,4° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Dakar",
+      "Nouakchott",
+      "Reykjavík",
+      "Lisboa"
+     ],
+     "correct": 2,
+     "answer": "Reykjavík (21,9° V)\nSå følger Dakar 17,5° V · Nouakchott 16,0° V · Lisboa 9,1° V"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Lilongwe",
+      "Juba",
+      "Vilnius",
+      "Harare"
+     ],
+     "correct": 2,
+     "answer": "Vilnius (25,3° Ø)\nSå følger Harare 31,0° Ø · Juba 31,6° Ø · Lilongwe 33,8° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Kigali",
+      "Nikosia",
+      "Amman",
       "Nairobi"
      ],
+     "correct": 0,
+     "answer": "Kigali (30,1° Ø)\nSå følger Nikosia 33,4° Ø · Amman 35,9° Ø · Nairobi 36,8° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Luxembourg",
+      "Praha",
+      "London",
+      "Tripoli"
+     ],
+     "correct": 2,
+     "answer": "London (0,1° V)\nSå følger Luxembourg 6,1° Ø · Tripoli 13,2° Ø · Praha 14,4° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Lima",
+      "Havanna",
+      "Panama by",
+      "San José"
+     ],
      "correct": 3,
-     "answer": "Nairobi (36,8° Ø)\nSå følger Addis Abeba 38,7° Ø · Riyadh 46,7° Ø · Teheran 51,4° Ø"
+     "answer": "San José (84,1° V)\nSå følger Havanna 82,4° V · Panama by 79,5° V · Lima 77,0° V"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Singapore",
+      "Jakarta",
+      "Vientiane",
+      "Hanoi"
+     ],
+     "correct": 2,
+     "answer": "Vientiane (102,6° Ø)\nSå følger Singapore 103,9° Ø · Hanoi 105,9° Ø · Jakarta 106,8° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Dublin",
+      "Nouakchott",
+      "Lomé",
+      "Accra"
+     ],
+     "correct": 1,
+     "answer": "Nouakchott (16,0° V)\nSå følger Dublin 6,3° V · Accra 0,2° V · Lomé 1,2° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Maseru",
+      "Damaskus",
+      "Kigali",
+      "Skopje"
+     ],
+     "correct": 3,
+     "answer": "Skopje (21,4° Ø)\nSå følger Maseru 27,5° Ø · Kigali 30,1° Ø · Damaskus 36,3° Ø"
+    },
+    {
+     "text": "Hvilken av disse hovedstedene ligger lengst vest?",
+     "choices": [
+      "Ulan Bator",
+      "Phnom Penh",
+      "Singapore",
+      "Vientiane"
+     ],
+     "correct": 3,
+     "answer": "Vientiane (102,6° Ø)\nSå følger Singapore 103,9° Ø · Phnom Penh 104,9° Ø · Ulan Bator 106,9° Ø"
     }
    ]
   },
@@ -3024,6 +5744,276 @@
       "Mercury"
      ],
      "correct": 1
+    },
+    {
+     "text": "Hvilken planet har flest kjente måner (per 2025)?",
+     "choices": [
+      "Saturn",
+      "Jupiter",
+      "Uranus",
+      "Neptun"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter Saturns største måne?",
+     "choices": [
+      "Titan",
+      "Europa",
+      "Io",
+      "Triton"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken av Jupiters måner har trolig et hav under isen?",
+     "choices": [
+      "Io",
+      "Kallisto",
+      "Fobos",
+      "Europa"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken planet er nærmest Jorda i størrelse?",
+     "choices": [
+      "Mars",
+      "Venus",
+      "Merkur",
+      "Uranus"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor lang tid bruker Månen på en runde rundt Jorda (ca.)?",
+     "choices": [
+      "En uke",
+      "Et døgn",
+      "Et år",
+      "En måned"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken planet har et døgn som er lengre enn året sitt?",
+     "choices": [
+      "Merkur",
+      "Venus",
+      "Mars",
+      "Jupiter"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva kalles det når Månen kommer mellom sola og Jorda?",
+     "choices": [
+      "Måneformørkelse",
+      "Fullmåne",
+      "Jevndøgn",
+      "Solformørkelse"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva kalles det når Jorda kommer mellom sola og Månen?",
+     "choices": [
+      "Solformørkelse",
+      "Nymåne",
+      "Solverv",
+      "Måneformørkelse"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter beltet av steiner mellom Mars og Jupiter?",
+     "choices": [
+      "Kuiperbeltet",
+      "Asteroidebeltet",
+      "Oorts sky",
+      "Van Allen-beltet"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter den nærmeste store galaksen til Melkeveien?",
+     "choices": [
+      "Orion",
+      "Sombrero",
+      "Andromeda",
+      "Virvelgalaksen"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket stjernebilde inneholder Karlsvogna?",
+     "choices": [
+      "Lille bjørn",
+      "Store bjørn",
+      "Orion",
+      "Kassiopeia"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter stjernen som nesten står stille over Nordpolen?",
+     "choices": [
+      "Sirius",
+      "Polarstjernen",
+      "Vega",
+      "Betelgeuse"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter den klareste stjernen på nattehimmelen?",
+     "choices": [
+      "Polarstjernen",
+      "Vega",
+      "Rigel",
+      "Sirius"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket stjernebilde har et «belte» av tre stjerner?",
+     "choices": [
+      "Orion",
+      "Store bjørn",
+      "Skorpionen",
+      "Svanen"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva var Apollo 13 kjent for?",
+     "choices": [
+      "Første månelanding",
+      "En ulykke underveis – mannskapet kom trygt hjem",
+      "Første romvandring",
+      "Lengste opphold på Månen"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken romferge gikk i stykker rett etter oppskyting i 1986?",
+     "choices": [
+      "Columbia",
+      "Discovery",
+      "Atlantis",
+      "Challenger"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter Mars-roveren som landet i 2021 med et lite helikopter?",
+     "choices": [
+      "Curiosity",
+      "Spirit",
+      "Perseverance",
+      "Opportunity"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva het helikopteret som fløy på Mars?",
+     "choices": [
+      "Dragonfly",
+      "Ingenuity",
+      "Perseverance",
+      "Sojourner"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter romsonden som har reist lengst fra Jorda?",
+     "choices": [
+      "Voyager 1",
+      "Pioneer 10",
+      "New Horizons",
+      "Hubble"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket land landet først en sonde på baksiden av Månen?",
+     "choices": [
+      "Kina",
+      "USA",
+      "Russland",
+      "India"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter den europeiske romfartsorganisasjonen?",
+     "choices": [
+      "NASA",
+      "JAXA",
+      "ESA",
+      "Roskosmos"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Omtrent hvor gammelt er universet?",
+     "choices": [
+      "13,8 milliarder år",
+      "4,6 milliarder år",
+      "1 milliard år",
+      "100 milliarder år"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Omtrent hvor gammel er Jorda?",
+     "choices": [
+      "13,8 milliarder år",
+      "500 millioner år",
+      "6000 år",
+      "4,5 milliarder år"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva kalles en stjerne som eksploderer?",
+     "choices": [
+      "Pulsar",
+      "Supernova",
+      "Kvasar",
+      "Nebula"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva het raketten NASA brukte i Apollo-programmet?",
+     "choices": [
+      "Falcon 9",
+      "Atlas",
+      "Saturn V",
+      "Ariane 5"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter romstasjonen Kina har bygget?",
+     "choices": [
+      "Mir",
+      "Skylab",
+      "Gateway",
+      "Tiangong"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken planet ble oppdaget ved hjelp av matematikk før noen så den?",
+     "choices": [
+      "Uranus",
+      "Saturn",
+      "Pluto",
+      "Neptun"
+     ],
+     "correct": 3
     }
    ]
   },
@@ -3281,6 +6271,256 @@
       "I foten"
      ],
      "correct": 1
+    },
+    {
+     "text": "Hvor mange lunger har et menneske?",
+     "choices": [
+      "1",
+      "3",
+      "4",
+      "2"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter kroppens største muskel?",
+     "choices": [
+      "Setemuskelen",
+      "Hjertet",
+      "Tunga",
+      "Leggmuskelen"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter beinet som beskytter hjernen?",
+     "choices": [
+      "Bekkenet",
+      "Brystbeinet",
+      "Kragebeinet",
+      "Kraniet"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter de små fingeraktige utvekstene i tarmen som tar opp næring?",
+     "choices": [
+      "Flimmerhår",
+      "Alveoler",
+      "Nefroner",
+      "Tarmtotter"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter de små luftblærene i lungene?",
+     "choices": [
+      "Alveoler",
+      "Bronkier",
+      "Kapillærer",
+      "Tarmtotter"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvor sitter balansesansen?",
+     "choices": [
+      "I lillehjernen",
+      "I det indre øret",
+      "I øynene",
+      "I føttene"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken del av hjernen styrer balanse og koordinasjon?",
+     "choices": [
+      "Storhjernen",
+      "Hjernestammen",
+      "Lillehjernen",
+      "Hypofysen"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter røret som fører maten fra munnen til magesekken?",
+     "choices": [
+      "Spiserøret",
+      "Luftrøret",
+      "Tolvfingertarmen",
+      "Endetarmen"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva lager magesekken for å bryte ned maten?",
+     "choices": [
+      "Galle",
+      "Insulin",
+      "Magesyre",
+      "Spytt"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter den største arterien i kroppen?",
+     "choices": [
+      "Aorta",
+      "Hulvenen",
+      "Halspulsåren",
+      "Lungearterien"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket vitamin mangler man ved skjørbuk?",
+     "choices": [
+      "D-vitamin",
+      "C-vitamin",
+      "A-vitamin",
+      "B12"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket mineral trenger kroppen for sterke bein?",
+     "choices": [
+      "Jern",
+      "Kalsium",
+      "Natrium",
+      "Jod"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket mineral trenger blodet for å frakte oksygen?",
+     "choices": [
+      "Kalsium",
+      "Sink",
+      "Jern",
+      "Magnesium"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter hormonet som styrer søvnrytmen?",
+     "choices": [
+      "Adrenalin",
+      "Insulin",
+      "Melatonin",
+      "Testosteron"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter hormonet som skilles ut ved stress og fare?",
+     "choices": [
+      "Adrenalin",
+      "Melatonin",
+      "Østrogen",
+      "Insulin"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Omtrent hvor mange smaksløker har tunga?",
+     "choices": [
+      "10 000",
+      "100",
+      "1000",
+      "1 million"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken grunnsmak beskrives som «kjøttaktig»?",
+     "choices": [
+      "Bitter",
+      "Sur",
+      "Umami",
+      "Søt"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor mange ribbein har de fleste mennesker?",
+     "choices": [
+      "24",
+      "12",
+      "20",
+      "32"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken blodtype er universell mottaker?",
+     "choices": [
+      "AB+",
+      "O−",
+      "A+",
+      "B−"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter øyets lysfølsomme lag bakerst?",
+     "choices": [
+      "Netthinnen",
+      "Hornhinnen",
+      "Regnbuehinnen",
+      "Linsen"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter åpningen i øyet som blir større i mørket?",
+     "choices": [
+      "Iris",
+      "Linsen",
+      "Hornhinnen",
+      "Pupillen"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Omtrent hvor lenge lever en rød blodcelle?",
+     "choices": [
+      "1 dag",
+      "10 dager",
+      "5 år",
+      "120 dager"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket organ lager galle?",
+     "choices": [
+      "Galleblæren",
+      "Nyrene",
+      "Milten",
+      "Leveren"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter leddet mellom overarm og underarm?",
+     "choices": [
+      "Skulderen",
+      "Håndleddet",
+      "Albuen",
+      "Kneet"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor mange bein har hånden omtrent (med håndleddet)?",
+     "choices": [
+      "27",
+      "8",
+      "14",
+      "52"
+     ],
+     "correct": 0
     }
    ]
   },
@@ -3558,6 +6798,276 @@
       "Harald Sohlberg"
      ],
      "correct": 0
+    },
+    {
+     "text": "Hvilket år fikk Norge sin egen grunnlov og løsrev seg fra Danmark?",
+     "choices": [
+      "1905",
+      "1789",
+      "1850",
+      "1814"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken by var Norges viktigste by og kongesete før Oslo tok over?",
+     "choices": [
+      "Stavanger",
+      "Tønsberg",
+      "Hamar",
+      "Bergen"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken by regnes som Norges eldste?",
+     "choices": [
+      "Bergen",
+      "Trondheim",
+      "Oslo",
+      "Tønsberg"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva het Oslo før 1925?",
+     "choices": [
+      "Nidaros",
+      "Kristiania",
+      "Bjørgvin",
+      "Alfheim"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva het Trondheim i middelalderen?",
+     "choices": [
+      "Nidaros",
+      "Bjørgvin",
+      "Kaupang",
+      "Stiklestad"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter Norges største nasjonalpark på fastlandet?",
+     "choices": [
+      "Jotunheimen",
+      "Rondane",
+      "Hardangervidda",
+      "Dovrefjell"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter Norges største isbre på fastlandet?",
+     "choices": [
+      "Folgefonna",
+      "Jostedalsbreen",
+      "Svartisen",
+      "Hardangerjøkulen"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket urtidsaktig dyr lever vilt på Dovrefjell?",
+     "choices": [
+      "Bison",
+      "Moskus",
+      "Villsvin",
+      "Elg"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken by ligger nærmest Preikestolen?",
+     "choices": [
+      "Bergen",
+      "Stavanger",
+      "Haugesund",
+      "Kristiansand"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken by på Sørlandet har Dyreparken?",
+     "choices": [
+      "Arendal",
+      "Kristiansand",
+      "Mandal",
+      "Grimstad"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "I hvilket fylke ligger Atlanterhavsveien?",
+     "choices": [
+      "Møre og Romsdal",
+      "Nordland",
+      "Vestland",
+      "Rogaland"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken stavkirke er Norges største?",
+     "choices": [
+      "Heddal stavkirke",
+      "Borgund stavkirke",
+      "Urnes stavkirke",
+      "Lom stavkirke"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken stavkirke står på UNESCOs verdensarvliste?",
+     "choices": [
+      "Heddal stavkirke",
+      "Borgund stavkirke",
+      "Urnes stavkirke",
+      "Hopperstad stavkirke"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken gruveby står på UNESCOs verdensarvliste?",
+     "choices": [
+      "Kongsberg",
+      "Løkken",
+      "Røros",
+      "Sulitjelma"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket år fikk kvinner allmenn stemmerett i Norge?",
+     "choices": [
+      "1905",
+      "1920",
+      "1913",
+      "1898"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket år startet Hurtigruten?",
+     "choices": [
+      "1905",
+      "1893",
+      "1850",
+      "1930"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket år åpnet Bergensbanen?",
+     "choices": [
+      "1885",
+      "1935",
+      "1954",
+      "1909"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "I hvilken by deles Nobels fredspris ut?",
+     "choices": [
+      "Stockholm",
+      "Bergen",
+      "Genève",
+      "Oslo"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter det høyeste fjellet i Norge utenfor Jotunheimen?",
+     "choices": [
+      "Glittertind",
+      "Store Skagastølstind",
+      "Snøhetta",
+      "Romsdalshorn"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter samenes folkevalgte organ?",
+     "choices": [
+      "Stortinget",
+      "Sametinget",
+      "Lagtinget",
+      "Nordisk råd"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor ligger Sametinget?",
+     "choices": [
+      "Kautokeino",
+      "Karasjok",
+      "Tromsø",
+      "Alta"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva feires 6. februar?",
+     "choices": [
+      "Grunnlovsdagen",
+      "Olsok",
+      "Unionsoppløsningen",
+      "Samefolkets dag"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken by har Nidarosdomen?",
+     "choices": [
+      "Bergen",
+      "Stavanger",
+      "Hamar",
+      "Trondheim"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter kongeskipet?",
+     "choices": [
+      "Olav",
+      "Haakon",
+      "Norge",
+      "Sonja"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "I hvilken by ligger Vigelandsparken?",
+     "choices": [
+      "Bergen",
+      "Trondheim",
+      "Oslo",
+      "Drammen"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken øy ligger Nordkapp på?",
+     "choices": [
+      "Sørøya",
+      "Senja",
+      "Hinnøya",
+      "Magerøya"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter festningen ved Oslofjorden der Blücher ble senket?",
+     "choices": [
+      "Akershus",
+      "Fredriksten",
+      "Kristiansten",
+      "Oscarsborg"
+     ],
+     "correct": 3
     }
    ]
   },
@@ -3825,6 +7335,266 @@
       "Analog Interface"
      ],
      "correct": 1
+    },
+    {
+     "text": "Hva står «CPU» for?",
+     "choices": [
+      "Computer Power Unit",
+      "Central Processing Unit",
+      "Central Program Utility",
+      "Core Processing Upload"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva står «RAM» for?",
+     "choices": [
+      "Read Access Memory",
+      "Rapid Action Module",
+      "Remote Access Machine",
+      "Random Access Memory"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva står «PDF» for?",
+     "choices": [
+      "Printed Document File",
+      "Public Data Format",
+      "Page Display Format",
+      "Portable Document Format"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva står «Wi-Fi» egentlig for?",
+     "choices": [
+      "Ingenting – det er et varemerke",
+      "Wireless Fidelity",
+      "Wide Fiber",
+      "Wireless Finder"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket år ble Facebook lansert?",
+     "choices": [
+      "2000",
+      "2007",
+      "2010",
+      "2004"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket år kom Windows 95?",
+     "choices": [
+      "1990",
+      "1998",
+      "2001",
+      "1995"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvem grunnla Apple sammen med Steve Wozniak?",
+     "choices": [
+      "Bill Gates",
+      "Steve Jobs",
+      "Larry Page",
+      "Jeff Bezos"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem grunnla Google?",
+     "choices": [
+      "Bill Gates og Paul Allen",
+      "Steve Jobs og Steve Wozniak",
+      "Mark Zuckerberg",
+      "Larry Page og Sergey Brin"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket selskap lager Galaxy-telefonene?",
+     "choices": [
+      "Samsung",
+      "Huawei",
+      "Sony",
+      "LG"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter Microsofts nettleser i dag?",
+     "choices": [
+      "Explorer",
+      "Safari",
+      "Edge",
+      "Chrome"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter Apples nettleser?",
+     "choices": [
+      "Edge",
+      "Safari",
+      "Firefox",
+      "Opera"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket programmeringsspråk har en kaffekopp i logoen?",
+     "choices": [
+      "Python",
+      "C++",
+      "Java",
+      "Ruby"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket programmeringsspråk er oppkalt etter et britisk komikerlag?",
+     "choices": [
+      "Ruby",
+      "Perl",
+      "Go",
+      "Python"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva kalles en hacker som bryter seg inn for å stjele eller ødelegge?",
+     "choices": [
+      "White hat",
+      "Red team",
+      "Black hat",
+      "Blue screen"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva kalles det når noen lurer deg til å gi fra deg passord på e-post?",
+     "choices": [
+      "Spam",
+      "Trolling",
+      "Phishing",
+      "Streaming"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva kalles boksen som kobler hjemmenettet til internett?",
+     "choices": [
+      "Skjerm",
+      "Harddisk",
+      "Ruter",
+      "Prosessor"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken norsk betalingsapp lanserte DNB i 2015?",
+     "choices": [
+      "Kahoot!",
+      "MobilePay",
+      "Vipps",
+      "Swish"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilket år ble den første SMS-en sendt?",
+     "choices": [
+      "1985",
+      "1999",
+      "1992",
+      "2003"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter Teslas rimeligere sedan fra 2017?",
+     "choices": [
+      "Model S",
+      "Roadster",
+      "Cybertruck",
+      "Model 3"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket selskap lager Switch-konsollen?",
+     "choices": [
+      "Sony",
+      "Microsoft",
+      "Nintendo",
+      "Sega"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter tegnet @ på norsk?",
+     "choices": [
+      "Snabel",
+      "Krøllalfa",
+      "Apekatt",
+      "Alfakrøll"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket selskap står bak ChatGPT?",
+     "choices": [
+      "OpenAI",
+      "Google",
+      "Meta",
+      "Apple"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter den mest kjente kryptovalutaen?",
+     "choices": [
+      "Bitcoin",
+      "Ethereum",
+      "Dogecoin",
+      "Litecoin"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva står «HTML» for?",
+     "choices": [
+      "HyperText Markup Language",
+      "High Tech Modern Language",
+      "Home Tool Markup Language",
+      "Hyperlink Text Main Line"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva står «SMS» for?",
+     "choices": [
+      "Simple Mobile Signal",
+      "Send My Story",
+      "Short Message Service",
+      "Secure Message System"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter Amazons stemmeassistent?",
+     "choices": [
+      "Alexa",
+      "Siri",
+      "Cortana",
+      "Bixby"
+     ],
+     "correct": 0
     }
    ]
   }

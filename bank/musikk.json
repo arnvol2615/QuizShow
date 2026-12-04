@@ -817,6 +817,818 @@
     "artist": "Kate Bush",
     "decade": 1980,
     "key": "oversatt-Running Up That Hill"
+   },
+   {
+    "text": "Heldig sønn",
+    "title": "Fortunate Son",
+    "artist": "Creedence Clearwater Revival",
+    "decade": 1960,
+    "key": "oversatt-Fortunate Son"
+   },
+   {
+    "text": "Den lille røde sportsvognen",
+    "title": "Little Red Corvette",
+    "artist": "Prince",
+    "decade": 1980,
+    "key": "oversatt-Little Red Corvette"
+   },
+   {
+    "text": "Søt følelse av hjemstaten i sør",
+    "title": "Sweet Home Alabama",
+    "artist": "Lynyrd Skynyrd",
+    "decade": 1970,
+    "key": "oversatt-Sweet Home Alabama"
+   },
+   {
+    "text": "Uforsiktig hvisking",
+    "title": "Careless Whisper",
+    "artist": "George Michael",
+    "decade": 1980,
+    "key": "oversatt-Careless Whisper"
+   },
+   {
+    "text": "Spar ess",
+    "title": "Ace of Spades",
+    "artist": "Motörhead",
+    "decade": 1980,
+    "key": "oversatt-Ace of Spades"
+   },
+   {
+    "text": "Drømmer",
+    "title": "Dreams",
+    "artist": "Fleetwood Mac",
+    "decade": 1970,
+    "key": "oversatt-Dreams"
+   },
+   {
+    "text": "Gå din egen vei",
+    "title": "Go Your Own Way",
+    "artist": "Fleetwood Mac",
+    "decade": 1970,
+    "key": "oversatt-Go Your Own Way"
+   },
+   {
+    "text": "Den lange og svingete veien",
+    "title": "The Long and Winding Road",
+    "artist": "The Beatles",
+    "decade": 1970,
+    "key": "oversatt-The Long and Winding Road"
+   },
+   {
+    "text": "Lucy på himmelen med edelstener",
+    "title": "Lucy in the Sky with Diamonds",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "key": "oversatt-Lucy in the Sky with Diamonds"
+   },
+   {
+    "text": "Kom sammen",
+    "title": "Come Together",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "key": "oversatt-Come Together"
+   },
+   {
+    "text": "Øregata",
+    "title": "Penny Lane",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "key": "oversatt-Penny Lane"
+   },
+   {
+    "text": "Novemberregn",
+    "title": "November Rain",
+    "artist": "Guns N' Roses",
+    "decade": 1990,
+    "key": "oversatt-November Rain"
+   },
+   {
+    "text": "Velkommen til jungelen",
+    "title": "Welcome to the Jungle",
+    "artist": "Guns N' Roses",
+    "decade": 1980,
+    "key": "oversatt-Welcome to the Jungle"
+   },
+   {
+    "text": "Min egen personlige frelser",
+    "title": "Personal Jesus",
+    "artist": "Depeche Mode",
+    "decade": 1980,
+    "key": "oversatt-Personal Jesus"
+   },
+   {
+    "text": "Bare dans",
+    "title": "Just Dance",
+    "artist": "Lady Gaga",
+    "decade": 2000,
+    "key": "oversatt-Just Dance"
+   },
+   {
+    "text": "Jeg har en følelse",
+    "title": "I Gotta Feeling",
+    "artist": "The Black Eyed Peas",
+    "decade": 2000,
+    "key": "oversatt-I Gotta Feeling"
+   },
+   {
+    "text": "Hvor er kjærligheten?",
+    "title": "Where Is the Love?",
+    "artist": "The Black Eyed Peas",
+    "decade": 2000,
+    "key": "oversatt-Where Is the Love?"
+   },
+   {
+    "text": "Sexy, og det vet jeg godt",
+    "title": "Sexy and I Know It",
+    "artist": "LMFAO",
+    "decade": 2010,
+    "key": "oversatt-Sexy and I Know It"
+   },
+   {
+    "text": "Selskapsrock-hymnen",
+    "title": "Party Rock Anthem",
+    "artist": "LMFAO",
+    "decade": 2010,
+    "key": "oversatt-Party Rock Anthem"
+   },
+   {
+    "text": "Tigger og ber",
+    "title": "Beggin'",
+    "artist": "Måneskin",
+    "decade": 2010,
+    "key": "oversatt-Beggin'"
+   },
+   {
+    "text": "Hold kjeft og dans",
+    "title": "Shut Up and Dance",
+    "artist": "Walk the Moon",
+    "decade": 2010,
+    "key": "oversatt-Shut Up and Dance"
+   },
+   {
+    "text": "Klokker",
+    "title": "Clocks",
+    "artist": "Coldplay",
+    "decade": 2000,
+    "key": "oversatt-Clocks"
+   },
+   {
+    "text": "Nattfeber",
+    "title": "Night Fever",
+    "artist": "Bee Gees",
+    "decade": 1970,
+    "key": "oversatt-Night Fever"
+   },
+   {
+    "text": "Hvor dyp er din kjærlighet?",
+    "title": "How Deep Is Your Love",
+    "artist": "Bee Gees",
+    "decade": 1970,
+    "key": "oversatt-How Deep Is Your Love"
+   },
+   {
+    "text": "Den lille danserinnen",
+    "title": "Tiny Dancer",
+    "artist": "Elton John",
+    "decade": 1970,
+    "key": "oversatt-Tiny Dancer"
+   },
+   {
+    "text": "Farvel, gule mursteinsvei",
+    "title": "Goodbye Yellow Brick Road",
+    "artist": "Elton John",
+    "decade": 1970,
+    "key": "oversatt-Goodbye Yellow Brick Road"
+   },
+   {
+    "text": "Jeg står fortsatt",
+    "title": "I'm Still Standing",
+    "artist": "Elton John",
+    "decade": 1980,
+    "key": "oversatt-I'm Still Standing"
+   },
+   {
+    "text": "Hotellet for knuste hjerter",
+    "title": "Heartbreak Hotel",
+    "artist": "Elvis Presley",
+    "decade": 1950,
+    "key": "oversatt-Heartbreak Hotel"
+   },
+   {
+    "text": "Kan ikke la være å forelske meg",
+    "title": "Can't Help Falling in Love",
+    "artist": "Elvis Presley",
+    "decade": 1960,
+    "key": "oversatt-Can't Help Falling in Love"
+   },
+   {
+    "text": "Fengselsblues fra Folsom",
+    "title": "Folsom Prison Blues",
+    "artist": "Johnny Cash",
+    "decade": 1950,
+    "key": "oversatt-Folsom Prison Blues"
+   },
+   {
+    "text": "Ildring",
+    "title": "Ring of Fire",
+    "artist": "Johnny Cash",
+    "decade": 1960,
+    "key": "oversatt-Ring of Fire"
+   },
+   {
+    "text": "Fra ni til fem",
+    "title": "9 to 5",
+    "artist": "Dolly Parton",
+    "decade": 1980,
+    "key": "oversatt-9 to 5"
+   },
+   {
+    "text": "Øyer i bekken",
+    "title": "Islands in the Stream",
+    "artist": "Kenny Rogers og Dolly Parton",
+    "decade": 1980,
+    "key": "oversatt-Islands in the Stream"
+   },
+   {
+    "text": "Gi meg, gi meg, gi meg en mann etter midnatt",
+    "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+    "artist": "ABBA",
+    "decade": 1970,
+    "key": "oversatt-Gimme! Gimme! Gimme! (A Man After Midnight)"
+   },
+   {
+    "text": "Penger, penger, penger",
+    "title": "Money, Money, Money",
+    "artist": "ABBA",
+    "decade": 1970,
+    "key": "oversatt-Money, Money, Money"
+   },
+   {
+    "text": "Vinneren tar alt",
+    "title": "The Winner Takes It All",
+    "artist": "ABBA",
+    "decade": 1980,
+    "key": "oversatt-The Winner Takes It All"
+   },
+   {
+    "text": "Min mor!",
+    "title": "Mamma Mia",
+    "artist": "ABBA",
+    "decade": 1970,
+    "key": "oversatt-Mamma Mia"
+   },
+   {
+    "text": "Den endelige nedtellingen",
+    "title": "The Final Countdown",
+    "artist": "Europe",
+    "decade": 1980,
+    "key": "oversatt-The Final Countdown"
+   },
+   {
+    "text": "Evig ung",
+    "title": "Forever Young",
+    "artist": "Alphaville",
+    "decade": 1980,
+    "key": "oversatt-Forever Young"
+   },
+   {
+    "text": "Nittini luftballonger",
+    "title": "99 Luftballons",
+    "artist": "Nena",
+    "decade": 1980,
+    "key": "oversatt-99 Luftballons"
+   },
+   {
+    "text": "Fast i et øyeblikk du ikke kommer ut av",
+    "title": "Stuck in a Moment You Can't Get Out Of",
+    "artist": "U2",
+    "decade": 2000,
+    "key": "oversatt-Stuck in a Moment You Can't Get Out Of"
+   },
+   {
+    "text": "Med eller uten deg",
+    "title": "With or Without You",
+    "artist": "U2",
+    "decade": 1980,
+    "key": "oversatt-With or Without You"
+   },
+   {
+    "text": "Jeg har ennå ikke funnet det jeg leter etter",
+    "title": "I Still Haven't Found What I'm Looking For",
+    "artist": "U2",
+    "decade": 1980,
+    "key": "oversatt-I Still Haven't Found What I'm Looking For"
+   },
+   {
+    "text": "Blodig søndag",
+    "title": "Sunday Bloody Sunday",
+    "artist": "U2",
+    "decade": 1980,
+    "key": "oversatt-Sunday Bloody Sunday"
+   },
+   {
+    "text": "Der gatene ikke har navn",
+    "title": "Where the Streets Have No Name",
+    "artist": "U2",
+    "decade": 1980,
+    "key": "oversatt-Where the Streets Have No Name"
+   },
+   {
+    "text": "Ring meg",
+    "title": "Call Me",
+    "artist": "Blondie",
+    "decade": 1980,
+    "key": "oversatt-Call Me"
+   },
+   {
+    "text": "Hjerte av glass",
+    "title": "Heart of Glass",
+    "artist": "Blondie",
+    "decade": 1970,
+    "key": "oversatt-Heart of Glass"
+   },
+   {
+    "text": "Kjærlighet er en slagmark",
+    "title": "Love Is a Battlefield",
+    "artist": "Pat Benatar",
+    "decade": 1980,
+    "key": "oversatt-Love Is a Battlefield"
+   },
+   {
+    "text": "Som en bønn",
+    "title": "Like a Prayer",
+    "artist": "Madonna",
+    "decade": 1980,
+    "key": "oversatt-Like a Prayer"
+   },
+   {
+    "text": "Som en jomfru",
+    "title": "Like a Virgin",
+    "artist": "Madonna",
+    "decade": 1980,
+    "key": "oversatt-Like a Virgin"
+   },
+   {
+    "text": "På moten",
+    "title": "Vogue",
+    "artist": "Madonna",
+    "decade": 1990,
+    "key": "oversatt-Vogue"
+   },
+   {
+    "text": "Besudlet kjærlighet",
+    "title": "Tainted Love",
+    "artist": "Soft Cell",
+    "decade": 1980,
+    "key": "oversatt-Tainted Love"
+   },
+   {
+    "text": "Full formørkelse av hjertet",
+    "title": "Total Eclipse of the Heart",
+    "artist": "Bonnie Tyler",
+    "decade": 1980,
+    "key": "oversatt-Total Eclipse of the Heart"
+   },
+   {
+    "text": "Venter på en helt",
+    "title": "Holding Out for a Hero",
+    "artist": "Bonnie Tyler",
+    "decade": 1980,
+    "key": "oversatt-Holding Out for a Hero"
+   },
+   {
+    "text": "Ingen grense",
+    "title": "No Limit",
+    "artist": "2 Unlimited",
+    "decade": 1990,
+    "key": "oversatt-No Limit"
+   },
+   {
+    "text": "Hva er kjærlighet?",
+    "title": "What Is Love",
+    "artist": "Haddaway",
+    "decade": 1990,
+    "key": "oversatt-What Is Love"
+   },
+   {
+    "text": "Takten er en danser",
+    "title": "Rhythm Is a Dancer",
+    "artist": "Snap!",
+    "decade": 1990,
+    "key": "oversatt-Rhythm Is a Dancer"
+   },
+   {
+    "text": "Sitrontreet",
+    "title": "Lemon Tree",
+    "artist": "Fool's Garden",
+    "decade": 1990,
+    "key": "oversatt-Lemon Tree"
+   },
+   {
+    "text": "Ironisk",
+    "title": "Ironic",
+    "artist": "Alanis Morissette",
+    "decade": 1990,
+    "key": "oversatt-Ironic"
+   },
+   {
+    "text": "En kryp av en fyr",
+    "title": "Creep",
+    "artist": "Radiohead",
+    "decade": 1990,
+    "key": "oversatt-Creep"
+   },
+   {
+    "text": "Skjebnepolitiet",
+    "title": "Karma Police",
+    "artist": "Radiohead",
+    "decade": 1990,
+    "key": "oversatt-Karma Police"
+   },
+   {
+    "text": "Byen i paradis",
+    "title": "Paradise City",
+    "artist": "Guns N' Roses",
+    "decade": 1980,
+    "key": "oversatt-Paradise City"
+   },
+   {
+    "text": "Kaliforniseringen",
+    "title": "Californication",
+    "artist": "Red Hot Chili Peppers",
+    "decade": 1990,
+    "key": "oversatt-Californication"
+   },
+   {
+    "text": "Under brua",
+    "title": "Under the Bridge",
+    "artist": "Red Hot Chili Peppers",
+    "decade": 1990,
+    "key": "oversatt-Under the Bridge"
+   },
+   {
+    "text": "Én gang til",
+    "title": "One More Time",
+    "artist": "Daft Punk",
+    "decade": 2000,
+    "key": "oversatt-One More Time"
+   },
+   {
+    "text": "Hardere, bedre, raskere, sterkere",
+    "title": "Harder, Better, Faster, Stronger",
+    "artist": "Daft Punk",
+    "decade": 2000,
+    "key": "oversatt-Harder, Better, Faster, Stronger"
+   },
+   {
+    "text": "Avrusning",
+    "title": "Rehab",
+    "artist": "Amy Winehouse",
+    "decade": 2000,
+    "key": "oversatt-Rehab"
+   },
+   {
+    "text": "Tilbake til svart",
+    "title": "Back to Black",
+    "artist": "Amy Winehouse",
+    "decade": 2000,
+    "key": "oversatt-Back to Black"
+   },
+   {
+    "text": "Føler meg bra",
+    "title": "Feeling Good",
+    "artist": "Nina Simone",
+    "decade": 1960,
+    "key": "oversatt-Feeling Good"
+   },
+   {
+    "text": "Heisann, du!",
+    "title": "Hey Ya!",
+    "artist": "OutKast",
+    "decade": 2000,
+    "key": "oversatt-Hey Ya!"
+   },
+   {
+    "text": "Jenta som roper tilbake",
+    "title": "Hollaback Girl",
+    "artist": "Gwen Stefani",
+    "decade": 2000,
+    "key": "oversatt-Hollaback Girl"
+   },
+   {
+    "text": "Varmt her inne",
+    "title": "Hot in Herre",
+    "artist": "Nelly",
+    "decade": 2000,
+    "key": "oversatt-Hot in Herre"
+   },
+   {
+    "text": "Mist deg selv",
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "decade": 2000,
+    "key": "oversatt-Lose Yourself"
+   },
+   {
+    "text": "Uten meg, liksom",
+    "title": "Without Me",
+    "artist": "Eminem",
+    "decade": 2000,
+    "key": "oversatt-Without Me"
+   },
+   {
+    "text": "Skrik og rop",
+    "title": "Scream & Shout",
+    "artist": "will.i.am og Britney Spears",
+    "decade": 2010,
+    "key": "oversatt-Scream & Shout"
+   },
+   {
+    "text": "Tenker høyt",
+    "title": "Thinking Out Loud",
+    "artist": "Ed Sheeran",
+    "decade": 2010,
+    "key": "oversatt-Thinking Out Loud"
+   },
+   {
+    "text": "Perfekt",
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "decade": 2010,
+    "key": "oversatt-Perfect"
+   },
+   {
+    "text": "Teller himmelens lys",
+    "title": "Counting Stars",
+    "artist": "OneRepublic",
+    "decade": 2010,
+    "key": "oversatt-Counting Stars"
+   },
+   {
+    "text": "Grunnstoff nummer 22",
+    "title": "Titanium",
+    "artist": "David Guetta og Sia",
+    "decade": 2010,
+    "key": "oversatt-Titanium"
+   },
+   {
+    "text": "Lysekrone",
+    "title": "Chandelier",
+    "artist": "Sia",
+    "decade": 2010,
+    "key": "oversatt-Chandelier"
+   },
+   {
+    "text": "Vekk meg",
+    "title": "Wake Me Up",
+    "artist": "Avicii",
+    "decade": 2010,
+    "key": "oversatt-Wake Me Up"
+   },
+   {
+    "text": "Nivåer",
+    "title": "Levels",
+    "artist": "Avicii",
+    "decade": 2010,
+    "key": "oversatt-Levels"
+   },
+   {
+    "text": "Bleknet",
+    "title": "Faded",
+    "artist": "Alan Walker",
+    "decade": 2010,
+    "key": "oversatt-Faded"
+   },
+   {
+    "text": "Unnskyld",
+    "title": "Sorry",
+    "artist": "Justin Bieber",
+    "decade": 2010,
+    "key": "oversatt-Sorry"
+   },
+   {
+    "text": "Hva mener du?",
+    "title": "What Do You Mean?",
+    "artist": "Justin Bieber",
+    "decade": 2010,
+    "key": "oversatt-What Do You Mean?"
+   },
+   {
+    "text": "Tidevannsstrømmen",
+    "title": "Riptide",
+    "artist": "Vance Joy",
+    "decade": 2010,
+    "key": "oversatt-Riptide"
+   },
+   {
+    "text": "Strålende farlig",
+    "title": "Radioactive",
+    "artist": "Imagine Dragons",
+    "decade": 2010,
+    "key": "oversatt-Radioactive"
+   },
+   {
+    "text": "Troende",
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "decade": 2010,
+    "key": "oversatt-Believer"
+   },
+   {
+    "text": "Tårer på gitaren min",
+    "title": "Teardrops on My Guitar",
+    "artist": "Taylor Swift",
+    "decade": 2000,
+    "key": "oversatt-Teardrops on My Guitar"
+   },
+   {
+    "text": "Vi skal aldri, aldri, aldri bli sammen igjen",
+    "title": "We Are Never Ever Getting Back Together",
+    "artist": "Taylor Swift",
+    "decade": 2010,
+    "key": "oversatt-We Are Never Ever Getting Back Together"
+   },
+   {
+    "text": "Grusom sommer",
+    "title": "Cruel Summer",
+    "artist": "Taylor Swift",
+    "decade": 2010,
+    "key": "oversatt-Cruel Summer"
+   },
+   {
+    "text": "Danseape",
+    "title": "Dance Monkey",
+    "artist": "Tones and I",
+    "decade": 2010,
+    "key": "oversatt-Dance Monkey"
+   },
+   {
+    "text": "Vannmelonsukker",
+    "title": "Watermelon Sugar",
+    "artist": "Harry Styles",
+    "decade": 2010,
+    "key": "oversatt-Watermelon Sugar"
+   },
+   {
+    "text": "Nye regler",
+    "title": "New Rules",
+    "artist": "Dua Lipa",
+    "decade": 2010,
+    "key": "oversatt-New Rules"
+   },
+   {
+    "text": "Fysisk",
+    "title": "Physical",
+    "artist": "Dua Lipa",
+    "decade": 2020,
+    "key": "oversatt-Physical"
+   },
+   {
+    "text": "Brannstein",
+    "title": "Firestone",
+    "artist": "Kygo",
+    "decade": 2010,
+    "key": "oversatt-Firestone"
+   },
+   {
+    "text": "Stjålet dans",
+    "title": "Stolen Dance",
+    "artist": "Milky Chance",
+    "decade": 2010,
+    "key": "oversatt-Stolen Dance"
+   },
+   {
+    "text": "Vi er unge",
+    "title": "We Are Young",
+    "artist": "Fun. og Janelle Monáe",
+    "decade": 2010,
+    "key": "oversatt-We Are Young"
+   },
+   {
+    "text": "Hold kjeft og kjør",
+    "title": "Shut Up and Drive",
+    "artist": "Rihanna",
+    "decade": 2000,
+    "key": "oversatt-Shut Up and Drive"
+   },
+   {
+    "text": "Vi fant kjærlighet",
+    "title": "We Found Love",
+    "artist": "Rihanna og Calvin Harris",
+    "decade": 2010,
+    "key": "oversatt-We Found Love"
+   },
+   {
+    "text": "Stillhetens lyd",
+    "title": "The Sound of Silence",
+    "artist": "Simon & Garfunkel",
+    "decade": 1960,
+    "key": "oversatt-The Sound of Silence"
+   },
+   {
+    "text": "Fru Robinson",
+    "title": "Mrs. Robinson",
+    "artist": "Simon & Garfunkel",
+    "decade": 1960,
+    "key": "oversatt-Mrs. Robinson"
+   },
+   {
+    "text": "Drømmer om California",
+    "title": "California Dreamin'",
+    "artist": "The Mamas & the Papas",
+    "decade": 1960,
+    "key": "oversatt-California Dreamin'"
+   },
+   {
+    "text": "Jeg hørte det gjennom vinranken",
+    "title": "I Heard It Through the Grapevine",
+    "artist": "Marvin Gaye",
+    "decade": 1960,
+    "key": "oversatt-I Heard It Through the Grapevine"
+   },
+   {
+    "text": "Hva er det som skjer?",
+    "title": "What's Going On",
+    "artist": "Marvin Gaye",
+    "decade": 1970,
+    "key": "oversatt-What's Going On"
+   },
+   {
+    "text": "Jenta mi",
+    "title": "My Girl",
+    "artist": "The Temptations",
+    "decade": 1960,
+    "key": "oversatt-My Girl"
+   },
+   {
+    "text": "Stopp i kjærlighetens navn",
+    "title": "Stop! In the Name of Love",
+    "artist": "The Supremes",
+    "decade": 1960,
+    "key": "oversatt-Stop! In the Name of Love"
+   },
+   {
+    "text": "Stå ved min side",
+    "title": "Stand by Me",
+    "artist": "Ben E. King",
+    "decade": 1960,
+    "key": "oversatt-Stand by Me"
+   },
+   {
+    "text": "Jeg har deg (jeg føler meg bra)",
+    "title": "I Got You (I Feel Good)",
+    "artist": "James Brown",
+    "decade": 1960,
+    "key": "oversatt-I Got You (I Feel Good)"
+   },
+   {
+    "text": "Blå semskede sko",
+    "title": "Blue Suede Shoes",
+    "artist": "Carl Perkins",
+    "decade": 1950,
+    "key": "oversatt-Blue Suede Shoes"
+   },
+   {
+    "text": "Alle frukter",
+    "title": "Tutti Frutti",
+    "artist": "Little Richard",
+    "decade": 1950,
+    "key": "oversatt-Tutti Frutti"
+   },
+   {
+    "text": "Stolte Maria",
+    "title": "Proud Mary",
+    "artist": "Creedence Clearwater Revival",
+    "decade": 1960,
+    "key": "oversatt-Proud Mary"
+   },
+   {
+    "text": "Dårlig måne på vei opp",
+    "title": "Bad Moon Rising",
+    "artist": "Creedence Clearwater Revival",
+    "decade": 1960,
+    "key": "oversatt-Bad Moon Rising"
+   },
+   {
+    "text": "Vri og rop",
+    "title": "Twist and Shout",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "key": "oversatt-Twist and Shout"
+   },
+   {
+    "text": "Hjelp!",
+    "title": "Help!",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "key": "oversatt-Help!"
+   },
+   {
+    "text": "Blå i blått",
+    "title": "Blue (Da Ba Dee)",
+    "artist": "Eiffel 65",
+    "decade": 1990,
+    "key": "oversatt-Blue (Da Ba Dee)"
    }
   ],
   "handling": [
@@ -1659,6 +2471,846 @@
     "decade": 2020,
     "answer": "Easy On Me – Adele",
     "key": "handling-Easy On Me"
+   },
+   {
+    "text": "En mann har vært utro og vet at han aldri kan danse med kjæresten igjen.",
+    "title": "Careless Whisper",
+    "artist": "George Michael",
+    "decade": 1980,
+    "answer": "Careless Whisper – George Michael",
+    "key": "handling-Careless Whisper"
+   },
+   {
+    "text": "En kullgruvearbeider jobber hardt og skylder likevel sjela si til firmabutikken.",
+    "title": "Sixteen Tons",
+    "artist": "Tennessee Ernie Ford",
+    "decade": 1950,
+    "answer": "Sixteen Tons – Tennessee Ernie Ford",
+    "key": "handling-Sixteen Tons"
+   },
+   {
+    "text": "En kvinne på en klubb vil bare danse og gidder ikke å ta telefonen når kjæresten ringer.",
+    "title": "Telephone",
+    "artist": "Lady Gaga og Beyoncé",
+    "decade": 2000,
+    "answer": "Telephone – Lady Gaga og Beyoncé",
+    "key": "handling-Telephone"
+   },
+   {
+    "text": "Livet sammenlignes med en lang motorvei, og fortelleren vil kjøre den hele natta.",
+    "title": "Life Is a Highway",
+    "artist": "Tom Cochrane",
+    "decade": 1990,
+    "answer": "Life Is a Highway – Tom Cochrane",
+    "key": "handling-Life Is a Highway"
+   },
+   {
+    "text": "Djevelen selv presenterer seg og forteller om grusomheter i historien han var til stede ved.",
+    "title": "Sympathy for the Devil",
+    "artist": "The Rolling Stones",
+    "decade": 1960,
+    "answer": "Sympathy for the Devil – The Rolling Stones",
+    "key": "handling-Sympathy for the Devil"
+   },
+   {
+    "text": "En mann sitter på en brygge i San Francisco og ser skipene komme og gå mens tiden går.",
+    "title": "(Sittin' On) The Dock of the Bay",
+    "artist": "Otis Redding",
+    "decade": 1960,
+    "answer": "(Sittin' On) The Dock of the Bay – Otis Redding",
+    "key": "handling-(Sittin' On) The Dock of the Bay"
+   },
+   {
+    "text": "Fortelleren ser på et lite barn og ønsker at det aldri skal vokse opp.",
+    "title": "Never Grow Up",
+    "artist": "Taylor Swift",
+    "decade": 2010,
+    "answer": "Never Grow Up – Taylor Swift",
+    "key": "handling-Never Grow Up"
+   },
+   {
+    "text": "En jente flytter til Los Angeles og føler seg utenfor – helt til hun hører en kjent låt på radioen.",
+    "title": "Party in the U.S.A.",
+    "artist": "Miley Cyrus",
+    "decade": 2000,
+    "answer": "Party in the U.S.A. – Miley Cyrus",
+    "key": "handling-Party in the U.S.A."
+   },
+   {
+    "text": "En mann kjører gjennom en tom by om natta og savner den ene personen som kan roe ham ned.",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "decade": 2010,
+    "answer": "Blinding Lights – The Weeknd",
+    "key": "handling-Blinding Lights"
+   },
+   {
+    "text": "En kvinne følger kjæresten hjem til sørstatene etter at drømmen hans i Los Angeles gikk i stykker.",
+    "title": "Midnight Train to Georgia",
+    "artist": "Gladys Knight & the Pips",
+    "decade": 1970,
+    "answer": "Midnight Train to Georgia – Gladys Knight & the Pips",
+    "key": "handling-Midnight Train to Georgia"
+   },
+   {
+    "text": "En kvinne ber eksen om ikke å forklare – hun vet allerede at forholdet er over.",
+    "title": "Don't Speak",
+    "artist": "No Doubt",
+    "decade": 1990,
+    "answer": "Don't Speak – No Doubt",
+    "key": "handling-Don't Speak"
+   },
+   {
+    "text": "En far lurer på om sønnen vil kjenne ham igjen hvis de møtes i himmelen.",
+    "title": "Tears in Heaven",
+    "artist": "Eric Clapton",
+    "decade": 1990,
+    "answer": "Tears in Heaven – Eric Clapton",
+    "key": "handling-Tears in Heaven"
+   },
+   {
+    "text": "En servitør i en havneby elsker en sjømann, men han er allerede «gift» med havet.",
+    "title": "Brandy (You're a Fine Girl)",
+    "artist": "Looking Glass",
+    "decade": 1970,
+    "answer": "Brandy (You're a Fine Girl) – Looking Glass",
+    "key": "handling-Brandy (You're a Fine Girl)"
+   },
+   {
+    "text": "En mann ber kjæresten om å hoppe inn i bilen og forlate den lille byen sammen med ham.",
+    "title": "Thunder Road",
+    "artist": "Bruce Springsteen",
+    "decade": 1970,
+    "answer": "Thunder Road – Bruce Springsteen",
+    "key": "handling-Thunder Road"
+   },
+   {
+    "text": "To venninner kvitter seg med den voldelige ektemannen til den ene – og ingen savner ham.",
+    "title": "Goodbye Earl",
+    "artist": "The Chicks",
+    "decade": 1990,
+    "answer": "Goodbye Earl – The Chicks",
+    "key": "handling-Goodbye Earl"
+   },
+   {
+    "text": "En gutt fanger opp gode signaler fra en jente – og blir helt oppslukt.",
+    "title": "Good Vibrations",
+    "artist": "The Beach Boys",
+    "decade": 1960,
+    "answer": "Good Vibrations – The Beach Boys",
+    "key": "handling-Good Vibrations"
+   },
+   {
+    "text": "En mann advarer en kvinne som lever for fort, og sammenligner henne med en rask sportsbil.",
+    "title": "Little Red Corvette",
+    "artist": "Prince",
+    "decade": 1980,
+    "answer": "Little Red Corvette – Prince",
+    "key": "handling-Little Red Corvette"
+   },
+   {
+    "text": "Et band svarer en kjent rockestjerne som har kritisert sørstatene, og hyller hjemstaten sin.",
+    "title": "Sweet Home Alabama",
+    "artist": "Lynyrd Skynyrd",
+    "decade": 1970,
+    "answer": "Sweet Home Alabama – Lynyrd Skynyrd",
+    "key": "handling-Sweet Home Alabama"
+   },
+   {
+    "text": "Fortelleren elsker gambling og risiko og sier at han ikke har lyst til å leve evig.",
+    "title": "Ace of Spades",
+    "artist": "Motörhead",
+    "decade": 1980,
+    "answer": "Ace of Spades – Motörhead",
+    "key": "handling-Ace of Spades"
+   },
+   {
+    "text": "En kvinne sier til en eks som vil ha frihet at han vil savne henne når stillheten setter inn.",
+    "title": "Dreams",
+    "artist": "Fleetwood Mac",
+    "decade": 1970,
+    "answer": "Dreams – Fleetwood Mac",
+    "key": "handling-Dreams"
+   },
+   {
+    "text": "En mann ber eksen gå sin egen vei etter bruddet – han kan ikke gi henne mer.",
+    "title": "Go Your Own Way",
+    "artist": "Fleetwood Mac",
+    "decade": 1970,
+    "answer": "Go Your Own Way – Fleetwood Mac",
+    "key": "handling-Go Your Own Way"
+   },
+   {
+    "text": "En mann ser en lang, svingete vei som alltid leder tilbake til den samme døra.",
+    "title": "The Long and Winding Road",
+    "artist": "The Beatles",
+    "decade": 1970,
+    "answer": "The Long and Winding Road – The Beatles",
+    "key": "handling-The Long and Winding Road"
+   },
+   {
+    "text": "Fortelleren seiler gjennom en fargerik drømmeverden med en jente som har kaleidoskopøyne.",
+    "title": "Lucy in the Sky with Diamonds",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "answer": "Lucy in the Sky with Diamonds – The Beatles",
+    "key": "handling-Lucy in the Sky with Diamonds"
+   },
+   {
+    "text": "En rekke merkelige beskrivelser av en mystisk fyr – og en oppfordring om å samles.",
+    "title": "Come Together",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "answer": "Come Together – The Beatles",
+    "key": "handling-Come Together"
+   },
+   {
+    "text": "En mann vet at ingenting varer evig, heller ikke kjærligheten – selv ikke i kaldt høstregn.",
+    "title": "November Rain",
+    "artist": "Guns N' Roses",
+    "decade": 1990,
+    "answer": "November Rain – Guns N' Roses",
+    "key": "handling-November Rain"
+   },
+   {
+    "text": "En nykommer blir ønsket velkommen til en storby full av farer og fristelser.",
+    "title": "Welcome to the Jungle",
+    "artist": "Guns N' Roses",
+    "decade": 1980,
+    "answer": "Welcome to the Jungle – Guns N' Roses",
+    "key": "handling-Welcome to the Jungle"
+   },
+   {
+    "text": "Fortelleren tilbyr seg å være noen å tro på – en du kan ringe og bekjenne til.",
+    "title": "Personal Jesus",
+    "artist": "Depeche Mode",
+    "decade": 1980,
+    "answer": "Personal Jesus – Depeche Mode",
+    "key": "handling-Personal Jesus"
+   },
+   {
+    "text": "En kvinne er beruset på en fest, finner ikke nøklene sine og bestemmer seg for å bare danse.",
+    "title": "Just Dance",
+    "artist": "Lady Gaga",
+    "decade": 2000,
+    "answer": "Just Dance – Lady Gaga",
+    "key": "handling-Just Dance"
+   },
+   {
+    "text": "Fortelleren er sikker på at kvelden blir fantastisk og er klar for fest.",
+    "title": "I Gotta Feeling",
+    "artist": "The Black Eyed Peas",
+    "decade": 2000,
+    "answer": "I Gotta Feeling – The Black Eyed Peas",
+    "key": "handling-I Gotta Feeling"
+   },
+   {
+    "text": "Bandet spør hvorfor verden er full av krig, rasisme og hat.",
+    "title": "Where Is the Love?",
+    "artist": "The Black Eyed Peas",
+    "decade": 2000,
+    "answer": "Where Is the Love? – The Black Eyed Peas",
+    "key": "handling-Where Is the Love?"
+   },
+   {
+    "text": "En gjeng kommer til en fest og får alle til å danse shuffle.",
+    "title": "Party Rock Anthem",
+    "artist": "LMFAO",
+    "decade": 2010,
+    "answer": "Party Rock Anthem – LMFAO",
+    "key": "handling-Party Rock Anthem"
+   },
+   {
+    "text": "En mann møter en kvinne som befaler ham å slutte å prate og heller danse.",
+    "title": "Shut Up and Dance",
+    "artist": "Walk the Moon",
+    "decade": 2010,
+    "answer": "Shut Up and Dance – Walk the Moon",
+    "key": "handling-Shut Up and Dance"
+   },
+   {
+    "text": "Det er helg, og trangen til å danse sprer seg som feber.",
+    "title": "Night Fever",
+    "artist": "Bee Gees",
+    "decade": 1970,
+    "answer": "Night Fever – Bee Gees",
+    "key": "handling-Night Fever"
+   },
+   {
+    "text": "En mann vil forlate et luksusliv han ikke passer inn i og dra hjem til gården.",
+    "title": "Goodbye Yellow Brick Road",
+    "artist": "Elton John",
+    "decade": 1970,
+    "answer": "Goodbye Yellow Brick Road – Elton John",
+    "key": "handling-Goodbye Yellow Brick Road"
+   },
+   {
+    "text": "En mann viser en eks at han har klart seg utmerket uten henne.",
+    "title": "I'm Still Standing",
+    "artist": "Elton John",
+    "decade": 1980,
+    "answer": "I'm Still Standing – Elton John",
+    "key": "handling-I'm Still Standing"
+   },
+   {
+    "text": "En forlatt mann finner et ensomt hotell i enden av en gate der alle har knust hjerte.",
+    "title": "Heartbreak Hotel",
+    "artist": "Elvis Presley",
+    "decade": 1950,
+    "answer": "Heartbreak Hotel – Elvis Presley",
+    "key": "handling-Heartbreak Hotel"
+   },
+   {
+    "text": "En mann vet at det er dumt å forelske seg så fort, men han klarer ikke å la være.",
+    "title": "Can't Help Falling in Love",
+    "artist": "Elvis Presley",
+    "decade": 1960,
+    "answer": "Can't Help Falling in Love – Elvis Presley",
+    "key": "handling-Can't Help Falling in Love"
+   },
+   {
+    "text": "En kontorarbeider sliter fra ni til fem for en sjef som tar æren for arbeidet hennes.",
+    "title": "9 to 5",
+    "artist": "Dolly Parton",
+    "decade": 1980,
+    "answer": "9 to 5 – Dolly Parton",
+    "key": "handling-9 to 5"
+   },
+   {
+    "text": "En ensom kvinne ser på tv om natta og ønsker seg en mann etter midnatt.",
+    "title": "Gimme! Gimme! Gimme! (A Man After Midnight)",
+    "artist": "ABBA",
+    "decade": 1970,
+    "answer": "Gimme! Gimme! Gimme! (A Man After Midnight) – ABBA",
+    "key": "handling-Gimme! Gimme! Gimme! (A Man After Midnight)"
+   },
+   {
+    "text": "En kvinne snakker med eksen etter skilsmissen og konstaterer at den som vinner, tar alt.",
+    "title": "The Winner Takes It All",
+    "artist": "ABBA",
+    "decade": 1980,
+    "answer": "The Winner Takes It All – ABBA",
+    "key": "handling-The Winner Takes It All"
+   },
+   {
+    "text": "Fortelleren vil være ung for alltid og danse med stil, mens verden kanskje går under.",
+    "title": "Forever Young",
+    "artist": "Alphaville",
+    "decade": 1980,
+    "answer": "Forever Young – Alphaville",
+    "key": "handling-Forever Young"
+   },
+   {
+    "text": "En mann kan verken leve med eller uten partneren sin.",
+    "title": "With or Without You",
+    "artist": "U2",
+    "decade": 1980,
+    "answer": "With or Without You – U2",
+    "key": "handling-With or Without You"
+   },
+   {
+    "text": "En mann har klatret fjell og løpt gjennom byer, men har fortsatt ikke funnet det han leter etter.",
+    "title": "I Still Haven't Found What I'm Looking For",
+    "artist": "U2",
+    "decade": 1980,
+    "answer": "I Still Haven't Found What I'm Looking For – U2",
+    "key": "handling-I Still Haven't Found What I'm Looking For"
+   },
+   {
+    "text": "Bandet sørger over vold i Nord-Irland og spør hvor lenge de må synge om det.",
+    "title": "Sunday Bloody Sunday",
+    "artist": "U2",
+    "decade": 1980,
+    "answer": "Sunday Bloody Sunday – U2",
+    "key": "handling-Sunday Bloody Sunday"
+   },
+   {
+    "text": "En kvinne ber en elsker ringe henne når som helst, dag og natt.",
+    "title": "Call Me",
+    "artist": "Blondie",
+    "decade": 1980,
+    "answer": "Call Me – Blondie",
+    "key": "handling-Call Me"
+   },
+   {
+    "text": "En kvinne trodde hun hadde funnet kjærligheten, men den viste seg å være skjør som glass.",
+    "title": "Heart of Glass",
+    "artist": "Blondie",
+    "decade": 1970,
+    "answer": "Heart of Glass – Blondie",
+    "key": "handling-Heart of Glass"
+   },
+   {
+    "text": "En kvinne sier at kjærligheten er en kamp der ingen kan fortelle deg hvordan du vinner.",
+    "title": "Love Is a Battlefield",
+    "artist": "Pat Benatar",
+    "decade": 1980,
+    "answer": "Love Is a Battlefield – Pat Benatar",
+    "key": "handling-Love Is a Battlefield"
+   },
+   {
+    "text": "En kvinne opplever kjærlighet og tro som om de var det samme.",
+    "title": "Like a Prayer",
+    "artist": "Madonna",
+    "decade": 1980,
+    "answer": "Like a Prayer – Madonna",
+    "key": "handling-Like a Prayer"
+   },
+   {
+    "text": "En kvinne føler seg som ny igjen takket være en ny kjæreste.",
+    "title": "Like a Virgin",
+    "artist": "Madonna",
+    "decade": 1980,
+    "answer": "Like a Virgin – Madonna",
+    "key": "handling-Like a Virgin"
+   },
+   {
+    "text": "Alle på dansegulvet oppfordres til å posere som filmstjerner fra gamle Hollywood.",
+    "title": "Vogue",
+    "artist": "Madonna",
+    "decade": 1990,
+    "answer": "Vogue – Madonna",
+    "key": "handling-Vogue"
+   },
+   {
+    "text": "En mann vil komme seg ut av et forhold som har blitt bare vondt.",
+    "title": "Tainted Love",
+    "artist": "Soft Cell",
+    "decade": 1980,
+    "answer": "Tainted Love – Soft Cell",
+    "key": "handling-Tainted Love"
+   },
+   {
+    "text": "En kvinne føler at hun faller fra hverandre og trenger kjæresten mer enn noen gang.",
+    "title": "Total Eclipse of the Heart",
+    "artist": "Bonnie Tyler",
+    "decade": 1980,
+    "answer": "Total Eclipse of the Heart – Bonnie Tyler",
+    "key": "handling-Total Eclipse of the Heart"
+   },
+   {
+    "text": "En kvinne lengter etter en sterk og rask helt som kan redde henne.",
+    "title": "Holding Out for a Hero",
+    "artist": "Bonnie Tyler",
+    "decade": 1980,
+    "answer": "Holding Out for a Hero – Bonnie Tyler",
+    "key": "handling-Holding Out for a Hero"
+   },
+   {
+    "text": "En mann spør hva kjærlighet er og ber om ikke å bli såret mer.",
+    "title": "What Is Love",
+    "artist": "Haddaway",
+    "decade": 1990,
+    "answer": "What Is Love – Haddaway",
+    "key": "handling-What Is Love"
+   },
+   {
+    "text": "En mann føler seg som en raring som ikke hører hjemme rundt kvinnen han beundrer.",
+    "title": "Creep",
+    "artist": "Radiohead",
+    "decade": 1990,
+    "answer": "Creep – Radiohead",
+    "key": "handling-Creep"
+   },
+   {
+    "text": "Fortelleren ber skjebnepolitiet arrestere en irriterende person.",
+    "title": "Karma Police",
+    "artist": "Radiohead",
+    "decade": 1990,
+    "answer": "Karma Police – Radiohead",
+    "key": "handling-Karma Police"
+   },
+   {
+    "text": "En mann lengter hjem til en by der gresset er grønt og jentene er pene.",
+    "title": "Paradise City",
+    "artist": "Guns N' Roses",
+    "decade": 1980,
+    "answer": "Paradise City – Guns N' Roses",
+    "key": "handling-Paradise City"
+   },
+   {
+    "text": "Bandet kritiserer hvordan Hollywood-kulturen sprer seg over hele verden.",
+    "title": "Californication",
+    "artist": "Red Hot Chili Peppers",
+    "decade": 1990,
+    "answer": "Californication – Red Hot Chili Peppers",
+    "key": "handling-Californication"
+   },
+   {
+    "text": "En ensom mann ser på byen han bor i som sin eneste venn, og minnes en mørk tid.",
+    "title": "Under the Bridge",
+    "artist": "Red Hot Chili Peppers",
+    "decade": 1990,
+    "answer": "Under the Bridge – Red Hot Chili Peppers",
+    "key": "handling-Under the Bridge"
+   },
+   {
+    "text": "Fortelleren vil feire og danse én gang til – musikken gjør ham fri.",
+    "title": "One More Time",
+    "artist": "Daft Punk",
+    "decade": 2000,
+    "answer": "One More Time – Daft Punk",
+    "key": "handling-One More Time"
+   },
+   {
+    "text": "En kvinne mister kjæresten tilbake til eksen hans og sklir selv tilbake i mørket.",
+    "title": "Back to Black",
+    "artist": "Amy Winehouse",
+    "decade": 2000,
+    "answer": "Back to Black – Amy Winehouse",
+    "key": "handling-Back to Black"
+   },
+   {
+    "text": "Fortelleren ser fugler, sol og elv og føler seg klar for en ny begynnelse.",
+    "title": "Feeling Good",
+    "artist": "Nina Simone",
+    "decade": 1960,
+    "answer": "Feeling Good – Nina Simone",
+    "key": "handling-Feeling Good"
+   },
+   {
+    "text": "En mann lurer på om forholdet bare holder fordi de er redde for å gå fra hverandre.",
+    "title": "Hey Ya!",
+    "artist": "OutKast",
+    "decade": 2000,
+    "answer": "Hey Ya! – OutKast",
+    "key": "handling-Hey Ya!"
+   },
+   {
+    "text": "Det blir så varmt på festen at alle vil ta av seg klærne.",
+    "title": "Hot in Herre",
+    "artist": "Nelly",
+    "decade": 2000,
+    "answer": "Hot in Herre – Nelly",
+    "key": "handling-Hot in Herre"
+   },
+   {
+    "text": "En ung rapper får én eneste sjanse til å lykkes og må gripe den.",
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "decade": 2000,
+    "answer": "Lose Yourself – Eminem",
+    "key": "handling-Lose Yourself"
+   },
+   {
+    "text": "En rapper sier at musikkbransjen hadde vært kjedelig uten ham.",
+    "title": "Without Me",
+    "artist": "Eminem",
+    "decade": 2000,
+    "answer": "Without Me – Eminem",
+    "key": "handling-Without Me"
+   },
+   {
+    "text": "En mann lover å elske kjæresten sin også når de blir gamle og grå.",
+    "title": "Thinking Out Loud",
+    "artist": "Ed Sheeran",
+    "decade": 2010,
+    "answer": "Thinking Out Loud – Ed Sheeran",
+    "key": "handling-Thinking Out Loud"
+   },
+   {
+    "text": "En mann har funnet sin perfekte partner og danser barbeint med henne på plenen.",
+    "title": "Perfect",
+    "artist": "Ed Sheeran",
+    "decade": 2010,
+    "answer": "Perfect – Ed Sheeran",
+    "key": "handling-Perfect"
+   },
+   {
+    "text": "En mann ligger søvnløs og bekymrer seg for penger, men vil heller telle stjerner.",
+    "title": "Counting Stars",
+    "artist": "OneRepublic",
+    "decade": 2010,
+    "answer": "Counting Stars – OneRepublic",
+    "key": "handling-Counting Stars"
+   },
+   {
+    "text": "Fortelleren tåler alle angrep – hun er laget av et ekstremt sterkt metall.",
+    "title": "Titanium",
+    "artist": "David Guetta og Sia",
+    "decade": 2010,
+    "answer": "Titanium – David Guetta og Sia",
+    "key": "handling-Titanium"
+   },
+   {
+    "text": "En kvinne fester for å glemme og svinger seg fra taklampa.",
+    "title": "Chandelier",
+    "artist": "Sia",
+    "decade": 2010,
+    "answer": "Chandelier – Sia",
+    "key": "handling-Chandelier"
+   },
+   {
+    "text": "En ung mann vet ikke hvem han er ennå og vil vekkes når han er blitt eldre og klokere.",
+    "title": "Wake Me Up",
+    "artist": "Avicii",
+    "decade": 2010,
+    "answer": "Wake Me Up – Avicii",
+    "key": "handling-Wake Me Up"
+   },
+   {
+    "text": "En nervøs mann er forelsket og føler seg dratt med av en sterk havstrøm.",
+    "title": "Riptide",
+    "artist": "Vance Joy",
+    "decade": 2010,
+    "answer": "Riptide – Vance Joy",
+    "key": "handling-Riptide"
+   },
+   {
+    "text": "Fortelleren våkner i en ødelagt verden etter en katastrofe og føler seg som ny.",
+    "title": "Radioactive",
+    "artist": "Imagine Dragons",
+    "decade": 2010,
+    "answer": "Radioactive – Imagine Dragons",
+    "key": "handling-Radioactive"
+   },
+   {
+    "text": "En mann forteller at smerten har gjort ham sterk og troende.",
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "decade": 2010,
+    "answer": "Believer – Imagine Dragons",
+    "key": "handling-Believer"
+   },
+   {
+    "text": "En jente er forelsket i en gutt som bare snakker om en annen jente.",
+    "title": "Teardrops on My Guitar",
+    "artist": "Taylor Swift",
+    "decade": 2000,
+    "answer": "Teardrops on My Guitar – Taylor Swift",
+    "key": "handling-Teardrops on My Guitar"
+   },
+   {
+    "text": "En kvinne gjør det klinkende klart at hun aldri skal bli sammen med eksen igjen.",
+    "title": "We Are Never Ever Getting Back Together",
+    "artist": "Taylor Swift",
+    "decade": 2010,
+    "answer": "We Are Never Ever Getting Back Together – Taylor Swift",
+    "key": "handling-We Are Never Ever Getting Back Together"
+   },
+   {
+    "text": "En kvinne har en hemmelig sommerromanse og er redd for at den skal ta slutt.",
+    "title": "Cruel Summer",
+    "artist": "Taylor Swift",
+    "decade": 2010,
+    "answer": "Cruel Summer – Taylor Swift",
+    "key": "handling-Cruel Summer"
+   },
+   {
+    "text": "En gatemusikant blir bedt om å spille om igjen og om igjen for publikum.",
+    "title": "Dance Monkey",
+    "artist": "Tones and I",
+    "decade": 2010,
+    "answer": "Dance Monkey – Tones and I",
+    "key": "handling-Dance Monkey"
+   },
+   {
+    "text": "En mann sammenligner en sommerforelskelse med søt frukt.",
+    "title": "Watermelon Sugar",
+    "artist": "Harry Styles",
+    "decade": 2010,
+    "answer": "Watermelon Sugar – Harry Styles",
+    "key": "handling-Watermelon Sugar"
+   },
+   {
+    "text": "En kvinne lager regler for seg selv for å komme over eksen – først: ikke ta telefonen.",
+    "title": "New Rules",
+    "artist": "Dua Lipa",
+    "decade": 2010,
+    "answer": "New Rules – Dua Lipa",
+    "key": "handling-New Rules"
+   },
+   {
+    "text": "En gjeng venner på en bar bestemmer seg for at natta er deres og at de skal skinne sterkere enn sola.",
+    "title": "We Are Young",
+    "artist": "Fun. og Janelle Monáe",
+    "decade": 2010,
+    "answer": "We Are Young – Fun. og Janelle Monáe",
+    "key": "handling-We Are Young"
+   },
+   {
+    "text": "To mennesker finner kjærlighet på et sted der det egentlig ikke var noe håp.",
+    "title": "We Found Love",
+    "artist": "Rihanna og Calvin Harris",
+    "decade": 2010,
+    "answer": "We Found Love – Rihanna og Calvin Harris",
+    "key": "handling-We Found Love"
+   },
+   {
+    "text": "En mann ser mennesker som snakker uten å si noe og hører uten å lytte.",
+    "title": "The Sound of Silence",
+    "artist": "Simon & Garfunkel",
+    "decade": 1960,
+    "answer": "The Sound of Silence – Simon & Garfunkel",
+    "key": "handling-The Sound of Silence"
+   },
+   {
+    "text": "En person fryser en grå vinterdag på østkysten og drømmer om varmen i vest.",
+    "title": "California Dreamin'",
+    "artist": "The Mamas & the Papas",
+    "decade": 1960,
+    "answer": "California Dreamin' – The Mamas & the Papas",
+    "key": "handling-California Dreamin'"
+   },
+   {
+    "text": "En mann får høre gjennom rykter at kjæresten skal forlate ham.",
+    "title": "I Heard It Through the Grapevine",
+    "artist": "Marvin Gaye",
+    "decade": 1960,
+    "answer": "I Heard It Through the Grapevine – Marvin Gaye",
+    "key": "handling-I Heard It Through the Grapevine"
+   },
+   {
+    "text": "En mann spør hva som skjer i et land preget av krig og konflikt, og ber om forståelse.",
+    "title": "What's Going On",
+    "artist": "Marvin Gaye",
+    "decade": 1970,
+    "answer": "What's Going On – Marvin Gaye",
+    "key": "handling-What's Going On"
+   },
+   {
+    "text": "En mann har solskinn på en grå dag fordi han har kjæresten sin.",
+    "title": "My Girl",
+    "artist": "The Temptations",
+    "decade": 1960,
+    "answer": "My Girl – The Temptations",
+    "key": "handling-My Girl"
+   },
+   {
+    "text": "En kvinne ber kjæresten slutte å møte en annen før han knuser hjertet hennes.",
+    "title": "Stop! In the Name of Love",
+    "artist": "The Supremes",
+    "decade": 1960,
+    "answer": "Stop! In the Name of Love – The Supremes",
+    "key": "handling-Stop! In the Name of Love"
+   },
+   {
+    "text": "Fortelleren er ikke redd selv om himmelen skulle falle, så lenge vennen står ved hans side.",
+    "title": "Stand by Me",
+    "artist": "Ben E. King",
+    "decade": 1960,
+    "answer": "Stand by Me – Ben E. King",
+    "key": "handling-Stand by Me"
+   },
+   {
+    "text": "En mann slutter i en kjedelig jobb i byen og drar ombord på en elvebåt.",
+    "title": "Proud Mary",
+    "artist": "Creedence Clearwater Revival",
+    "decade": 1960,
+    "answer": "Proud Mary – Creedence Clearwater Revival",
+    "key": "handling-Proud Mary"
+   },
+   {
+    "text": "Fortelleren ser tegn på at noe ille er i ferd med å skje – stormer og jordskjelv er på vei.",
+    "title": "Bad Moon Rising",
+    "artist": "Creedence Clearwater Revival",
+    "decade": 1960,
+    "answer": "Bad Moon Rising – Creedence Clearwater Revival",
+    "key": "handling-Bad Moon Rising"
+   },
+   {
+    "text": "En mann som var selvsikker som ung, innrømmer at han nå trenger noen.",
+    "title": "Help!",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "answer": "Help! – The Beatles",
+    "key": "handling-Help!"
+   },
+   {
+    "text": "To mennesker beskriver seg som øyer i en strøm som seiler sammen.",
+    "title": "Islands in the Stream",
+    "artist": "Kenny Rogers og Dolly Parton",
+    "decade": 1980,
+    "answer": "Islands in the Stream – Kenny Rogers og Dolly Parton",
+    "key": "handling-Islands in the Stream"
+   },
+   {
+    "text": "En soldat klager over at rikmannssønner slipper unna krigen mens vanlige folk må dra.",
+    "title": "Fortunate Son",
+    "artist": "Creedence Clearwater Revival",
+    "decade": 1960,
+    "answer": "Fortunate Son – Creedence Clearwater Revival",
+    "key": "handling-Fortunate Son"
+   },
+   {
+    "text": "Fortelleren presenterer en rekke fargerike skikkelser fra kunstnermiljøet i New York.",
+    "title": "Walk on the Wild Side",
+    "artist": "Lou Reed",
+    "decade": 1970,
+    "answer": "Walk on the Wild Side – Lou Reed",
+    "key": "handling-Walk on the Wild Side"
+   },
+   {
+    "text": "En aldrende mann ser tilbake på livet sitt med anger.",
+    "title": "Hurt",
+    "artist": "Johnny Cash",
+    "decade": 2000,
+    "answer": "Hurt – Johnny Cash",
+    "key": "handling-Hurt"
+   },
+   {
+    "text": "To sangere beskriver presset i samfunnet og ber folk gi kjærligheten en sjanse til.",
+    "title": "Under Pressure",
+    "artist": "Queen og David Bowie",
+    "decade": 1980,
+    "answer": "Under Pressure – Queen og David Bowie",
+    "key": "handling-Under Pressure"
+   },
+   {
+    "text": "En mann minnes dagen musikken døde, da flere rockestjerner omkom i en flyulykke.",
+    "title": "American Pie",
+    "artist": "Don McLean",
+    "decade": 1970,
+    "answer": "American Pie – Don McLean",
+    "key": "handling-American Pie"
+   },
+   {
+    "text": "Fortelleren klager over at paradiset er asfaltert for å lage parkeringsplass.",
+    "title": "Big Yellow Taxi",
+    "artist": "Joni Mitchell",
+    "decade": 1970,
+    "answer": "Big Yellow Taxi – Joni Mitchell",
+    "key": "handling-Big Yellow Taxi"
+   },
+   {
+    "text": "Et ukjent band spiller i en nesten tom pub i London – ingen bryr seg, men de spiller likevel.",
+    "title": "Sultans of Swing",
+    "artist": "Dire Straits",
+    "decade": 1970,
+    "answer": "Sultans of Swing – Dire Straits",
+    "key": "handling-Sultans of Swing"
+   },
+   {
+    "text": "En kvinne innser at en mann bare ringer henne sent på kvelden når han trenger noe.",
+    "title": "Hotline Bling",
+    "artist": "Drake",
+    "decade": 2010,
+    "answer": "Hotline Bling – Drake",
+    "key": "handling-Hotline Bling"
+   },
+   {
+    "text": "En mann innser at han har mistet en kvinne fordi han tok henne for gitt.",
+    "title": "When I Was Your Man",
+    "artist": "Bruno Mars",
+    "decade": 2010,
+    "answer": "When I Was Your Man – Bruno Mars",
+    "key": "handling-When I Was Your Man"
+   },
+   {
+    "text": "En mann synes kjæresten er vakker akkurat som hun er, uten å endre noe.",
+    "title": "Just the Way You Are",
+    "artist": "Bruno Mars",
+    "decade": 2010,
+    "answer": "Just the Way You Are – Bruno Mars",
+    "key": "handling-Just the Way You Are"
+   },
+   {
+    "text": "En vill fest hvor en gjeng får besøk av en ekte funk-stjerne – alle er for kule.",
+    "title": "Uptown Funk",
+    "artist": "Mark Ronson og Bruno Mars",
+    "decade": 2010,
+    "answer": "Uptown Funk – Mark Ronson og Bruno Mars",
+    "key": "handling-Uptown Funk"
    }
   ],
   "atteBit": [
@@ -2439,6 +4091,726 @@
     "key": "8bit-Running Up That Hill"
    },
    {
+    "uri": "spotify:track:2HbqoyHdKvgR7RxHjhXrXT",
+    "title": "Fortunate Son",
+    "artist": "Creedence Clearwater Revival",
+    "decade": 1960,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Fortunate Son"
+   },
+   {
+    "uri": "spotify:track:1AXo3WHRaBZp30l1PmQKhj",
+    "title": "Little Red Corvette",
+    "artist": "Prince",
+    "decade": 1980,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Little Red Corvette"
+   },
+   {
+    "uri": "spotify:track:1mMGpGEokPAhBBQIx0fvS4",
+    "title": "Sweet Home Alabama",
+    "artist": "Lynyrd Skynyrd",
+    "decade": 1970,
+    "remix": "8 bit Multiverse",
+    "key": "8bit-Sweet Home Alabama"
+   },
+   {
+    "uri": "spotify:track:1OAEH1aR1WBaPmAAHISnOc",
+    "title": "Careless Whisper",
+    "artist": "George Michael",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Careless Whisper"
+   },
+   {
+    "uri": "spotify:track:08bSKO6vP7fWiHdiTIyF7I",
+    "title": "Ace of Spades",
+    "artist": "Motörhead",
+    "decade": 1980,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Ace of Spades"
+   },
+   {
+    "uri": "spotify:track:0czBxBOqpEoiWFgTHJe6X3",
+    "title": "Go Your Own Way",
+    "artist": "Fleetwood Mac",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Go Your Own Way"
+   },
+   {
+    "uri": "spotify:track:7qVSnzXJgEVVNol6BkJDjy",
+    "title": "The Long and Winding Road",
+    "artist": "The Beatles",
+    "decade": 1970,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-The Long and Winding Road"
+   },
+   {
+    "uri": "spotify:track:0Wwb27pBAV6GW0WDfmTPl2",
+    "title": "Lucy in the Sky with Diamonds",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "remix": "Music Legends",
+    "key": "8bit-Lucy in the Sky with Diamonds"
+   },
+   {
+    "uri": "spotify:track:2CSXMUafWHtySPMbCrwv6J",
+    "title": "Come Together",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Come Together"
+   },
+   {
+    "uri": "spotify:track:0ZXv2I0ngi2l5DaNQJvOsC",
+    "title": "November Rain",
+    "artist": "Guns N' Roses",
+    "decade": 1990,
+    "remix": "The Greatest Bits",
+    "key": "8bit-November Rain"
+   },
+   {
+    "uri": "spotify:track:7n3Pu2NfwMnnwNUKPEAFje",
+    "title": "Welcome to the Jungle",
+    "artist": "Guns N' Roses",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Welcome to the Jungle"
+   },
+   {
+    "uri": "spotify:track:35Bh8BOb6dmWWTouGE9TO7",
+    "title": "Personal Jesus",
+    "artist": "Depeche Mode",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Personal Jesus"
+   },
+   {
+    "uri": "spotify:track:2aIUZ0ycZdujr83zVKcH7p",
+    "title": "I Gotta Feeling",
+    "artist": "The Black Eyed Peas",
+    "decade": 2000,
+    "remix": "Retro Replay",
+    "key": "8bit-I Gotta Feeling"
+   },
+   {
+    "uri": "spotify:track:3l30AwKXansTFaQi7iDwj8",
+    "title": "Where Is the Love?",
+    "artist": "The Black Eyed Peas",
+    "decade": 2000,
+    "remix": "Chiptune Radio",
+    "key": "8bit-Where Is the Love?"
+   },
+   {
+    "uri": "spotify:track:6Vi0UcoPuxl7TyrBbLMlRo",
+    "title": "Sexy and I Know It",
+    "artist": "LMFAO",
+    "decade": 2010,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Sexy and I Know It"
+   },
+   {
+    "uri": "spotify:track:6x6XZ6acJQxHrljD0uGDLf",
+    "title": "Beggin'",
+    "artist": "Måneskin",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Beggin'"
+   },
+   {
+    "uri": "spotify:track:1TFsbG7lI8wCd8o3ggIbhd",
+    "title": "Shut Up and Dance",
+    "artist": "Walk the Moon",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Shut Up and Dance"
+   },
+   {
+    "uri": "spotify:track:4VG8qHqNQ2VQDz74Odcwz2",
+    "title": "Clocks",
+    "artist": "Coldplay",
+    "decade": 2000,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Clocks"
+   },
+   {
+    "uri": "spotify:track:5aOAGw37dEtLrZqzxfSeXH",
+    "title": "Night Fever",
+    "artist": "Bee Gees",
+    "decade": 1970,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Night Fever"
+   },
+   {
+    "uri": "spotify:track:7hpzcAwQ05sb5YZenRCgyA",
+    "title": "How Deep Is Your Love",
+    "artist": "Bee Gees",
+    "decade": 1970,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-How Deep Is Your Love"
+   },
+   {
+    "uri": "spotify:track:0X3zPWRMVR4IpA7kkEuWyv",
+    "title": "Tiny Dancer",
+    "artist": "Elton John",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Tiny Dancer"
+   },
+   {
+    "uri": "spotify:track:4KyL0qRh2sNeGGUKY3kynH",
+    "title": "Goodbye Yellow Brick Road",
+    "artist": "Elton John",
+    "decade": 1970,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Goodbye Yellow Brick Road"
+   },
+   {
+    "uri": "spotify:track:4gufSAQdsag2RVeNM2RAh8",
+    "title": "I'm Still Standing",
+    "artist": "Elton John",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-I'm Still Standing"
+   },
+   {
+    "uri": "spotify:track:2V0PA3zi6fjYuFjrwPBVSZ",
+    "title": "Can't Help Falling in Love",
+    "artist": "Elvis Presley",
+    "decade": 1960,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Can't Help Falling in Love"
+   },
+   {
+    "uri": "spotify:track:1rQKuJOAGUImSnZYUzMKtc",
+    "title": "Folsom Prison Blues",
+    "artist": "Johnny Cash",
+    "decade": 1950,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Folsom Prison Blues"
+   },
+   {
+    "uri": "spotify:track:0LX7ER2bCLzIEAWYufUZoy",
+    "title": "Ring of Fire",
+    "artist": "Johnny Cash",
+    "decade": 1960,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Ring of Fire"
+   },
+   {
+    "uri": "spotify:track:3VFNYO6llReuDYTC0GL1ej",
+    "title": "9 to 5",
+    "artist": "Dolly Parton",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-9 to 5"
+   },
+   {
+    "uri": "spotify:track:5hMb7vtj5CWsNAFuMIDO74",
+    "title": "Islands in the Stream",
+    "artist": "Kenny Rogers og Dolly Parton",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Islands in the Stream"
+   },
+   {
+    "uri": "spotify:track:3B3gYBe0AMjo3ueoXtj06Y",
+    "title": "The Winner Takes It All",
+    "artist": "ABBA",
+    "decade": 1980,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-The Winner Takes It All"
+   },
+   {
+    "uri": "spotify:track:3CcKrzfV2JYPNgJ5xTXZiN",
+    "title": "Mamma Mia",
+    "artist": "ABBA",
+    "decade": 1970,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Mamma Mia"
+   },
+   {
+    "uri": "spotify:track:1T0NWq1CXbHKNnumRXziDa",
+    "title": "The Final Countdown",
+    "artist": "Europe",
+    "decade": 1980,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-The Final Countdown"
+   },
+   {
+    "uri": "spotify:track:3pcaTH3S1h4VidPaeNj7Ty",
+    "title": "Forever Young",
+    "artist": "Alphaville",
+    "decade": 1980,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Forever Young"
+   },
+   {
+    "uri": "spotify:track:6JKfvsfxLYgPf2NB2w3buT",
+    "title": "With or Without You",
+    "artist": "U2",
+    "decade": 1980,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-With or Without You"
+   },
+   {
+    "uri": "spotify:track:6i39HdrJkHYznWWiGyhtIx",
+    "title": "I Still Haven't Found What I'm Looking For",
+    "artist": "U2",
+    "decade": 1980,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-I Still Haven't Found What I'm Looking For"
+   },
+   {
+    "uri": "spotify:track:0v55gVksijbS5Bv2f1IKfH",
+    "title": "Sunday Bloody Sunday",
+    "artist": "U2",
+    "decade": 1980,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Sunday Bloody Sunday"
+   },
+   {
+    "uri": "spotify:track:4lNA6juoxaSp5j4Jg7vqjq",
+    "title": "Where the Streets Have No Name",
+    "artist": "U2",
+    "decade": 1980,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Where the Streets Have No Name"
+   },
+   {
+    "uri": "spotify:track:1ME1mh7dYZVmt7t3NJ9kXB",
+    "title": "Heart of Glass",
+    "artist": "Blondie",
+    "decade": 1970,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Heart of Glass"
+   },
+   {
+    "uri": "spotify:track:1exxzod2EUNvA9WoOPoiwg",
+    "title": "Like a Prayer",
+    "artist": "Madonna",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Like a Prayer"
+   },
+   {
+    "uri": "spotify:track:5EHhSTdfC0UjpjI3dO6Xgy",
+    "title": "Like a Virgin",
+    "artist": "Madonna",
+    "decade": 1980,
+    "remix": "Music Legends",
+    "key": "8bit-Like a Virgin"
+   },
+   {
+    "uri": "spotify:track:3bnjc7Z2e5KtwgqQJBl9LU",
+    "title": "Vogue",
+    "artist": "Madonna",
+    "decade": 1990,
+    "remix": "Chiptune Radio",
+    "key": "8bit-Vogue"
+   },
+   {
+    "uri": "spotify:track:4ku5Dx6CvEX1xLgk6LTXpe",
+    "title": "Tainted Love",
+    "artist": "Soft Cell",
+    "decade": 1980,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Tainted Love"
+   },
+   {
+    "uri": "spotify:track:57k8YtFfsFMO1RfU7d1y84",
+    "title": "Total Eclipse of the Heart",
+    "artist": "Bonnie Tyler",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Total Eclipse of the Heart"
+   },
+   {
+    "uri": "spotify:track:12sJZEJ8sbOIV8m2CUQJSh",
+    "title": "Holding Out for a Hero",
+    "artist": "Bonnie Tyler",
+    "decade": 1980,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Holding Out for a Hero"
+   },
+   {
+    "uri": "spotify:track:6wjSNFLzCMjpFEPTZSQv7B",
+    "title": "No Limit",
+    "artist": "2 Unlimited",
+    "decade": 1990,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-No Limit"
+   },
+   {
+    "uri": "spotify:track:7ir6V7oUc8Hh57xiFO5xR4",
+    "title": "What Is Love",
+    "artist": "Haddaway",
+    "decade": 1990,
+    "remix": "8 Bit Universe",
+    "key": "8bit-What Is Love"
+   },
+   {
+    "uri": "spotify:track:23obuhoQDCzMaB375qmxE3",
+    "title": "Rhythm Is a Dancer",
+    "artist": "Snap!",
+    "decade": 1990,
+    "remix": "Music Legends",
+    "key": "8bit-Rhythm Is a Dancer"
+   },
+   {
+    "uri": "spotify:track:2fSFwjoOlfV8nhzT7f0J4d",
+    "title": "Creep",
+    "artist": "Radiohead",
+    "decade": 1990,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Creep"
+   },
+   {
+    "uri": "spotify:track:28qM5XhbFwOpL9po58gHSK",
+    "title": "Karma Police",
+    "artist": "Radiohead",
+    "decade": 1990,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Karma Police"
+   },
+   {
+    "uri": "spotify:track:4jIGHLfOrTPACssWegZQIw",
+    "title": "Paradise City",
+    "artist": "Guns N' Roses",
+    "decade": 1980,
+    "remix": "The Greatest Bits",
+    "key": "8bit-Paradise City"
+   },
+   {
+    "uri": "spotify:track:6NfLTy6qsEBQ83KP7rvL21",
+    "title": "Californication",
+    "artist": "Red Hot Chili Peppers",
+    "decade": 1990,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Californication"
+   },
+   {
+    "uri": "spotify:track:5HFwHR6ExolXSxtf8O8qWj",
+    "title": "Under the Bridge",
+    "artist": "Red Hot Chili Peppers",
+    "decade": 1990,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Under the Bridge"
+   },
+   {
+    "uri": "spotify:track:4ZsJZlzMiaW6bbosr8axKD",
+    "title": "One More Time",
+    "artist": "Daft Punk",
+    "decade": 2000,
+    "remix": "8 Bit Universe",
+    "key": "8bit-One More Time"
+   },
+   {
+    "uri": "spotify:track:0P64s4N0TNhL9cm5WLVWPt",
+    "title": "Harder, Better, Faster, Stronger",
+    "artist": "Daft Punk",
+    "decade": 2000,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Harder, Better, Faster, Stronger"
+   },
+   {
+    "uri": "spotify:track:3wND9eUu5M8KOl9Vp6093u",
+    "title": "Rehab",
+    "artist": "Amy Winehouse",
+    "decade": 2000,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Rehab"
+   },
+   {
+    "uri": "spotify:track:7b4Olbvm2oczQImUoULeTL",
+    "title": "Back to Black",
+    "artist": "Amy Winehouse",
+    "decade": 2000,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Back to Black"
+   },
+   {
+    "uri": "spotify:track:6HC2kkaizr1Fw36QXibl9S",
+    "title": "Feeling Good",
+    "artist": "Nina Simone",
+    "decade": 1960,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Feeling Good"
+   },
+   {
+    "uri": "spotify:track:6PyUbn0d8jXqlIiYhOjCkm",
+    "title": "Hey Ya!",
+    "artist": "OutKast",
+    "decade": 2000,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Hey Ya!"
+   },
+   {
+    "uri": "spotify:track:7L7Y2dEdohM3CNwPbjJvkd",
+    "title": "Hot in Herre",
+    "artist": "Nelly",
+    "decade": 2000,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Hot in Herre"
+   },
+   {
+    "uri": "spotify:track:6KGkoHnldwZUUxKeBWlVhE",
+    "title": "Lose Yourself",
+    "artist": "Eminem",
+    "decade": 2000,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Lose Yourself"
+   },
+   {
+    "uri": "spotify:track:0NmALnPpC4Di3qn4pMM8yZ",
+    "title": "Without Me",
+    "artist": "Eminem",
+    "decade": 2000,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Without Me"
+   },
+   {
+    "uri": "spotify:track:57wZJ3ggK7EGsx67ubNb1o",
+    "title": "Scream & Shout",
+    "artist": "will.i.am og Britney Spears",
+    "decade": 2010,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Scream & Shout"
+   },
+   {
+    "uri": "spotify:track:56AKDOCJ4ZC3WtzVtrylfc",
+    "title": "Thinking Out Loud",
+    "artist": "Ed Sheeran",
+    "decade": 2010,
+    "remix": "8 Bit Ring KIngs",
+    "key": "8bit-Thinking Out Loud"
+   },
+   {
+    "uri": "spotify:track:4IkR26qu54eGztawDuGLwR",
+    "title": "Counting Stars",
+    "artist": "OneRepublic",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Counting Stars"
+   },
+   {
+    "uri": "spotify:track:6cd4Pd2MijM4ku4sp8P5Yx",
+    "title": "Chandelier",
+    "artist": "Sia",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Chandelier"
+   },
+   {
+    "uri": "spotify:track:0Fj32cClxhOUFAfXlCYCmy",
+    "title": "Wake Me Up",
+    "artist": "Avicii",
+    "decade": 2010,
+    "remix": "The Greatest Bits",
+    "key": "8bit-Wake Me Up"
+   },
+   {
+    "uri": "spotify:track:1yIfsBZfahT1PsAsGlnJ3D",
+    "title": "Faded",
+    "artist": "Alan Walker",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Faded"
+   },
+   {
+    "uri": "spotify:track:2zclHGcQhKnsA600oPfr22",
+    "title": "Sorry",
+    "artist": "Justin Bieber",
+    "decade": 2010,
+    "remix": "8 Bit Beats",
+    "key": "8bit-Sorry"
+   },
+   {
+    "uri": "spotify:track:7MckEq89LcgT6r95tHpIcm",
+    "title": "What Do You Mean?",
+    "artist": "Justin Bieber",
+    "decade": 2010,
+    "remix": "8 Bit Hype",
+    "key": "8bit-What Do You Mean?"
+   },
+   {
+    "uri": "spotify:track:0uAR5yaQLVlLze1mAhEJzF",
+    "title": "Riptide",
+    "artist": "Vance Joy",
+    "decade": 2010,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Riptide"
+   },
+   {
+    "uri": "spotify:track:294c3bNhZy4uPdBLtSQdAk",
+    "title": "Radioactive",
+    "artist": "Imagine Dragons",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Radioactive"
+   },
+   {
+    "uri": "spotify:track:2cCT8tvPQx1vSQnl2cnPm2",
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Believer"
+   },
+   {
+    "uri": "spotify:track:0Px7HrTumjA95jIQnuw7zW",
+    "title": "Teardrops on My Guitar",
+    "artist": "Taylor Swift",
+    "decade": 2000,
+    "remix": "Music Legends",
+    "key": "8bit-Teardrops on My Guitar"
+   },
+   {
+    "uri": "spotify:track:1nUl2GcXuT3rRK6BgHA3hX",
+    "title": "We Are Never Ever Getting Back Together",
+    "artist": "Taylor Swift",
+    "decade": 2010,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-We Are Never Ever Getting Back Together"
+   },
+   {
+    "uri": "spotify:track:0IRfmYibcBxcwc3NnfsWf7",
+    "title": "Cruel Summer",
+    "artist": "Taylor Swift",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Cruel Summer"
+   },
+   {
+    "uri": "spotify:track:6CKHKBClnMWnTDlC1PQDbG",
+    "title": "Dance Monkey",
+    "artist": "Tones and I",
+    "decade": 2010,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Dance Monkey"
+   },
+   {
+    "uri": "spotify:track:6nKYRaoQ6KYnTFGPE8VoKw",
+    "title": "Watermelon Sugar",
+    "artist": "Harry Styles",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Watermelon Sugar"
+   },
+   {
+    "uri": "spotify:track:3a7zgZqHWsHuSIO4hhpsv1",
+    "title": "Physical",
+    "artist": "Dua Lipa",
+    "decade": 2020,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Physical"
+   },
+   {
+    "uri": "spotify:track:5WvXrB6V9OjYvL89mYp4Yv",
+    "title": "Firestone",
+    "artist": "Kygo",
+    "decade": 2010,
+    "remix": "Chiptune Radio",
+    "key": "8bit-Firestone"
+   },
+   {
+    "uri": "spotify:track:33yJDKnUH1S6dYXPe40grT",
+    "title": "Stolen Dance",
+    "artist": "Milky Chance",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Stolen Dance"
+   },
+   {
+    "uri": "spotify:track:6zc6OJui6GAKTpTTLz2Dr4",
+    "title": "Shut Up and Drive",
+    "artist": "Rihanna",
+    "decade": 2000,
+    "remix": "Chiptune Radio",
+    "key": "8bit-Shut Up and Drive"
+   },
+   {
+    "uri": "spotify:track:0Ifg6hp0VdsxRvwMXqzQfL",
+    "title": "We Found Love",
+    "artist": "Rihanna og Calvin Harris",
+    "decade": 2010,
+    "remix": "Chiptune Radio",
+    "key": "8bit-We Found Love"
+   },
+   {
+    "uri": "spotify:track:7l71PDobHOwlpIJXMA3dBn",
+    "title": "The Sound of Silence",
+    "artist": "Simon & Garfunkel",
+    "decade": 1960,
+    "remix": "8 Bit Universe",
+    "key": "8bit-The Sound of Silence"
+   },
+   {
+    "uri": "spotify:track:3ZxF8yMmiyNSUGUAwCMLKw",
+    "title": "California Dreamin'",
+    "artist": "The Mamas & the Papas",
+    "decade": 1960,
+    "remix": "Instant Remedy",
+    "key": "8bit-California Dreamin'"
+   },
+   {
+    "uri": "spotify:track:16zyRWnfFCHPFRT7Jufbvj",
+    "title": "I Heard It Through the Grapevine",
+    "artist": "Marvin Gaye",
+    "decade": 1960,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-I Heard It Through the Grapevine"
+   },
+   {
+    "uri": "spotify:track:3zcsS7fB1OEAlQLUPQ4mJD",
+    "title": "Stand by Me",
+    "artist": "Ben E. King",
+    "decade": 1960,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Stand by Me"
+   },
+   {
+    "uri": "spotify:track:38NwO2ocWyKMdfvnHPLFN4",
+    "title": "I Got You (I Feel Good)",
+    "artist": "James Brown",
+    "decade": 1960,
+    "remix": "8 Bit Universe",
+    "key": "8bit-I Got You (I Feel Good)"
+   },
+   {
+    "uri": "spotify:track:4K3ncjrytxflnnlZzgCWJ8",
+    "title": "Blue Suede Shoes",
+    "artist": "Carl Perkins",
+    "decade": 1950,
+    "remix": "8 bit Multiverse",
+    "key": "8bit-Blue Suede Shoes"
+   },
+   {
+    "uri": "spotify:track:2Rj9rgics0L6WLjwi5eEzf",
+    "title": "Proud Mary",
+    "artist": "Creedence Clearwater Revival",
+    "decade": 1960,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Proud Mary"
+   },
+   {
+    "uri": "spotify:track:70Wm2h1zkSWHnRzbkO9SOA",
+    "title": "Bad Moon Rising",
+    "artist": "Creedence Clearwater Revival",
+    "decade": 1960,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Bad Moon Rising"
+   },
+   {
+    "uri": "spotify:track:638p3ckKoRFcOWwcNjRVbj",
+    "title": "Twist and Shout",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Twist and Shout"
+   },
+   {
     "uri": "spotify:track:4H6K80edZvt5S2nYTUCJxk",
     "title": "Jolene",
     "artist": "Dolly Parton",
@@ -2487,14 +4859,6 @@
     "key": "8bit-Eleanor Rigby"
    },
    {
-    "uri": "spotify:track:3CcKrzfV2JYPNgJ5xTXZiN",
-    "title": "Mamma Mia",
-    "artist": "ABBA",
-    "decade": 1970,
-    "remix": "8-Bit Arcade",
-    "key": "8bit-Mamma Mia"
-   },
-   {
     "uri": "spotify:track:6UWno4rF0Tk5DPOVL0eNBt",
     "title": "Cotton Eye Joe",
     "artist": "Rednex",
@@ -2541,30 +4905,6 @@
     "decade": 1980,
     "remix": "8 Bit Universe",
     "key": "8bit-Fast Car"
-   },
-   {
-    "uri": "spotify:track:4K3ncjrytxflnnlZzgCWJ8",
-    "title": "Blue Suede Shoes",
-    "artist": "Carl Perkins",
-    "decade": 1950,
-    "remix": "8 bit Multiverse",
-    "key": "8bit-Blue Suede Shoes"
-   },
-   {
-    "uri": "spotify:track:1rQKuJOAGUImSnZYUzMKtc",
-    "title": "Folsom Prison Blues",
-    "artist": "Johnny Cash",
-    "decade": 1950,
-    "remix": "8-Bit Arcade",
-    "key": "8bit-Folsom Prison Blues"
-   },
-   {
-    "uri": "spotify:track:0LX7ER2bCLzIEAWYufUZoy",
-    "title": "Ring of Fire",
-    "artist": "Johnny Cash",
-    "decade": 1960,
-    "remix": "8-Bit Arcade",
-    "key": "8bit-Ring of Fire"
    },
    {
     "uri": "spotify:track:5ypYXivWrn7GvxFZbOhrI7",
@@ -2631,14 +4971,6 @@
     "key": "8bit-Ghostbusters"
    },
    {
-    "uri": "spotify:track:1T0NWq1CXbHKNnumRXziDa",
-    "title": "The Final Countdown",
-    "artist": "Europe",
-    "decade": 1980,
-    "remix": "8-Bit Misfits",
-    "key": "8bit-The Final Countdown"
-   },
-   {
     "uri": "spotify:track:5a3boFdQLd7TiXU6ynlWju",
     "title": "Gangsta's Paradise",
     "artist": "Coolio",
@@ -2653,14 +4985,6 @@
     "decade": 1990,
     "remix": "8 Bit Universe",
     "key": "8bit-Macarena"
-   },
-   {
-    "uri": "spotify:track:3wND9eUu5M8KOl9Vp6093u",
-    "title": "Rehab",
-    "artist": "Amy Winehouse",
-    "decade": 2000,
-    "remix": "8-Bit Arcade",
-    "key": "8bit-Rehab"
    },
    {
     "uri": "spotify:track:1RLzkiBBLsSbRApt89EyW0",
@@ -2741,6 +5065,86 @@
     "decade": 2020,
     "remix": "8-Bit Arcade",
     "key": "8bit-Easy On Me"
+   },
+   {
+    "uri": "spotify:track:3j9mwW83vmeuk92rT7NyqY",
+    "title": "Life Is a Highway",
+    "artist": "Tom Cochrane",
+    "decade": 1990,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Life Is a Highway"
+   },
+   {
+    "uri": "spotify:track:6HEjKbXZEGyQpPghaXIGkd",
+    "title": "Sympathy for the Devil",
+    "artist": "The Rolling Stones",
+    "decade": 1960,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Sympathy for the Devil"
+   },
+   {
+    "uri": "spotify:track:04DY0GFFo1mXSoH50fZmNp",
+    "title": "Never Grow Up",
+    "artist": "Taylor Swift",
+    "decade": 2010,
+    "remix": "Music Legends",
+    "key": "8bit-Never Grow Up"
+   },
+   {
+    "uri": "spotify:track:4Gsqw7pb3z4OPDUeES6Daz",
+    "title": "Don't Speak",
+    "artist": "No Doubt",
+    "decade": 1990,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Don't Speak"
+   },
+   {
+    "uri": "spotify:track:0B7zi1qW0gNFoUAmCDGOFF",
+    "title": "Tears in Heaven",
+    "artist": "Eric Clapton",
+    "decade": 1990,
+    "remix": "Retro Replay",
+    "key": "8bit-Tears in Heaven"
+   },
+   {
+    "uri": "spotify:track:0wJjP6KjHkgIqTTKNdXoxe",
+    "title": "Hurt",
+    "artist": "Johnny Cash",
+    "decade": 2000,
+    "remix": "8-Bit Misfits",
+    "key": "8bit-Hurt"
+   },
+   {
+    "uri": "spotify:track:1ZqpTVeeg3ygexOWVh3hiq",
+    "title": "Sultans of Swing",
+    "artist": "Dire Straits",
+    "decade": 1970,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-Sultans of Swing"
+   },
+   {
+    "uri": "spotify:track:7lFNXBEKZf20fBorCKUSIg",
+    "title": "Hotline Bling",
+    "artist": "Drake",
+    "decade": 2010,
+    "remix": "8 Bit Beats",
+    "key": "8bit-Hotline Bling"
+   },
+   {
+    "uri": "spotify:track:1Ce9StxHsQNXvTh30sGr7i",
+    "title": "When I Was Your Man",
+    "artist": "Bruno Mars",
+    "decade": 2010,
+    "remix": "8-Bit Arcade",
+    "key": "8bit-When I Was Your Man"
+   },
+   {
+    "uri": "spotify:track:5iMsP5946yNcZqLTE4PCap",
+    "title": "Just the Way You Are",
+    "artist": "Bruno Mars",
+    "decade": 2010,
+    "remix": "8 Bit Universe",
+    "key": "8bit-Just the Way You Are"
    }
   ],
   "covers": [
@@ -3807,6 +6211,1198 @@
     "decade": 1990,
     "cover": "Jamie Lancaster",
     "key": "cover-07Ck50FLlFZBQU6l5c9JVp"
+   },
+   {
+    "uri": "spotify:track:2gLoNwA3ENyOnL9ovPzWzY",
+    "title": "Enter Sandman",
+    "artist": "Metallica",
+    "decade": 1990,
+    "cover": "Pat Boone",
+    "key": "cover-2gLoNwA3ENyOnL9ovPzWzY"
+   },
+   {
+    "uri": "spotify:track:6FKKTuCncZ57NZFGjqJfTo",
+    "title": "Smoke on the Water",
+    "artist": "Deep Purple",
+    "decade": 1970,
+    "cover": "Pat Boone",
+    "key": "cover-6FKKTuCncZ57NZFGjqJfTo"
+   },
+   {
+    "uri": "spotify:track:3X8WhTuvBypYNUFV1hYhz8",
+    "title": "Paradise City",
+    "artist": "Guns N' Roses",
+    "decade": 1980,
+    "cover": "Pat Boone",
+    "key": "cover-3X8WhTuvBypYNUFV1hYhz8"
+   },
+   {
+    "uri": "spotify:track:6bPQckX9WVdPbcNZOhFgKX",
+    "title": "Crazy Train",
+    "artist": "Ozzy Osbourne",
+    "decade": 1980,
+    "cover": "Pat Boone",
+    "key": "cover-6bPQckX9WVdPbcNZOhFgKX"
+   },
+   {
+    "uri": "spotify:track:1T9gdlpHes6d39gxNnQde8",
+    "title": "Holy Diver",
+    "artist": "Dio",
+    "decade": 1980,
+    "cover": "Pat Boone",
+    "key": "cover-1T9gdlpHes6d39gxNnQde8"
+   },
+   {
+    "uri": "spotify:track:5PfRsr3Bb5kzFQPzI2OlVY",
+    "title": "Panama",
+    "artist": "Van Halen",
+    "decade": 1980,
+    "cover": "Pat Boone",
+    "key": "cover-5PfRsr3Bb5kzFQPzI2OlVY"
+   },
+   {
+    "uri": "spotify:track:2kqIAm7xU3EEPPyFJgSqt8",
+    "title": "Love Hurts",
+    "artist": "Nazareth",
+    "decade": 1970,
+    "cover": "Pat Boone",
+    "key": "cover-2kqIAm7xU3EEPPyFJgSqt8"
+   },
+   {
+    "uri": "spotify:track:08Gne9BRdrhN1Q6WRWlY72",
+    "title": "You've Got Another Thing Comin'",
+    "artist": "Judas Priest",
+    "decade": 1980,
+    "cover": "Pat Boone",
+    "key": "cover-08Gne9BRdrhN1Q6WRWlY72"
+   },
+   {
+    "uri": "spotify:track:2hwEzOyrzlmpTJXquhjpKD",
+    "title": "It's a Long Way to the Top",
+    "artist": "AC/DC",
+    "decade": 1970,
+    "cover": "Pat Boone",
+    "key": "cover-2hwEzOyrzlmpTJXquhjpKD"
+   },
+   {
+    "uri": "spotify:track:5m9e9FCDUjhQDAENR2iKGo",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "decade": 1990,
+    "cover": "Paul Anka",
+    "key": "cover-5m9e9FCDUjhQDAENR2iKGo"
+   },
+   {
+    "uri": "spotify:track:03sHfagupAASywtosEAetj",
+    "title": "Jump",
+    "artist": "Van Halen",
+    "decade": 1980,
+    "cover": "Paul Anka",
+    "key": "cover-03sHfagupAASywtosEAetj"
+   },
+   {
+    "uri": "spotify:track:4eyMVFLvCJ1XGdx3nlWTCu",
+    "title": "It's My Life",
+    "artist": "Bon Jovi",
+    "decade": 2000,
+    "cover": "Paul Anka",
+    "key": "cover-4eyMVFLvCJ1XGdx3nlWTCu"
+   },
+   {
+    "uri": "spotify:track:7yAjlvd6o6PIWiK7MorCQO",
+    "title": "The Way You Make Me Feel",
+    "artist": "Michael Jackson",
+    "decade": 1980,
+    "cover": "Paul Anka",
+    "key": "cover-7yAjlvd6o6PIWiK7MorCQO"
+   },
+   {
+    "uri": "spotify:track:1qZOyqI6DLdU09YrP7G0y8",
+    "title": "Eye of the Tiger",
+    "artist": "Survivor",
+    "decade": 1980,
+    "cover": "Paul Anka",
+    "key": "cover-1qZOyqI6DLdU09YrP7G0y8"
+   },
+   {
+    "uri": "spotify:track:6TaA8IJPPI7MrmVonHH3Dy",
+    "title": "Hello",
+    "artist": "Lionel Richie",
+    "decade": 1980,
+    "cover": "Paul Anka",
+    "key": "cover-6TaA8IJPPI7MrmVonHH3Dy"
+   },
+   {
+    "uri": "spotify:track:5pLPPBte307aDihR5SHYsB",
+    "title": "Everybody Hurts",
+    "artist": "R.E.M.",
+    "decade": 1990,
+    "cover": "Paul Anka",
+    "key": "cover-5pLPPBte307aDihR5SHYsB"
+   },
+   {
+    "uri": "spotify:track:2SKqjyJQmINQMa8xv2FVQA",
+    "title": "Waiting for a Girl Like You",
+    "artist": "Foreigner",
+    "decade": 1980,
+    "cover": "Paul Anka",
+    "key": "cover-2SKqjyJQmINQMa8xv2FVQA"
+   },
+   {
+    "uri": "spotify:track:6pT57VywIGw8eyKB22Gq63",
+    "title": "Common People",
+    "artist": "Pulp",
+    "decade": 1990,
+    "cover": "William Shatner",
+    "key": "cover-6pT57VywIGw8eyKB22Gq63"
+   },
+   {
+    "uri": "spotify:track:5MJfH9FmMur9gQPqIpXLwP",
+    "title": "Rocket Man",
+    "artist": "Elton John",
+    "decade": 1970,
+    "cover": "William Shatner",
+    "key": "cover-5MJfH9FmMur9gQPqIpXLwP"
+   },
+   {
+    "uri": "spotify:track:6GIR35YzrQUqTYFGozpQ6m",
+    "title": "Lucy in the Sky with Diamonds",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "cover": "William Shatner",
+    "key": "cover-6GIR35YzrQUqTYFGozpQ6m"
+   },
+   {
+    "uri": "spotify:track:4tjAP9bmtZJ6HVIzmKtN6e",
+    "title": "Mr. Tambourine Man",
+    "artist": "Bob Dylan",
+    "decade": 1960,
+    "cover": "William Shatner",
+    "key": "cover-4tjAP9bmtZJ6HVIzmKtN6e"
+   },
+   {
+    "uri": "spotify:track:00rebvyorHbzb10mkBk2dJ",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "decade": 1970,
+    "cover": "William Shatner",
+    "key": "cover-00rebvyorHbzb10mkBk2dJ"
+   },
+   {
+    "uri": "spotify:track:3bR1SeCQph20BwVM8PhabZ",
+    "title": "Space Oddity",
+    "artist": "David Bowie",
+    "decade": 1960,
+    "cover": "William Shatner",
+    "key": "cover-3bR1SeCQph20BwVM8PhabZ"
+   },
+   {
+    "uri": "spotify:track:28cnXtME493VX9NOw9cIUh",
+    "title": "Hurt",
+    "artist": "Nine Inch Nails",
+    "decade": 1990,
+    "cover": "Johnny Cash",
+    "key": "cover-28cnXtME493VX9NOw9cIUh"
+   },
+   {
+    "uri": "spotify:track:5dcwiQFqn0mTcWewYIv7MV",
+    "title": "Personal Jesus",
+    "artist": "Depeche Mode",
+    "decade": 1980,
+    "cover": "Johnny Cash",
+    "key": "cover-5dcwiQFqn0mTcWewYIv7MV"
+   },
+   {
+    "uri": "spotify:track:5eReKc1D8ZQAg9kzQeHRdH",
+    "title": "One",
+    "artist": "U2",
+    "decade": 1990,
+    "cover": "Johnny Cash",
+    "key": "cover-5eReKc1D8ZQAg9kzQeHRdH"
+   },
+   {
+    "uri": "spotify:track:5l7KTwdgBLrx2PhFHnYoQ4",
+    "title": "Rusty Cage",
+    "artist": "Soundgarden",
+    "decade": 1990,
+    "cover": "Johnny Cash",
+    "key": "cover-5l7KTwdgBLrx2PhFHnYoQ4"
+   },
+   {
+    "uri": "spotify:track:3JOVTQ5h8HGFnDdp4VT3MP",
+    "title": "Mad World",
+    "artist": "Tears for Fears",
+    "decade": 1980,
+    "cover": "Gary Jules",
+    "key": "cover-3JOVTQ5h8HGFnDdp4VT3MP"
+   },
+   {
+    "uri": "spotify:track:1kWqRB6PHLM9QTfaXuHpIV",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "decade": 1990,
+    "cover": "Tori Amos",
+    "key": "cover-1kWqRB6PHLM9QTfaXuHpIV"
+   },
+   {
+    "uri": "spotify:track:3OKPXHqi1WDHs6ei0Ml2FX",
+    "title": "Gin and Juice",
+    "artist": "Snoop Dogg",
+    "decade": 1990,
+    "cover": "Richard Cheese",
+    "key": "cover-3OKPXHqi1WDHs6ei0Ml2FX"
+   },
+   {
+    "uri": "spotify:track:5zqwEr1PjwqskQ99PBVhCv",
+    "title": "Baby Got Back",
+    "artist": "Sir Mix-a-Lot",
+    "decade": 1990,
+    "cover": "Richard Cheese",
+    "key": "cover-5zqwEr1PjwqskQ99PBVhCv"
+   },
+   {
+    "uri": "spotify:track:4dDmm05kmDod3OhYc5727d",
+    "title": "Enter Sandman",
+    "artist": "Metallica",
+    "decade": 1990,
+    "cover": "Richard Cheese",
+    "key": "cover-4dDmm05kmDod3OhYc5727d"
+   },
+   {
+    "uri": "spotify:track:11KaeHKbhHdhZkfCNxKT9K",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "decade": 1990,
+    "cover": "Richard Cheese",
+    "key": "cover-11KaeHKbhHdhZkfCNxKT9K"
+   },
+   {
+    "uri": "spotify:track:43fzveMDqeK99a1HiPGr6L",
+    "title": "Welcome to the Jungle",
+    "artist": "Guns N' Roses",
+    "decade": 1980,
+    "cover": "Richard Cheese",
+    "key": "cover-43fzveMDqeK99a1HiPGr6L"
+   },
+   {
+    "uri": "spotify:track:2MYCt8cQZJaZE641mnguMu",
+    "title": "Chop Suey!",
+    "artist": "System of a Down",
+    "decade": 2000,
+    "cover": "Richard Cheese",
+    "key": "cover-2MYCt8cQZJaZE641mnguMu"
+   },
+   {
+    "uri": "spotify:track:2C4Iqp1U1uKM7S4MesTWyv",
+    "title": "Last Resort",
+    "artist": "Papa Roach",
+    "decade": 2000,
+    "cover": "Richard Cheese",
+    "key": "cover-2C4Iqp1U1uKM7S4MesTWyv"
+   },
+   {
+    "uri": "spotify:track:1CSpLDkXkskf2Tm4CZBGk0",
+    "title": "Creep",
+    "artist": "Radiohead",
+    "decade": 1990,
+    "cover": "Richard Cheese",
+    "key": "cover-1CSpLDkXkskf2Tm4CZBGk0"
+   },
+   {
+    "uri": "spotify:track:4Sf7FGBOONKer0FgPVZqgX",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "decade": 1970,
+    "cover": "Richard Cheese",
+    "key": "cover-4Sf7FGBOONKer0FgPVZqgX"
+   },
+   {
+    "uri": "spotify:track:1guC9OoNXPJciRd4VXYx2S",
+    "title": "Ice Ice Baby",
+    "artist": "Vanilla Ice",
+    "decade": 1990,
+    "cover": "Richard Cheese",
+    "key": "cover-1guC9OoNXPJciRd4VXYx2S"
+   },
+   {
+    "uri": "spotify:track:3HqqgWMNO3MKTmecieeKXN",
+    "title": "Highway to Hell",
+    "artist": "AC/DC",
+    "decade": 1970,
+    "cover": "Hayseed Dixie",
+    "key": "cover-3HqqgWMNO3MKTmecieeKXN"
+   },
+   {
+    "uri": "spotify:track:6A47NJaxzmClKFzdEJBmbs",
+    "title": "You Shook Me All Night Long",
+    "artist": "AC/DC",
+    "decade": 1980,
+    "cover": "Hayseed Dixie",
+    "key": "cover-6A47NJaxzmClKFzdEJBmbs"
+   },
+   {
+    "uri": "spotify:track:0l99sXHNtoeBDvBWHBlO9N",
+    "title": "Ace of Spades",
+    "artist": "Motörhead",
+    "decade": 1980,
+    "cover": "Hayseed Dixie",
+    "key": "cover-0l99sXHNtoeBDvBWHBlO9N"
+   },
+   {
+    "uri": "spotify:track:4lquTWf9HtEXiOO5WDpav3",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "decade": 1970,
+    "cover": "Hayseed Dixie",
+    "key": "cover-4lquTWf9HtEXiOO5WDpav3"
+   },
+   {
+    "uri": "spotify:track:4dySfjD2BNKTUszzM7geK8",
+    "title": "Walk This Way",
+    "artist": "Aerosmith",
+    "decade": 1970,
+    "cover": "Hayseed Dixie",
+    "key": "cover-4dySfjD2BNKTUszzM7geK8"
+   },
+   {
+    "uri": "spotify:track:6PXS6lahyh3yX7PQi2tq39",
+    "title": "Fat Bottomed Girls",
+    "artist": "Queen",
+    "decade": 1970,
+    "cover": "Hayseed Dixie",
+    "key": "cover-6PXS6lahyh3yX7PQi2tq39"
+   },
+   {
+    "uri": "spotify:track:55S4KGRS21xu2JjoAqQNPB",
+    "title": "Back in Black",
+    "artist": "AC/DC",
+    "decade": 1980,
+    "cover": "Hayseed Dixie",
+    "key": "cover-55S4KGRS21xu2JjoAqQNPB"
+   },
+   {
+    "uri": "spotify:track:3cFrw7T81wrG2fCaqSX16W",
+    "title": "War Pigs",
+    "artist": "Black Sabbath",
+    "decade": 1970,
+    "cover": "Hayseed Dixie",
+    "key": "cover-3cFrw7T81wrG2fCaqSX16W"
+   },
+   {
+    "uri": "spotify:track:6CsBx4mbCrtW2qo56oo2L3",
+    "title": "Holiday",
+    "artist": "Green Day",
+    "decade": 2000,
+    "cover": "Hayseed Dixie",
+    "key": "cover-6CsBx4mbCrtW2qo56oo2L3"
+   },
+   {
+    "uri": "spotify:track:6hNwHxN88yLiyJ6rlkmid7",
+    "title": "Hells Bells",
+    "artist": "AC/DC",
+    "decade": 1980,
+    "cover": "Hayseed Dixie",
+    "key": "cover-6hNwHxN88yLiyJ6rlkmid7"
+   },
+   {
+    "uri": "spotify:track:5yRA4lzcZqKLsn1qms4Eok",
+    "title": "Duelling Banjos",
+    "artist": "Arthur Smith",
+    "decade": 1950,
+    "cover": "Hayseed Dixie",
+    "key": "cover-5yRA4lzcZqKLsn1qms4Eok"
+   },
+   {
+    "uri": "spotify:track:1R0KGi5HpYB1qE0bXFVLv3",
+    "title": "Uptown Girl",
+    "artist": "Billy Joel",
+    "decade": 1980,
+    "cover": "Me First and the Gimme Gimmes",
+    "key": "cover-1R0KGi5HpYB1qE0bXFVLv3"
+   },
+   {
+    "uri": "spotify:track:7zrpVwaniWu8f5Tu64S3yU",
+    "title": "I Will Survive",
+    "artist": "Gloria Gaynor",
+    "decade": 1970,
+    "cover": "Me First and the Gimme Gimmes",
+    "key": "cover-7zrpVwaniWu8f5Tu64S3yU"
+   },
+   {
+    "uri": "spotify:track:6ALdFWIeMAd0BKUMBIuuxo",
+    "title": "Take Me Home, Country Roads",
+    "artist": "John Denver",
+    "decade": 1970,
+    "cover": "Me First and the Gimme Gimmes",
+    "key": "cover-6ALdFWIeMAd0BKUMBIuuxo"
+   },
+   {
+    "uri": "spotify:track:7DdX4Boxe1RjPrQYZl9J5P",
+    "title": "Leaving on a Jet Plane",
+    "artist": "John Denver",
+    "decade": 1960,
+    "cover": "Me First and the Gimme Gimmes",
+    "key": "cover-7DdX4Boxe1RjPrQYZl9J5P"
+   },
+   {
+    "uri": "spotify:track:5NK0rqxap75JkFIiENWPt6",
+    "title": "Sloop John B",
+    "artist": "The Beach Boys",
+    "decade": 1960,
+    "cover": "Me First and the Gimme Gimmes",
+    "key": "cover-5NK0rqxap75JkFIiENWPt6"
+   },
+   {
+    "uri": "spotify:track:21Zg9ZQijBP1hdNpSfnDBf",
+    "title": "Over the Rainbow",
+    "artist": "Judy Garland",
+    "decade": 1930,
+    "cover": "Me First and the Gimme Gimmes",
+    "key": "cover-21Zg9ZQijBP1hdNpSfnDBf"
+   },
+   {
+    "uri": "spotify:track:4ZfmNStUHFBynXukmM3XnK",
+    "title": "Hello",
+    "artist": "Adele",
+    "decade": 2010,
+    "cover": "Me First and the Gimme Gimmes",
+    "key": "cover-4ZfmNStUHFBynXukmM3XnK"
+   },
+   {
+    "uri": "spotify:track:73PzrTVxMl8kmoSvFYLpig",
+    "title": "Straight Up",
+    "artist": "Paula Abdul",
+    "decade": 1980,
+    "cover": "Me First and the Gimme Gimmes",
+    "key": "cover-73PzrTVxMl8kmoSvFYLpig"
+   },
+   {
+    "uri": "spotify:track:7a4fdnIEEwQpqrp39clRzK",
+    "title": "Love Will Tear Us Apart",
+    "artist": "Joy Division",
+    "decade": 1980,
+    "cover": "Nouvelle Vague",
+    "key": "cover-7a4fdnIEEwQpqrp39clRzK"
+   },
+   {
+    "uri": "spotify:track:3IpuysNI5h5YMzF4lpbPud",
+    "title": "Just Can't Get Enough",
+    "artist": "Depeche Mode",
+    "decade": 1980,
+    "cover": "Nouvelle Vague",
+    "key": "cover-3IpuysNI5h5YMzF4lpbPud"
+   },
+   {
+    "uri": "spotify:track:2OptMaxTSOBZQKMJz1Sxhj",
+    "title": "Dancing with Myself",
+    "artist": "Billy Idol",
+    "decade": 1980,
+    "cover": "Nouvelle Vague",
+    "key": "cover-2OptMaxTSOBZQKMJz1Sxhj"
+   },
+   {
+    "uri": "spotify:track:6NzgSWoRjKtEUwbhjTAOPr",
+    "title": "Teenage Kicks",
+    "artist": "The Undertones",
+    "decade": 1970,
+    "cover": "Nouvelle Vague",
+    "key": "cover-6NzgSWoRjKtEUwbhjTAOPr"
+   },
+   {
+    "uri": "spotify:track:3JaRjTNqNKiK8bWp3Dn7KB",
+    "title": "In a Manner of Speaking",
+    "artist": "Tuxedomoon",
+    "decade": 1980,
+    "cover": "Nouvelle Vague",
+    "key": "cover-3JaRjTNqNKiK8bWp3Dn7KB"
+   },
+   {
+    "uri": "spotify:track:1wLGaZpnYpcFggvtmCPWUh",
+    "title": "Making Plans for Nigel",
+    "artist": "XTC",
+    "decade": 1970,
+    "cover": "Nouvelle Vague",
+    "key": "cover-1wLGaZpnYpcFggvtmCPWUh"
+   },
+   {
+    "uri": "spotify:track:5xtIX0YfH9wqdmcWR6Ni4z",
+    "title": "Ever Fallen in Love",
+    "artist": "Buzzcocks",
+    "decade": 1970,
+    "cover": "Nouvelle Vague",
+    "key": "cover-5xtIX0YfH9wqdmcWR6Ni4z"
+   },
+   {
+    "uri": "spotify:track:2Aq7srwZxnsj6YjLsNmpOr",
+    "title": "Guns of Brixton",
+    "artist": "The Clash",
+    "decade": 1970,
+    "cover": "Nouvelle Vague",
+    "key": "cover-2Aq7srwZxnsj6YjLsNmpOr"
+   },
+   {
+    "uri": "spotify:track:41B5pgb2nOO4QYXAOaAQGm",
+    "title": "Smooth Criminal",
+    "artist": "Michael Jackson",
+    "decade": 1980,
+    "cover": "2CELLOS",
+    "key": "cover-41B5pgb2nOO4QYXAOaAQGm"
+   },
+   {
+    "uri": "spotify:track:1taz71WL8grTxW6JLiL1i8",
+    "title": "Thunderstruck",
+    "artist": "AC/DC",
+    "decade": 1990,
+    "cover": "2CELLOS",
+    "key": "cover-1taz71WL8grTxW6JLiL1i8"
+   },
+   {
+    "uri": "spotify:track:4Z2xCQI6meUPyK8dcHQVDh",
+    "title": "Welcome to the Jungle",
+    "artist": "Guns N' Roses",
+    "decade": 1980,
+    "cover": "2CELLOS",
+    "key": "cover-4Z2xCQI6meUPyK8dcHQVDh"
+   },
+   {
+    "uri": "spotify:track:1uC8D2peyTZAL8NjfnBj1D",
+    "title": "With or Without You",
+    "artist": "U2",
+    "decade": 1980,
+    "cover": "2CELLOS",
+    "key": "cover-1uC8D2peyTZAL8NjfnBj1D"
+   },
+   {
+    "uri": "spotify:track:04GYJU7q1Oww2i9784O9IP",
+    "title": "Highway to Hell",
+    "artist": "AC/DC",
+    "decade": 1970,
+    "cover": "2CELLOS",
+    "key": "cover-04GYJU7q1Oww2i9784O9IP"
+   },
+   {
+    "uri": "spotify:track:5XU9z3sS5wYpAvhSEiRL9Z",
+    "title": "Viva la Vida",
+    "artist": "Coldplay",
+    "decade": 2000,
+    "cover": "2CELLOS",
+    "key": "cover-5XU9z3sS5wYpAvhSEiRL9Z"
+   },
+   {
+    "uri": "spotify:track:18io85NO2aIhjppHGnBhtC",
+    "title": "Enter Sandman",
+    "artist": "Metallica",
+    "decade": 1990,
+    "cover": "Apocalyptica",
+    "key": "cover-18io85NO2aIhjppHGnBhtC"
+   },
+   {
+    "uri": "spotify:track:3uErbNGaNIPJkRlMrLxR9Z",
+    "title": "Nothing Else Matters",
+    "artist": "Metallica",
+    "decade": 1990,
+    "cover": "Apocalyptica",
+    "key": "cover-3uErbNGaNIPJkRlMrLxR9Z"
+   },
+   {
+    "uri": "spotify:track:1RpX78Q8l7kB1kaYohrsaK",
+    "title": "Seek & Destroy",
+    "artist": "Metallica",
+    "decade": 1980,
+    "cover": "Apocalyptica",
+    "key": "cover-1RpX78Q8l7kB1kaYohrsaK"
+   },
+   {
+    "uri": "spotify:track:3rNZ1KJXBSjW4BZqQIWJT6",
+    "title": "Boulevard of Broken Dreams",
+    "artist": "Green Day",
+    "decade": 2000,
+    "cover": "Gregorian",
+    "key": "cover-3rNZ1KJXBSjW4BZqQIWJT6"
+   },
+   {
+    "uri": "spotify:track:0xVZkSPXe9U9Ne3jL73S1t",
+    "title": "The Sound of Silence",
+    "artist": "Simon & Garfunkel",
+    "decade": 1960,
+    "cover": "Gregorian",
+    "key": "cover-0xVZkSPXe9U9Ne3jL73S1t"
+   },
+   {
+    "uri": "spotify:track:56qI1ZoTiBhxv2wCtsPqt0",
+    "title": "Losing My Religion",
+    "artist": "R.E.M.",
+    "decade": 1990,
+    "cover": "Gregorian",
+    "key": "cover-56qI1ZoTiBhxv2wCtsPqt0"
+   },
+   {
+    "uri": "spotify:track:5uXUQjsh5oxbyMLtDlDaYT",
+    "title": "Wish You Were Here",
+    "artist": "Pink Floyd",
+    "decade": 1970,
+    "cover": "Gregorian",
+    "key": "cover-5uXUQjsh5oxbyMLtDlDaYT"
+   },
+   {
+    "uri": "spotify:track:6SeLNWE3JEoIAWMXJTY4gn",
+    "title": "Tears in Heaven",
+    "artist": "Eric Clapton",
+    "decade": 1990,
+    "cover": "Gregorian",
+    "key": "cover-6SeLNWE3JEoIAWMXJTY4gn"
+   },
+   {
+    "uri": "spotify:track:1uk7QWtgwz5R5GHvlRviAg",
+    "title": "Toxic",
+    "artist": "Britney Spears",
+    "decade": 2000,
+    "cover": "Scary Pockets",
+    "key": "cover-1uk7QWtgwz5R5GHvlRviAg"
+   },
+   {
+    "uri": "spotify:track:1qxjyEmiKqgcukhqEawmqK",
+    "title": "Creep",
+    "artist": "Radiohead",
+    "decade": 1990,
+    "cover": "Scary Pockets",
+    "key": "cover-1qxjyEmiKqgcukhqEawmqK"
+   },
+   {
+    "uri": "spotify:track:6rIqBHpNg2xNDCwv7TduQt",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "decade": 1990,
+    "cover": "Scary Pockets",
+    "key": "cover-6rIqBHpNg2xNDCwv7TduQt"
+   },
+   {
+    "uri": "spotify:track:2Lv9mFjcIFPn8zyWF89EAe",
+    "title": "Seven Nation Army",
+    "artist": "The White Stripes",
+    "decade": 2000,
+    "cover": "Postmodern Jukebox",
+    "key": "cover-2Lv9mFjcIFPn8zyWF89EAe"
+   },
+   {
+    "uri": "spotify:track:5JEjPVeKxwGSBoFDQUD7ke",
+    "title": "Royals",
+    "artist": "Lorde",
+    "decade": 2010,
+    "cover": "Postmodern Jukebox",
+    "key": "cover-5JEjPVeKxwGSBoFDQUD7ke"
+   },
+   {
+    "uri": "spotify:track:3uTPss4Va6f6bdUGT6m3gj",
+    "title": "Umbrella",
+    "artist": "Rihanna",
+    "decade": 2000,
+    "cover": "Postmodern Jukebox",
+    "key": "cover-3uTPss4Va6f6bdUGT6m3gj"
+   },
+   {
+    "uri": "spotify:track:1ZOdi9wDArTTRmG0hjbGlZ",
+    "title": "Zombie",
+    "artist": "The Cranberries",
+    "decade": 1990,
+    "cover": "Postmodern Jukebox",
+    "key": "cover-1ZOdi9wDArTTRmG0hjbGlZ"
+   },
+   {
+    "uri": "spotify:track:10PjojnHeipKeQ04nrg9dq",
+    "title": "Toxic",
+    "artist": "Britney Spears",
+    "decade": 2000,
+    "cover": "Postmodern Jukebox",
+    "key": "cover-10PjojnHeipKeQ04nrg9dq"
+   },
+   {
+    "uri": "spotify:track:5xrHvVmSF3ui0EKI8FArv3",
+    "title": "Bad Romance",
+    "artist": "Lady Gaga",
+    "decade": 2000,
+    "cover": "Postmodern Jukebox",
+    "key": "cover-5xrHvVmSF3ui0EKI8FArv3"
+   },
+   {
+    "uri": "spotify:track:34OtxJIAJ7nCh8GQpV9kMd",
+    "title": "Somebody That I Used to Know",
+    "artist": "Gotye",
+    "decade": 2010,
+    "cover": "Postmodern Jukebox",
+    "key": "cover-34OtxJIAJ7nCh8GQpV9kMd"
+   },
+   {
+    "uri": "spotify:track:3wMJQ5qeN02ljNn3lRMVka",
+    "title": "Habits",
+    "artist": "Tove Lo",
+    "decade": 2010,
+    "cover": "Postmodern Jukebox",
+    "key": "cover-3wMJQ5qeN02ljNn3lRMVka"
+   },
+   {
+    "uri": "spotify:track:1jKr7VoqimS6gjYRDA9FHn",
+    "title": "Shake It Off",
+    "artist": "Taylor Swift",
+    "decade": 2010,
+    "cover": "Postmodern Jukebox",
+    "key": "cover-1jKr7VoqimS6gjYRDA9FHn"
+   },
+   {
+    "uri": "spotify:track:78OIsWux4xPkuZXMSnXmCF",
+    "title": "Mr. Brightside",
+    "artist": "The Killers",
+    "decade": 2000,
+    "cover": "Postmodern Jukebox",
+    "key": "cover-78OIsWux4xPkuZXMSnXmCF"
+   },
+   {
+    "uri": "spotify:track:5ejhCYlYodcbJQsHmImy6j",
+    "title": "Bad Guy",
+    "artist": "Billie Eilish",
+    "decade": 2010,
+    "cover": "Vitamin String Quartet",
+    "key": "cover-5ejhCYlYodcbJQsHmImy6j"
+   },
+   {
+    "uri": "spotify:track:798yplkzR8bh7WHVfX2mPn",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "decade": 1990,
+    "cover": "Vitamin String Quartet",
+    "key": "cover-798yplkzR8bh7WHVfX2mPn"
+   },
+   {
+    "uri": "spotify:track:2bGZCAldsExKooSRt1tmya",
+    "title": "Mr. Brightside",
+    "artist": "The Killers",
+    "decade": 2000,
+    "cover": "Vitamin String Quartet",
+    "key": "cover-2bGZCAldsExKooSRt1tmya"
+   },
+   {
+    "uri": "spotify:track:6fitWCL02TkTOHMgsoGLlX",
+    "title": "Thunderstruck",
+    "artist": "AC/DC",
+    "decade": 1990,
+    "cover": "Vitamin String Quartet",
+    "key": "cover-6fitWCL02TkTOHMgsoGLlX"
+   },
+   {
+    "uri": "spotify:track:2f1HZioXLj7GgxDtrnxbcJ",
+    "title": "Paint It Black",
+    "artist": "The Rolling Stones",
+    "decade": 1960,
+    "cover": "Vitamin String Quartet",
+    "key": "cover-2f1HZioXLj7GgxDtrnxbcJ"
+   },
+   {
+    "uri": "spotify:track:5x17OfFfF4UNy5XkRBZjWB",
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "decade": 2010,
+    "cover": "Vitamin String Quartet",
+    "key": "cover-5x17OfFfF4UNy5XkRBZjWB"
+   },
+   {
+    "uri": "spotify:track:1mwGe2d1rdX8RygOtNwdti",
+    "title": "Seven Nation Army",
+    "artist": "The White Stripes",
+    "decade": 2000,
+    "cover": "Vitamin String Quartet",
+    "key": "cover-1mwGe2d1rdX8RygOtNwdti"
+   },
+   {
+    "uri": "spotify:track:5UeolfhiE851ZnfkermHfV",
+    "title": "Uptown Funk",
+    "artist": "Mark Ronson",
+    "decade": 2010,
+    "cover": "Vitamin String Quartet",
+    "key": "cover-5UeolfhiE851ZnfkermHfV"
+   },
+   {
+    "uri": "spotify:track:6DRJNPDv2ewhs7a84ZmrNY",
+    "title": "Thriller",
+    "artist": "Michael Jackson",
+    "decade": 1980,
+    "cover": "Vitamin String Quartet",
+    "key": "cover-6DRJNPDv2ewhs7a84ZmrNY"
+   },
+   {
+    "uri": "spotify:track:6nIJht0WNHu8ZQFPupkSwl",
+    "title": "Creep",
+    "artist": "Radiohead",
+    "decade": 1990,
+    "cover": "Vitamin String Quartet",
+    "key": "cover-6nIJht0WNHu8ZQFPupkSwl"
+   },
+   {
+    "uri": "spotify:track:3tz9pqhUUEt3LbpXk29FPV",
+    "title": "Levitating",
+    "artist": "Dua Lipa",
+    "decade": 2020,
+    "cover": "Vitamin String Quartet",
+    "key": "cover-3tz9pqhUUEt3LbpXk29FPV"
+   },
+   {
+    "uri": "spotify:track:48d63BcgJbyRnnlitScglv",
+    "title": "Sweet Child O' Mine",
+    "artist": "Guns N' Roses",
+    "decade": 1980,
+    "cover": "Rockabye Baby!",
+    "key": "cover-48d63BcgJbyRnnlitScglv"
+   },
+   {
+    "uri": "spotify:track:70EfbsuMnC3S8uFcxZ6E71",
+    "title": "Enter Sandman",
+    "artist": "Metallica",
+    "decade": 1990,
+    "cover": "Rockabye Baby!",
+    "key": "cover-70EfbsuMnC3S8uFcxZ6E71"
+   },
+   {
+    "uri": "spotify:track:4SdTKkQPYOpo6UKLVHmfUu",
+    "title": "Stairway to Heaven",
+    "artist": "Led Zeppelin",
+    "decade": 1970,
+    "cover": "Rockabye Baby!",
+    "key": "cover-4SdTKkQPYOpo6UKLVHmfUu"
+   },
+   {
+    "uri": "spotify:track:24xHCRhGYuW6ZkeBYJFPEd",
+    "title": "Back in Black",
+    "artist": "AC/DC",
+    "decade": 1980,
+    "cover": "Rockabye Baby!",
+    "key": "cover-24xHCRhGYuW6ZkeBYJFPEd"
+   },
+   {
+    "uri": "spotify:track:0WVANCXVNakUjvkT6a9vJZ",
+    "title": "Hey Jude",
+    "artist": "The Beatles",
+    "decade": 1960,
+    "cover": "Rockabye Baby!",
+    "key": "cover-0WVANCXVNakUjvkT6a9vJZ"
+   },
+   {
+    "uri": "spotify:track:0v7V8WiBhaFfPzgwsATMim",
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "decade": 1980,
+    "cover": "Rockabye Baby!",
+    "key": "cover-0v7V8WiBhaFfPzgwsATMim"
+   },
+   {
+    "uri": "spotify:track:2y6T90g7QrHYmlxvgJjcSB",
+    "title": "Single Ladies",
+    "artist": "Beyoncé",
+    "decade": 2000,
+    "cover": "Rockabye Baby!",
+    "key": "cover-2y6T90g7QrHYmlxvgJjcSB"
+   },
+   {
+    "uri": "spotify:track:0i5JTNZhTQ8KXMZnuB6vEQ",
+    "title": "Shake It Off",
+    "artist": "Taylor Swift",
+    "decade": 2010,
+    "cover": "Rockabye Baby!",
+    "key": "cover-0i5JTNZhTQ8KXMZnuB6vEQ"
+   },
+   {
+    "uri": "spotify:track:47q6ap198ZTVlsE6iqry9P",
+    "title": "Paranoid Android",
+    "artist": "Radiohead",
+    "decade": 1990,
+    "cover": "Rockabye Baby!",
+    "key": "cover-47q6ap198ZTVlsE6iqry9P"
+   },
+   {
+    "uri": "spotify:track:5xTtX3g7Q5Qufz8Ck74Ccp",
+    "title": "Seven Nation Army",
+    "artist": "The White Stripes",
+    "decade": 2000,
+    "cover": "Rockabye Baby!",
+    "key": "cover-5xTtX3g7Q5Qufz8Ck74Ccp"
+   },
+   {
+    "uri": "spotify:track:2x8W6NrzU3rEF1hEcviQGY",
+    "title": "Thunderstruck",
+    "artist": "AC/DC",
+    "decade": 1990,
+    "cover": "Rockabye Baby!",
+    "key": "cover-2x8W6NrzU3rEF1hEcviQGY"
+   },
+   {
+    "uri": "spotify:track:1wpyVNJcutD5uYyjDreWaW",
+    "title": "Let It Go",
+    "artist": "Idina Menzel",
+    "decade": 2010,
+    "cover": "The Piano Guys",
+    "key": "cover-1wpyVNJcutD5uYyjDreWaW"
+   },
+   {
+    "uri": "spotify:track:78sadk681kINGMrxXw1iDl",
+    "title": "What Makes You Beautiful",
+    "artist": "One Direction",
+    "decade": 2010,
+    "cover": "The Piano Guys",
+    "key": "cover-78sadk681kINGMrxXw1iDl"
+   },
+   {
+    "uri": "spotify:track:4lAZaMGhx9Di03Vz9tfNzy",
+    "title": "Titanium",
+    "artist": "David Guetta",
+    "decade": 2010,
+    "cover": "The Piano Guys",
+    "key": "cover-4lAZaMGhx9Di03Vz9tfNzy"
+   },
+   {
+    "uri": "spotify:track:1hCXZT2pM2omXTmTGDGZdu",
+    "title": "Black Dog",
+    "artist": "Led Zeppelin",
+    "decade": 1970,
+    "cover": "Dread Zeppelin",
+    "key": "cover-1hCXZT2pM2omXTmTGDGZdu"
+   },
+   {
+    "uri": "spotify:track:0z1Muig8DqWxoJVBbMEISL",
+    "title": "Stairway to Heaven",
+    "artist": "Led Zeppelin",
+    "decade": 1970,
+    "cover": "Dread Zeppelin",
+    "key": "cover-0z1Muig8DqWxoJVBbMEISL"
+   },
+   {
+    "uri": "spotify:track:5GpPnZgfycTTzBksvGQsas",
+    "title": "Immigrant Song",
+    "artist": "Led Zeppelin",
+    "decade": 1970,
+    "cover": "Dread Zeppelin",
+    "key": "cover-5GpPnZgfycTTzBksvGQsas"
+   },
+   {
+    "uri": "spotify:track:3ZPKocroJIcnHGcnJVlLKD",
+    "title": "Africa",
+    "artist": "Toto",
+    "decade": 1980,
+    "cover": "Weezer",
+    "key": "cover-3ZPKocroJIcnHGcnJVlLKD"
+   },
+   {
+    "uri": "spotify:track:1ZB2qWsheGabSEYvBYxjKn",
+    "title": "Take On Me",
+    "artist": "a-ha",
+    "decade": 1980,
+    "cover": "Weezer",
+    "key": "cover-1ZB2qWsheGabSEYvBYxjKn"
+   },
+   {
+    "uri": "spotify:track:3gEoKDn0uhb9qqLwC16tly",
+    "title": "Everybody Wants to Rule the World",
+    "artist": "Tears for Fears",
+    "decade": 1980,
+    "cover": "Weezer",
+    "key": "cover-3gEoKDn0uhb9qqLwC16tly"
+   },
+   {
+    "uri": "spotify:track:48ilT9DmEuiky8QlCn3NWZ",
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "decade": 1980,
+    "cover": "Weezer",
+    "key": "cover-48ilT9DmEuiky8QlCn3NWZ"
+   },
+   {
+    "uri": "spotify:track:3wQxUfquHLpgHoU6fo8Z50",
+    "title": "No Scrubs",
+    "artist": "TLC",
+    "decade": 1990,
+    "cover": "Weezer",
+    "key": "cover-3wQxUfquHLpgHoU6fo8Z50"
+   },
+   {
+    "uri": "spotify:track:3n8bWAjDqrAscPTHoCVY3U",
+    "title": "Paranoid",
+    "artist": "Black Sabbath",
+    "decade": 1970,
+    "cover": "Weezer",
+    "key": "cover-3n8bWAjDqrAscPTHoCVY3U"
+   },
+   {
+    "uri": "spotify:track:4ClGNWLK9vZMBtO0CpnyOE",
+    "title": "Land of Confusion",
+    "artist": "Genesis",
+    "decade": 1980,
+    "cover": "Disturbed",
+    "key": "cover-4ClGNWLK9vZMBtO0CpnyOE"
+   },
+   {
+    "uri": "spotify:track:2302lUwfZ4S4dVyPOCDFnQ",
+    "title": "Sweet Dreams",
+    "artist": "Eurythmics",
+    "decade": 1980,
+    "cover": "Marilyn Manson",
+    "key": "cover-2302lUwfZ4S4dVyPOCDFnQ"
+   },
+   {
+    "uri": "spotify:track:0ZeKQudydO2uQJpfr6gNC8",
+    "title": "Tainted Love",
+    "artist": "Soft Cell",
+    "decade": 1980,
+    "cover": "Marilyn Manson",
+    "key": "cover-0ZeKQudydO2uQJpfr6gNC8"
+   },
+   {
+    "uri": "spotify:track:4kBVOtBs3YunWqXO7yD2Di",
+    "title": "Smooth Criminal",
+    "artist": "Michael Jackson",
+    "decade": 1980,
+    "cover": "Alien Ant Farm",
+    "key": "cover-4kBVOtBs3YunWqXO7yD2Di"
+   },
+   {
+    "uri": "spotify:track:1MTQHCpraD4S8g5PAFKzoj",
+    "title": "Behind Blue Eyes",
+    "artist": "The Who",
+    "decade": 1970,
+    "cover": "Limp Bizkit",
+    "key": "cover-1MTQHCpraD4S8g5PAFKzoj"
+   },
+   {
+    "uri": "spotify:track:5MYsvAONqcsIVOwu2HTQ3p",
+    "title": "Faith",
+    "artist": "George Michael",
+    "decade": 1980,
+    "cover": "Limp Bizkit",
+    "key": "cover-5MYsvAONqcsIVOwu2HTQ3p"
+   },
+   {
+    "uri": "spotify:track:5267gVdYWrLoz6ClOhlqmE",
+    "title": "Blue Monday",
+    "artist": "New Order",
+    "decade": 1980,
+    "cover": "Orgy",
+    "key": "cover-5267gVdYWrLoz6ClOhlqmE"
+   },
+   {
+    "uri": "spotify:track:5gzKmq8ftOatavuXvZneBj",
+    "title": "Hush",
+    "artist": "Joe South",
+    "decade": 1960,
+    "cover": "Gotthard",
+    "key": "cover-5gzKmq8ftOatavuXvZneBj"
+   },
+   {
+    "uri": "spotify:track:06wKZYu5dpve2WRS5O34MI",
+    "title": "Oops!... I Did It Again",
+    "artist": "Britney Spears",
+    "decade": 2000,
+    "cover": "Children of Bodom",
+    "key": "cover-06wKZYu5dpve2WRS5O34MI"
+   },
+   {
+    "uri": "spotify:track:3E3ae6xa1tH30RKCf87LYy",
+    "title": "Antisocial",
+    "artist": "Trust",
+    "decade": 1980,
+    "cover": "Children of Bodom",
+    "key": "cover-3E3ae6xa1tH30RKCf87LYy"
+   },
+   {
+    "uri": "spotify:track:4sMofpzAi9chZZn81wZt50",
+    "title": "Livin' on a Prayer",
+    "artist": "Bon Jovi",
+    "decade": 1980,
+    "cover": "Hayseed Dixie",
+    "key": "cover-4sMofpzAi9chZZn81wZt50"
+   },
+   {
+    "uri": "spotify:track:2u6tcAMXn4IFMiJjrBfbCM",
+    "title": "Stayin' Alive",
+    "artist": "Bee Gees",
+    "decade": 1970,
+    "cover": "Tiny Tim",
+    "key": "cover-2u6tcAMXn4IFMiJjrBfbCM"
+   },
+   {
+    "uri": "spotify:track:6RoModa3txoHpxBtJMwnv2",
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "decade": 1990,
+    "cover": "The Bad Plus",
+    "key": "cover-6RoModa3txoHpxBtJMwnv2"
+   },
+   {
+    "uri": "spotify:track:0fjIQRrBe0cIhdF8I7dpJf",
+    "title": "Iron Man",
+    "artist": "Black Sabbath",
+    "decade": 1970,
+    "cover": "The Bad Plus",
+    "key": "cover-0fjIQRrBe0cIhdF8I7dpJf"
+   },
+   {
+    "uri": "spotify:track:3ZmybbrZ7e9eaksKNC24M4",
+    "title": "I Will Survive",
+    "artist": "Gloria Gaynor",
+    "decade": 1970,
+    "cover": "Hermes House Band",
+    "key": "cover-3ZmybbrZ7e9eaksKNC24M4"
+   },
+   {
+    "uri": "spotify:track:52Y0F8dNBFeF9ZXHG25eUE",
+    "title": "Country Roads",
+    "artist": "John Denver",
+    "decade": 1970,
+    "cover": "Hermes House Band",
+    "key": "cover-52Y0F8dNBFeF9ZXHG25eUE"
+   },
+   {
+    "uri": "spotify:track:5G9XndWwBVWO7QL16m17Rm",
+    "title": "Live Is Life",
+    "artist": "Opus",
+    "decade": 1980,
+    "cover": "Hermes House Band",
+    "key": "cover-5G9XndWwBVWO7QL16m17Rm"
+   },
+   {
+    "uri": "spotify:track:6cgAju0PrlW9PQAKNcgmYs",
+    "title": "Hallelujah",
+    "artist": "Leonard Cohen",
+    "decade": 1980,
+    "cover": "Gregorian",
+    "key": "cover-6cgAju0PrlW9PQAKNcgmYs"
+   },
+   {
+    "uri": "spotify:track:30kYUXlXLbGJc6DW0DVFsH",
+    "title": "Nothing Else Matters",
+    "artist": "Metallica",
+    "decade": 1990,
+    "cover": "Gregorian",
+    "key": "cover-30kYUXlXLbGJc6DW0DVFsH"
+   },
+   {
+    "uri": "spotify:track:6vE6PHrcJLe4zBqqPc3a9L",
+    "title": "Viva la Vida",
+    "artist": "Coldplay",
+    "decade": 2000,
+    "cover": "Gregorian",
+    "key": "cover-6vE6PHrcJLe4zBqqPc3a9L"
+   },
+   {
+    "uri": "spotify:track:0lrkMvRttmoXjMNS8YONvj",
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "decade": 1970,
+    "cover": "Pentatonix",
+    "key": "cover-0lrkMvRttmoXjMNS8YONvj"
+   },
+   {
+    "uri": "spotify:track:550rQQCGkrTzvp4SfpOPzx",
+    "title": "Hallelujah",
+    "artist": "Leonard Cohen",
+    "decade": 1980,
+    "cover": "Pentatonix",
+    "key": "cover-550rQQCGkrTzvp4SfpOPzx"
    }
   ],
   "sjangre": [
@@ -4051,6 +7647,134 @@
     "key": "techno-Paul van Dyk-For an Angel"
    },
    {
+    "uri": "spotify:track:0MyY4WcN7DIfbSmp5yej5z",
+    "genre": "techno",
+    "title": "Da Funk",
+    "artist": "Daft Punk",
+    "answer": "Da Funk – Daft Punk",
+    "key": "techno-Daft Punk-Da Funk"
+   },
+   {
+    "uri": "spotify:track:37m2khXl5lnBzicq1mGoZG",
+    "genre": "techno",
+    "title": "Out of Space",
+    "artist": "The Prodigy",
+    "answer": "Out of Space – The Prodigy",
+    "key": "techno-The Prodigy-Out of Space"
+   },
+   {
+    "uri": "spotify:track:7kXmJwrZGIhDaLT9sNo3ut",
+    "genre": "techno",
+    "title": "Hey Boy Hey Girl",
+    "artist": "The Chemical Brothers",
+    "answer": "Hey Boy Hey Girl – The Chemical Brothers",
+    "key": "techno-The Chemical Brothers-Hey Boy Hey Girl"
+   },
+   {
+    "uri": "spotify:track:1FS21kclHQ2vVi3U1ZxETc",
+    "genre": "techno",
+    "title": "Praise You",
+    "artist": "Fatboy Slim",
+    "answer": "Praise You – Fatboy Slim",
+    "key": "techno-Fatboy Slim-Praise You"
+   },
+   {
+    "uri": "spotify:track:3cJh89D0za2SW705fNBo3b",
+    "genre": "techno",
+    "title": "Where's Your Head At",
+    "artist": "Basement Jaxx",
+    "answer": "Where's Your Head At – Basement Jaxx",
+    "key": "techno-Basement Jaxx-Where's Your Head At"
+   },
+   {
+    "uri": "spotify:track:6EXi6ZqTITKGtVBKqbphjL",
+    "genre": "techno",
+    "title": "Porcelain",
+    "artist": "Moby",
+    "answer": "Porcelain – Moby",
+    "key": "techno-Moby-Porcelain"
+   },
+   {
+    "uri": "spotify:track:0NNCkIadCP6VnV7LeGL1zx",
+    "genre": "techno",
+    "title": "Natural Blues",
+    "artist": "Moby",
+    "answer": "Natural Blues – Moby",
+    "key": "techno-Moby-Natural Blues"
+   },
+   {
+    "uri": "spotify:track:49X0LAl6faAusYq02PRAY6",
+    "genre": "techno",
+    "title": "Lady (Hear Me Tonight)",
+    "artist": "Modjo",
+    "answer": "Lady (Hear Me Tonight) – Modjo",
+    "key": "techno-Modjo-Lady (Hear Me Tonight)"
+   },
+   {
+    "uri": "spotify:track:7BpyfQEmvi0sUmOq29plEE",
+    "genre": "techno",
+    "title": "You Don't Know Me",
+    "artist": "Armand Van Helden",
+    "answer": "You Don't Know Me – Armand Van Helden",
+    "key": "techno-Armand Van Helden-You Don't Know Me"
+   },
+   {
+    "uri": "spotify:track:0F2BxpbxH8Yc3pLub48hrb",
+    "genre": "techno",
+    "title": "Pjanoo",
+    "artist": "Eric Prydz",
+    "answer": "Pjanoo – Eric Prydz",
+    "key": "techno-Eric Prydz-Pjanoo"
+   },
+   {
+    "uri": "spotify:track:4ua0IepBEISCWwF8dTJvcU",
+    "genre": "techno",
+    "title": "Ghosts 'n' Stuff",
+    "artist": "deadmau5",
+    "answer": "Ghosts 'n' Stuff – deadmau5",
+    "key": "techno-deadmau5-Ghosts 'n' Stuff"
+   },
+   {
+    "uri": "spotify:track:6VRhkROS2SZHGlp0pxndbJ",
+    "genre": "techno",
+    "title": "Bangarang",
+    "artist": "Skrillex",
+    "answer": "Bangarang – Skrillex",
+    "key": "techno-Skrillex-Bangarang"
+   },
+   {
+    "uri": "spotify:track:1NHd4UVxT5d5EGYzlDq17T",
+    "genre": "techno",
+    "title": "Inspector Norse",
+    "artist": "Todd Terje",
+    "answer": "Inspector Norse – Todd Terje",
+    "key": "techno-Todd Terje-Inspector Norse"
+   },
+   {
+    "uri": "spotify:track:2XwqNJ0IynowN5SEk3A6wP",
+    "genre": "techno",
+    "title": "I Feel Space",
+    "artist": "Lindstrøm",
+    "answer": "I Feel Space – Lindstrøm",
+    "key": "techno-Lindstrøm-I Feel Space"
+   },
+   {
+    "uri": "spotify:track:6EUs3FH5StArwbc07i3OYG",
+    "genre": "techno",
+    "title": "Poor Leno",
+    "artist": "Röyksopp",
+    "answer": "Poor Leno – Röyksopp",
+    "key": "techno-Röyksopp-Poor Leno"
+   },
+   {
+    "uri": "spotify:track:1ULtmkZQia2op5KeeNHCCs",
+    "genre": "techno",
+    "title": "One",
+    "artist": "Swedish House Mafia",
+    "answer": "One – Swedish House Mafia",
+    "key": "techno-Swedish House Mafia-One"
+   },
+   {
     "uri": "spotify:track:2MuWTIM3b0YEAskbeeFE1i",
     "genre": "metal",
     "title": "Master of Puppets",
@@ -4275,6 +7999,102 @@
     "key": "metal-Dimmu Borgir-Mourning Palace"
    },
    {
+    "uri": "spotify:track:3DwQ7AH3xGD9h65ezslm6q",
+    "genre": "metal",
+    "title": "Enter Sandman",
+    "artist": "Metallica",
+    "answer": "Enter Sandman – Metallica",
+    "key": "metal-Metallica-Enter Sandman"
+   },
+   {
+    "uri": "spotify:track:02xhLoVqpGmOqvolgrwM8w",
+    "genre": "metal",
+    "title": "One",
+    "artist": "Metallica",
+    "answer": "One – Metallica",
+    "key": "metal-Metallica-One"
+   },
+   {
+    "uri": "spotify:track:4Zc7TCHzuNwL0AFBlyLdyr",
+    "genre": "metal",
+    "title": "Run to the Hills",
+    "artist": "Iron Maiden",
+    "answer": "Run to the Hills – Iron Maiden",
+    "key": "metal-Iron Maiden-Run to the Hills"
+   },
+   {
+    "uri": "spotify:track:3nlGByvetDcS1uomAoiBmy",
+    "genre": "metal",
+    "title": "The Number of the Beast",
+    "artist": "Iron Maiden",
+    "answer": "The Number of the Beast – Iron Maiden",
+    "key": "metal-Iron Maiden-The Number of the Beast"
+   },
+   {
+    "uri": "spotify:track:5awDvzxWfd53SSrsRZ8pXO",
+    "genre": "metal",
+    "title": "Du hast",
+    "artist": "Rammstein",
+    "answer": "Du hast – Rammstein",
+    "key": "metal-Rammstein-Du hast"
+   },
+   {
+    "uri": "spotify:track:0xrkyEMkG4dVa5OMLQZOX8",
+    "genre": "metal",
+    "title": "Engel",
+    "artist": "Rammstein",
+    "answer": "Engel – Rammstein",
+    "key": "metal-Rammstein-Engel"
+   },
+   {
+    "uri": "spotify:track:3RAFcUBrCNaboRXoP3S5t1",
+    "genre": "metal",
+    "title": "Psychosocial",
+    "artist": "Slipknot",
+    "answer": "Psychosocial – Slipknot",
+    "key": "metal-Slipknot-Psychosocial"
+   },
+   {
+    "uri": "spotify:track:6W21LNLz9Sw7sUSNWMSHRu",
+    "genre": "metal",
+    "title": "Freak on a Leash",
+    "artist": "Korn",
+    "answer": "Freak on a Leash – Korn",
+    "key": "metal-Korn-Freak on a Leash"
+   },
+   {
+    "uri": "spotify:track:5anCkDvJ17aznvK5TED5uo",
+    "genre": "metal",
+    "title": "Hail to the King",
+    "artist": "Avenged Sevenfold",
+    "answer": "Hail to the King – Avenged Sevenfold",
+    "key": "metal-Avenged Sevenfold-Hail to the King"
+   },
+   {
+    "uri": "spotify:track:6TYQRlRci6AkVrN9a5C7ne",
+    "genre": "metal",
+    "title": "War Pigs",
+    "artist": "Black Sabbath",
+    "answer": "War Pigs – Black Sabbath",
+    "key": "metal-Black Sabbath-War Pigs"
+   },
+   {
+    "uri": "spotify:track:0bM9c5A7CterSOEssmWqAa",
+    "genre": "metal",
+    "title": "Holy Wars... The Punishment Due",
+    "artist": "Megadeth",
+    "answer": "Holy Wars... The Punishment Due – Megadeth",
+    "key": "metal-Megadeth-Holy Wars... The Punishment Due"
+   },
+   {
+    "uri": "spotify:track:4XvvR8F6qOcnzgChO1uTIO",
+    "genre": "metal",
+    "title": "Overkill",
+    "artist": "Motörhead",
+    "answer": "Overkill – Motörhead",
+    "key": "metal-Motörhead-Overkill"
+   },
+   {
     "uri": "spotify:track:6RUCEjG3CnZ5yaGu9vlZnr",
     "genre": "svenskvise",
     "title": "Calle Schewens vals",
@@ -4435,12 +8255,84 @@
     "key": "svenskvise-Håkan Hellström-Känn ingen sorg för mig Göteborg"
    },
    {
+    "uri": "spotify:track:3DO1CjPc4a1BRkeN8XEj90",
+    "genre": "svenskvise",
+    "title": "Flickan i Havanna",
+    "artist": "Evert Taube",
+    "answer": "Flickan i Havanna – Evert Taube",
+    "key": "svenskvise-Evert Taube-Flickan i Havanna"
+   },
+   {
+    "uri": "spotify:track:1JjNmRRrMIXErdegnbyHwF",
+    "genre": "svenskvise",
+    "title": "Brevet från Lillan",
+    "artist": "Evert Taube",
+    "answer": "Brevet från Lillan – Evert Taube",
+    "key": "svenskvise-Evert Taube-Brevet från Lillan"
+   },
+   {
+    "uri": "spotify:track:71VVctT9iyF3nOVLocoCeM",
+    "genre": "svenskvise",
+    "title": "Far, jag kan inte få upp min kokosnöt",
+    "artist": "Povel Ramel",
+    "answer": "Far, jag kan inte få upp min kokosnöt – Povel Ramel",
+    "key": "svenskvise-Povel Ramel-Far, jag kan inte få upp min kokosnöt"
+   },
+   {
+    "uri": "spotify:track:6QoY0CUroaJbe8fpGvTezE",
+    "genre": "svenskvise",
+    "title": "Sträck ut din hand",
+    "artist": "Lasse Berghagen",
+    "answer": "Sträck ut din hand – Lasse Berghagen",
+    "key": "svenskvise-Lasse Berghagen-Sträck ut din hand"
+   },
+   {
+    "uri": "spotify:track:1iOCbl30nha2zr676QCioo",
+    "genre": "svenskvise",
+    "title": "Sång till friheten",
+    "artist": "Björn Afzelius",
+    "answer": "Sång till friheten – Björn Afzelius",
+    "key": "svenskvise-Björn Afzelius-Sång till friheten"
+   },
+   {
+    "uri": "spotify:track:10AwlsmVEASSiWORkKcgRo",
+    "genre": "svenskvise",
+    "title": "Satellit",
+    "artist": "Ted Gärdestad",
+    "answer": "Satellit – Ted Gärdestad",
+    "key": "svenskvise-Ted Gärdestad-Satellit"
+   },
+   {
+    "uri": "spotify:track:7vDkBaEHmI7LQi0Zw4RKHy",
+    "genre": "svenskvise",
+    "title": "Barn av vår tid",
+    "artist": "Nationalteatern",
+    "answer": "Barn av vår tid – Nationalteatern",
+    "key": "svenskvise-Nationalteatern-Barn av vår tid"
+   },
+   {
+    "uri": "spotify:track:4GgAm1IIj5mIUsA8ucKA0k",
+    "genre": "svenskvise",
+    "title": "Änglahund",
+    "artist": "Hasse Andersson",
+    "answer": "Änglahund – Hasse Andersson",
+    "key": "svenskvise-Hasse Andersson-Änglahund"
+   },
+   {
     "uri": "spotify:track:0F2Flilq8O8RcUSUlKxzFO",
     "genre": "norskvise",
     "title": "Du skal få en dag i mårå",
     "artist": "Alf Prøysen",
     "answer": "Du skal få en dag i mårå – Alf Prøysen",
     "key": "norskvise-Alf Prøysen-Du skal få en dag i mårå"
+   },
+   {
+    "uri": "spotify:track:6ABAxDuJ7pbx9sQPLwjpsx",
+    "genre": "norskvise",
+    "title": "Julekveldsvise",
+    "artist": "Alf Prøysen",
+    "answer": "Julekveldsvise – Alf Prøysen",
+    "key": "norskvise-Alf Prøysen-Julekveldsvise"
    },
    {
     "uri": "spotify:track:30hvSxtjh2uRqW1hbCWH50",
@@ -4491,6 +8383,30 @@
     "key": "norskvise-Øystein Sunde-Kjekt å ha"
    },
    {
+    "uri": "spotify:track:683wxAUVGyIup6U35qucGJ",
+    "genre": "norskvise",
+    "title": "Smi mens liket er varmt",
+    "artist": "Øystein Sunde",
+    "answer": "Smi mens liket er varmt – Øystein Sunde",
+    "key": "norskvise-Øystein Sunde-Smi mens liket er varmt"
+   },
+   {
+    "uri": "spotify:track:190sT8XeXp0nCrjT97I8Tu",
+    "genre": "norskvise",
+    "title": "Hest er best som pålegg",
+    "artist": "Øystein Sunde",
+    "answer": "Hest er best som pålegg – Øystein Sunde",
+    "key": "norskvise-Øystein Sunde-Hest er best som pålegg"
+   },
+   {
+    "uri": "spotify:track:3jrNs5jHZ1vkwf7VsnUMZr",
+    "genre": "norskvise",
+    "title": "En natt forbi",
+    "artist": "Jan Eggum",
+    "answer": "En natt forbi – Jan Eggum",
+    "key": "norskvise-Jan Eggum-En natt forbi"
+   },
+   {
     "uri": "spotify:track:5r6BaTfb8fODI4he90GFhr",
     "genre": "norskvise",
     "title": "Aldri i livet",
@@ -4523,12 +8439,28 @@
     "key": "norskvise-Odd Børretzen-Noen ganger er det all right"
    },
    {
+    "uri": "spotify:track:34OsKR8YdiZol46Ny1bjjA",
+    "genre": "norskvise",
+    "title": "Tir n'a Noir",
+    "artist": "Vamp",
+    "answer": "Tir n'a Noir – Vamp",
+    "key": "norskvise-Vamp-Tir n'a Noir"
+   },
+   {
     "uri": "spotify:track:4CCjIfU7sTBuBvVp81pddO",
     "genre": "norskvise",
     "title": "Lys og varme",
     "artist": "Åge Aleksandersen",
     "answer": "Lys og varme – Åge Aleksandersen",
     "key": "norskvise-Åge Aleksandersen-Lys og varme"
+   },
+   {
+    "uri": "spotify:track:4KMhXVgm2wwQrcnvVaGObf",
+    "genre": "norskvise",
+    "title": "Blues for Pyttsan Jespersens pårørende",
+    "artist": "Ole Paus",
+    "answer": "Blues for Pyttsan Jespersens pårørende – Ole Paus",
+    "key": "norskvise-Ole Paus-Blues for Pyttsan Jespersens pårørende"
    },
    {
     "uri": "spotify:track:4EtXjwdVdnv4v2glKQBloT",
@@ -4553,6 +8485,86 @@
     "artist": "Jonas Fjeld",
     "answer": "Engler i sneen – Jonas Fjeld",
     "key": "norskvise-Jonas Fjeld-Engler i sneen"
+   },
+   {
+    "uri": "spotify:track:3mpNbDdbj3SPSnxVYMX09w",
+    "genre": "norskvise",
+    "title": "Teddybjørnens vise",
+    "artist": "Alf Prøysen",
+    "answer": "Teddybjørnens vise – Alf Prøysen",
+    "key": "norskvise-Alf Prøysen-Teddybjørnens vise"
+   },
+   {
+    "uri": "spotify:track:0ePlb7RCu9FjLwgNzC6BsX",
+    "genre": "norskvise",
+    "title": "Steinrøysa",
+    "artist": "Alf Prøysen",
+    "answer": "Steinrøysa – Alf Prøysen",
+    "key": "norskvise-Alf Prøysen-Steinrøysa"
+   },
+   {
+    "uri": "spotify:track:66E5YYrrem8vwftZJDvznB",
+    "genre": "norskvise",
+    "title": "Det året det var så bratt",
+    "artist": "Øystein Sunde",
+    "answer": "Det året det var så bratt – Øystein Sunde",
+    "key": "norskvise-Øystein Sunde-Det året det var så bratt"
+   },
+   {
+    "uri": "spotify:track:6NbnOG4Z4LBRluouuAupKY",
+    "genre": "norskvise",
+    "title": "Månemannen",
+    "artist": "Vamp",
+    "answer": "Månemannen – Vamp",
+    "key": "norskvise-Vamp-Månemannen"
+   },
+   {
+    "uri": "spotify:track:6DbBPsgykfhea7fRzluWIk",
+    "genre": "norskvise",
+    "title": "Fire pils og en pizza",
+    "artist": "Åge Aleksandersen",
+    "answer": "Fire pils og en pizza – Åge Aleksandersen",
+    "key": "norskvise-Åge Aleksandersen-Fire pils og en pizza"
+   },
+   {
+    "uri": "spotify:track:56C8jz11WNH1PM677aq6ez",
+    "genre": "norskvise",
+    "title": "Levva livet",
+    "artist": "Åge Aleksandersen",
+    "answer": "Levva livet – Åge Aleksandersen",
+    "key": "norskvise-Åge Aleksandersen-Levva livet"
+   },
+   {
+    "uri": "spotify:track:5mSNrveaNNWJaObcj9goOi",
+    "genre": "norskvise",
+    "title": "Eg ser",
+    "artist": "Bjørn Eidsvåg",
+    "answer": "Eg ser – Bjørn Eidsvåg",
+    "key": "norskvise-Bjørn Eidsvåg-Eg ser"
+   },
+   {
+    "uri": "spotify:track:73uN6LhbZGvHT7cCOjH2wJ",
+    "genre": "norskvise",
+    "title": "Floden",
+    "artist": "Bjørn Eidsvåg",
+    "answer": "Floden – Bjørn Eidsvåg",
+    "key": "norskvise-Bjørn Eidsvåg-Floden"
+   },
+   {
+    "uri": "spotify:track:4OMzxbuhvIBEwEXvn5qakH",
+    "genre": "norskvise",
+    "title": "Kveldssong for deg og meg",
+    "artist": "Odd Nordstoga",
+    "answer": "Kveldssong for deg og meg – Odd Nordstoga",
+    "key": "norskvise-Odd Nordstoga-Kveldssong for deg og meg"
+   },
+   {
+    "uri": "spotify:track:2AvnsjH0TebAOT8HH9Zx9r",
+    "genre": "norskvise",
+    "title": "Kardemommesangen",
+    "artist": "Thorbjørn Egner",
+    "answer": "Kardemommesangen – Thorbjørn Egner",
+    "key": "norskvise-Thorbjørn Egner-Kardemommesangen"
    },
    {
     "uri": "spotify:track:6K9cjIloubdwJxwxrDcETI",
@@ -4697,6 +8709,62 @@
     "artist": "Thin Lizzy",
     "answer": "Whiskey in the Jar – Thin Lizzy",
     "key": "irsk-Thin Lizzy-Whiskey in the Jar"
+   },
+   {
+    "uri": "spotify:track:3eLJLZn6bkE6il9x5pS07g",
+    "genre": "irsk",
+    "title": "Black Velvet Band",
+    "artist": "The Dubliners",
+    "answer": "Black Velvet Band – The Dubliners",
+    "key": "irsk-The Dubliners-Black Velvet Band"
+   },
+   {
+    "uri": "spotify:track:32soEc9h0wDy1BEjV5egeh",
+    "genre": "irsk",
+    "title": "A Pair of Brown Eyes",
+    "artist": "The Pogues",
+    "answer": "A Pair of Brown Eyes – The Pogues",
+    "key": "irsk-The Pogues-A Pair of Brown Eyes"
+   },
+   {
+    "uri": "spotify:track:3j5QcKYJ836ZBbcj1OoEod",
+    "genre": "irsk",
+    "title": "Rose Tattoo",
+    "artist": "Dropkick Murphys",
+    "answer": "Rose Tattoo – Dropkick Murphys",
+    "key": "irsk-Dropkick Murphys-Rose Tattoo"
+   },
+   {
+    "uri": "spotify:track:41UpKdk8i2jpnraH8Gm3FU",
+    "genre": "irsk",
+    "title": "Seven Deadly Sins",
+    "artist": "Flogging Molly",
+    "answer": "Seven Deadly Sins – Flogging Molly",
+    "key": "irsk-Flogging Molly-Seven Deadly Sins"
+   },
+   {
+    "uri": "spotify:track:1W8tnDdwKET8aFtlKXQ5y8",
+    "genre": "irsk",
+    "title": "Finnegan's Wake",
+    "artist": "The Clancy Brothers",
+    "answer": "Finnegan's Wake – The Clancy Brothers",
+    "key": "irsk-The Clancy Brothers-Finnegan's Wake"
+   },
+   {
+    "uri": "spotify:track:6AiLTwftiFAjGsnVDXBPnB",
+    "genre": "irsk",
+    "title": "N17",
+    "artist": "The Saw Doctors",
+    "answer": "N17 – The Saw Doctors",
+    "key": "irsk-The Saw Doctors-N17"
+   },
+   {
+    "uri": "spotify:track:2779hybiMKwid1gcrFVMzH",
+    "genre": "irsk",
+    "title": "Sally MacLennane",
+    "artist": "The Pogues",
+    "answer": "Sally MacLennane – The Pogues",
+    "key": "irsk-The Pogues-Sally MacLennane"
    },
    {
     "uri": "spotify:track:5rDkA2TFOImbiVenmnE9r4",
@@ -4899,6 +8967,94 @@
     "key": "country-Beyoncé-TEXAS HOLD 'EM"
    },
    {
+    "uri": "spotify:track:5xMNjx7uqCzMpJZSo4Wq55",
+    "genre": "country",
+    "title": "A Boy Named Sue",
+    "artist": "Johnny Cash",
+    "answer": "A Boy Named Sue – Johnny Cash",
+    "key": "country-Johnny Cash-A Boy Named Sue"
+   },
+   {
+    "uri": "spotify:track:28cnXtME493VX9NOw9cIUh",
+    "genre": "country",
+    "title": "Hurt",
+    "artist": "Johnny Cash",
+    "answer": "Hurt – Johnny Cash",
+    "key": "country-Johnny Cash-Hurt"
+   },
+   {
+    "uri": "spotify:track:2xYQTU2bbg6WVAmpY1eae4",
+    "genre": "country",
+    "title": "Always on My Mind",
+    "artist": "Willie Nelson",
+    "answer": "Always on My Mind – Willie Nelson",
+    "key": "country-Willie Nelson-Always on My Mind"
+   },
+   {
+    "uri": "spotify:track:15ADURMdkO25JGD5mIcodM",
+    "genre": "country",
+    "title": "Lucille",
+    "artist": "Kenny Rogers",
+    "answer": "Lucille – Kenny Rogers",
+    "key": "country-Kenny Rogers-Lucille"
+   },
+   {
+    "uri": "spotify:track:5YryTlvhs7CLMpA0zjXiVB",
+    "genre": "country",
+    "title": "The Dance",
+    "artist": "Garth Brooks",
+    "answer": "The Dance – Garth Brooks",
+    "key": "country-Garth Brooks-The Dance"
+   },
+   {
+    "uri": "spotify:track:1Lo0QY9cvc8sUB2vnIOxDT",
+    "genre": "country",
+    "title": "Fast Car",
+    "artist": "Luke Combs",
+    "answer": "Fast Car – Luke Combs",
+    "key": "country-Luke Combs-Fast Car"
+   },
+   {
+    "uri": "spotify:track:3fqwjXwUGN6vbzIwvyFMhx",
+    "genre": "country",
+    "title": "Tennessee Whiskey",
+    "artist": "Chris Stapleton",
+    "answer": "Tennessee Whiskey – Chris Stapleton",
+    "key": "country-Chris Stapleton-Tennessee Whiskey"
+   },
+   {
+    "uri": "spotify:track:0F7FA14euOIX8KcbEturGH",
+    "genre": "country",
+    "title": "Old Town Road",
+    "artist": "Lil Nas X",
+    "answer": "Old Town Road – Lil Nas X",
+    "key": "country-Lil Nas X-Old Town Road"
+   },
+   {
+    "uri": "spotify:track:1D4PL9B8gOg78jiHg3FvBb",
+    "genre": "country",
+    "title": "Love Story",
+    "artist": "Taylor Swift",
+    "answer": "Love Story – Taylor Swift",
+    "key": "country-Taylor Swift-Love Story"
+   },
+   {
+    "uri": "spotify:track:4I7DV3MIgxJGlObiy9s6nx",
+    "genre": "country",
+    "title": "That Don't Impress Me Much",
+    "artist": "Shania Twain",
+    "answer": "That Don't Impress Me Much – Shania Twain",
+    "key": "country-Shania Twain-That Don't Impress Me Much"
+   },
+   {
+    "uri": "spotify:track:7rqaqQurHzR5xHAhdm1gmM",
+    "genre": "country",
+    "title": "Goodbye Earl",
+    "artist": "The Chicks",
+    "answer": "Goodbye Earl – The Chicks",
+    "key": "country-The Chicks-Goodbye Earl"
+   },
+   {
     "uri": "spotify:track:2mHchPRtQWet3iIS3jANr1",
     "genre": "punk",
     "title": "God Save the Queen",
@@ -5091,52 +9247,924 @@
     "key": "punk-Jokke & Valentinerne-Her kommer vinteren"
    },
    {
-    "uri": "spotify:track:3jrNs5jHZ1vkwf7VsnUMZr",
-    "genre": "norskvise",
-    "title": "En natt forbi",
-    "artist": "Jan Eggum",
-    "answer": "En natt forbi – Jan Eggum",
-    "key": "norskvise-Jan Eggum-En natt forbi"
+    "uri": "spotify:track:61MZN0yyMWSEwrLPUUGfgJ",
+    "genre": "punk",
+    "title": "Sheena Is a Punk Rocker",
+    "artist": "Ramones",
+    "answer": "Sheena Is a Punk Rocker – Ramones",
+    "key": "punk-Ramones-Sheena Is a Punk Rocker"
    },
    {
-    "uri": "spotify:track:683wxAUVGyIup6U35qucGJ",
-    "genre": "norskvise",
-    "title": "Smi mens liket er varmt",
-    "artist": "Øystein Sunde",
-    "answer": "Smi mens liket er varmt – Øystein Sunde",
-    "key": "norskvise-Øystein Sunde-Smi mens liket er varmt"
+    "uri": "spotify:track:21rz5LMBiIpQWRGQcb0xIg",
+    "genre": "punk",
+    "title": "Pretty Vacant",
+    "artist": "Sex Pistols",
+    "answer": "Pretty Vacant – Sex Pistols",
+    "key": "punk-Sex Pistols-Pretty Vacant"
    },
    {
-    "uri": "spotify:track:190sT8XeXp0nCrjT97I8Tu",
-    "genre": "norskvise",
-    "title": "Hest er best som pålegg",
-    "artist": "Øystein Sunde",
-    "answer": "Hest er best som pålegg – Øystein Sunde",
-    "key": "norskvise-Øystein Sunde-Hest er best som pålegg"
+    "uri": "spotify:track:7lSDCrF11sdTVfjbAQVZE8",
+    "genre": "punk",
+    "title": "I Fought the Law",
+    "artist": "The Clash",
+    "answer": "I Fought the Law – The Clash",
+    "key": "punk-The Clash-I Fought the Law"
    },
    {
-    "uri": "spotify:track:4KMhXVgm2wwQrcnvVaGObf",
-    "genre": "norskvise",
-    "title": "Blues for Pyttsan Jespersens pårørende",
-    "artist": "Ole Paus",
-    "answer": "Blues for Pyttsan Jespersens pårørende – Ole Paus",
-    "key": "norskvise-Ole Paus-Blues for Pyttsan Jespersens pårørende"
+    "uri": "spotify:track:1Dr1fXbc2IxaK1Mu8P8Khz",
+    "genre": "punk",
+    "title": "When I Come Around",
+    "artist": "Green Day",
+    "answer": "When I Come Around – Green Day",
+    "key": "punk-Green Day-When I Come Around"
    },
    {
-    "uri": "spotify:track:34OsKR8YdiZol46Ny1bjjA",
-    "genre": "norskvise",
-    "title": "Tir n'a Noir",
-    "artist": "Vamp",
-    "answer": "Tir n'a Noir – Vamp",
-    "key": "norskvise-Vamp-Tir n'a Noir"
+    "uri": "spotify:track:3LRJbFT9rKoKv4aW7PuBJC",
+    "genre": "punk",
+    "title": "Longview",
+    "artist": "Green Day",
+    "answer": "Longview – Green Day",
+    "key": "punk-Green Day-Longview"
    },
    {
-    "uri": "spotify:track:6ABAxDuJ7pbx9sQPLwjpsx",
-    "genre": "norskvise",
-    "title": "Julekveldsvise",
-    "artist": "Alf Prøysen",
-    "answer": "Julekveldsvise – Alf Prøysen",
-    "key": "norskvise-Alf Prøysen-Julekveldsvise"
+    "uri": "spotify:track:4EchqUKQ3qAQuRNKmeIpnf",
+    "genre": "punk",
+    "title": "The Kids Aren't Alright",
+    "artist": "The Offspring",
+    "answer": "The Kids Aren't Alright – The Offspring",
+    "key": "punk-The Offspring-The Kids Aren't Alright"
+   },
+   {
+    "uri": "spotify:track:0vfhk1lH3zYesFN1x7vV46",
+    "genre": "punk",
+    "title": "Ruby Soho",
+    "artist": "Rancid",
+    "answer": "Ruby Soho – Rancid",
+    "key": "punk-Rancid-Ruby Soho"
+   },
+   {
+    "uri": "spotify:track:7C794YeXiiSdlvGLxgabkd",
+    "genre": "punk",
+    "title": "21st Century (Digital Boy)",
+    "artist": "Bad Religion",
+    "answer": "21st Century (Digital Boy) – Bad Religion",
+    "key": "punk-Bad Religion-21st Century (Digital Boy)"
+   },
+   {
+    "uri": "spotify:track:2HZGsnMByx3V8KmNW6LqWF",
+    "genre": "punk",
+    "title": "Rockaway Beach",
+    "artist": "Ramones",
+    "answer": "Rockaway Beach – Ramones",
+    "key": "punk-Ramones-Rockaway Beach"
+   },
+   {
+    "uri": "spotify:track:6fEztciYVlIyWTBe66clVj",
+    "genre": "punk",
+    "title": "All My Friends Are Dead",
+    "artist": "Turbonegro",
+    "answer": "All My Friends Are Dead – Turbonegro",
+    "key": "punk-Turbonegro-All My Friends Are Dead"
+   },
+   {
+    "uri": "spotify:track:7JkZ2hQdDonRURJjlMuh8q",
+    "genre": "eurodance",
+    "title": "What Is Love",
+    "artist": "Haddaway",
+    "answer": "What Is Love – Haddaway",
+    "key": "eurodance-Haddaway-What Is Love"
+   },
+   {
+    "uri": "spotify:track:1hGvGM76KOX6tpAyaHB0au",
+    "genre": "eurodance",
+    "title": "No Limit",
+    "artist": "2 Unlimited",
+    "answer": "No Limit – 2 Unlimited",
+    "key": "eurodance-2 Unlimited-No Limit"
+   },
+   {
+    "uri": "spotify:track:45Q5IYHJbBdmvlcnwVpXw5",
+    "genre": "eurodance",
+    "title": "Get Ready for This",
+    "artist": "2 Unlimited",
+    "answer": "Get Ready for This – 2 Unlimited",
+    "key": "eurodance-2 Unlimited-Get Ready for This"
+   },
+   {
+    "uri": "spotify:track:5uFYYOyT3EclOVhiFzPJSz",
+    "genre": "eurodance",
+    "title": "Rhythm Is a Dancer",
+    "artist": "Snap!",
+    "answer": "Rhythm Is a Dancer – Snap!",
+    "key": "eurodance-Snap!-Rhythm Is a Dancer"
+   },
+   {
+    "uri": "spotify:track:2rTYgHxgcndkUrRoU7x0Sv",
+    "genre": "eurodance",
+    "title": "Mr. Vain",
+    "artist": "Culture Beat",
+    "answer": "Mr. Vain – Culture Beat",
+    "key": "eurodance-Culture Beat-Mr. Vain"
+   },
+   {
+    "uri": "spotify:track:5UCPOJs8VJARoIX6acKRuJ",
+    "genre": "eurodance",
+    "title": "The Rhythm of the Night",
+    "artist": "Corona",
+    "answer": "The Rhythm of the Night – Corona",
+    "key": "eurodance-Corona-The Rhythm of the Night"
+   },
+   {
+    "uri": "spotify:track:4TOGkYS141L15SkVosAp7Z",
+    "genre": "eurodance",
+    "title": "It's My Life",
+    "artist": "Dr. Alban",
+    "answer": "It's My Life – Dr. Alban",
+    "key": "eurodance-Dr. Alban-It's My Life"
+   },
+   {
+    "uri": "spotify:track:2qjDNbgLzfBpCvDwfw11Qg",
+    "genre": "eurodance",
+    "title": "Sing Hallelujah!",
+    "artist": "Dr. Alban",
+    "answer": "Sing Hallelujah! – Dr. Alban",
+    "key": "eurodance-Dr. Alban-Sing Hallelujah!"
+   },
+   {
+    "uri": "spotify:track:2aQpISWUBToaF84DDiTeRV",
+    "genre": "eurodance",
+    "title": "Be My Lover",
+    "artist": "La Bouche",
+    "answer": "Be My Lover – La Bouche",
+    "key": "eurodance-La Bouche-Be My Lover"
+   },
+   {
+    "uri": "spotify:track:0JXXm3RqxU8EKzX4P8M0n3",
+    "genre": "eurodance",
+    "title": "More and More",
+    "artist": "Captain Hollywood Project",
+    "answer": "More and More – Captain Hollywood Project",
+    "key": "eurodance-Captain Hollywood Project-More and More"
+   },
+   {
+    "uri": "spotify:track:3pEuO9J2MTEmec8kUfYYvl",
+    "genre": "eurodance",
+    "title": "Another Night",
+    "artist": "Real McCoy",
+    "answer": "Another Night – Real McCoy",
+    "key": "eurodance-Real McCoy-Another Night"
+   },
+   {
+    "uri": "spotify:track:6kWJvPfC4DgUpRsXKNa9z9",
+    "genre": "eurodance",
+    "title": "All That She Wants",
+    "artist": "Ace of Base",
+    "answer": "All That She Wants – Ace of Base",
+    "key": "eurodance-Ace of Base-All That She Wants"
+   },
+   {
+    "uri": "spotify:track:0hrBpAOgrt8RXigk83LLNE",
+    "genre": "eurodance",
+    "title": "The Sign",
+    "artist": "Ace of Base",
+    "answer": "The Sign – Ace of Base",
+    "key": "eurodance-Ace of Base-The Sign"
+   },
+   {
+    "uri": "spotify:track:5ZrDlcxIDZyjOzHdYW1ydr",
+    "genre": "eurodance",
+    "title": "Barbie Girl",
+    "artist": "Aqua",
+    "answer": "Barbie Girl – Aqua",
+    "key": "eurodance-Aqua-Barbie Girl"
+   },
+   {
+    "uri": "spotify:track:73ljrkSg4A0q3ByU0Cu7mw",
+    "genre": "eurodance",
+    "title": "We Like to Party! (The Vengabus)",
+    "artist": "Vengaboys",
+    "answer": "We Like to Party! (The Vengabus) – Vengaboys",
+    "key": "eurodance-Vengaboys-We Like to Party! (The Vengabus)"
+   },
+   {
+    "uri": "spotify:track:7lMIJ4EFWRVoAIPDpeGyM3",
+    "genre": "eurodance",
+    "title": "Blue (Da Ba Dee)",
+    "artist": "Eiffel 65",
+    "answer": "Blue (Da Ba Dee) – Eiffel 65",
+    "key": "eurodance-Eiffel 65-Blue (Da Ba Dee)"
+   },
+   {
+    "uri": "spotify:track:5XVjNRubJUW0iPhhSWpLCj",
+    "genre": "eurodance",
+    "title": "Better Off Alone",
+    "artist": "Alice Deejay",
+    "answer": "Better Off Alone – Alice Deejay",
+    "key": "eurodance-Alice Deejay-Better Off Alone"
+   },
+   {
+    "uri": "spotify:track:4XxARXvYh14HGGt6EMNmUm",
+    "genre": "eurodance",
+    "title": "Chihuahua",
+    "artist": "DJ BoBo",
+    "answer": "Chihuahua – DJ BoBo",
+    "key": "eurodance-DJ BoBo-Chihuahua"
+   },
+   {
+    "uri": "spotify:track:623rRTKwGmgjH6sjE9uWLh",
+    "genre": "eurodance",
+    "title": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
+    "artist": "Scatman John",
+    "answer": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop) – Scatman John",
+    "key": "eurodance-Scatman John-Scatman (Ski-Ba-Bop-Ba-Dop-Bop)"
+   },
+   {
+    "uri": "spotify:track:7DRm8WnYYJcNgovTZVZDwl",
+    "genre": "eurodance",
+    "title": "Saturday Night",
+    "artist": "Whigfield",
+    "answer": "Saturday Night – Whigfield",
+    "key": "eurodance-Whigfield-Saturday Night"
+   },
+   {
+    "uri": "spotify:track:0l2c67gYvWLmYkz8l1gbdn",
+    "genre": "eurodance",
+    "title": "Daddy DJ",
+    "artist": "Daddy DJ",
+    "answer": "Daddy DJ – Daddy DJ",
+    "key": "eurodance-Daddy DJ-Daddy DJ"
+   },
+   {
+    "uri": "spotify:track:52LJ3hyknOijCrE5gCD0rE",
+    "genre": "eurodance",
+    "title": "L'Amour Toujours",
+    "artist": "Gigi D'Agostino",
+    "answer": "L'Amour Toujours – Gigi D'Agostino",
+    "key": "eurodance-Gigi D'Agostino-L'Amour Toujours"
+   },
+   {
+    "uri": "spotify:track:5YJtMNWKe55yr49cyJgxva",
+    "genre": "eurodance",
+    "title": "Everytime We Touch",
+    "artist": "Cascada",
+    "answer": "Everytime We Touch – Cascada",
+    "key": "eurodance-Cascada-Everytime We Touch"
+   },
+   {
+    "uri": "spotify:track:1vXB0If9PfpM5mcTShrQQU",
+    "genre": "eurodance",
+    "title": "Coco Jamboo",
+    "artist": "Mr. President",
+    "answer": "Coco Jamboo – Mr. President",
+    "key": "eurodance-Mr. President-Coco Jamboo"
+   },
+   {
+    "uri": "spotify:track:06hsdMbBxWGqBO0TV0Zrkf",
+    "genre": "eurodance",
+    "title": "Cotton Eye Joe",
+    "artist": "Rednex",
+    "answer": "Cotton Eye Joe – Rednex",
+    "key": "eurodance-Rednex-Cotton Eye Joe"
+   },
+   {
+    "uri": "spotify:track:1BBIW3lDfwK9PXOFOedZmo",
+    "genre": "eurodance",
+    "title": "This Is the Way",
+    "artist": "E-Type",
+    "answer": "This Is the Way – E-Type",
+    "key": "eurodance-E-Type-This Is the Way"
+   },
+   {
+    "uri": "spotify:track:44o1MQVbm8S827avRs4RHc",
+    "genre": "eurodance",
+    "title": "Feel the Heat of the Night",
+    "artist": "Masterboy",
+    "answer": "Feel the Heat of the Night – Masterboy",
+    "key": "eurodance-Masterboy-Feel the Heat of the Night"
+   },
+   {
+    "uri": "spotify:track:5ep8e1ZbIjtUajhcsskkpb",
+    "genre": "eurodance",
+    "title": "Life",
+    "artist": "Haddaway",
+    "answer": "Life – Haddaway",
+    "key": "eurodance-Haddaway-Life"
+   },
+   {
+    "uri": "spotify:track:0r1veUx7ezhSwTZESVYEIt",
+    "genre": "eurodance",
+    "title": "Dreamer",
+    "artist": "Livin' Joy",
+    "answer": "Dreamer – Livin' Joy",
+    "key": "eurodance-Livin' Joy-Dreamer"
+   },
+   {
+    "uri": "spotify:track:4vS81J1lKj4sflbzyvJSgN",
+    "genre": "eurodance",
+    "title": "Rock My Heart",
+    "artist": "Haddaway",
+    "answer": "Rock My Heart – Haddaway",
+    "key": "eurodance-Haddaway-Rock My Heart"
+   },
+   {
+    "uri": "spotify:track:5ubvP9oKmxLUVq506fgLhk",
+    "genre": "disco",
+    "title": "Stayin' Alive",
+    "artist": "Bee Gees",
+    "answer": "Stayin' Alive – Bee Gees",
+    "key": "disco-Bee Gees-Stayin' Alive"
+   },
+   {
+    "uri": "spotify:track:1vCBk33l9HaWp5FOnhSGxk",
+    "genre": "disco",
+    "title": "I Feel Love",
+    "artist": "Donna Summer",
+    "answer": "I Feel Love – Donna Summer",
+    "key": "disco-Donna Summer-I Feel Love"
+   },
+   {
+    "uri": "spotify:track:2zMJN9JvDlvGP4jB03l1Bz",
+    "genre": "disco",
+    "title": "Hot Stuff",
+    "artist": "Donna Summer",
+    "answer": "Hot Stuff – Donna Summer",
+    "key": "disco-Donna Summer-Hot Stuff"
+   },
+   {
+    "uri": "spotify:track:7rIovIsXE6kMn629b7kDig",
+    "genre": "disco",
+    "title": "I Will Survive",
+    "artist": "Gloria Gaynor",
+    "answer": "I Will Survive – Gloria Gaynor",
+    "key": "disco-Gloria Gaynor-I Will Survive"
+   },
+   {
+    "uri": "spotify:track:4qL9VYPB4XwJKAOq4xn2Mh",
+    "genre": "disco",
+    "title": "Le Freak",
+    "artist": "Chic",
+    "answer": "Le Freak – Chic",
+    "key": "disco-Chic-Le Freak"
+   },
+   {
+    "uri": "spotify:track:0G3fbPbE1vGeABDEZF0jeG",
+    "genre": "disco",
+    "title": "Good Times",
+    "artist": "Chic",
+    "answer": "Good Times – Chic",
+    "key": "disco-Chic-Good Times"
+   },
+   {
+    "uri": "spotify:track:3IQFZgYuTXP1ukus0z77ol",
+    "genre": "disco",
+    "title": "We Are Family",
+    "artist": "Sister Sledge",
+    "answer": "We Are Family – Sister Sledge",
+    "key": "disco-Sister Sledge-We Are Family"
+   },
+   {
+    "uri": "spotify:track:2MtwLMtwLU17payh5C4fYG",
+    "genre": "disco",
+    "title": "Y.M.C.A.",
+    "artist": "Village People",
+    "answer": "Y.M.C.A. – Village People",
+    "key": "disco-Village People-Y.M.C.A."
+   },
+   {
+    "uri": "spotify:track:2grjqo0Frpf2okIBiifQKs",
+    "genre": "disco",
+    "title": "September",
+    "artist": "Earth, Wind & Fire",
+    "answer": "September – Earth, Wind & Fire",
+    "key": "disco-Earth, Wind & Fire-September"
+   },
+   {
+    "uri": "spotify:track:3K7Q9PHUWPTaknlbFPThn2",
+    "genre": "disco",
+    "title": "Celebration",
+    "artist": "Kool & The Gang",
+    "answer": "Celebration – Kool & The Gang",
+    "key": "disco-Kool & The Gang-Celebration"
+   },
+   {
+    "uri": "spotify:track:3WMbD1OyfKuwWDWMNbPQ4g",
+    "genre": "disco",
+    "title": "Daddy Cool",
+    "artist": "Boney M.",
+    "answer": "Daddy Cool – Boney M.",
+    "key": "disco-Boney M.-Daddy Cool"
+   },
+   {
+    "uri": "spotify:track:78His8pbKjbDQF7aX5asgv",
+    "genre": "disco",
+    "title": "Rivers of Babylon",
+    "artist": "Boney M.",
+    "answer": "Rivers of Babylon – Boney M.",
+    "key": "disco-Boney M.-Rivers of Babylon"
+   },
+   {
+    "uri": "spotify:track:3SnGymj6ijE2iuUfWxLo1q",
+    "genre": "disco",
+    "title": "I'm Coming Out",
+    "artist": "Diana Ross",
+    "answer": "I'm Coming Out – Diana Ross",
+    "key": "disco-Diana Ross-I'm Coming Out"
+   },
+   {
+    "uri": "spotify:track:5jUA1njy3h6ynHLvPdEVHt",
+    "genre": "disco",
+    "title": "Disco Inferno",
+    "artist": "The Trammps",
+    "answer": "Disco Inferno – The Trammps",
+    "key": "disco-The Trammps-Disco Inferno"
+   },
+   {
+    "uri": "spotify:track:3XIEWK1V9n25PS9Vb6axj5",
+    "genre": "disco",
+    "title": "Born to Be Alive",
+    "artist": "Patrick Hernandez",
+    "answer": "Born to Be Alive – Patrick Hernandez",
+    "key": "disco-Patrick Hernandez-Born to Be Alive"
+   },
+   {
+    "uri": "spotify:track:46eu3SBuFCXWsPT39Yg3tJ",
+    "genre": "disco",
+    "title": "Don't Stop 'Til You Get Enough",
+    "artist": "Michael Jackson",
+    "answer": "Don't Stop 'Til You Get Enough – Michael Jackson",
+    "key": "disco-Michael Jackson-Don't Stop 'Til You Get Enough"
+   },
+   {
+    "uri": "spotify:track:7GK2KVYH8FrTC9zehmjVMd",
+    "genre": "disco",
+    "title": "Ring My Bell",
+    "artist": "Anita Ward",
+    "answer": "Ring My Bell – Anita Ward",
+    "key": "disco-Anita Ward-Ring My Bell"
+   },
+   {
+    "uri": "spotify:track:58r4JuwHhXLAkttkaUZfLw",
+    "genre": "disco",
+    "title": "Got to Be Real",
+    "artist": "Cheryl Lynn",
+    "answer": "Got to Be Real – Cheryl Lynn",
+    "key": "disco-Cheryl Lynn-Got to Be Real"
+   },
+   {
+    "uri": "spotify:track:2XVQdI3m0giGxNrwUhV3yP",
+    "genre": "disco",
+    "title": "Funkytown",
+    "artist": "Lipps Inc.",
+    "answer": "Funkytown – Lipps Inc.",
+    "key": "disco-Lipps Inc.-Funkytown"
+   },
+   {
+    "uri": "spotify:track:7qhwiyufW4TrovttmetUwr",
+    "genre": "disco",
+    "title": "Cuba",
+    "artist": "Gibson Brothers",
+    "answer": "Cuba – Gibson Brothers",
+    "key": "disco-Gibson Brothers-Cuba"
+   },
+   {
+    "uri": "spotify:track:2LScqpywMqGcnum6nNaxXX",
+    "genre": "disco",
+    "title": "Yes Sir, I Can Boogie",
+    "artist": "Baccara",
+    "answer": "Yes Sir, I Can Boogie – Baccara",
+    "key": "disco-Baccara-Yes Sir, I Can Boogie"
+   },
+   {
+    "uri": "spotify:track:7uPY04JODJM6EKFoJp65LL",
+    "genre": "disco",
+    "title": "Knock on Wood",
+    "artist": "Amii Stewart",
+    "answer": "Knock on Wood – Amii Stewart",
+    "key": "disco-Amii Stewart-Knock on Wood"
+   },
+   {
+    "uri": "spotify:track:7K8QsHbmUpSX37oOCL4e2g",
+    "genre": "disco",
+    "title": "Kung Fu Fighting",
+    "artist": "Carl Douglas",
+    "answer": "Kung Fu Fighting – Carl Douglas",
+    "key": "disco-Carl Douglas-Kung Fu Fighting"
+   },
+   {
+    "uri": "spotify:track:714hERk9U1W8FMYkoC83CO",
+    "genre": "disco",
+    "title": "You Sexy Thing",
+    "artist": "Hot Chocolate",
+    "answer": "You Sexy Thing – Hot Chocolate",
+    "key": "disco-Hot Chocolate-You Sexy Thing"
+   },
+   {
+    "uri": "spotify:track:5xEvUd79jX9gcBJ2gJfWEt",
+    "genre": "disco",
+    "title": "Night Fever",
+    "artist": "Bee Gees",
+    "answer": "Night Fever – Bee Gees",
+    "key": "disco-Bee Gees-Night Fever"
+   },
+   {
+    "uri": "spotify:track:6ztstiyZL6FXzh4aG46ZPD",
+    "genre": "disco",
+    "title": "Boogie Wonderland",
+    "artist": "Earth, Wind & Fire",
+    "answer": "Boogie Wonderland – Earth, Wind & Fire",
+    "key": "disco-Earth, Wind & Fire-Boogie Wonderland"
+   },
+   {
+    "uri": "spotify:track:17OqI90oTFZ3J8PVu6j07V",
+    "genre": "disco",
+    "title": "Voulez-Vous",
+    "artist": "ABBA",
+    "answer": "Voulez-Vous – ABBA",
+    "key": "disco-ABBA-Voulez-Vous"
+   },
+   {
+    "uri": "spotify:track:2BSwGHTh4kmckqXQfaCaAp",
+    "genre": "reggae",
+    "title": "One Love / People Get Ready",
+    "artist": "Bob Marley & The Wailers",
+    "answer": "One Love / People Get Ready – Bob Marley & The Wailers",
+    "key": "reggae-Bob Marley & The Wailers-One Love / People Get Ready"
+   },
+   {
+    "uri": "spotify:track:7vggqxNKwd6xdRoYS0pQtM",
+    "genre": "reggae",
+    "title": "Three Little Birds",
+    "artist": "Bob Marley & The Wailers",
+    "answer": "Three Little Birds – Bob Marley & The Wailers",
+    "key": "reggae-Bob Marley & The Wailers-Three Little Birds"
+   },
+   {
+    "uri": "spotify:track:3PQLYVskjUeRmRIfECsL0X",
+    "genre": "reggae",
+    "title": "No Woman, No Cry",
+    "artist": "Bob Marley & The Wailers",
+    "answer": "No Woman, No Cry – Bob Marley & The Wailers",
+    "key": "reggae-Bob Marley & The Wailers-No Woman, No Cry"
+   },
+   {
+    "uri": "spotify:track:5O4erNlJ74PIF6kGol1ZrC",
+    "genre": "reggae",
+    "title": "Could You Be Loved",
+    "artist": "Bob Marley & The Wailers",
+    "answer": "Could You Be Loved – Bob Marley & The Wailers",
+    "key": "reggae-Bob Marley & The Wailers-Could You Be Loved"
+   },
+   {
+    "uri": "spotify:track:0QyBdoz2JktWEo111DBEx9",
+    "genre": "reggae",
+    "title": "Buffalo Soldier",
+    "artist": "Bob Marley & The Wailers",
+    "answer": "Buffalo Soldier – Bob Marley & The Wailers",
+    "key": "reggae-Bob Marley & The Wailers-Buffalo Soldier"
+   },
+   {
+    "uri": "spotify:track:6JRLFiX9NJSoRRKxowlBYr",
+    "genre": "reggae",
+    "title": "Is This Love",
+    "artist": "Bob Marley & The Wailers",
+    "answer": "Is This Love – Bob Marley & The Wailers",
+    "key": "reggae-Bob Marley & The Wailers-Is This Love"
+   },
+   {
+    "uri": "spotify:track:7MKcM6TfaGKQVFfhstCbOw",
+    "genre": "reggae",
+    "title": "Redemption Song",
+    "artist": "Bob Marley & The Wailers",
+    "answer": "Redemption Song – Bob Marley & The Wailers",
+    "key": "reggae-Bob Marley & The Wailers-Redemption Song"
+   },
+   {
+    "uri": "spotify:track:2gKewcQZEV1fqoWH81RUDk",
+    "genre": "reggae",
+    "title": "Jamming",
+    "artist": "Bob Marley & The Wailers",
+    "answer": "Jamming – Bob Marley & The Wailers",
+    "key": "reggae-Bob Marley & The Wailers-Jamming"
+   },
+   {
+    "uri": "spotify:track:0q5giEtY4wsFTwjWqswLwx",
+    "genre": "reggae",
+    "title": "Get Up, Stand Up",
+    "artist": "Bob Marley & The Wailers",
+    "answer": "Get Up, Stand Up – Bob Marley & The Wailers",
+    "key": "reggae-Bob Marley & The Wailers-Get Up, Stand Up"
+   },
+   {
+    "uri": "spotify:track:2XIr0KTybGQsC1SFfeaZhI",
+    "genre": "reggae",
+    "title": "The Harder They Come",
+    "artist": "Jimmy Cliff",
+    "answer": "The Harder They Come – Jimmy Cliff",
+    "key": "reggae-Jimmy Cliff-The Harder They Come"
+   },
+   {
+    "uri": "spotify:track:30SCXVFyQGOFMdKnbgJS18",
+    "genre": "reggae",
+    "title": "I Can See Clearly Now",
+    "artist": "Johnny Nash",
+    "answer": "I Can See Clearly Now – Johnny Nash",
+    "key": "reggae-Johnny Nash-I Can See Clearly Now"
+   },
+   {
+    "uri": "spotify:track:0Z96MPes4hsnNQJ9pONtRj",
+    "genre": "reggae",
+    "title": "Pressure Drop",
+    "artist": "Toots & The Maytals",
+    "answer": "Pressure Drop – Toots & The Maytals",
+    "key": "reggae-Toots & The Maytals-Pressure Drop"
+   },
+   {
+    "uri": "spotify:track:5U1GMgbXXM5eLvKUDnvqNS",
+    "genre": "reggae",
+    "title": "Israelites",
+    "artist": "Desmond Dekker",
+    "answer": "Israelites – Desmond Dekker",
+    "key": "reggae-Desmond Dekker-Israelites"
+   },
+   {
+    "uri": "spotify:track:4uOKFydzAejjSFqYbv1XPt",
+    "genre": "reggae",
+    "title": "Red Red Wine",
+    "artist": "UB40",
+    "answer": "Red Red Wine – UB40",
+    "key": "reggae-UB40-Red Red Wine"
+   },
+   {
+    "uri": "spotify:track:1YnVYHXoak0syv4xBRHQRb",
+    "genre": "reggae",
+    "title": "Kingston Town",
+    "artist": "UB40",
+    "answer": "Kingston Town – UB40",
+    "key": "reggae-UB40-Kingston Town"
+   },
+   {
+    "uri": "spotify:track:1NojrDCqDLh4dWRZ7F589Q",
+    "genre": "reggae",
+    "title": "Bad Boys",
+    "artist": "Inner Circle",
+    "answer": "Bad Boys – Inner Circle",
+    "key": "reggae-Inner Circle-Bad Boys"
+   },
+   {
+    "uri": "spotify:track:4fxF8ljwryMZX5c9EKrLFE",
+    "genre": "reggae",
+    "title": "Boombastic",
+    "artist": "Shaggy",
+    "answer": "Boombastic – Shaggy",
+    "key": "reggae-Shaggy-Boombastic"
+   },
+   {
+    "uri": "spotify:track:3WkibOpDF7cQ5xntM1epyf",
+    "genre": "reggae",
+    "title": "It Wasn't Me",
+    "artist": "Shaggy",
+    "answer": "It Wasn't Me – Shaggy",
+    "key": "reggae-Shaggy-It Wasn't Me"
+   },
+   {
+    "uri": "spotify:track:76UVi3tz2rpTOPtvstIoK2",
+    "genre": "reggae",
+    "title": "Get Busy",
+    "artist": "Sean Paul",
+    "answer": "Get Busy – Sean Paul",
+    "key": "reggae-Sean Paul-Get Busy"
+   },
+   {
+    "uri": "spotify:track:0k2GOhqsrxDTAbFFSdNJjT",
+    "genre": "reggae",
+    "title": "Temperature",
+    "artist": "Sean Paul",
+    "answer": "Temperature – Sean Paul",
+    "key": "reggae-Sean Paul-Temperature"
+   },
+   {
+    "uri": "spotify:track:22AbXxQbMdVqEz7xJjhccG",
+    "genre": "reggae",
+    "title": "Welcome to Jamrock",
+    "artist": "Damian Marley",
+    "answer": "Welcome to Jamrock – Damian Marley",
+    "key": "reggae-Damian Marley-Welcome to Jamrock"
+   },
+   {
+    "uri": "spotify:track:1BkY0N8ChFk2mdLbAUu8ZK",
+    "genre": "reggae",
+    "title": "Pass the Dutchie",
+    "artist": "Musical Youth",
+    "answer": "Pass the Dutchie – Musical Youth",
+    "key": "reggae-Musical Youth-Pass the Dutchie"
+   },
+   {
+    "uri": "spotify:track:55AMcB2JAUr7wmM3Z9Vgqc",
+    "genre": "reggae",
+    "title": "Electric Avenue",
+    "artist": "Eddy Grant",
+    "answer": "Electric Avenue – Eddy Grant",
+    "key": "reggae-Eddy Grant-Electric Avenue"
+   },
+   {
+    "uri": "spotify:track:3QRM0qZB7oMYavveH0iEqx",
+    "genre": "reggae",
+    "title": "Here Comes the Hotstepper",
+    "artist": "Ini Kamoze",
+    "answer": "Here Comes the Hotstepper – Ini Kamoze",
+    "key": "reggae-Ini Kamoze-Here Comes the Hotstepper"
+   },
+   {
+    "uri": "spotify:track:6Q7vgiFhulRp5cK7sDbjqa",
+    "genre": "reggae",
+    "title": "Tease Me",
+    "artist": "Chaka Demus & Pliers",
+    "answer": "Tease Me – Chaka Demus & Pliers",
+    "key": "reggae-Chaka Demus & Pliers-Tease Me"
+   },
+   {
+    "uri": "spotify:track:1Rvl8qsKJurfFTyWLBI9ib",
+    "genre": "reggae",
+    "title": "Baby, I Love Your Way",
+    "artist": "Big Mountain",
+    "answer": "Baby, I Love Your Way – Big Mountain",
+    "key": "reggae-Big Mountain-Baby, I Love Your Way"
+   },
+   {
+    "uri": "spotify:track:2XbwFs07dfm2MGQuYmRMZT",
+    "genre": "hiphop",
+    "title": "Rapper's Delight",
+    "artist": "The Sugarhill Gang",
+    "answer": "Rapper's Delight – The Sugarhill Gang",
+    "key": "hiphop-The Sugarhill Gang-Rapper's Delight"
+   },
+   {
+    "uri": "spotify:track:5NLuC70kZQv8q34QyQa1DP",
+    "genre": "hiphop",
+    "title": "(You Gotta) Fight for Your Right (To Party!)",
+    "artist": "Beastie Boys",
+    "answer": "(You Gotta) Fight for Your Right (To Party!) – Beastie Boys",
+    "key": "hiphop-Beastie Boys-(You Gotta) Fight for Your Right (To Party!)"
+   },
+   {
+    "uri": "spotify:track:0Puj4YlTm6xNzDDADXHMI9",
+    "genre": "hiphop",
+    "title": "Sabotage",
+    "artist": "Beastie Boys",
+    "answer": "Sabotage – Beastie Boys",
+    "key": "hiphop-Beastie Boys-Sabotage"
+   },
+   {
+    "uri": "spotify:track:1yo16b3u0lptm6Cs7lx4AD",
+    "genre": "hiphop",
+    "title": "Fight the Power",
+    "artist": "Public Enemy",
+    "answer": "Fight the Power – Public Enemy",
+    "key": "hiphop-Public Enemy-Fight the Power"
+   },
+   {
+    "uri": "spotify:track:503OTo2dSqe7qk76rgsbep",
+    "genre": "hiphop",
+    "title": "Still D.R.E.",
+    "artist": "Dr. Dre",
+    "answer": "Still D.R.E. – Dr. Dre",
+    "key": "hiphop-Dr. Dre-Still D.R.E."
+   },
+   {
+    "uri": "spotify:track:3ia3dJETSOllPsv3LJkE35",
+    "genre": "hiphop",
+    "title": "California Love",
+    "artist": "2Pac",
+    "answer": "California Love – 2Pac",
+    "key": "hiphop-2Pac-California Love"
+   },
+   {
+    "uri": "spotify:track:2AP7m2dBb8ULTx4Gc1rdMc",
+    "genre": "hiphop",
+    "title": "Juicy",
+    "artist": "The Notorious B.I.G.",
+    "answer": "Juicy – The Notorious B.I.G.",
+    "key": "hiphop-The Notorious B.I.G.-Juicy"
+   },
+   {
+    "uri": "spotify:track:119c93MHjrDLJTApCVGpvx",
+    "genre": "hiphop",
+    "title": "C.R.E.A.M.",
+    "artist": "Wu-Tang Clan",
+    "answer": "C.R.E.A.M. – Wu-Tang Clan",
+    "key": "hiphop-Wu-Tang Clan-C.R.E.A.M."
+   },
+   {
+    "uri": "spotify:track:0trHOzAhNpGCsGBEu7dOJo",
+    "genre": "hiphop",
+    "title": "N.Y. State of Mind",
+    "artist": "Nas",
+    "answer": "N.Y. State of Mind – Nas",
+    "key": "hiphop-Nas-N.Y. State of Mind"
+   },
+   {
+    "uri": "spotify:track:2NBQmPrOEEjA8VbeWOQGxO",
+    "genre": "hiphop",
+    "title": "Drop It Like It's Hot",
+    "artist": "Snoop Dogg",
+    "answer": "Drop It Like It's Hot – Snoop Dogg",
+    "key": "hiphop-Snoop Dogg-Drop It Like It's Hot"
+   },
+   {
+    "uri": "spotify:track:0I3q5fE6wg7LIfHGngUTnV",
+    "genre": "hiphop",
+    "title": "Ms. Jackson",
+    "artist": "OutKast",
+    "answer": "Ms. Jackson – OutKast",
+    "key": "hiphop-OutKast-Ms. Jackson"
+   },
+   {
+    "uri": "spotify:track:3yfqSUWxFvZELEM4PmlwIR",
+    "genre": "hiphop",
+    "title": "The Real Slim Shady",
+    "artist": "Eminem",
+    "answer": "The Real Slim Shady – Eminem",
+    "key": "hiphop-Eminem-The Real Slim Shady"
+   },
+   {
+    "uri": "spotify:track:7iL6o9tox1zgHpKUfh9vuC",
+    "genre": "hiphop",
+    "title": "In Da Club",
+    "artist": "50 Cent",
+    "answer": "In Da Club – 50 Cent",
+    "key": "hiphop-50 Cent-In Da Club"
+   },
+   {
+    "uri": "spotify:track:7IdFdRlCjUi6kkhbPoRfnw",
+    "genre": "hiphop",
+    "title": "99 Problems",
+    "artist": "JAY-Z",
+    "answer": "99 Problems – JAY-Z",
+    "key": "hiphop-JAY-Z-99 Problems"
+   },
+   {
+    "uri": "spotify:track:0j2T0R9dR9qdJYsB7ciXhf",
+    "genre": "hiphop",
+    "title": "Stronger",
+    "artist": "Kanye West",
+    "answer": "Stronger – Kanye West",
+    "key": "hiphop-Kanye West-Stronger"
+   },
+   {
+    "uri": "spotify:track:6zsk6uF3MxfIeHPlubKBvR",
+    "genre": "hiphop",
+    "title": "Get Ur Freak On",
+    "artist": "Missy Elliott",
+    "answer": "Get Ur Freak On – Missy Elliott",
+    "key": "hiphop-Missy Elliott-Get Ur Freak On"
+   },
+   {
+    "uri": "spotify:track:6JymsaWDHk2Yj4e0yNBIFH",
+    "genre": "hiphop",
+    "title": "Jump Around",
+    "artist": "House of Pain",
+    "answer": "Jump Around – House of Pain",
+    "key": "hiphop-House of Pain-Jump Around"
+   },
+   {
+    "uri": "spotify:track:6sT9MWlJManry3EQwf4V80",
+    "genre": "hiphop",
+    "title": "Push It",
+    "artist": "Salt-N-Pepa",
+    "answer": "Push It – Salt-N-Pepa",
+    "key": "hiphop-Salt-N-Pepa-Push It"
+   },
+   {
+    "uri": "spotify:track:11d9oUiwHuYt216EFA2tiz",
+    "genre": "hiphop",
+    "title": "Ice Ice Baby",
+    "artist": "Vanilla Ice",
+    "answer": "Ice Ice Baby – Vanilla Ice",
+    "key": "hiphop-Vanilla Ice-Ice Ice Baby"
+   },
+   {
+    "uri": "spotify:track:1B75hgRqe7A4fwee3g3Wmu",
+    "genre": "hiphop",
+    "title": "U Can't Touch This",
+    "artist": "MC Hammer",
+    "answer": "U Can't Touch This – MC Hammer",
+    "key": "hiphop-MC Hammer-U Can't Touch This"
+   },
+   {
+    "uri": "spotify:track:7KXjTSCq5nL1LoYtL7XAwS",
+    "genre": "hiphop",
+    "title": "HUMBLE.",
+    "artist": "Kendrick Lamar",
+    "answer": "HUMBLE. – Kendrick Lamar",
+    "key": "hiphop-Kendrick Lamar-HUMBLE."
+   },
+   {
+    "uri": "spotify:track:1oTHteQbmJw15rPxPVXUTv",
+    "genre": "hiphop",
+    "title": "Insane in the Brain",
+    "artist": "Cypress Hill",
+    "answer": "Insane in the Brain – Cypress Hill",
+    "key": "hiphop-Cypress Hill-Insane in the Brain"
    }
   ]
  },
@@ -5381,6 +10409,74 @@
    "answer": "answer"
   },
   {
+   "id": "eurodance",
+   "name": "Eurodance",
+   "gen": "choice",
+   "table": "sjangre",
+   "where": {
+    "genre": "eurodance"
+   },
+   "spotify": true,
+   "text": "Eurodance: hvilken låt er dette?",
+   "media": {
+    "kind": "spotify",
+    "track": "{uri}",
+    "start": 45
+   },
+   "answer": "answer"
+  },
+  {
+   "id": "disco",
+   "name": "Disco",
+   "gen": "choice",
+   "table": "sjangre",
+   "where": {
+    "genre": "disco"
+   },
+   "spotify": true,
+   "text": "Disco: hvilken låt er dette?",
+   "media": {
+    "kind": "spotify",
+    "track": "{uri}",
+    "start": 40
+   },
+   "answer": "answer"
+  },
+  {
+   "id": "reggae",
+   "name": "Reggae",
+   "gen": "choice",
+   "table": "sjangre",
+   "where": {
+    "genre": "reggae"
+   },
+   "spotify": true,
+   "text": "Reggae: hvilken låt er dette?",
+   "media": {
+    "kind": "spotify",
+    "track": "{uri}",
+    "start": 30
+   },
+   "answer": "answer"
+  },
+  {
+   "id": "hiphop",
+   "name": "Hiphop-klassikere",
+   "gen": "choice",
+   "table": "sjangre",
+   "where": {
+    "genre": "hiphop"
+   },
+   "spotify": true,
+   "text": "Hiphop-klassikere: hvilken låt er dette?",
+   "media": {
+    "kind": "spotify",
+    "track": "{uri}",
+    "start": 30
+   },
+   "answer": "answer"
+  },
+  {
    "id": "intro",
    "name": "Intro 1–3–5",
    "gen": "spotify",
@@ -5425,8 +10521,8 @@
      "choices": [
       "Smells Like Teen Spirit",
       "Come as You Are",
-      "Lithium",
-      "Heart-Shaped Box"
+      "Heart-Shaped Box",
+      "Lithium"
      ],
      "correct": 0,
      "answer": "Smells Like Teen Spirit"
@@ -5440,9 +10536,9 @@
      },
      "choices": [
       "Bohemian Rhapsody",
+      "Somebody to Love",
       "We Are the Champions",
-      "Don't Stop Me Now",
-      "Somebody to Love"
+      "Don't Stop Me Now"
      ],
      "correct": 0,
      "answer": "Bohemian Rhapsody"
@@ -5473,8 +10569,8 @@
      "choices": [
       "All About That Bass",
       "Shake It Off",
-      "Call Me Maybe",
-      "Royals"
+      "Royals",
+      "Call Me Maybe"
      ],
      "correct": 0,
      "answer": "All About That Bass"
@@ -5487,12 +10583,12 @@
       "start": 20
      },
      "choices": [
-      "Creep",
-      "Wonderwall",
+      "Zombie",
       "Karma Police",
-      "Zombie"
+      "Wonderwall",
+      "Creep"
      ],
-     "correct": 0,
+     "correct": 3,
      "answer": "Creep"
     },
     {
@@ -5519,12 +10615,12 @@
       "start": 20
      },
      "choices": [
+      "Bohemian Rhapsody",
       "Sweet Child O’ Mine",
-      "Stairway to Heaven",
       "Hotel California",
-      "Bohemian Rhapsody"
+      "Stairway to Heaven"
      ],
-     "correct": 3,
+     "correct": 0,
      "answer": "Bohemian Rhapsody"
     },
     {
@@ -5535,12 +10631,12 @@
       "start": 20
      },
      "choices": [
-      "Fix You",
-      "Viva la Vida",
+      "Yellow",
       "Clocks",
-      "Yellow"
+      "Fix You",
+      "Viva la Vida"
      ],
-     "correct": 1,
+     "correct": 3,
      "answer": "Viva la Vida"
     },
     {
@@ -5551,12 +10647,12 @@
       "start": 20
      },
      "choices": [
-      "Bad Romance",
+      "Toxic",
       "Umbrella",
       "Oops!... I Did It Again",
-      "Toxic"
+      "Bad Romance"
      ],
-     "correct": 3,
+     "correct": 0,
      "answer": "Toxic"
     },
     {
@@ -5567,13 +10663,413 @@
       "start": 20
      },
      "choices": [
-      "The Sun Always Shines on T.V.",
+      "Summer of ’69",
       "Take On Me",
       "Hunting High and Low",
-      "Summer of ’69"
+      "The Sun Always Shines on T.V."
      ],
      "correct": 1,
      "answer": "Take On Me"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Rockabye Baby Paranoid Android",
+      "start": 20
+     },
+     "choices": [
+      "Paranoid Android",
+      "Karma Police",
+      "Creep",
+      "No Surprises"
+     ],
+     "correct": 0,
+     "answer": "Paranoid Android"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Rockabye Baby Hey Jude",
+      "start": 20
+     },
+     "choices": [
+      "Let It Be",
+      "Hey Jude",
+      "Yesterday",
+      "Help!"
+     ],
+     "correct": 1,
+     "answer": "Hey Jude"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Vitamin String Quartet Mr. Brightside",
+      "start": 20
+     },
+     "choices": [
+      "Human",
+      "When You Were Young",
+      "Mr. Brightside",
+      "Somebody Told Me"
+     ],
+     "correct": 2,
+     "answer": "Mr. Brightside"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Vitamin String Quartet bad guy",
+      "start": 20
+     },
+     "choices": [
+      "Bad Guy",
+      "Ocean Eyes",
+      "Lovely",
+      "Happier Than Ever"
+     ],
+     "correct": 0,
+     "answer": "Bad Guy"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Postmodern Jukebox Seven Nation Army",
+      "start": 20
+     },
+     "choices": [
+      "Blue Orchid",
+      "Icky Thump",
+      "Fell in Love with a Girl",
+      "Seven Nation Army"
+     ],
+     "correct": 3,
+     "answer": "Seven Nation Army"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Postmodern Jukebox Royals",
+      "start": 20
+     },
+     "choices": [
+      "Tennis Court",
+      "Green Light",
+      "Team",
+      "Royals"
+     ],
+     "correct": 3,
+     "answer": "Royals"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Hayseed Dixie Walk This Way",
+      "start": 20
+     },
+     "choices": [
+      "Crazy",
+      "Sweet Emotion",
+      "Dream On",
+      "Walk This Way"
+     ],
+     "correct": 3,
+     "answer": "Walk This Way"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "2CELLOS Smooth Criminal",
+      "start": 20
+     },
+     "choices": [
+      "Beat It",
+      "Bad",
+      "Billie Jean",
+      "Smooth Criminal"
+     ],
+     "correct": 3,
+     "answer": "Smooth Criminal"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Richard Cheese Baby Got Back",
+      "start": 20
+     },
+     "choices": [
+      "Gin and Juice",
+      "Baby Got Back",
+      "U Can't Touch This",
+      "Ice Ice Baby"
+     ],
+     "correct": 1,
+     "answer": "Baby Got Back"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Gregorian Boulevard of Broken Dreams",
+      "start": 20
+     },
+     "choices": [
+      "Boulevard of Broken Dreams",
+      "American Idiot",
+      "Basket Case",
+      "Wake Me Up When September Ends"
+     ],
+     "correct": 0,
+     "answer": "Boulevard of Broken Dreams"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Richard Cheese Enter Sandman",
+      "start": 20
+     },
+     "choices": [
+      "Nothing Else Matters",
+      "One",
+      "Enter Sandman",
+      "Master of Puppets"
+     ],
+     "correct": 2,
+     "answer": "Enter Sandman"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Richard Cheese Chop Suey!",
+      "start": 20
+     },
+     "choices": [
+      "Chop Suey!",
+      "Toxicity",
+      "Aerials",
+      "B.Y.O.B."
+     ],
+     "correct": 0,
+     "answer": "Chop Suey!"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Hayseed Dixie Ace of Spades",
+      "start": 20
+     },
+     "choices": [
+      "Paranoid",
+      "Overkill",
+      "Iron Man",
+      "Ace of Spades"
+     ],
+     "correct": 3,
+     "answer": "Ace of Spades"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Hayseed Dixie Fat Bottomed Girls",
+      "start": 20
+     },
+     "choices": [
+      "Another One Bites the Dust",
+      "Killer Queen",
+      "Bicycle Race",
+      "Fat Bottomed Girls"
+     ],
+     "correct": 3,
+     "answer": "Fat Bottomed Girls"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Hayseed Dixie War Pigs",
+      "start": 20
+     },
+     "choices": [
+      "War Pigs",
+      "Paranoid",
+      "Children of the Grave",
+      "Iron Man"
+     ],
+     "correct": 0,
+     "answer": "War Pigs"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "2CELLOS Thunderstruck",
+      "start": 20
+     },
+     "choices": [
+      "Highway to Hell",
+      "Back in Black",
+      "Hells Bells",
+      "Thunderstruck"
+     ],
+     "correct": 3,
+     "answer": "Thunderstruck"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "2CELLOS With or Without You",
+      "start": 20
+     },
+     "choices": [
+      "One",
+      "With or Without You",
+      "Beautiful Day",
+      "Where the Streets Have No Name"
+     ],
+     "correct": 1,
+     "answer": "With or Without You"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Gregorian The Sound of Silence",
+      "start": 20
+     },
+     "choices": [
+      "The Boxer",
+      "The Sound of Silence",
+      "Mrs. Robinson",
+      "Bridge Over Troubled Water"
+     ],
+     "correct": 1,
+     "answer": "The Sound of Silence"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Gregorian Losing My Religion",
+      "start": 20
+     },
+     "choices": [
+      "Losing My Religion",
+      "Everybody Hurts",
+      "Man on the Moon",
+      "Shiny Happy People"
+     ],
+     "correct": 0,
+     "answer": "Losing My Religion"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Postmodern Jukebox Somebody That I Used to Know",
+      "start": 20
+     },
+     "choices": [
+      "Royals",
+      "Somebody That I Used to Know",
+      "Pumped Up Kicks",
+      "Rolling in the Deep"
+     ],
+     "correct": 1,
+     "answer": "Somebody That I Used to Know"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Postmodern Jukebox Habits",
+      "start": 20
+     },
+     "choices": [
+      "Habits (Stay High)",
+      "Cool Girl",
+      "Lies in the Dark",
+      "Talking Body"
+     ],
+     "correct": 0,
+     "answer": "Habits (Stay High)"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Vitamin String Quartet Blinding Lights",
+      "start": 20
+     },
+     "choices": [
+      "Blinding Lights",
+      "The Hills",
+      "Save Your Tears",
+      "Starboy"
+     ],
+     "correct": 0,
+     "answer": "Blinding Lights"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Vitamin String Quartet Paint It Black",
+      "start": 20
+     },
+     "choices": [
+      "Satisfaction",
+      "Angie",
+      "Gimme Shelter",
+      "Paint It Black"
+     ],
+     "correct": 3,
+     "answer": "Paint It Black"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Rockabye Baby Stairway to Heaven",
+      "start": 20
+     },
+     "choices": [
+      "Stairway to Heaven",
+      "Whole Lotta Love",
+      "Kashmir",
+      "Black Dog"
+     ],
+     "correct": 0,
+     "answer": "Stairway to Heaven"
+    },
+    {
+     "text": "Hvilken låt er dette egentlig?",
+     "media": {
+      "kind": "spotify",
+      "track": "Rockabye Baby Single Ladies",
+      "start": 20
+     },
+     "choices": [
+      "Crazy in Love",
+      "Halo",
+      "Irreplaceable",
+      "Single Ladies (Put a Ring on It)"
+     ],
+     "correct": 3,
+     "answer": "Single Ladies (Put a Ring on It)"
     }
    ]
   }

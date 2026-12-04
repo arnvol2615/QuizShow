@@ -240,6 +240,134 @@
   "key": "techno-Paul van Dyk-For an Angel"
  },
  {
+  "uri": "spotify:track:0MyY4WcN7DIfbSmp5yej5z",
+  "genre": "techno",
+  "title": "Da Funk",
+  "artist": "Daft Punk",
+  "answer": "Da Funk – Daft Punk",
+  "key": "techno-Daft Punk-Da Funk"
+ },
+ {
+  "uri": "spotify:track:37m2khXl5lnBzicq1mGoZG",
+  "genre": "techno",
+  "title": "Out of Space",
+  "artist": "The Prodigy",
+  "answer": "Out of Space – The Prodigy",
+  "key": "techno-The Prodigy-Out of Space"
+ },
+ {
+  "uri": "spotify:track:7kXmJwrZGIhDaLT9sNo3ut",
+  "genre": "techno",
+  "title": "Hey Boy Hey Girl",
+  "artist": "The Chemical Brothers",
+  "answer": "Hey Boy Hey Girl – The Chemical Brothers",
+  "key": "techno-The Chemical Brothers-Hey Boy Hey Girl"
+ },
+ {
+  "uri": "spotify:track:1FS21kclHQ2vVi3U1ZxETc",
+  "genre": "techno",
+  "title": "Praise You",
+  "artist": "Fatboy Slim",
+  "answer": "Praise You – Fatboy Slim",
+  "key": "techno-Fatboy Slim-Praise You"
+ },
+ {
+  "uri": "spotify:track:3cJh89D0za2SW705fNBo3b",
+  "genre": "techno",
+  "title": "Where's Your Head At",
+  "artist": "Basement Jaxx",
+  "answer": "Where's Your Head At – Basement Jaxx",
+  "key": "techno-Basement Jaxx-Where's Your Head At"
+ },
+ {
+  "uri": "spotify:track:6EXi6ZqTITKGtVBKqbphjL",
+  "genre": "techno",
+  "title": "Porcelain",
+  "artist": "Moby",
+  "answer": "Porcelain – Moby",
+  "key": "techno-Moby-Porcelain"
+ },
+ {
+  "uri": "spotify:track:0NNCkIadCP6VnV7LeGL1zx",
+  "genre": "techno",
+  "title": "Natural Blues",
+  "artist": "Moby",
+  "answer": "Natural Blues – Moby",
+  "key": "techno-Moby-Natural Blues"
+ },
+ {
+  "uri": "spotify:track:49X0LAl6faAusYq02PRAY6",
+  "genre": "techno",
+  "title": "Lady (Hear Me Tonight)",
+  "artist": "Modjo",
+  "answer": "Lady (Hear Me Tonight) – Modjo",
+  "key": "techno-Modjo-Lady (Hear Me Tonight)"
+ },
+ {
+  "uri": "spotify:track:7BpyfQEmvi0sUmOq29plEE",
+  "genre": "techno",
+  "title": "You Don't Know Me",
+  "artist": "Armand Van Helden",
+  "answer": "You Don't Know Me – Armand Van Helden",
+  "key": "techno-Armand Van Helden-You Don't Know Me"
+ },
+ {
+  "uri": "spotify:track:0F2BxpbxH8Yc3pLub48hrb",
+  "genre": "techno",
+  "title": "Pjanoo",
+  "artist": "Eric Prydz",
+  "answer": "Pjanoo – Eric Prydz",
+  "key": "techno-Eric Prydz-Pjanoo"
+ },
+ {
+  "uri": "spotify:track:4ua0IepBEISCWwF8dTJvcU",
+  "genre": "techno",
+  "title": "Ghosts 'n' Stuff",
+  "artist": "deadmau5",
+  "answer": "Ghosts 'n' Stuff – deadmau5",
+  "key": "techno-deadmau5-Ghosts 'n' Stuff"
+ },
+ {
+  "uri": "spotify:track:6VRhkROS2SZHGlp0pxndbJ",
+  "genre": "techno",
+  "title": "Bangarang",
+  "artist": "Skrillex",
+  "answer": "Bangarang – Skrillex",
+  "key": "techno-Skrillex-Bangarang"
+ },
+ {
+  "uri": "spotify:track:1NHd4UVxT5d5EGYzlDq17T",
+  "genre": "techno",
+  "title": "Inspector Norse",
+  "artist": "Todd Terje",
+  "answer": "Inspector Norse – Todd Terje",
+  "key": "techno-Todd Terje-Inspector Norse"
+ },
+ {
+  "uri": "spotify:track:2XwqNJ0IynowN5SEk3A6wP",
+  "genre": "techno",
+  "title": "I Feel Space",
+  "artist": "Lindstrøm",
+  "answer": "I Feel Space – Lindstrøm",
+  "key": "techno-Lindstrøm-I Feel Space"
+ },
+ {
+  "uri": "spotify:track:6EUs3FH5StArwbc07i3OYG",
+  "genre": "techno",
+  "title": "Poor Leno",
+  "artist": "Röyksopp",
+  "answer": "Poor Leno – Röyksopp",
+  "key": "techno-Röyksopp-Poor Leno"
+ },
+ {
+  "uri": "spotify:track:1ULtmkZQia2op5KeeNHCCs",
+  "genre": "techno",
+  "title": "One",
+  "artist": "Swedish House Mafia",
+  "answer": "One – Swedish House Mafia",
+  "key": "techno-Swedish House Mafia-One"
+ },
+ {
   "uri": "spotify:track:2MuWTIM3b0YEAskbeeFE1i",
   "genre": "metal",
   "title": "Master of Puppets",
@@ -464,6 +592,102 @@
   "key": "metal-Dimmu Borgir-Mourning Palace"
  },
  {
+  "uri": "spotify:track:3DwQ7AH3xGD9h65ezslm6q",
+  "genre": "metal",
+  "title": "Enter Sandman",
+  "artist": "Metallica",
+  "answer": "Enter Sandman – Metallica",
+  "key": "metal-Metallica-Enter Sandman"
+ },
+ {
+  "uri": "spotify:track:02xhLoVqpGmOqvolgrwM8w",
+  "genre": "metal",
+  "title": "One",
+  "artist": "Metallica",
+  "answer": "One – Metallica",
+  "key": "metal-Metallica-One"
+ },
+ {
+  "uri": "spotify:track:4Zc7TCHzuNwL0AFBlyLdyr",
+  "genre": "metal",
+  "title": "Run to the Hills",
+  "artist": "Iron Maiden",
+  "answer": "Run to the Hills – Iron Maiden",
+  "key": "metal-Iron Maiden-Run to the Hills"
+ },
+ {
+  "uri": "spotify:track:3nlGByvetDcS1uomAoiBmy",
+  "genre": "metal",
+  "title": "The Number of the Beast",
+  "artist": "Iron Maiden",
+  "answer": "The Number of the Beast – Iron Maiden",
+  "key": "metal-Iron Maiden-The Number of the Beast"
+ },
+ {
+  "uri": "spotify:track:5awDvzxWfd53SSrsRZ8pXO",
+  "genre": "metal",
+  "title": "Du hast",
+  "artist": "Rammstein",
+  "answer": "Du hast – Rammstein",
+  "key": "metal-Rammstein-Du hast"
+ },
+ {
+  "uri": "spotify:track:0xrkyEMkG4dVa5OMLQZOX8",
+  "genre": "metal",
+  "title": "Engel",
+  "artist": "Rammstein",
+  "answer": "Engel – Rammstein",
+  "key": "metal-Rammstein-Engel"
+ },
+ {
+  "uri": "spotify:track:3RAFcUBrCNaboRXoP3S5t1",
+  "genre": "metal",
+  "title": "Psychosocial",
+  "artist": "Slipknot",
+  "answer": "Psychosocial – Slipknot",
+  "key": "metal-Slipknot-Psychosocial"
+ },
+ {
+  "uri": "spotify:track:6W21LNLz9Sw7sUSNWMSHRu",
+  "genre": "metal",
+  "title": "Freak on a Leash",
+  "artist": "Korn",
+  "answer": "Freak on a Leash – Korn",
+  "key": "metal-Korn-Freak on a Leash"
+ },
+ {
+  "uri": "spotify:track:5anCkDvJ17aznvK5TED5uo",
+  "genre": "metal",
+  "title": "Hail to the King",
+  "artist": "Avenged Sevenfold",
+  "answer": "Hail to the King – Avenged Sevenfold",
+  "key": "metal-Avenged Sevenfold-Hail to the King"
+ },
+ {
+  "uri": "spotify:track:6TYQRlRci6AkVrN9a5C7ne",
+  "genre": "metal",
+  "title": "War Pigs",
+  "artist": "Black Sabbath",
+  "answer": "War Pigs – Black Sabbath",
+  "key": "metal-Black Sabbath-War Pigs"
+ },
+ {
+  "uri": "spotify:track:0bM9c5A7CterSOEssmWqAa",
+  "genre": "metal",
+  "title": "Holy Wars... The Punishment Due",
+  "artist": "Megadeth",
+  "answer": "Holy Wars... The Punishment Due – Megadeth",
+  "key": "metal-Megadeth-Holy Wars... The Punishment Due"
+ },
+ {
+  "uri": "spotify:track:4XvvR8F6qOcnzgChO1uTIO",
+  "genre": "metal",
+  "title": "Overkill",
+  "artist": "Motörhead",
+  "answer": "Overkill – Motörhead",
+  "key": "metal-Motörhead-Overkill"
+ },
+ {
   "uri": "spotify:track:6RUCEjG3CnZ5yaGu9vlZnr",
   "genre": "svenskvise",
   "title": "Calle Schewens vals",
@@ -624,12 +848,84 @@
   "key": "svenskvise-Håkan Hellström-Känn ingen sorg för mig Göteborg"
  },
  {
+  "uri": "spotify:track:3DO1CjPc4a1BRkeN8XEj90",
+  "genre": "svenskvise",
+  "title": "Flickan i Havanna",
+  "artist": "Evert Taube",
+  "answer": "Flickan i Havanna – Evert Taube",
+  "key": "svenskvise-Evert Taube-Flickan i Havanna"
+ },
+ {
+  "uri": "spotify:track:1JjNmRRrMIXErdegnbyHwF",
+  "genre": "svenskvise",
+  "title": "Brevet från Lillan",
+  "artist": "Evert Taube",
+  "answer": "Brevet från Lillan – Evert Taube",
+  "key": "svenskvise-Evert Taube-Brevet från Lillan"
+ },
+ {
+  "uri": "spotify:track:71VVctT9iyF3nOVLocoCeM",
+  "genre": "svenskvise",
+  "title": "Far, jag kan inte få upp min kokosnöt",
+  "artist": "Povel Ramel",
+  "answer": "Far, jag kan inte få upp min kokosnöt – Povel Ramel",
+  "key": "svenskvise-Povel Ramel-Far, jag kan inte få upp min kokosnöt"
+ },
+ {
+  "uri": "spotify:track:6QoY0CUroaJbe8fpGvTezE",
+  "genre": "svenskvise",
+  "title": "Sträck ut din hand",
+  "artist": "Lasse Berghagen",
+  "answer": "Sträck ut din hand – Lasse Berghagen",
+  "key": "svenskvise-Lasse Berghagen-Sträck ut din hand"
+ },
+ {
+  "uri": "spotify:track:1iOCbl30nha2zr676QCioo",
+  "genre": "svenskvise",
+  "title": "Sång till friheten",
+  "artist": "Björn Afzelius",
+  "answer": "Sång till friheten – Björn Afzelius",
+  "key": "svenskvise-Björn Afzelius-Sång till friheten"
+ },
+ {
+  "uri": "spotify:track:10AwlsmVEASSiWORkKcgRo",
+  "genre": "svenskvise",
+  "title": "Satellit",
+  "artist": "Ted Gärdestad",
+  "answer": "Satellit – Ted Gärdestad",
+  "key": "svenskvise-Ted Gärdestad-Satellit"
+ },
+ {
+  "uri": "spotify:track:7vDkBaEHmI7LQi0Zw4RKHy",
+  "genre": "svenskvise",
+  "title": "Barn av vår tid",
+  "artist": "Nationalteatern",
+  "answer": "Barn av vår tid – Nationalteatern",
+  "key": "svenskvise-Nationalteatern-Barn av vår tid"
+ },
+ {
+  "uri": "spotify:track:4GgAm1IIj5mIUsA8ucKA0k",
+  "genre": "svenskvise",
+  "title": "Änglahund",
+  "artist": "Hasse Andersson",
+  "answer": "Änglahund – Hasse Andersson",
+  "key": "svenskvise-Hasse Andersson-Änglahund"
+ },
+ {
   "uri": "spotify:track:0F2Flilq8O8RcUSUlKxzFO",
   "genre": "norskvise",
   "title": "Du skal få en dag i mårå",
   "artist": "Alf Prøysen",
   "answer": "Du skal få en dag i mårå – Alf Prøysen",
   "key": "norskvise-Alf Prøysen-Du skal få en dag i mårå"
+ },
+ {
+  "uri": "spotify:track:6ABAxDuJ7pbx9sQPLwjpsx",
+  "genre": "norskvise",
+  "title": "Julekveldsvise",
+  "artist": "Alf Prøysen",
+  "answer": "Julekveldsvise – Alf Prøysen",
+  "key": "norskvise-Alf Prøysen-Julekveldsvise"
  },
  {
   "uri": "spotify:track:30hvSxtjh2uRqW1hbCWH50",
@@ -680,6 +976,30 @@
   "key": "norskvise-Øystein Sunde-Kjekt å ha"
  },
  {
+  "uri": "spotify:track:683wxAUVGyIup6U35qucGJ",
+  "genre": "norskvise",
+  "title": "Smi mens liket er varmt",
+  "artist": "Øystein Sunde",
+  "answer": "Smi mens liket er varmt – Øystein Sunde",
+  "key": "norskvise-Øystein Sunde-Smi mens liket er varmt"
+ },
+ {
+  "uri": "spotify:track:190sT8XeXp0nCrjT97I8Tu",
+  "genre": "norskvise",
+  "title": "Hest er best som pålegg",
+  "artist": "Øystein Sunde",
+  "answer": "Hest er best som pålegg – Øystein Sunde",
+  "key": "norskvise-Øystein Sunde-Hest er best som pålegg"
+ },
+ {
+  "uri": "spotify:track:3jrNs5jHZ1vkwf7VsnUMZr",
+  "genre": "norskvise",
+  "title": "En natt forbi",
+  "artist": "Jan Eggum",
+  "answer": "En natt forbi – Jan Eggum",
+  "key": "norskvise-Jan Eggum-En natt forbi"
+ },
+ {
   "uri": "spotify:track:5r6BaTfb8fODI4he90GFhr",
   "genre": "norskvise",
   "title": "Aldri i livet",
@@ -712,12 +1032,28 @@
   "key": "norskvise-Odd Børretzen-Noen ganger er det all right"
  },
  {
+  "uri": "spotify:track:34OsKR8YdiZol46Ny1bjjA",
+  "genre": "norskvise",
+  "title": "Tir n'a Noir",
+  "artist": "Vamp",
+  "answer": "Tir n'a Noir – Vamp",
+  "key": "norskvise-Vamp-Tir n'a Noir"
+ },
+ {
   "uri": "spotify:track:4CCjIfU7sTBuBvVp81pddO",
   "genre": "norskvise",
   "title": "Lys og varme",
   "artist": "Åge Aleksandersen",
   "answer": "Lys og varme – Åge Aleksandersen",
   "key": "norskvise-Åge Aleksandersen-Lys og varme"
+ },
+ {
+  "uri": "spotify:track:4KMhXVgm2wwQrcnvVaGObf",
+  "genre": "norskvise",
+  "title": "Blues for Pyttsan Jespersens pårørende",
+  "artist": "Ole Paus",
+  "answer": "Blues for Pyttsan Jespersens pårørende – Ole Paus",
+  "key": "norskvise-Ole Paus-Blues for Pyttsan Jespersens pårørende"
  },
  {
   "uri": "spotify:track:4EtXjwdVdnv4v2glKQBloT",
@@ -742,6 +1078,86 @@
   "artist": "Jonas Fjeld",
   "answer": "Engler i sneen – Jonas Fjeld",
   "key": "norskvise-Jonas Fjeld-Engler i sneen"
+ },
+ {
+  "uri": "spotify:track:3mpNbDdbj3SPSnxVYMX09w",
+  "genre": "norskvise",
+  "title": "Teddybjørnens vise",
+  "artist": "Alf Prøysen",
+  "answer": "Teddybjørnens vise – Alf Prøysen",
+  "key": "norskvise-Alf Prøysen-Teddybjørnens vise"
+ },
+ {
+  "uri": "spotify:track:0ePlb7RCu9FjLwgNzC6BsX",
+  "genre": "norskvise",
+  "title": "Steinrøysa",
+  "artist": "Alf Prøysen",
+  "answer": "Steinrøysa – Alf Prøysen",
+  "key": "norskvise-Alf Prøysen-Steinrøysa"
+ },
+ {
+  "uri": "spotify:track:66E5YYrrem8vwftZJDvznB",
+  "genre": "norskvise",
+  "title": "Det året det var så bratt",
+  "artist": "Øystein Sunde",
+  "answer": "Det året det var så bratt – Øystein Sunde",
+  "key": "norskvise-Øystein Sunde-Det året det var så bratt"
+ },
+ {
+  "uri": "spotify:track:6NbnOG4Z4LBRluouuAupKY",
+  "genre": "norskvise",
+  "title": "Månemannen",
+  "artist": "Vamp",
+  "answer": "Månemannen – Vamp",
+  "key": "norskvise-Vamp-Månemannen"
+ },
+ {
+  "uri": "spotify:track:6DbBPsgykfhea7fRzluWIk",
+  "genre": "norskvise",
+  "title": "Fire pils og en pizza",
+  "artist": "Åge Aleksandersen",
+  "answer": "Fire pils og en pizza – Åge Aleksandersen",
+  "key": "norskvise-Åge Aleksandersen-Fire pils og en pizza"
+ },
+ {
+  "uri": "spotify:track:56C8jz11WNH1PM677aq6ez",
+  "genre": "norskvise",
+  "title": "Levva livet",
+  "artist": "Åge Aleksandersen",
+  "answer": "Levva livet – Åge Aleksandersen",
+  "key": "norskvise-Åge Aleksandersen-Levva livet"
+ },
+ {
+  "uri": "spotify:track:5mSNrveaNNWJaObcj9goOi",
+  "genre": "norskvise",
+  "title": "Eg ser",
+  "artist": "Bjørn Eidsvåg",
+  "answer": "Eg ser – Bjørn Eidsvåg",
+  "key": "norskvise-Bjørn Eidsvåg-Eg ser"
+ },
+ {
+  "uri": "spotify:track:73uN6LhbZGvHT7cCOjH2wJ",
+  "genre": "norskvise",
+  "title": "Floden",
+  "artist": "Bjørn Eidsvåg",
+  "answer": "Floden – Bjørn Eidsvåg",
+  "key": "norskvise-Bjørn Eidsvåg-Floden"
+ },
+ {
+  "uri": "spotify:track:4OMzxbuhvIBEwEXvn5qakH",
+  "genre": "norskvise",
+  "title": "Kveldssong for deg og meg",
+  "artist": "Odd Nordstoga",
+  "answer": "Kveldssong for deg og meg – Odd Nordstoga",
+  "key": "norskvise-Odd Nordstoga-Kveldssong for deg og meg"
+ },
+ {
+  "uri": "spotify:track:2AvnsjH0TebAOT8HH9Zx9r",
+  "genre": "norskvise",
+  "title": "Kardemommesangen",
+  "artist": "Thorbjørn Egner",
+  "answer": "Kardemommesangen – Thorbjørn Egner",
+  "key": "norskvise-Thorbjørn Egner-Kardemommesangen"
  },
  {
   "uri": "spotify:track:6K9cjIloubdwJxwxrDcETI",
@@ -886,6 +1302,62 @@
   "artist": "Thin Lizzy",
   "answer": "Whiskey in the Jar – Thin Lizzy",
   "key": "irsk-Thin Lizzy-Whiskey in the Jar"
+ },
+ {
+  "uri": "spotify:track:3eLJLZn6bkE6il9x5pS07g",
+  "genre": "irsk",
+  "title": "Black Velvet Band",
+  "artist": "The Dubliners",
+  "answer": "Black Velvet Band – The Dubliners",
+  "key": "irsk-The Dubliners-Black Velvet Band"
+ },
+ {
+  "uri": "spotify:track:32soEc9h0wDy1BEjV5egeh",
+  "genre": "irsk",
+  "title": "A Pair of Brown Eyes",
+  "artist": "The Pogues",
+  "answer": "A Pair of Brown Eyes – The Pogues",
+  "key": "irsk-The Pogues-A Pair of Brown Eyes"
+ },
+ {
+  "uri": "spotify:track:3j5QcKYJ836ZBbcj1OoEod",
+  "genre": "irsk",
+  "title": "Rose Tattoo",
+  "artist": "Dropkick Murphys",
+  "answer": "Rose Tattoo – Dropkick Murphys",
+  "key": "irsk-Dropkick Murphys-Rose Tattoo"
+ },
+ {
+  "uri": "spotify:track:41UpKdk8i2jpnraH8Gm3FU",
+  "genre": "irsk",
+  "title": "Seven Deadly Sins",
+  "artist": "Flogging Molly",
+  "answer": "Seven Deadly Sins – Flogging Molly",
+  "key": "irsk-Flogging Molly-Seven Deadly Sins"
+ },
+ {
+  "uri": "spotify:track:1W8tnDdwKET8aFtlKXQ5y8",
+  "genre": "irsk",
+  "title": "Finnegan's Wake",
+  "artist": "The Clancy Brothers",
+  "answer": "Finnegan's Wake – The Clancy Brothers",
+  "key": "irsk-The Clancy Brothers-Finnegan's Wake"
+ },
+ {
+  "uri": "spotify:track:6AiLTwftiFAjGsnVDXBPnB",
+  "genre": "irsk",
+  "title": "N17",
+  "artist": "The Saw Doctors",
+  "answer": "N17 – The Saw Doctors",
+  "key": "irsk-The Saw Doctors-N17"
+ },
+ {
+  "uri": "spotify:track:2779hybiMKwid1gcrFVMzH",
+  "genre": "irsk",
+  "title": "Sally MacLennane",
+  "artist": "The Pogues",
+  "answer": "Sally MacLennane – The Pogues",
+  "key": "irsk-The Pogues-Sally MacLennane"
  },
  {
   "uri": "spotify:track:5rDkA2TFOImbiVenmnE9r4",
@@ -1088,6 +1560,94 @@
   "key": "country-Beyoncé-TEXAS HOLD 'EM"
  },
  {
+  "uri": "spotify:track:5xMNjx7uqCzMpJZSo4Wq55",
+  "genre": "country",
+  "title": "A Boy Named Sue",
+  "artist": "Johnny Cash",
+  "answer": "A Boy Named Sue – Johnny Cash",
+  "key": "country-Johnny Cash-A Boy Named Sue"
+ },
+ {
+  "uri": "spotify:track:28cnXtME493VX9NOw9cIUh",
+  "genre": "country",
+  "title": "Hurt",
+  "artist": "Johnny Cash",
+  "answer": "Hurt – Johnny Cash",
+  "key": "country-Johnny Cash-Hurt"
+ },
+ {
+  "uri": "spotify:track:2xYQTU2bbg6WVAmpY1eae4",
+  "genre": "country",
+  "title": "Always on My Mind",
+  "artist": "Willie Nelson",
+  "answer": "Always on My Mind – Willie Nelson",
+  "key": "country-Willie Nelson-Always on My Mind"
+ },
+ {
+  "uri": "spotify:track:15ADURMdkO25JGD5mIcodM",
+  "genre": "country",
+  "title": "Lucille",
+  "artist": "Kenny Rogers",
+  "answer": "Lucille – Kenny Rogers",
+  "key": "country-Kenny Rogers-Lucille"
+ },
+ {
+  "uri": "spotify:track:5YryTlvhs7CLMpA0zjXiVB",
+  "genre": "country",
+  "title": "The Dance",
+  "artist": "Garth Brooks",
+  "answer": "The Dance – Garth Brooks",
+  "key": "country-Garth Brooks-The Dance"
+ },
+ {
+  "uri": "spotify:track:1Lo0QY9cvc8sUB2vnIOxDT",
+  "genre": "country",
+  "title": "Fast Car",
+  "artist": "Luke Combs",
+  "answer": "Fast Car – Luke Combs",
+  "key": "country-Luke Combs-Fast Car"
+ },
+ {
+  "uri": "spotify:track:3fqwjXwUGN6vbzIwvyFMhx",
+  "genre": "country",
+  "title": "Tennessee Whiskey",
+  "artist": "Chris Stapleton",
+  "answer": "Tennessee Whiskey – Chris Stapleton",
+  "key": "country-Chris Stapleton-Tennessee Whiskey"
+ },
+ {
+  "uri": "spotify:track:0F7FA14euOIX8KcbEturGH",
+  "genre": "country",
+  "title": "Old Town Road",
+  "artist": "Lil Nas X",
+  "answer": "Old Town Road – Lil Nas X",
+  "key": "country-Lil Nas X-Old Town Road"
+ },
+ {
+  "uri": "spotify:track:1D4PL9B8gOg78jiHg3FvBb",
+  "genre": "country",
+  "title": "Love Story",
+  "artist": "Taylor Swift",
+  "answer": "Love Story – Taylor Swift",
+  "key": "country-Taylor Swift-Love Story"
+ },
+ {
+  "uri": "spotify:track:4I7DV3MIgxJGlObiy9s6nx",
+  "genre": "country",
+  "title": "That Don't Impress Me Much",
+  "artist": "Shania Twain",
+  "answer": "That Don't Impress Me Much – Shania Twain",
+  "key": "country-Shania Twain-That Don't Impress Me Much"
+ },
+ {
+  "uri": "spotify:track:7rqaqQurHzR5xHAhdm1gmM",
+  "genre": "country",
+  "title": "Goodbye Earl",
+  "artist": "The Chicks",
+  "answer": "Goodbye Earl – The Chicks",
+  "key": "country-The Chicks-Goodbye Earl"
+ },
+ {
   "uri": "spotify:track:2mHchPRtQWet3iIS3jANr1",
   "genre": "punk",
   "title": "God Save the Queen",
@@ -1280,51 +1840,923 @@
   "key": "punk-Jokke & Valentinerne-Her kommer vinteren"
  },
  {
-  "uri": "spotify:track:3jrNs5jHZ1vkwf7VsnUMZr",
-  "genre": "norskvise",
-  "title": "En natt forbi",
-  "artist": "Jan Eggum",
-  "answer": "En natt forbi – Jan Eggum",
-  "key": "norskvise-Jan Eggum-En natt forbi"
+  "uri": "spotify:track:61MZN0yyMWSEwrLPUUGfgJ",
+  "genre": "punk",
+  "title": "Sheena Is a Punk Rocker",
+  "artist": "Ramones",
+  "answer": "Sheena Is a Punk Rocker – Ramones",
+  "key": "punk-Ramones-Sheena Is a Punk Rocker"
  },
  {
-  "uri": "spotify:track:683wxAUVGyIup6U35qucGJ",
-  "genre": "norskvise",
-  "title": "Smi mens liket er varmt",
-  "artist": "Øystein Sunde",
-  "answer": "Smi mens liket er varmt – Øystein Sunde",
-  "key": "norskvise-Øystein Sunde-Smi mens liket er varmt"
+  "uri": "spotify:track:21rz5LMBiIpQWRGQcb0xIg",
+  "genre": "punk",
+  "title": "Pretty Vacant",
+  "artist": "Sex Pistols",
+  "answer": "Pretty Vacant – Sex Pistols",
+  "key": "punk-Sex Pistols-Pretty Vacant"
  },
  {
-  "uri": "spotify:track:190sT8XeXp0nCrjT97I8Tu",
-  "genre": "norskvise",
-  "title": "Hest er best som pålegg",
-  "artist": "Øystein Sunde",
-  "answer": "Hest er best som pålegg – Øystein Sunde",
-  "key": "norskvise-Øystein Sunde-Hest er best som pålegg"
+  "uri": "spotify:track:7lSDCrF11sdTVfjbAQVZE8",
+  "genre": "punk",
+  "title": "I Fought the Law",
+  "artist": "The Clash",
+  "answer": "I Fought the Law – The Clash",
+  "key": "punk-The Clash-I Fought the Law"
  },
  {
-  "uri": "spotify:track:4KMhXVgm2wwQrcnvVaGObf",
-  "genre": "norskvise",
-  "title": "Blues for Pyttsan Jespersens pårørende",
-  "artist": "Ole Paus",
-  "answer": "Blues for Pyttsan Jespersens pårørende – Ole Paus",
-  "key": "norskvise-Ole Paus-Blues for Pyttsan Jespersens pårørende"
+  "uri": "spotify:track:1Dr1fXbc2IxaK1Mu8P8Khz",
+  "genre": "punk",
+  "title": "When I Come Around",
+  "artist": "Green Day",
+  "answer": "When I Come Around – Green Day",
+  "key": "punk-Green Day-When I Come Around"
  },
  {
-  "uri": "spotify:track:34OsKR8YdiZol46Ny1bjjA",
-  "genre": "norskvise",
-  "title": "Tir n'a Noir",
-  "artist": "Vamp",
-  "answer": "Tir n'a Noir – Vamp",
-  "key": "norskvise-Vamp-Tir n'a Noir"
+  "uri": "spotify:track:3LRJbFT9rKoKv4aW7PuBJC",
+  "genre": "punk",
+  "title": "Longview",
+  "artist": "Green Day",
+  "answer": "Longview – Green Day",
+  "key": "punk-Green Day-Longview"
  },
  {
-  "uri": "spotify:track:6ABAxDuJ7pbx9sQPLwjpsx",
-  "genre": "norskvise",
-  "title": "Julekveldsvise",
-  "artist": "Alf Prøysen",
-  "answer": "Julekveldsvise – Alf Prøysen",
-  "key": "norskvise-Alf Prøysen-Julekveldsvise"
+  "uri": "spotify:track:4EchqUKQ3qAQuRNKmeIpnf",
+  "genre": "punk",
+  "title": "The Kids Aren't Alright",
+  "artist": "The Offspring",
+  "answer": "The Kids Aren't Alright – The Offspring",
+  "key": "punk-The Offspring-The Kids Aren't Alright"
+ },
+ {
+  "uri": "spotify:track:0vfhk1lH3zYesFN1x7vV46",
+  "genre": "punk",
+  "title": "Ruby Soho",
+  "artist": "Rancid",
+  "answer": "Ruby Soho – Rancid",
+  "key": "punk-Rancid-Ruby Soho"
+ },
+ {
+  "uri": "spotify:track:7C794YeXiiSdlvGLxgabkd",
+  "genre": "punk",
+  "title": "21st Century (Digital Boy)",
+  "artist": "Bad Religion",
+  "answer": "21st Century (Digital Boy) – Bad Religion",
+  "key": "punk-Bad Religion-21st Century (Digital Boy)"
+ },
+ {
+  "uri": "spotify:track:2HZGsnMByx3V8KmNW6LqWF",
+  "genre": "punk",
+  "title": "Rockaway Beach",
+  "artist": "Ramones",
+  "answer": "Rockaway Beach – Ramones",
+  "key": "punk-Ramones-Rockaway Beach"
+ },
+ {
+  "uri": "spotify:track:6fEztciYVlIyWTBe66clVj",
+  "genre": "punk",
+  "title": "All My Friends Are Dead",
+  "artist": "Turbonegro",
+  "answer": "All My Friends Are Dead – Turbonegro",
+  "key": "punk-Turbonegro-All My Friends Are Dead"
+ },
+ {
+  "uri": "spotify:track:7JkZ2hQdDonRURJjlMuh8q",
+  "genre": "eurodance",
+  "title": "What Is Love",
+  "artist": "Haddaway",
+  "answer": "What Is Love – Haddaway",
+  "key": "eurodance-Haddaway-What Is Love"
+ },
+ {
+  "uri": "spotify:track:1hGvGM76KOX6tpAyaHB0au",
+  "genre": "eurodance",
+  "title": "No Limit",
+  "artist": "2 Unlimited",
+  "answer": "No Limit – 2 Unlimited",
+  "key": "eurodance-2 Unlimited-No Limit"
+ },
+ {
+  "uri": "spotify:track:45Q5IYHJbBdmvlcnwVpXw5",
+  "genre": "eurodance",
+  "title": "Get Ready for This",
+  "artist": "2 Unlimited",
+  "answer": "Get Ready for This – 2 Unlimited",
+  "key": "eurodance-2 Unlimited-Get Ready for This"
+ },
+ {
+  "uri": "spotify:track:5uFYYOyT3EclOVhiFzPJSz",
+  "genre": "eurodance",
+  "title": "Rhythm Is a Dancer",
+  "artist": "Snap!",
+  "answer": "Rhythm Is a Dancer – Snap!",
+  "key": "eurodance-Snap!-Rhythm Is a Dancer"
+ },
+ {
+  "uri": "spotify:track:2rTYgHxgcndkUrRoU7x0Sv",
+  "genre": "eurodance",
+  "title": "Mr. Vain",
+  "artist": "Culture Beat",
+  "answer": "Mr. Vain – Culture Beat",
+  "key": "eurodance-Culture Beat-Mr. Vain"
+ },
+ {
+  "uri": "spotify:track:5UCPOJs8VJARoIX6acKRuJ",
+  "genre": "eurodance",
+  "title": "The Rhythm of the Night",
+  "artist": "Corona",
+  "answer": "The Rhythm of the Night – Corona",
+  "key": "eurodance-Corona-The Rhythm of the Night"
+ },
+ {
+  "uri": "spotify:track:4TOGkYS141L15SkVosAp7Z",
+  "genre": "eurodance",
+  "title": "It's My Life",
+  "artist": "Dr. Alban",
+  "answer": "It's My Life – Dr. Alban",
+  "key": "eurodance-Dr. Alban-It's My Life"
+ },
+ {
+  "uri": "spotify:track:2qjDNbgLzfBpCvDwfw11Qg",
+  "genre": "eurodance",
+  "title": "Sing Hallelujah!",
+  "artist": "Dr. Alban",
+  "answer": "Sing Hallelujah! – Dr. Alban",
+  "key": "eurodance-Dr. Alban-Sing Hallelujah!"
+ },
+ {
+  "uri": "spotify:track:2aQpISWUBToaF84DDiTeRV",
+  "genre": "eurodance",
+  "title": "Be My Lover",
+  "artist": "La Bouche",
+  "answer": "Be My Lover – La Bouche",
+  "key": "eurodance-La Bouche-Be My Lover"
+ },
+ {
+  "uri": "spotify:track:0JXXm3RqxU8EKzX4P8M0n3",
+  "genre": "eurodance",
+  "title": "More and More",
+  "artist": "Captain Hollywood Project",
+  "answer": "More and More – Captain Hollywood Project",
+  "key": "eurodance-Captain Hollywood Project-More and More"
+ },
+ {
+  "uri": "spotify:track:3pEuO9J2MTEmec8kUfYYvl",
+  "genre": "eurodance",
+  "title": "Another Night",
+  "artist": "Real McCoy",
+  "answer": "Another Night – Real McCoy",
+  "key": "eurodance-Real McCoy-Another Night"
+ },
+ {
+  "uri": "spotify:track:6kWJvPfC4DgUpRsXKNa9z9",
+  "genre": "eurodance",
+  "title": "All That She Wants",
+  "artist": "Ace of Base",
+  "answer": "All That She Wants – Ace of Base",
+  "key": "eurodance-Ace of Base-All That She Wants"
+ },
+ {
+  "uri": "spotify:track:0hrBpAOgrt8RXigk83LLNE",
+  "genre": "eurodance",
+  "title": "The Sign",
+  "artist": "Ace of Base",
+  "answer": "The Sign – Ace of Base",
+  "key": "eurodance-Ace of Base-The Sign"
+ },
+ {
+  "uri": "spotify:track:5ZrDlcxIDZyjOzHdYW1ydr",
+  "genre": "eurodance",
+  "title": "Barbie Girl",
+  "artist": "Aqua",
+  "answer": "Barbie Girl – Aqua",
+  "key": "eurodance-Aqua-Barbie Girl"
+ },
+ {
+  "uri": "spotify:track:73ljrkSg4A0q3ByU0Cu7mw",
+  "genre": "eurodance",
+  "title": "We Like to Party! (The Vengabus)",
+  "artist": "Vengaboys",
+  "answer": "We Like to Party! (The Vengabus) – Vengaboys",
+  "key": "eurodance-Vengaboys-We Like to Party! (The Vengabus)"
+ },
+ {
+  "uri": "spotify:track:7lMIJ4EFWRVoAIPDpeGyM3",
+  "genre": "eurodance",
+  "title": "Blue (Da Ba Dee)",
+  "artist": "Eiffel 65",
+  "answer": "Blue (Da Ba Dee) – Eiffel 65",
+  "key": "eurodance-Eiffel 65-Blue (Da Ba Dee)"
+ },
+ {
+  "uri": "spotify:track:5XVjNRubJUW0iPhhSWpLCj",
+  "genre": "eurodance",
+  "title": "Better Off Alone",
+  "artist": "Alice Deejay",
+  "answer": "Better Off Alone – Alice Deejay",
+  "key": "eurodance-Alice Deejay-Better Off Alone"
+ },
+ {
+  "uri": "spotify:track:4XxARXvYh14HGGt6EMNmUm",
+  "genre": "eurodance",
+  "title": "Chihuahua",
+  "artist": "DJ BoBo",
+  "answer": "Chihuahua – DJ BoBo",
+  "key": "eurodance-DJ BoBo-Chihuahua"
+ },
+ {
+  "uri": "spotify:track:623rRTKwGmgjH6sjE9uWLh",
+  "genre": "eurodance",
+  "title": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)",
+  "artist": "Scatman John",
+  "answer": "Scatman (Ski-Ba-Bop-Ba-Dop-Bop) – Scatman John",
+  "key": "eurodance-Scatman John-Scatman (Ski-Ba-Bop-Ba-Dop-Bop)"
+ },
+ {
+  "uri": "spotify:track:7DRm8WnYYJcNgovTZVZDwl",
+  "genre": "eurodance",
+  "title": "Saturday Night",
+  "artist": "Whigfield",
+  "answer": "Saturday Night – Whigfield",
+  "key": "eurodance-Whigfield-Saturday Night"
+ },
+ {
+  "uri": "spotify:track:0l2c67gYvWLmYkz8l1gbdn",
+  "genre": "eurodance",
+  "title": "Daddy DJ",
+  "artist": "Daddy DJ",
+  "answer": "Daddy DJ – Daddy DJ",
+  "key": "eurodance-Daddy DJ-Daddy DJ"
+ },
+ {
+  "uri": "spotify:track:52LJ3hyknOijCrE5gCD0rE",
+  "genre": "eurodance",
+  "title": "L'Amour Toujours",
+  "artist": "Gigi D'Agostino",
+  "answer": "L'Amour Toujours – Gigi D'Agostino",
+  "key": "eurodance-Gigi D'Agostino-L'Amour Toujours"
+ },
+ {
+  "uri": "spotify:track:5YJtMNWKe55yr49cyJgxva",
+  "genre": "eurodance",
+  "title": "Everytime We Touch",
+  "artist": "Cascada",
+  "answer": "Everytime We Touch – Cascada",
+  "key": "eurodance-Cascada-Everytime We Touch"
+ },
+ {
+  "uri": "spotify:track:1vXB0If9PfpM5mcTShrQQU",
+  "genre": "eurodance",
+  "title": "Coco Jamboo",
+  "artist": "Mr. President",
+  "answer": "Coco Jamboo – Mr. President",
+  "key": "eurodance-Mr. President-Coco Jamboo"
+ },
+ {
+  "uri": "spotify:track:06hsdMbBxWGqBO0TV0Zrkf",
+  "genre": "eurodance",
+  "title": "Cotton Eye Joe",
+  "artist": "Rednex",
+  "answer": "Cotton Eye Joe – Rednex",
+  "key": "eurodance-Rednex-Cotton Eye Joe"
+ },
+ {
+  "uri": "spotify:track:1BBIW3lDfwK9PXOFOedZmo",
+  "genre": "eurodance",
+  "title": "This Is the Way",
+  "artist": "E-Type",
+  "answer": "This Is the Way – E-Type",
+  "key": "eurodance-E-Type-This Is the Way"
+ },
+ {
+  "uri": "spotify:track:44o1MQVbm8S827avRs4RHc",
+  "genre": "eurodance",
+  "title": "Feel the Heat of the Night",
+  "artist": "Masterboy",
+  "answer": "Feel the Heat of the Night – Masterboy",
+  "key": "eurodance-Masterboy-Feel the Heat of the Night"
+ },
+ {
+  "uri": "spotify:track:5ep8e1ZbIjtUajhcsskkpb",
+  "genre": "eurodance",
+  "title": "Life",
+  "artist": "Haddaway",
+  "answer": "Life – Haddaway",
+  "key": "eurodance-Haddaway-Life"
+ },
+ {
+  "uri": "spotify:track:0r1veUx7ezhSwTZESVYEIt",
+  "genre": "eurodance",
+  "title": "Dreamer",
+  "artist": "Livin' Joy",
+  "answer": "Dreamer – Livin' Joy",
+  "key": "eurodance-Livin' Joy-Dreamer"
+ },
+ {
+  "uri": "spotify:track:4vS81J1lKj4sflbzyvJSgN",
+  "genre": "eurodance",
+  "title": "Rock My Heart",
+  "artist": "Haddaway",
+  "answer": "Rock My Heart – Haddaway",
+  "key": "eurodance-Haddaway-Rock My Heart"
+ },
+ {
+  "uri": "spotify:track:5ubvP9oKmxLUVq506fgLhk",
+  "genre": "disco",
+  "title": "Stayin' Alive",
+  "artist": "Bee Gees",
+  "answer": "Stayin' Alive – Bee Gees",
+  "key": "disco-Bee Gees-Stayin' Alive"
+ },
+ {
+  "uri": "spotify:track:1vCBk33l9HaWp5FOnhSGxk",
+  "genre": "disco",
+  "title": "I Feel Love",
+  "artist": "Donna Summer",
+  "answer": "I Feel Love – Donna Summer",
+  "key": "disco-Donna Summer-I Feel Love"
+ },
+ {
+  "uri": "spotify:track:2zMJN9JvDlvGP4jB03l1Bz",
+  "genre": "disco",
+  "title": "Hot Stuff",
+  "artist": "Donna Summer",
+  "answer": "Hot Stuff – Donna Summer",
+  "key": "disco-Donna Summer-Hot Stuff"
+ },
+ {
+  "uri": "spotify:track:7rIovIsXE6kMn629b7kDig",
+  "genre": "disco",
+  "title": "I Will Survive",
+  "artist": "Gloria Gaynor",
+  "answer": "I Will Survive – Gloria Gaynor",
+  "key": "disco-Gloria Gaynor-I Will Survive"
+ },
+ {
+  "uri": "spotify:track:4qL9VYPB4XwJKAOq4xn2Mh",
+  "genre": "disco",
+  "title": "Le Freak",
+  "artist": "Chic",
+  "answer": "Le Freak – Chic",
+  "key": "disco-Chic-Le Freak"
+ },
+ {
+  "uri": "spotify:track:0G3fbPbE1vGeABDEZF0jeG",
+  "genre": "disco",
+  "title": "Good Times",
+  "artist": "Chic",
+  "answer": "Good Times – Chic",
+  "key": "disco-Chic-Good Times"
+ },
+ {
+  "uri": "spotify:track:3IQFZgYuTXP1ukus0z77ol",
+  "genre": "disco",
+  "title": "We Are Family",
+  "artist": "Sister Sledge",
+  "answer": "We Are Family – Sister Sledge",
+  "key": "disco-Sister Sledge-We Are Family"
+ },
+ {
+  "uri": "spotify:track:2MtwLMtwLU17payh5C4fYG",
+  "genre": "disco",
+  "title": "Y.M.C.A.",
+  "artist": "Village People",
+  "answer": "Y.M.C.A. – Village People",
+  "key": "disco-Village People-Y.M.C.A."
+ },
+ {
+  "uri": "spotify:track:2grjqo0Frpf2okIBiifQKs",
+  "genre": "disco",
+  "title": "September",
+  "artist": "Earth, Wind & Fire",
+  "answer": "September – Earth, Wind & Fire",
+  "key": "disco-Earth, Wind & Fire-September"
+ },
+ {
+  "uri": "spotify:track:3K7Q9PHUWPTaknlbFPThn2",
+  "genre": "disco",
+  "title": "Celebration",
+  "artist": "Kool & The Gang",
+  "answer": "Celebration – Kool & The Gang",
+  "key": "disco-Kool & The Gang-Celebration"
+ },
+ {
+  "uri": "spotify:track:3WMbD1OyfKuwWDWMNbPQ4g",
+  "genre": "disco",
+  "title": "Daddy Cool",
+  "artist": "Boney M.",
+  "answer": "Daddy Cool – Boney M.",
+  "key": "disco-Boney M.-Daddy Cool"
+ },
+ {
+  "uri": "spotify:track:78His8pbKjbDQF7aX5asgv",
+  "genre": "disco",
+  "title": "Rivers of Babylon",
+  "artist": "Boney M.",
+  "answer": "Rivers of Babylon – Boney M.",
+  "key": "disco-Boney M.-Rivers of Babylon"
+ },
+ {
+  "uri": "spotify:track:3SnGymj6ijE2iuUfWxLo1q",
+  "genre": "disco",
+  "title": "I'm Coming Out",
+  "artist": "Diana Ross",
+  "answer": "I'm Coming Out – Diana Ross",
+  "key": "disco-Diana Ross-I'm Coming Out"
+ },
+ {
+  "uri": "spotify:track:5jUA1njy3h6ynHLvPdEVHt",
+  "genre": "disco",
+  "title": "Disco Inferno",
+  "artist": "The Trammps",
+  "answer": "Disco Inferno – The Trammps",
+  "key": "disco-The Trammps-Disco Inferno"
+ },
+ {
+  "uri": "spotify:track:3XIEWK1V9n25PS9Vb6axj5",
+  "genre": "disco",
+  "title": "Born to Be Alive",
+  "artist": "Patrick Hernandez",
+  "answer": "Born to Be Alive – Patrick Hernandez",
+  "key": "disco-Patrick Hernandez-Born to Be Alive"
+ },
+ {
+  "uri": "spotify:track:46eu3SBuFCXWsPT39Yg3tJ",
+  "genre": "disco",
+  "title": "Don't Stop 'Til You Get Enough",
+  "artist": "Michael Jackson",
+  "answer": "Don't Stop 'Til You Get Enough – Michael Jackson",
+  "key": "disco-Michael Jackson-Don't Stop 'Til You Get Enough"
+ },
+ {
+  "uri": "spotify:track:7GK2KVYH8FrTC9zehmjVMd",
+  "genre": "disco",
+  "title": "Ring My Bell",
+  "artist": "Anita Ward",
+  "answer": "Ring My Bell – Anita Ward",
+  "key": "disco-Anita Ward-Ring My Bell"
+ },
+ {
+  "uri": "spotify:track:58r4JuwHhXLAkttkaUZfLw",
+  "genre": "disco",
+  "title": "Got to Be Real",
+  "artist": "Cheryl Lynn",
+  "answer": "Got to Be Real – Cheryl Lynn",
+  "key": "disco-Cheryl Lynn-Got to Be Real"
+ },
+ {
+  "uri": "spotify:track:2XVQdI3m0giGxNrwUhV3yP",
+  "genre": "disco",
+  "title": "Funkytown",
+  "artist": "Lipps Inc.",
+  "answer": "Funkytown – Lipps Inc.",
+  "key": "disco-Lipps Inc.-Funkytown"
+ },
+ {
+  "uri": "spotify:track:7qhwiyufW4TrovttmetUwr",
+  "genre": "disco",
+  "title": "Cuba",
+  "artist": "Gibson Brothers",
+  "answer": "Cuba – Gibson Brothers",
+  "key": "disco-Gibson Brothers-Cuba"
+ },
+ {
+  "uri": "spotify:track:2LScqpywMqGcnum6nNaxXX",
+  "genre": "disco",
+  "title": "Yes Sir, I Can Boogie",
+  "artist": "Baccara",
+  "answer": "Yes Sir, I Can Boogie – Baccara",
+  "key": "disco-Baccara-Yes Sir, I Can Boogie"
+ },
+ {
+  "uri": "spotify:track:7uPY04JODJM6EKFoJp65LL",
+  "genre": "disco",
+  "title": "Knock on Wood",
+  "artist": "Amii Stewart",
+  "answer": "Knock on Wood – Amii Stewart",
+  "key": "disco-Amii Stewart-Knock on Wood"
+ },
+ {
+  "uri": "spotify:track:7K8QsHbmUpSX37oOCL4e2g",
+  "genre": "disco",
+  "title": "Kung Fu Fighting",
+  "artist": "Carl Douglas",
+  "answer": "Kung Fu Fighting – Carl Douglas",
+  "key": "disco-Carl Douglas-Kung Fu Fighting"
+ },
+ {
+  "uri": "spotify:track:714hERk9U1W8FMYkoC83CO",
+  "genre": "disco",
+  "title": "You Sexy Thing",
+  "artist": "Hot Chocolate",
+  "answer": "You Sexy Thing – Hot Chocolate",
+  "key": "disco-Hot Chocolate-You Sexy Thing"
+ },
+ {
+  "uri": "spotify:track:5xEvUd79jX9gcBJ2gJfWEt",
+  "genre": "disco",
+  "title": "Night Fever",
+  "artist": "Bee Gees",
+  "answer": "Night Fever – Bee Gees",
+  "key": "disco-Bee Gees-Night Fever"
+ },
+ {
+  "uri": "spotify:track:6ztstiyZL6FXzh4aG46ZPD",
+  "genre": "disco",
+  "title": "Boogie Wonderland",
+  "artist": "Earth, Wind & Fire",
+  "answer": "Boogie Wonderland – Earth, Wind & Fire",
+  "key": "disco-Earth, Wind & Fire-Boogie Wonderland"
+ },
+ {
+  "uri": "spotify:track:17OqI90oTFZ3J8PVu6j07V",
+  "genre": "disco",
+  "title": "Voulez-Vous",
+  "artist": "ABBA",
+  "answer": "Voulez-Vous – ABBA",
+  "key": "disco-ABBA-Voulez-Vous"
+ },
+ {
+  "uri": "spotify:track:2BSwGHTh4kmckqXQfaCaAp",
+  "genre": "reggae",
+  "title": "One Love / People Get Ready",
+  "artist": "Bob Marley & The Wailers",
+  "answer": "One Love / People Get Ready – Bob Marley & The Wailers",
+  "key": "reggae-Bob Marley & The Wailers-One Love / People Get Ready"
+ },
+ {
+  "uri": "spotify:track:7vggqxNKwd6xdRoYS0pQtM",
+  "genre": "reggae",
+  "title": "Three Little Birds",
+  "artist": "Bob Marley & The Wailers",
+  "answer": "Three Little Birds – Bob Marley & The Wailers",
+  "key": "reggae-Bob Marley & The Wailers-Three Little Birds"
+ },
+ {
+  "uri": "spotify:track:3PQLYVskjUeRmRIfECsL0X",
+  "genre": "reggae",
+  "title": "No Woman, No Cry",
+  "artist": "Bob Marley & The Wailers",
+  "answer": "No Woman, No Cry – Bob Marley & The Wailers",
+  "key": "reggae-Bob Marley & The Wailers-No Woman, No Cry"
+ },
+ {
+  "uri": "spotify:track:5O4erNlJ74PIF6kGol1ZrC",
+  "genre": "reggae",
+  "title": "Could You Be Loved",
+  "artist": "Bob Marley & The Wailers",
+  "answer": "Could You Be Loved – Bob Marley & The Wailers",
+  "key": "reggae-Bob Marley & The Wailers-Could You Be Loved"
+ },
+ {
+  "uri": "spotify:track:0QyBdoz2JktWEo111DBEx9",
+  "genre": "reggae",
+  "title": "Buffalo Soldier",
+  "artist": "Bob Marley & The Wailers",
+  "answer": "Buffalo Soldier – Bob Marley & The Wailers",
+  "key": "reggae-Bob Marley & The Wailers-Buffalo Soldier"
+ },
+ {
+  "uri": "spotify:track:6JRLFiX9NJSoRRKxowlBYr",
+  "genre": "reggae",
+  "title": "Is This Love",
+  "artist": "Bob Marley & The Wailers",
+  "answer": "Is This Love – Bob Marley & The Wailers",
+  "key": "reggae-Bob Marley & The Wailers-Is This Love"
+ },
+ {
+  "uri": "spotify:track:7MKcM6TfaGKQVFfhstCbOw",
+  "genre": "reggae",
+  "title": "Redemption Song",
+  "artist": "Bob Marley & The Wailers",
+  "answer": "Redemption Song – Bob Marley & The Wailers",
+  "key": "reggae-Bob Marley & The Wailers-Redemption Song"
+ },
+ {
+  "uri": "spotify:track:2gKewcQZEV1fqoWH81RUDk",
+  "genre": "reggae",
+  "title": "Jamming",
+  "artist": "Bob Marley & The Wailers",
+  "answer": "Jamming – Bob Marley & The Wailers",
+  "key": "reggae-Bob Marley & The Wailers-Jamming"
+ },
+ {
+  "uri": "spotify:track:0q5giEtY4wsFTwjWqswLwx",
+  "genre": "reggae",
+  "title": "Get Up, Stand Up",
+  "artist": "Bob Marley & The Wailers",
+  "answer": "Get Up, Stand Up – Bob Marley & The Wailers",
+  "key": "reggae-Bob Marley & The Wailers-Get Up, Stand Up"
+ },
+ {
+  "uri": "spotify:track:2XIr0KTybGQsC1SFfeaZhI",
+  "genre": "reggae",
+  "title": "The Harder They Come",
+  "artist": "Jimmy Cliff",
+  "answer": "The Harder They Come – Jimmy Cliff",
+  "key": "reggae-Jimmy Cliff-The Harder They Come"
+ },
+ {
+  "uri": "spotify:track:30SCXVFyQGOFMdKnbgJS18",
+  "genre": "reggae",
+  "title": "I Can See Clearly Now",
+  "artist": "Johnny Nash",
+  "answer": "I Can See Clearly Now – Johnny Nash",
+  "key": "reggae-Johnny Nash-I Can See Clearly Now"
+ },
+ {
+  "uri": "spotify:track:0Z96MPes4hsnNQJ9pONtRj",
+  "genre": "reggae",
+  "title": "Pressure Drop",
+  "artist": "Toots & The Maytals",
+  "answer": "Pressure Drop – Toots & The Maytals",
+  "key": "reggae-Toots & The Maytals-Pressure Drop"
+ },
+ {
+  "uri": "spotify:track:5U1GMgbXXM5eLvKUDnvqNS",
+  "genre": "reggae",
+  "title": "Israelites",
+  "artist": "Desmond Dekker",
+  "answer": "Israelites – Desmond Dekker",
+  "key": "reggae-Desmond Dekker-Israelites"
+ },
+ {
+  "uri": "spotify:track:4uOKFydzAejjSFqYbv1XPt",
+  "genre": "reggae",
+  "title": "Red Red Wine",
+  "artist": "UB40",
+  "answer": "Red Red Wine – UB40",
+  "key": "reggae-UB40-Red Red Wine"
+ },
+ {
+  "uri": "spotify:track:1YnVYHXoak0syv4xBRHQRb",
+  "genre": "reggae",
+  "title": "Kingston Town",
+  "artist": "UB40",
+  "answer": "Kingston Town – UB40",
+  "key": "reggae-UB40-Kingston Town"
+ },
+ {
+  "uri": "spotify:track:1NojrDCqDLh4dWRZ7F589Q",
+  "genre": "reggae",
+  "title": "Bad Boys",
+  "artist": "Inner Circle",
+  "answer": "Bad Boys – Inner Circle",
+  "key": "reggae-Inner Circle-Bad Boys"
+ },
+ {
+  "uri": "spotify:track:4fxF8ljwryMZX5c9EKrLFE",
+  "genre": "reggae",
+  "title": "Boombastic",
+  "artist": "Shaggy",
+  "answer": "Boombastic – Shaggy",
+  "key": "reggae-Shaggy-Boombastic"
+ },
+ {
+  "uri": "spotify:track:3WkibOpDF7cQ5xntM1epyf",
+  "genre": "reggae",
+  "title": "It Wasn't Me",
+  "artist": "Shaggy",
+  "answer": "It Wasn't Me – Shaggy",
+  "key": "reggae-Shaggy-It Wasn't Me"
+ },
+ {
+  "uri": "spotify:track:76UVi3tz2rpTOPtvstIoK2",
+  "genre": "reggae",
+  "title": "Get Busy",
+  "artist": "Sean Paul",
+  "answer": "Get Busy – Sean Paul",
+  "key": "reggae-Sean Paul-Get Busy"
+ },
+ {
+  "uri": "spotify:track:0k2GOhqsrxDTAbFFSdNJjT",
+  "genre": "reggae",
+  "title": "Temperature",
+  "artist": "Sean Paul",
+  "answer": "Temperature – Sean Paul",
+  "key": "reggae-Sean Paul-Temperature"
+ },
+ {
+  "uri": "spotify:track:22AbXxQbMdVqEz7xJjhccG",
+  "genre": "reggae",
+  "title": "Welcome to Jamrock",
+  "artist": "Damian Marley",
+  "answer": "Welcome to Jamrock – Damian Marley",
+  "key": "reggae-Damian Marley-Welcome to Jamrock"
+ },
+ {
+  "uri": "spotify:track:1BkY0N8ChFk2mdLbAUu8ZK",
+  "genre": "reggae",
+  "title": "Pass the Dutchie",
+  "artist": "Musical Youth",
+  "answer": "Pass the Dutchie – Musical Youth",
+  "key": "reggae-Musical Youth-Pass the Dutchie"
+ },
+ {
+  "uri": "spotify:track:55AMcB2JAUr7wmM3Z9Vgqc",
+  "genre": "reggae",
+  "title": "Electric Avenue",
+  "artist": "Eddy Grant",
+  "answer": "Electric Avenue – Eddy Grant",
+  "key": "reggae-Eddy Grant-Electric Avenue"
+ },
+ {
+  "uri": "spotify:track:3QRM0qZB7oMYavveH0iEqx",
+  "genre": "reggae",
+  "title": "Here Comes the Hotstepper",
+  "artist": "Ini Kamoze",
+  "answer": "Here Comes the Hotstepper – Ini Kamoze",
+  "key": "reggae-Ini Kamoze-Here Comes the Hotstepper"
+ },
+ {
+  "uri": "spotify:track:6Q7vgiFhulRp5cK7sDbjqa",
+  "genre": "reggae",
+  "title": "Tease Me",
+  "artist": "Chaka Demus & Pliers",
+  "answer": "Tease Me – Chaka Demus & Pliers",
+  "key": "reggae-Chaka Demus & Pliers-Tease Me"
+ },
+ {
+  "uri": "spotify:track:1Rvl8qsKJurfFTyWLBI9ib",
+  "genre": "reggae",
+  "title": "Baby, I Love Your Way",
+  "artist": "Big Mountain",
+  "answer": "Baby, I Love Your Way – Big Mountain",
+  "key": "reggae-Big Mountain-Baby, I Love Your Way"
+ },
+ {
+  "uri": "spotify:track:2XbwFs07dfm2MGQuYmRMZT",
+  "genre": "hiphop",
+  "title": "Rapper's Delight",
+  "artist": "The Sugarhill Gang",
+  "answer": "Rapper's Delight – The Sugarhill Gang",
+  "key": "hiphop-The Sugarhill Gang-Rapper's Delight"
+ },
+ {
+  "uri": "spotify:track:5NLuC70kZQv8q34QyQa1DP",
+  "genre": "hiphop",
+  "title": "(You Gotta) Fight for Your Right (To Party!)",
+  "artist": "Beastie Boys",
+  "answer": "(You Gotta) Fight for Your Right (To Party!) – Beastie Boys",
+  "key": "hiphop-Beastie Boys-(You Gotta) Fight for Your Right (To Party!)"
+ },
+ {
+  "uri": "spotify:track:0Puj4YlTm6xNzDDADXHMI9",
+  "genre": "hiphop",
+  "title": "Sabotage",
+  "artist": "Beastie Boys",
+  "answer": "Sabotage – Beastie Boys",
+  "key": "hiphop-Beastie Boys-Sabotage"
+ },
+ {
+  "uri": "spotify:track:1yo16b3u0lptm6Cs7lx4AD",
+  "genre": "hiphop",
+  "title": "Fight the Power",
+  "artist": "Public Enemy",
+  "answer": "Fight the Power – Public Enemy",
+  "key": "hiphop-Public Enemy-Fight the Power"
+ },
+ {
+  "uri": "spotify:track:503OTo2dSqe7qk76rgsbep",
+  "genre": "hiphop",
+  "title": "Still D.R.E.",
+  "artist": "Dr. Dre",
+  "answer": "Still D.R.E. – Dr. Dre",
+  "key": "hiphop-Dr. Dre-Still D.R.E."
+ },
+ {
+  "uri": "spotify:track:3ia3dJETSOllPsv3LJkE35",
+  "genre": "hiphop",
+  "title": "California Love",
+  "artist": "2Pac",
+  "answer": "California Love – 2Pac",
+  "key": "hiphop-2Pac-California Love"
+ },
+ {
+  "uri": "spotify:track:2AP7m2dBb8ULTx4Gc1rdMc",
+  "genre": "hiphop",
+  "title": "Juicy",
+  "artist": "The Notorious B.I.G.",
+  "answer": "Juicy – The Notorious B.I.G.",
+  "key": "hiphop-The Notorious B.I.G.-Juicy"
+ },
+ {
+  "uri": "spotify:track:119c93MHjrDLJTApCVGpvx",
+  "genre": "hiphop",
+  "title": "C.R.E.A.M.",
+  "artist": "Wu-Tang Clan",
+  "answer": "C.R.E.A.M. – Wu-Tang Clan",
+  "key": "hiphop-Wu-Tang Clan-C.R.E.A.M."
+ },
+ {
+  "uri": "spotify:track:0trHOzAhNpGCsGBEu7dOJo",
+  "genre": "hiphop",
+  "title": "N.Y. State of Mind",
+  "artist": "Nas",
+  "answer": "N.Y. State of Mind – Nas",
+  "key": "hiphop-Nas-N.Y. State of Mind"
+ },
+ {
+  "uri": "spotify:track:2NBQmPrOEEjA8VbeWOQGxO",
+  "genre": "hiphop",
+  "title": "Drop It Like It's Hot",
+  "artist": "Snoop Dogg",
+  "answer": "Drop It Like It's Hot – Snoop Dogg",
+  "key": "hiphop-Snoop Dogg-Drop It Like It's Hot"
+ },
+ {
+  "uri": "spotify:track:0I3q5fE6wg7LIfHGngUTnV",
+  "genre": "hiphop",
+  "title": "Ms. Jackson",
+  "artist": "OutKast",
+  "answer": "Ms. Jackson – OutKast",
+  "key": "hiphop-OutKast-Ms. Jackson"
+ },
+ {
+  "uri": "spotify:track:3yfqSUWxFvZELEM4PmlwIR",
+  "genre": "hiphop",
+  "title": "The Real Slim Shady",
+  "artist": "Eminem",
+  "answer": "The Real Slim Shady – Eminem",
+  "key": "hiphop-Eminem-The Real Slim Shady"
+ },
+ {
+  "uri": "spotify:track:7iL6o9tox1zgHpKUfh9vuC",
+  "genre": "hiphop",
+  "title": "In Da Club",
+  "artist": "50 Cent",
+  "answer": "In Da Club – 50 Cent",
+  "key": "hiphop-50 Cent-In Da Club"
+ },
+ {
+  "uri": "spotify:track:7IdFdRlCjUi6kkhbPoRfnw",
+  "genre": "hiphop",
+  "title": "99 Problems",
+  "artist": "JAY-Z",
+  "answer": "99 Problems – JAY-Z",
+  "key": "hiphop-JAY-Z-99 Problems"
+ },
+ {
+  "uri": "spotify:track:0j2T0R9dR9qdJYsB7ciXhf",
+  "genre": "hiphop",
+  "title": "Stronger",
+  "artist": "Kanye West",
+  "answer": "Stronger – Kanye West",
+  "key": "hiphop-Kanye West-Stronger"
+ },
+ {
+  "uri": "spotify:track:6zsk6uF3MxfIeHPlubKBvR",
+  "genre": "hiphop",
+  "title": "Get Ur Freak On",
+  "artist": "Missy Elliott",
+  "answer": "Get Ur Freak On – Missy Elliott",
+  "key": "hiphop-Missy Elliott-Get Ur Freak On"
+ },
+ {
+  "uri": "spotify:track:6JymsaWDHk2Yj4e0yNBIFH",
+  "genre": "hiphop",
+  "title": "Jump Around",
+  "artist": "House of Pain",
+  "answer": "Jump Around – House of Pain",
+  "key": "hiphop-House of Pain-Jump Around"
+ },
+ {
+  "uri": "spotify:track:6sT9MWlJManry3EQwf4V80",
+  "genre": "hiphop",
+  "title": "Push It",
+  "artist": "Salt-N-Pepa",
+  "answer": "Push It – Salt-N-Pepa",
+  "key": "hiphop-Salt-N-Pepa-Push It"
+ },
+ {
+  "uri": "spotify:track:11d9oUiwHuYt216EFA2tiz",
+  "genre": "hiphop",
+  "title": "Ice Ice Baby",
+  "artist": "Vanilla Ice",
+  "answer": "Ice Ice Baby – Vanilla Ice",
+  "key": "hiphop-Vanilla Ice-Ice Ice Baby"
+ },
+ {
+  "uri": "spotify:track:1B75hgRqe7A4fwee3g3Wmu",
+  "genre": "hiphop",
+  "title": "U Can't Touch This",
+  "artist": "MC Hammer",
+  "answer": "U Can't Touch This – MC Hammer",
+  "key": "hiphop-MC Hammer-U Can't Touch This"
+ },
+ {
+  "uri": "spotify:track:7KXjTSCq5nL1LoYtL7XAwS",
+  "genre": "hiphop",
+  "title": "HUMBLE.",
+  "artist": "Kendrick Lamar",
+  "answer": "HUMBLE. – Kendrick Lamar",
+  "key": "hiphop-Kendrick Lamar-HUMBLE."
+ },
+ {
+  "uri": "spotify:track:1oTHteQbmJw15rPxPVXUTv",
+  "genre": "hiphop",
+  "title": "Insane in the Brain",
+  "artist": "Cypress Hill",
+  "answer": "Insane in the Brain – Cypress Hill",
+  "key": "hiphop-Cypress Hill-Insane in the Brain"
  }
 ]

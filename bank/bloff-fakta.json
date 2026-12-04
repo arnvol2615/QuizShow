@@ -798,6 +798,794 @@
       "Vikingtiden",
       "Romerriket"
      ]
+    },
+    {
+     "text": "Bortsett fra nebbdyret – hvilket pattedyr legger egg?",
+     "mode": "bluff",
+     "answer": "Maurpiggsvin",
+     "accept": [
+      "maurpinnsvin",
+      "echidna",
+      "maurpiggsvinet"
+     ],
+     "fakes": [
+      "Dvergflodhest",
+      "Kvaster",
+      "Pungmus"
+     ]
+    },
+    {
+     "text": "Hva kalles en flokk ugler på engelsk?",
+     "mode": "bluff",
+     "answer": "A parliament",
+     "accept": [
+      "parliament"
+     ],
+     "fakes": [
+      "A library",
+      "A council",
+      "A whisper"
+     ]
+    },
+    {
+     "text": "Hva kalles en flokk kråker på engelsk?",
+     "mode": "bluff",
+     "answer": "A murder",
+     "accept": [
+      "murder"
+     ],
+     "fakes": [
+      "A funeral",
+      "A gossip",
+      "A shadow"
+     ]
+    },
+    {
+     "text": "Hva kalles en flokk ravner på engelsk?",
+     "mode": "bluff",
+     "answer": "An unkindness",
+     "accept": [
+      "unkindness"
+     ],
+     "fakes": [
+      "A betrayal",
+      "A conspiracy",
+      "A gloom"
+     ]
+    },
+    {
+     "text": "Hva kalles en flokk sjiraffer på engelsk?",
+     "mode": "bluff",
+     "answer": "A tower",
+     "accept": [
+      "tower"
+     ],
+     "fakes": [
+      "A ladder",
+      "A forest",
+      "A skyline"
+     ]
+    },
+    {
+     "text": "Hvilket indre organ kan vokse ut igjen etter at en stor del er fjernet?",
+     "mode": "bluff",
+     "answer": "Leveren",
+     "accept": [
+      "lever",
+      "levra"
+     ],
+     "fakes": [
+      "Milten",
+      "Nyrene",
+      "Bukspyttkjertelen"
+     ]
+    },
+    {
+     "text": "Eiffeltårnet er rundt 15 cm høyere om sommeren. Hvorfor?",
+     "mode": "bluff",
+     "answer": "Varmen får metallet til å utvide seg",
+     "accept": [
+      "varmeutvidelse",
+      "metallet utvider seg",
+      "varme"
+     ],
+     "fakes": [
+      "Det løftes for turistsesongen",
+      "Bakken under hever seg",
+      "Det får ny antenne"
+     ]
+    },
+    {
+     "text": "Hvilken frukt flyter i vann fordi den består av rundt 25 % luft?",
+     "mode": "bluff",
+     "answer": "Eple",
+     "accept": [
+      "epler",
+      "et eple"
+     ],
+     "fakes": [
+      "Banan",
+      "Appelsin",
+      "Pære"
+     ]
+    },
+    {
+     "text": "Hvilket stort landpattedyr kan ikke hoppe?",
+     "mode": "bluff",
+     "answer": "Elefanten",
+     "accept": [
+      "elefant",
+      "elefanter"
+     ],
+     "fakes": [
+      "Flodhesten",
+      "Neshornet",
+      "Sjiraffen"
+     ]
+    },
+    {
+     "text": "Hvilken del av kroppen har ingen blodårer og får oksygen rett fra lufta?",
+     "mode": "bluff",
+     "answer": "Hornhinnen i øyet",
+     "accept": [
+      "hornhinnen",
+      "hornhinna",
+      "cornea"
+     ],
+     "fakes": [
+      "Tunga",
+      "Øreflippen",
+      "Neglerota"
+     ]
+    },
+    {
+     "text": "En 11-åring lot et glass brus med en pinne stå ute i kulda i 1905. Hva ble oppfunnet?",
+     "mode": "bluff",
+     "answer": "Ispinnen",
+     "accept": [
+      "ispinne",
+      "saftis",
+      "popsicle"
+     ],
+     "fakes": [
+      "Slush",
+      "Brusboksen",
+      "Isbiten"
+     ]
+    },
+    {
+     "text": "Tyrannosaurus rex levde nærmere i tid oss mennesker enn hvilken annen kjent dinosaur?",
+     "mode": "bluff",
+     "answer": "Stegosaurus",
+     "accept": [
+      "stegosaurusen",
+      "stegosaur"
+     ],
+     "fakes": [
+      "Velociraptor",
+      "Triceratops",
+      "Brachiosaurus"
+     ]
+    },
+    {
+     "text": "Hvilket land har flere innsjøer enn resten av verden til sammen?",
+     "mode": "bluff",
+     "answer": "Canada",
+     "accept": [
+      "kanada"
+     ],
+     "fakes": [
+      "Finland",
+      "Russland",
+      "Norge"
+     ]
+    },
+    {
+     "text": "Cornflakes ble opprinnelig laget som …?",
+     "mode": "bluff",
+     "answer": "Sunn kost for pasienter på et sanatorium",
+     "accept": [
+      "helsekost",
+      "mat til pasienter",
+      "sanatorium"
+     ],
+     "fakes": [
+      "Kraftfôr til hester",
+      "Nødproviant for soldater",
+      "Pakkemateriale"
+     ]
+    },
+    {
+     "text": "Den første datafeilen som ble kalt «bug» (1947) var bokstavelig talt …?",
+     "mode": "bluff",
+     "answer": "En møll i datamaskinen",
+     "accept": [
+      "møll",
+      "et insekt",
+      "en møll"
+     ],
+     "fakes": [
+      "En mus i ledningene",
+      "En kakerlakk i tastaturet",
+      "En flue på skjermen"
+     ]
+    },
+    {
+     "text": "Hva lagde LEGO før plastklossene?",
+     "mode": "bluff",
+     "answer": "Leker i tre",
+     "accept": [
+      "treleker",
+      "treklosser",
+      "trelekter"
+     ],
+     "fakes": [
+      "Sko",
+      "Barnevogner",
+      "Stearinlys"
+     ]
+    },
+    {
+     "text": "Hva solgte Samsung da selskapet startet i 1938?",
+     "mode": "bluff",
+     "answer": "Tørket fisk og grønnsaker",
+     "accept": [
+      "tørrfisk",
+      "tørket fisk",
+      "dagligvarer",
+      "mat"
+     ],
+     "fakes": [
+      "Radioer",
+      "Silkeklær",
+      "Sykler"
+     ]
+    },
+    {
+     "text": "Hva solgte IKEA før møblene?",
+     "mode": "bluff",
+     "answer": "Kulepenner og lommebøker",
+     "accept": [
+      "penner",
+      "kulepenner",
+      "lommebøker"
+     ],
+     "fakes": [
+      "Hundemat",
+      "Fiskeutstyr",
+      "Lyspærer"
+     ]
+    },
+    {
+     "text": "Hva het Pepsi først?",
+     "mode": "bluff",
+     "answer": "Brad's Drink",
+     "accept": [
+      "brads drink",
+      "brad s drink"
+     ],
+     "fakes": [
+      "Doctor Cola",
+      "Peppermint Fizz",
+      "Caleb's Tonic"
+     ]
+    },
+    {
+     "text": "Hvilket bitte lite dyr har overlevd en tur ut i verdensrommet uten beskyttelse?",
+     "mode": "bluff",
+     "answer": "Bjørnedyr",
+     "accept": [
+      "bjørnedyret",
+      "tardigrad",
+      "vannbjørn"
+     ],
+     "fakes": [
+      "Maur",
+      "Bladlus",
+      "Sølvkre"
+     ]
+    },
+    {
+     "text": "Hvor lenge kan en kakerlakk leve uten hode?",
+     "mode": "bluff",
+     "answer": "Rundt en uke",
+     "accept": [
+      "en uke",
+      "uker",
+      "flere uker",
+      "en uke eller mer"
+     ],
+     "fakes": [
+      "Noen minutter",
+      "Et døgn",
+      "Et halvt år"
+     ]
+    },
+    {
+     "text": "Hvilket land eier Bouvetøya, kanskje verdens mest isolerte øy?",
+     "mode": "bluff",
+     "answer": "Norge",
+     "accept": [
+      "noreg"
+     ],
+     "fakes": [
+      "Storbritannia",
+      "Chile",
+      "Sør-Afrika"
+     ]
+    },
+    {
+     "text": "Den kostbare fargen purpur ble i antikken laget av …?",
+     "mode": "bluff",
+     "answer": "Knuste sjøsnegler",
+     "accept": [
+      "snegler",
+      "sjøsnegler",
+      "purpursnegler"
+     ],
+     "fakes": [
+      "Rødbeter",
+      "Knuste rubiner",
+      "Blod fra blekksprut"
+     ]
+    },
+    {
+     "text": "Hvilket dyr sover med halve hjernen og ett øye åpent?",
+     "mode": "bluff",
+     "answer": "Delfinen",
+     "accept": [
+      "delfin",
+      "delfiner"
+     ],
+     "fakes": [
+      "Hesten",
+      "Ørnen",
+      "Sjiraffen"
+     ]
+    },
+    {
+     "text": "Hvilken farge har huden under pelsen til en isbjørn?",
+     "mode": "bluff",
+     "answer": "Svart",
+     "accept": [
+      "sort",
+      "mørk",
+      "svart hud"
+     ],
+     "fakes": [
+      "Rosa",
+      "Hvit",
+      "Lyseblå"
+     ]
+    },
+    {
+     "text": "Omtrent hvor mye vann kan en tørst kamel drikke på et kvarter?",
+     "mode": "bluff",
+     "answer": "Over 100 liter",
+     "accept": [
+      "100 liter",
+      "mer enn 100 liter",
+      "rundt 100 liter"
+     ],
+     "fakes": [
+      "10 liter",
+      "25 liter",
+      "50 liter"
+     ]
+    },
+    {
+     "text": "Hvilke to dyr på Australias riksvåpen kan ikke lett gå baklengs?",
+     "mode": "bluff",
+     "answer": "Kenguru og emu",
+     "accept": [
+      "kenguru",
+      "emu",
+      "kengurua og emuen"
+     ],
+     "fakes": [
+      "Koala og kakadue",
+      "Wombat og pelikan",
+      "Dingo og struts"
+     ]
+    },
+    {
+     "text": "Kleenex ble først solgt i 1924 som …?",
+     "mode": "bluff",
+     "answer": "Sminkefjerner",
+     "accept": [
+      "for å fjerne sminke",
+      "sminkefjerning",
+      "til å fjerne kremer"
+     ],
+     "fakes": [
+      "Kaffefilter",
+      "Toalettpapir for fly",
+      "Forbinding"
+     ]
+    },
+    {
+     "text": "Listerine ble først laget som …?",
+     "mode": "bluff",
+     "answer": "Desinfeksjonsmiddel ved operasjoner",
+     "accept": [
+      "desinfeksjon",
+      "antiseptisk middel",
+      "kirurgisk desinfeksjon"
+     ],
+     "fakes": [
+      "Hostesaft",
+      "Hårvann",
+      "Vindusvask"
+     ]
+    },
+    {
+     "text": "Hva står tallet 40 for i WD-40?",
+     "mode": "bluff",
+     "answer": "Det 40. forsøket",
+     "accept": [
+      "40. forsøk",
+      "forsøk nummer 40",
+      "førtiende forsøk"
+     ],
+     "fakes": [
+      "40 ingredienser",
+      "40 graders temperatur",
+      "Oppfinnerens alder"
+     ]
+    },
+    {
+     "text": "Skilpadden Jonathan på St. Helena er verdens eldste kjente landdyr. Omtrent hvor gammel er han?",
+     "mode": "bluff",
+     "answer": "Over 190 år",
+     "accept": [
+      "190 år",
+      "rundt 190",
+      "nesten 200 år",
+      "190"
+     ],
+     "fakes": [
+      "Rundt 120 år",
+      "Rundt 150 år",
+      "Over 250 år"
+     ]
+    },
+    {
+     "text": "Hva er et jordbær, botanisk sett?",
+     "mode": "bluff",
+     "answer": "Ikke et bær – en falsk frukt",
+     "accept": [
+      "ikke et bær",
+      "falsk frukt",
+      "skinnfrukt"
+     ],
+     "fakes": [
+      "En steinfrukt",
+      "En nøtt",
+      "En rot"
+     ]
+    },
+    {
+     "text": "Omtrent hvor mange bein har et nyfødt barn?",
+     "mode": "bluff",
+     "answer": "Rundt 300",
+     "accept": [
+      "300",
+      "omtrent 300",
+      "nesten 300"
+     ],
+     "fakes": [
+      "Rundt 150",
+      "Rundt 206",
+      "Rundt 450"
+     ]
+    },
+    {
+     "text": "Hvor lenge hadde verdensrekordholderen i hikke hikke?",
+     "mode": "bluff",
+     "answer": "68 år",
+     "accept": [
+      "68",
+      "nesten 70 år",
+      "i 68 år"
+     ],
+     "fakes": [
+      "3 måneder",
+      "2 år",
+      "11 år"
+     ]
+    },
+    {
+     "text": "Den franske romanen «La Disparition» (1969) mangler noe helt spesielt. Hva?",
+     "mode": "bluff",
+     "answer": "Bokstaven e",
+     "accept": [
+      "e",
+      "bokstaven e",
+      "ingen e-er"
+     ],
+     "fakes": [
+      "Punktum",
+      "Kapitler",
+      "Navn på personene"
+     ]
+    },
+    {
+     "text": "I Sveits er det ulovlig å eie bare ett eksemplar av hvilket kjæledyr?",
+     "mode": "bluff",
+     "answer": "Marsvin",
+     "accept": [
+      "marsvinet",
+      "marsvin",
+      "guinea pig"
+     ],
+     "fakes": [
+      "Katt",
+      "Papegøye",
+      "Gullfisk"
+     ]
+    },
+    {
+     "text": "Hvilken farge har sjiraffens tunge?",
+     "mode": "bluff",
+     "answer": "Mørk blålilla",
+     "accept": [
+      "blå",
+      "lilla",
+      "svart",
+      "mørkeblå",
+      "blålilla"
+     ],
+     "fakes": [
+      "Knallrosa",
+      "Gul",
+      "Grønn"
+     ]
+    },
+    {
+     "text": "Hvor mange nakkevirvler har en sjiraff?",
+     "mode": "bluff",
+     "answer": "7",
+     "accept": [
+      "sju",
+      "syv",
+      "like mange som oss"
+     ],
+     "fakes": [
+      "24",
+      "15",
+      "33"
+     ]
+    },
+    {
+     "text": "Hva gjør sjøotere når de sover, så de ikke driver fra hverandre?",
+     "mode": "bluff",
+     "answer": "Holder hverandre i potene",
+     "accept": [
+      "holder hender",
+      "holder hverandre i hånden",
+      "holder i potene"
+     ],
+     "fakes": [
+      "Biter seg fast i tang",
+      "Legger seg i ring",
+      "Sover på land"
+     ]
+    },
+    {
+     "text": "Filmstjernen Hedy Lamarr var med på å finne opp noe som brukes i dag. Hva?",
+     "mode": "bluff",
+     "answer": "Frekvenshopping – grunnlaget for wifi og bluetooth",
+     "accept": [
+      "frekvenshopping",
+      "wifi",
+      "bluetooth",
+      "trådløs kommunikasjon"
+     ],
+     "fakes": [
+      "Mascara",
+      "Trafikklyset",
+      "Rullebåndet"
+     ]
+    },
+    {
+     "text": "Abraham Lincoln er innlemmet i en «Hall of Fame» for hvilken idrett?",
+     "mode": "bluff",
+     "answer": "Bryting",
+     "accept": [
+      "brytning",
+      "wrestling"
+     ],
+     "fakes": [
+      "Boksing",
+      "Sjakk",
+      "Hesteveddeløp"
+     ]
+    },
+    {
+     "text": "Hvilken form har pupillen til en geit?",
+     "mode": "bluff",
+     "answer": "Avlang rektangel",
+     "accept": [
+      "firkantet",
+      "rektangulær",
+      "avlang",
+      "rektangel"
+     ],
+     "fakes": [
+      "Stjerneformet",
+      "Hjerteformet",
+      "Trekantet"
+     ]
+    },
+    {
+     "text": "Hvilket insekt smaker med føttene?",
+     "mode": "bluff",
+     "answer": "Sommerfuglen",
+     "accept": [
+      "sommerfugl",
+      "sommerfugler"
+     ],
+     "fakes": [
+      "Mauren",
+      "Gresshoppa",
+      "Myggen"
+     ]
+    },
+    {
+     "text": "Hvorfor er flamingoer rosa?",
+     "mode": "bluff",
+     "answer": "På grunn av maten de spiser",
+     "accept": [
+      "maten",
+      "reker",
+      "alger",
+      "karotenoider",
+      "føden"
+     ],
+     "fakes": [
+      "De soler seg",
+      "Fra blodet som skinner gjennom",
+      "De er født rosa"
+     ]
+    },
+    {
+     "text": "Hvilken frukt kan gjøre at noen medisiner virker altfor sterkt?",
+     "mode": "bluff",
+     "answer": "Grapefrukt",
+     "accept": [
+      "grapefruit",
+      "grape"
+     ],
+     "fakes": [
+      "Banan",
+      "Kiwi",
+      "Ananas"
+     ]
+    },
+    {
+     "text": "Hvilket vanlig krydder kan gi hallusinasjoner i store mengder?",
+     "mode": "bluff",
+     "answer": "Muskatnøtt",
+     "accept": [
+      "muskat",
+      "muskatnøtta"
+     ],
+     "fakes": [
+      "Kanel",
+      "Kardemomme",
+      "Pepper"
+     ]
+    },
+    {
+     "text": "Hva oppfant nordmannen Thor Bjørklund i 1925?",
+     "mode": "bluff",
+     "answer": "Ostehøvelen",
+     "accept": [
+      "ostehøvel",
+      "ostehøvlen"
+     ],
+     "fakes": [
+      "Bindersen",
+      "Spraybokset",
+      "Skistaven"
+     ]
+    },
+    {
+     "text": "Hva skjer med høyden til astronauter i verdensrommet?",
+     "mode": "bluff",
+     "answer": "De blir høyere",
+     "accept": [
+      "høyere",
+      "vokser",
+      "blir lengre"
+     ],
+     "fakes": [
+      "De blir lavere",
+      "Ingenting",
+      "De krymper i søvne"
+     ]
+    },
+    {
+     "text": "Hvilket nordisk land har ikke mygg?",
+     "mode": "bluff",
+     "answer": "Island",
+     "accept": [
+      "iceland"
+     ],
+     "fakes": [
+      "Færøyene",
+      "Danmark",
+      "Grønland"
+     ]
+    },
+    {
+     "text": "Hvor mange tenner kan en snegle ha?",
+     "mode": "bluff",
+     "answer": "Tusenvis",
+     "accept": [
+      "flere tusen",
+      "tusen",
+      "tusenvis av tenner"
+     ],
+     "fakes": [
+      "Ingen",
+      "Fire",
+      "Rundt 30"
+     ]
+    },
+    {
+     "text": "Hva er det flest av: trær på jorda eller stjerner i Melkeveien?",
+     "mode": "bluff",
+     "answer": "Trær på jorda",
+     "accept": [
+      "trær",
+      "flere trær"
+     ],
+     "fakes": [
+      "Stjerner i Melkeveien",
+      "Omtrent like mange",
+      "Det vet ingen"
+     ]
+    },
+    {
+     "text": "Hvilket land ga først alle kvinner stemmerett ved nasjonale valg (1893)?",
+     "mode": "bluff",
+     "answer": "New Zealand",
+     "accept": [
+      "newzealand",
+      "ny zealand"
+     ],
+     "fakes": [
+      "Norge",
+      "Finland",
+      "USA"
+     ]
+    },
+    {
+     "text": "Hvilket dyr har den lengste tunga i forhold til kroppen?",
+     "mode": "bluff",
+     "answer": "Kameleonen",
+     "accept": [
+      "kameleon"
+     ],
+     "fakes": [
+      "Maursluken",
+      "Sjiraffen",
+      "Frosken"
+     ]
+    },
+    {
+     "text": "Hvilket land har flest pyramider – flere enn Egypt?",
+     "mode": "bluff",
+     "answer": "Sudan",
+     "accept": [
+      "sudan"
+     ],
+     "fakes": [
+      "Mexico",
+      "Peru",
+      "Kina"
+     ]
     }
    ]
   }

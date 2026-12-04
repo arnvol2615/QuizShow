@@ -112,8 +112,8 @@ av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, leg
 
 | Kategori | Varianter |
 |---|---|
-| 🎵 Musikk | Hvilken låt? · Hvem synger? · Når kom den? · Norske låter · Intro 1–3–5 (quizmaster) · Forkledd · 8-bit remix · Strange covers · Techno og elektronisk · Heavy metal · Svenske viser · Norske viser · Irske viser og folk · Country · Punk (Spotify) · Gjennom Google Translate · Hva handler låta om? (uten Spotify) |
-| 🎬 Musikkvideoer | Uten lyd · Hvem er artisten? · Bare lyd (115 videoer fra 60-tallet til i dag) |
+| 🎵 Musikk | Hvilken låt? · Hvem synger? · Når kom den? · Norske låter · Intro 1–3–5 (quizmaster) · Forkledd · 8-bit remix · Strange covers · Techno og elektronisk · Heavy metal · Svenske viser · Norske viser · Irske viser og folk · Country · Punk · Eurodance · Disco · Reggae · Hiphop-klassikere (Spotify) · Gjennom Google Translate · Hva handler låta om? (uten Spotify) |
+| 🎬 Musikkvideoer | Uten lyd · Hvem er artisten? · Bare lyd (244 videoer fra 60-tallet til i dag) |
 | 🍿 Film og TV | Filmsitater · Film- og TV-kunnskap · Kjenningsmelodi |
 | 🤔 Emoji-rebus | Film · Sang · Uttrykk |
 | ✍️ Skriv svaret | Allmennkunnskap · Hovedstaden · Hvilket land? (flagg/omriss) · Hvem er dette? · Hvilket merke? · Anagram – ingen alternativer, lagene skriver svaret |
@@ -123,7 +123,7 @@ av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, leg
 | 🎨 Kunst | Hvilket maleri? (pikselert) · Hvem malte? · Detaljen (zoom) · Når ble det malt? |
 | 🗺️ Kjente steder | Bit for bit · Fra lufta (satellitt) · Hvor ligger det? (kartnål) · Hvor i verden? · Hvor i Norge? (kartnål, kart uten stedsnavn) · Hvilken by? |
 | 📜 Historie | Tidslinja (sortering) · **Tidsmaskinen** (låt → bilde → avisoverskrift: gjett året) · Hvilket år? · Hvor skjedde det? · Hva skjedde her? · Hør historien / Hva hører vi? (ekte opptak) · Før og nå · Sant eller usant · Avisforsiden |
-| 💬 Språk og ordtak | Hva betyr ordet? · Fullfør ordtaket · Hva betyr uttrykket? · «Takk» på mange språk · Lånord · Svenske/danske falske venner |
+| 💬 Språk og ordtak | Hva betyr ordet? · Fullfør ordtaket · Hvor kommer ordet fra? (opphav og opprinnelig betydning) · «Takk» på mange språk · Lånord · Svenske/danske falske venner |
 | 🏳️ Flagg og nasjonalsanger | Hvilket land? · Flagget bit for bit · Omriss av land · Hovedstaden · Hvor ligger landet? · Nasjonalsang (70 land) |
 | 🕵️ Kjente ansikter | Pikselert · Bit for bit · Uskarpt |
 | ™️ Logoer og merker | Pikselert logo · Logo-detaljen · Uskarp logo · Slagordet · Hvor kommer merket fra? · Når ble det grunnlagt? · Eldst først · Hva betyr navnet? |
@@ -134,7 +134,7 @@ Uten Spotify hoppes de Spotify-avhengige variantene over automatisk – Musikk f
 og *lyd* (nasjonalsanger og historiske opptak spilles direkte på TV-en).
 
 **Endre/utvide banken:** innholdet ligger i `tools/content/*.js` (tabeller med land, hendelser, personer, ord …).
-8-bit-låtene finnes med `node tools/find-8bit.js` (søker opp 8-bit-versjoner av låtene i `tools/content/music.js` med Spotify-innloggingen og skriver `tools/content/8bit.json`). Spotify slipper ikke appen inn i spillelister som andre eier – derfor en fast liste. Sjangerlåtene står i `tools/content/genres.js` og slås opp med `node tools/find-genres.js` (skriver `genres.json`).
+8-bit-låtene finnes med `node tools/find-8bit.js` (søker opp 8-bit-versjoner av låtene i `tools/content/music.js` med Spotify-innloggingen og skriver `tools/content/8bit.json`). Spotify slipper ikke appen inn i spillelister som andre eier – derfor en fast liste. Sjangerlåtene står i `tools/content/genres.js` og slås opp med `node tools/find-genres.js` (skriver `genres.json`). «Strange covers» utvides med `node tools/find-covers.js` (skriver `covers2.json`). Alle tre søker bare opp låter som ikke er slått opp før.
 
 **Obs:** Spotify sperrer appen i flere timer ved for mange kall – og da virker heller ikke avspillingen på TV-en. Kjør oppslagsverktøyene sjelden, og ikke rett før en quizkveld. Nye musikkvideoer legges i `tools/content/videos.js` og sjekkes med `node tools/check-videos.js`.
 

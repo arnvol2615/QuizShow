@@ -3,7 +3,7 @@
  "name": "Språk og ordtak",
  "icon": "💬",
  "order": 10,
- "info": "Rare ord, ordtak, uttrykk – og «takk» på mange språk.",
+ "info": "Rare ord, ordtak, hvor ordene kommer fra – og «takk» på mange språk.",
  "tables": {
   "ord": [
    {
@@ -260,6 +260,276 @@
     "word": "plagiat",
     "meaning": "kopiering av andres verk som sitt eget",
     "key": "plagiat"
+   },
+   {
+    "word": "apati",
+    "meaning": "mangel på følelser og engasjement",
+    "key": "apati"
+   },
+   {
+    "word": "bombastisk",
+    "meaning": "skråsikker og høyttravende",
+    "key": "bombastisk"
+   },
+   {
+    "word": "dekadent",
+    "meaning": "preget av forfall og overflod",
+    "key": "dekadent"
+   },
+   {
+    "word": "efemer",
+    "meaning": "kortvarig, forbigående",
+    "key": "efemer"
+   },
+   {
+    "word": "eklektisk",
+    "meaning": "sammensatt av mange ulike kilder",
+    "key": "eklektisk"
+   },
+   {
+    "word": "floskel",
+    "meaning": "tom, forslitt frase",
+    "key": "floskel"
+   },
+   {
+    "word": "glorifisere",
+    "meaning": "framstille noe som bedre enn det er",
+    "key": "glorifisere"
+   },
+   {
+    "word": "idiosynkrasi",
+    "meaning": "sterk personlig uvilje mot noe",
+    "key": "idiosynkrasi"
+   },
+   {
+    "word": "ignorant",
+    "meaning": "uvitende",
+    "key": "ignorant"
+   },
+   {
+    "word": "kontroversiell",
+    "meaning": "omstridt",
+    "key": "kontroversiell"
+   },
+   {
+    "word": "kuriøs",
+    "meaning": "merkelig og påfallende",
+    "key": "kuriøs"
+   },
+   {
+    "word": "meritokrati",
+    "meaning": "styre etter fortjeneste og dyktighet",
+    "key": "meritokrati"
+   },
+   {
+    "word": "nepotisme",
+    "meaning": "å favorisere sine egne slektninger",
+    "key": "nepotisme"
+   },
+   {
+    "word": "nihilisme",
+    "meaning": "troen på at ingenting har verdi",
+    "key": "nihilisme"
+   },
+   {
+    "word": "opportunist",
+    "meaning": "en som griper enhver sjanse uten prinsipper",
+    "key": "opportunist"
+   },
+   {
+    "word": "paradoks",
+    "meaning": "tilsynelatende selvmotsigelse",
+    "key": "paradoks"
+   },
+   {
+    "word": "pragmatisk",
+    "meaning": "praktisk og løsningsorientert",
+    "key": "pragmatisk"
+   },
+   {
+    "word": "redundant",
+    "meaning": "overflødig",
+    "key": "redundant"
+   },
+   {
+    "word": "retorikk",
+    "meaning": "talekunst",
+    "key": "retorikk"
+   },
+   {
+    "word": "skeptisk",
+    "meaning": "tvilende",
+    "key": "skeptisk"
+   },
+   {
+    "word": "sofistikert",
+    "meaning": "raffinert og forfinet",
+    "key": "sofistikert"
+   },
+   {
+    "word": "subtil",
+    "meaning": "fin og vanskelig å få øye på",
+    "key": "subtil"
+   },
+   {
+    "word": "banalitet",
+    "meaning": "flau selvfølgelighet",
+    "key": "banalitet"
+   },
+   {
+    "word": "utopi",
+    "meaning": "idealsamfunn som ikke finnes",
+    "key": "utopi"
+   },
+   {
+    "word": "vulgær",
+    "meaning": "grov og simpel",
+    "key": "vulgær"
+   },
+   {
+    "word": "xenofobi",
+    "meaning": "fremmedfrykt",
+    "key": "xenofobi"
+   },
+   {
+    "word": "senit",
+    "meaning": "punktet rett over hodet, høydepunkt",
+    "key": "senit"
+   },
+   {
+    "word": "anakronisme",
+    "meaning": "noe som hører hjemme i en annen tid",
+    "key": "anakronisme"
+   },
+   {
+    "word": "apokryf",
+    "meaning": "uekte, av tvilsom opprinnelse",
+    "key": "apokryf"
+   },
+   {
+    "word": "bravur",
+    "meaning": "glans og dristighet",
+    "key": "bravur"
+   },
+   {
+    "word": "dilemma",
+    "meaning": "valg mellom to vanskelige alternativer",
+    "key": "dilemma"
+   },
+   {
+    "word": "entusiast",
+    "meaning": "en som er sterkt begeistret",
+    "key": "entusiast"
+   },
+   {
+    "word": "fiasko",
+    "meaning": "fullstendig mislykket forsøk",
+    "key": "fiasko"
+   },
+   {
+    "word": "gemyttlig",
+    "meaning": "hyggelig og koselig",
+    "key": "gemyttlig"
+   },
+   {
+    "word": "heroisk",
+    "meaning": "modig som en helt",
+    "key": "heroisk"
+   },
+   {
+    "word": "impulsiv",
+    "meaning": "handler uten å tenke seg om",
+    "key": "impulsiv"
+   },
+   {
+    "word": "kalamitet",
+    "meaning": "ulykke, uheldig situasjon",
+    "key": "kalamitet"
+   },
+   {
+    "word": "lojal",
+    "meaning": "trofast",
+    "key": "lojal"
+   },
+   {
+    "word": "melodramatisk",
+    "meaning": "overdrevent følelsesladet",
+    "key": "melodramatisk"
+   },
+   {
+    "word": "naiv",
+    "meaning": "godtroende",
+    "key": "naiv"
+   },
+   {
+    "word": "objektiv",
+    "meaning": "saklig og upartisk",
+    "key": "objektiv"
+   },
+   {
+    "word": "pessimist",
+    "meaning": "en som alltid venter det verste",
+    "key": "pessimist"
+   },
+   {
+    "word": "raljere",
+    "meaning": "gjøre narr av, spøke med",
+    "key": "raljere"
+   },
+   {
+    "word": "sporadisk",
+    "meaning": "nå og da, spredt",
+    "key": "sporadisk"
+   },
+   {
+    "word": "tvetydig",
+    "meaning": "kan forstås på to måter",
+    "key": "tvetydig"
+   },
+   {
+    "word": "unison",
+    "meaning": "samstemt, med én stemme",
+    "key": "unison"
+   },
+   {
+    "word": "vemod",
+    "meaning": "stille tristhet",
+    "key": "vemod"
+   },
+   {
+    "word": "ærbødig",
+    "meaning": "full av respekt",
+    "key": "ærbødig"
+   },
+   {
+    "word": "øyentjener",
+    "meaning": "en som bare gjør jobben når sjefen ser på",
+    "key": "øyentjener"
+   },
+   {
+    "word": "grandios",
+    "meaning": "storslått",
+    "key": "grandios"
+   },
+   {
+    "word": "skrønemaker",
+    "meaning": "en som forteller oppdiktede historier",
+    "key": "skrønemaker"
+   },
+   {
+    "word": "flanere",
+    "meaning": "spasere rolig og se seg rundt",
+    "key": "flanere"
+   },
+   {
+    "word": "smiske",
+    "meaning": "innynde seg",
+    "key": "smiske"
+   },
+   {
+    "word": "fornem",
+    "meaning": "fin og stilfull, av høy rang",
+    "key": "fornem"
    }
   ],
   "ordtak": [
@@ -457,178 +727,879 @@
     "start": "Etter regn",
     "end": "kommer solskinn",
     "key": "Etter regn"
+   },
+   {
+    "start": "Den som venter på noe godt,",
+    "end": "venter ikke forgjeves",
+    "key": "Den som venter på noe godt,"
+   },
+   {
+    "start": "Det er ingen skam",
+    "end": "å snu",
+    "key": "Det er ingen skam"
+   },
+   {
+    "start": "Nød lærer",
+    "end": "naken kvinne å spinne",
+    "key": "Nød lærer"
+   },
+   {
+    "start": "Godt begynt",
+    "end": "er halvt fullendt",
+    "key": "Godt begynt"
+   },
+   {
+    "start": "Kommer tid,",
+    "end": "kommer råd",
+    "key": "Kommer tid,"
+   },
+   {
+    "start": "Som man roper i skogen,",
+    "end": "får man svar",
+    "key": "Som man roper i skogen,"
+   },
+   {
+    "start": "Enhver er",
+    "end": "sin egen lykkes smed",
+    "key": "Enhver er"
+   },
+   {
+    "start": "Ingen kjenner dagen",
+    "end": "før sola går ned",
+    "key": "Ingen kjenner dagen"
+   },
+   {
+    "start": "Uten mat og drikke",
+    "end": "duger helten ikke",
+    "key": "Uten mat og drikke"
+   },
+   {
+    "start": "Det er lett å være",
+    "end": "etterpåklok",
+    "key": "Det er lett å være"
+   },
+   {
+    "start": "Gammel vane",
+    "end": "er vond å vende",
+    "key": "Gammel vane"
+   },
+   {
+    "start": "Ulykker kommer",
+    "end": "sjelden alene",
+    "key": "Ulykker kommer"
+   },
+   {
+    "start": "Den som tier,",
+    "end": "samtykker",
+    "key": "Den som tier,"
+   },
+   {
+    "start": "Rom ble ikke bygget",
+    "end": "på én dag",
+    "key": "Rom ble ikke bygget"
+   },
+   {
+    "start": "Penger",
+    "end": "lukter ikke",
+    "key": "Penger"
+   },
+   {
+    "start": "Det er bedre å gi",
+    "end": "enn å få",
+    "key": "Det er bedre å gi"
+   },
+   {
+    "start": "Det man ikke vet,",
+    "end": "har man ikke vondt av",
+    "key": "Det man ikke vet,"
+   },
+   {
+    "start": "Gjort er gjort,",
+    "end": "og spist er spist",
+    "key": "Gjort er gjort,"
+   },
+   {
+    "start": "Man blir klok",
+    "end": "av skade",
+    "key": "Man blir klok"
+   },
+   {
+    "start": "Små gryter",
+    "end": "har også ører",
+    "key": "Små gryter"
+   },
+   {
+    "start": "Ut på tur,",
+    "end": "aldri sur",
+    "key": "Ut på tur,"
+   },
+   {
+    "start": "Når enden er god,",
+    "end": "er allting godt",
+    "key": "Når enden er god,"
+   },
+   {
+    "start": "Det finnes ikke dårlig vær,",
+    "end": "bare dårlige klær",
+    "key": "Det finnes ikke dårlig vær,"
+   },
+   {
+    "start": "Gammel kjærlighet",
+    "end": "ruster aldri",
+    "key": "Gammel kjærlighet"
+   },
+   {
+    "start": "Den som sover,",
+    "end": "synder ikke",
+    "key": "Den som sover,"
+   },
+   {
+    "start": "Sulten er",
+    "end": "den beste kokk",
+    "key": "Sulten er"
+   },
+   {
+    "start": "Tid er",
+    "end": "penger",
+    "key": "Tid er"
+   },
+   {
+    "start": "Kunnskap er",
+    "end": "makt",
+    "key": "Kunnskap er"
+   },
+   {
+    "start": "Tale er sølv,",
+    "end": "taushet er gull",
+    "key": "Tale er sølv,"
+   },
+   {
+    "start": "Den som gaper over for mye,",
+    "end": "mister ofte hele stykket",
+    "key": "Den som gaper over for mye,"
+   },
+   {
+    "start": "Når nøden er størst,",
+    "end": "er hjelpen nærmest",
+    "key": "Når nøden er størst,"
+   },
+   {
+    "start": "Ingenting er så galt",
+    "end": "at det ikke er godt for noe",
+    "key": "Ingenting er så galt"
+   },
+   {
+    "start": "Lettere sagt",
+    "end": "enn gjort",
+    "key": "Lettere sagt"
+   },
+   {
+    "start": "Like barn",
+    "end": "leker best",
+    "key": "Like barn"
+   },
+   {
+    "start": "Mange kokker,",
+    "end": "mye søl",
+    "key": "Mange kokker,"
+   },
+   {
+    "start": "Ingen regel",
+    "end": "uten unntak",
+    "key": "Ingen regel"
+   },
+   {
+    "start": "Én svale",
+    "end": "gjør ingen sommer",
+    "key": "Én svale"
+   },
+   {
+    "start": "Skjønnhet ligger i",
+    "end": "betrakterens øye",
+    "key": "Skjønnhet ligger i"
+   },
+   {
+    "start": "Kjærlighet",
+    "end": "gjør blind",
+    "key": "Kjærlighet"
+   },
+   {
+    "start": "Blod er",
+    "end": "tykkere enn vann",
+    "key": "Blod er"
+   },
+   {
+    "start": "Ærlighet",
+    "end": "varer lengst",
+    "key": "Ærlighet"
    }
   ],
-  "uttrykk": [
+  "opphav": [
    {
-    "expr": "å gå som katten rundt den varme grøten",
-    "meaning": "å unngå det egentlige temaet",
-    "key": "å gå som katten rundt den varme grøten"
+    "word": "vindu",
+    "origin": "vindøye",
+    "note": "norrønt vindauga – en åpning i taket der vinden kom inn",
+    "key": "opphav:vindu"
    },
    {
-    "expr": "å kaste perler for svin",
-    "meaning": "å gi noe verdifullt til noen som ikke setter pris på det",
-    "key": "å kaste perler for svin"
+    "word": "torsdag",
+    "origin": "Tors dag",
+    "note": "oppkalt etter tordenguden Tor",
+    "key": "opphav:torsdag"
    },
    {
-    "expr": "å ha is i magen",
-    "meaning": "å holde seg rolig og avvente",
-    "key": "å ha is i magen"
+    "word": "onsdag",
+    "origin": "Odins dag",
+    "note": "oppkalt etter Odin",
+    "key": "opphav:onsdag"
    },
    {
-    "expr": "å ta seg vann over hodet",
-    "meaning": "å påta seg mer enn man klarer",
-    "key": "å ta seg vann over hodet"
+    "word": "tirsdag",
+    "origin": "guden Tyrs dag",
+    "note": "oppkalt etter krigsguden Tyr",
+    "key": "opphav:tirsdag"
    },
    {
-    "expr": "å være på bærtur",
-    "meaning": "å være helt på villspor",
-    "key": "å være på bærtur"
+    "word": "lørdag",
+    "origin": "vaskedagen",
+    "note": "norrønt laugardagr – dagen for bad og vask",
+    "key": "opphav:lørdag"
    },
    {
-    "expr": "å ha bein i nesa",
-    "meaning": "å være tøff og handlekraftig",
-    "key": "å ha bein i nesa"
+    "word": "søndag",
+    "origin": "solens dag",
+    "note": "fra latin dies solis",
+    "key": "opphav:søndag"
    },
    {
-    "expr": "å gå over bekken etter vann",
-    "meaning": "å gjøre noe unødvendig tungvint",
-    "key": "å gå over bekken etter vann"
+    "word": "mandag",
+    "origin": "månens dag",
+    "note": "fra latin dies lunae",
+    "key": "opphav:mandag"
    },
    {
-    "expr": "å skjære alle over én kam",
-    "meaning": "å behandle alle likt uten å skille",
-    "key": "å skjære alle over én kam"
+    "word": "gift",
+    "origin": "gave",
+    "note": "samme ord som i «medgift» – gift betydde «det som gis»",
+    "key": "opphav:gift"
    },
    {
-    "expr": "å slå to fluer i én smekk",
-    "meaning": "å oppnå to ting på én gang",
-    "key": "å slå to fluer i én smekk"
+    "word": "skål",
+    "origin": "drikkebolle",
+    "note": "norrønt skál – myten om hodeskaller er feil",
+    "key": "opphav:skål"
    },
    {
-    "expr": "å ha en høne å plukke med noen",
-    "meaning": "å ha noe uoppgjort med noen",
-    "key": "å ha en høne å plukke med noen"
+    "word": "kalender",
+    "origin": "første dag i måneden",
+    "note": "latin calendae – da gjeld skulle betales",
+    "key": "opphav:kalender"
    },
    {
-    "expr": "å snakke rett fra levra",
-    "meaning": "å si åpent hva man mener",
-    "key": "å snakke rett fra levra"
+    "word": "salær",
+    "origin": "saltpenger",
+    "note": "latin salarium, knyttet til salt",
+    "key": "opphav:salær"
    },
    {
-    "expr": "å stikke kjepper i hjulene",
-    "meaning": "å hindre eller sabotere",
-    "key": "å stikke kjepper i hjulene"
+    "word": "kandidat",
+    "origin": "kledd i hvitt",
+    "note": "romerske kandidater bar hvitkalket toga (candidus = hvit)",
+    "key": "opphav:kandidat"
    },
    {
-    "expr": "å henge med nebbet",
-    "meaning": "å være nedfor",
-    "key": "å henge med nebbet"
+    "word": "sarkasme",
+    "origin": "å rive i kjøttet",
+    "note": "gresk sarkazein",
+    "key": "opphav:sarkasme"
    },
    {
-    "expr": "å ta noen på senga",
-    "meaning": "å overraske noen",
-    "key": "å ta noen på senga"
+    "word": "idiot",
+    "origin": "privatperson",
+    "note": "gresk idiotes – en som ikke deltok i det offentlige liv",
+    "key": "opphav:idiot"
    },
    {
-    "expr": "å legge alle eggene i én kurv",
-    "meaning": "å satse alt på én ting",
-    "key": "å legge alle eggene i én kurv"
+    "word": "muskel",
+    "origin": "liten mus",
+    "note": "latin musculus – musklene minnet om mus under huden",
+    "key": "opphav:muskel"
    },
    {
-    "expr": "å ha flere jern i ilden",
-    "meaning": "å ha flere muligheter samtidig",
-    "key": "å ha flere jern i ilden"
+    "word": "vaksine",
+    "origin": "fra kua",
+    "note": "latin vacca = ku – den første vaksinen var kukopper",
+    "key": "opphav:vaksine"
    },
    {
-    "expr": "å smøre tykt på",
-    "meaning": "å overdrive",
-    "key": "å smøre tykt på"
+    "word": "bikini",
+    "origin": "en atoll i Stillehavet",
+    "note": "oppkalt etter Bikini-atollen (1946)",
+    "key": "opphav:bikini"
    },
    {
-    "expr": "å koke suppe på en spiker",
-    "meaning": "å lage mye ut av lite",
-    "key": "å koke suppe på en spiker"
+    "word": "sandwich",
+    "origin": "en britisk jarl",
+    "note": "jarlen av Sandwich ville spise uten å forlate spillebordet",
+    "key": "opphav:sandwich"
    },
    {
-    "expr": "å bite i det sure eplet",
-    "meaning": "å gjøre noe ubehagelig man ikke kommer unna",
-    "key": "å bite i det sure eplet"
+    "word": "boikott",
+    "origin": "en irsk godsforvalter",
+    "note": "Charles Boycott ble frosset ut av naboene i 1880",
+    "key": "opphav:boikott"
    },
    {
-    "expr": "å være ute på tynn is",
-    "meaning": "å ta en risiko",
-    "key": "å være ute på tynn is"
+    "word": "sadisme",
+    "origin": "en fransk markis",
+    "note": "oppkalt etter forfatteren markis de Sade",
+    "key": "opphav:sadisme"
    },
    {
-    "expr": "å feie for egen dør",
-    "meaning": "å rette egne feil før man kritiserer andre",
-    "key": "å feie for egen dør"
+    "word": "nikotin",
+    "origin": "en fransk diplomat",
+    "note": "Jean Nicot innførte tobakk i Frankrike",
+    "key": "opphav:nikotin"
    },
    {
-    "expr": "å ha en finger med i spillet",
-    "meaning": "å være involvert",
-    "key": "å ha en finger med i spillet"
+    "word": "giljotin",
+    "origin": "en fransk lege",
+    "note": "Joseph-Ignace Guillotin foreslo en «humanere» henrettelse",
+    "key": "opphav:giljotin"
    },
    {
-    "expr": "å kjøpe katta i sekken",
-    "meaning": "å kjøpe noe uten å vite hva man får",
-    "key": "å kjøpe katta i sekken"
+    "word": "silhuett",
+    "origin": "en gjerrig finansminister",
+    "note": "Étienne de Silhouette – billige skyggeportretter",
+    "key": "opphav:silhuett"
    },
    {
-    "expr": "å få kalde føtter",
-    "meaning": "å angre seg i siste liten",
-    "key": "å få kalde føtter"
+    "word": "cardigan",
+    "origin": "en britisk general",
+    "note": "jarlen av Cardigan under Krimkrigen",
+    "key": "opphav:cardigan"
    },
    {
-    "expr": "å slå seg på brystet",
-    "meaning": "å skryte",
-    "key": "å slå seg på brystet"
+    "word": "diesel",
+    "origin": "en tysk oppfinner",
+    "note": "Rudolf Diesel",
+    "key": "opphav:diesel"
    },
    {
-    "expr": "å være på felgen",
-    "meaning": "å være helt utslitt",
-    "key": "å være på felgen"
+    "word": "quisling",
+    "origin": "en norsk politiker",
+    "note": "Vidkun Quisling – ordet betyr nå «forræder» på mange språk",
+    "key": "opphav:quisling"
    },
    {
-    "expr": "å trå i salaten",
-    "meaning": "å dumme seg ut",
-    "key": "å trå i salaten"
+    "word": "panikk",
+    "origin": "guden Pan",
+    "note": "gresk – Pan skremte folk i skogen",
+    "key": "opphav:panikk"
    },
    {
-    "expr": "å male fanden på veggen",
-    "meaning": "å forestille seg det verste",
-    "key": "å male fanden på veggen"
+    "word": "hypnose",
+    "origin": "søvnens gud",
+    "note": "gresk Hypnos",
+    "key": "opphav:hypnose"
    },
    {
-    "expr": "å ha tunga rett i munnen",
-    "meaning": "å være konsentrert og nøye",
-    "key": "å ha tunga rett i munnen"
+    "word": "ekko",
+    "origin": "en nymfe",
+    "note": "nymfen Ekko kunne bare gjenta andres ord",
+    "key": "opphav:ekko"
    },
    {
-    "expr": "å gi blaffen",
-    "meaning": "å ikke bry seg",
-    "key": "å gi blaffen"
+    "word": "narsissisme",
+    "origin": "en forfengelig yngling",
+    "note": "Narkissos forelsket seg i sitt eget speilbilde",
+    "key": "opphav:narsissisme"
    },
    {
-    "expr": "å skyte gullfuglen",
-    "meaning": "å få et stort hell",
-    "key": "å skyte gullfuglen"
+    "word": "maraton",
+    "origin": "en gresk landsby",
+    "note": "løpet fra Marathon til Athen",
+    "key": "opphav:maraton"
    },
    {
-    "expr": "det er ugler i mosen",
-    "meaning": "noe mistenkelig foregår",
-    "key": "det er ugler i mosen"
+    "word": "atlas",
+    "origin": "en titan",
+    "note": "Atlas bar himmelhvelvingen på skuldrene",
+    "key": "opphav:atlas"
    },
    {
-    "expr": "å ta beina fatt",
-    "meaning": "å gå til fots",
-    "key": "å ta beina fatt"
+    "word": "museum",
+    "origin": "musenes tempel",
+    "note": "gresk mouseion",
+    "key": "opphav:museum"
    },
    {
-    "expr": "å gå på limpinnen",
-    "meaning": "å bli lurt",
-    "key": "å gå på limpinnen"
+    "word": "alkohol",
+    "origin": "finmalt pulver",
+    "note": "arabisk al-kuhl – sminkepulver til øynene",
+    "key": "opphav:alkohol"
+   },
+   {
+    "word": "sjakkmatt",
+    "origin": "kongen er hjelpeløs",
+    "note": "persisk shāh māt",
+    "key": "opphav:sjakkmatt"
+   },
+   {
+    "word": "dollar",
+    "origin": "mynt fra Joachimsthal",
+    "note": "tysk Taler, sølvmynt fra Joachimsthal i Böhmen",
+    "key": "opphav:dollar"
+   },
+   {
+    "word": "jeans",
+    "origin": "fra Genova",
+    "note": "fransk Gênes – stoffet til sjømannsbukser fra Genova",
+    "key": "opphav:jeans"
+   },
+   {
+    "word": "denim",
+    "origin": "fra Nîmes",
+    "note": "fransk «de Nîmes» – stoff fra byen Nîmes",
+    "key": "opphav:denim"
+   },
+   {
+    "word": "tulipan",
+    "origin": "turban",
+    "note": "tyrkisk/persisk – blomsten lignet en turban",
+    "key": "opphav:tulipan"
+   },
+   {
+    "word": "appelsin",
+    "origin": "eple fra Kina",
+    "note": "nederlandsk appelsien",
+    "key": "opphav:appelsin"
+   },
+   {
+    "word": "grapefrukt",
+    "origin": "vokser i klaser som druer",
+    "note": "engelsk grape = drue",
+    "key": "opphav:grapefrukt"
+   },
+   {
+    "word": "hamburger",
+    "origin": "fra Hamburg",
+    "note": "oppkalt etter den tyske byen",
+    "key": "opphav:hamburger"
+   },
+   {
+    "word": "kannibal",
+    "origin": "et folk i Karibia",
+    "note": "fra Columbus sitt navn på kariberne",
+    "key": "opphav:kannibal"
+   },
+   {
+    "word": "robot",
+    "origin": "tvangsarbeid",
+    "note": "tsjekkisk robota – fra Karel Čapeks skuespill (1920)",
+    "key": "opphav:robot"
+   },
+   {
+    "word": "dinosaur",
+    "origin": "fryktelig øgle",
+    "note": "gresk deinos + sauros",
+    "key": "opphav:dinosaur"
+   },
+   {
+    "word": "hippopotamus",
+    "origin": "elvehest",
+    "note": "gresk hippos + potamos",
+    "key": "opphav:hippopotamus"
+   },
+   {
+    "word": "alfabet",
+    "origin": "de to første greske bokstavene",
+    "note": "alfa + beta",
+    "key": "opphav:alfabet"
+   },
+   {
+    "word": "demokrati",
+    "origin": "folkestyre",
+    "note": "gresk demos + kratos",
+    "key": "opphav:demokrati"
+   },
+   {
+    "word": "filosofi",
+    "origin": "kjærlighet til visdom",
+    "note": "gresk philos + sophia",
+    "key": "opphav:filosofi"
+   },
+   {
+    "word": "telefon",
+    "origin": "fjernlyd",
+    "note": "gresk tele + phone",
+    "key": "opphav:telefon"
+   },
+   {
+    "word": "mikroskop",
+    "origin": "se det lille",
+    "note": "gresk mikros + skopein",
+    "key": "opphav:mikroskop"
+   },
+   {
+    "word": "pandemi",
+    "origin": "hele folket",
+    "note": "gresk pan + demos",
+    "key": "opphav:pandemi"
+   },
+   {
+    "word": "planet",
+    "origin": "vandrer",
+    "note": "gresk planetes – stjernene som flyttet seg",
+    "key": "opphav:planet"
+   },
+   {
+    "word": "komet",
+    "origin": "langhåret",
+    "note": "gresk kometes – stjerne med hår",
+    "key": "opphav:komet"
+   },
+   {
+    "word": "kirurg",
+    "origin": "håndarbeider",
+    "note": "gresk kheir (hånd) + ergon (arbeid)",
+    "key": "opphav:kirurg"
+   },
+   {
+    "word": "apotek",
+    "origin": "forrådsrom",
+    "note": "gresk apotheke",
+    "key": "opphav:apotek"
+   },
+   {
+    "word": "bibliotek",
+    "origin": "bokkasse",
+    "note": "gresk biblion + theke",
+    "key": "opphav:bibliotek"
+   },
+   {
+    "word": "kompani",
+    "origin": "en du deler brød med",
+    "note": "latin com + panis",
+    "key": "opphav:kompani"
+   },
+   {
+    "word": "budsjett",
+    "origin": "liten skinnpung",
+    "note": "gammelfransk bougette",
+    "key": "opphav:budsjett"
+   },
+   {
+    "word": "bankerott",
+    "origin": "knust benk",
+    "note": "italiensk banca rotta – pengevekslerens benk ble knust",
+    "key": "opphav:bankerott"
+   },
+   {
+    "word": "karantene",
+    "origin": "førti dager",
+    "note": "italiensk quaranta giorni – skip måtte vente 40 dager",
+    "key": "opphav:karantene"
+   },
+   {
+    "word": "vandal",
+    "origin": "en germansk stamme",
+    "note": "vandalene plyndret Roma i 455",
+    "key": "opphav:vandal"
+   },
+   {
+    "word": "barbar",
+    "origin": "en som sier «bar-bar»",
+    "note": "grekernes ord for folk som snakket uforståelig",
+    "key": "opphav:barbar"
+   },
+   {
+    "word": "hysteri",
+    "origin": "livmor",
+    "note": "gresk hystera – man trodde det var en kvinnesykdom",
+    "key": "opphav:hysteri"
+   },
+   {
+    "word": "melankoli",
+    "origin": "svart galle",
+    "note": "gresk melas + khole",
+    "key": "opphav:melankoli"
+   },
+   {
+    "word": "katastrofe",
+    "origin": "omveltning",
+    "note": "gresk katastrophe – vendepunktet i en tragedie",
+    "key": "opphav:katastrofe"
+   },
+   {
+    "word": "katedral",
+    "origin": "biskopens stol",
+    "note": "gresk kathedra = stol",
+    "key": "opphav:katedral"
+   },
+   {
+    "word": "ambulanse",
+    "origin": "vandrende sykehus",
+    "note": "fransk hôpital ambulant – feltsykehus som fulgte hæren",
+    "key": "opphav:ambulanse"
+   },
+   {
+    "word": "tragedie",
+    "origin": "bukkesang",
+    "note": "gresk tragos (bukk) + oide (sang)",
+    "key": "opphav:tragedie"
+   },
+   {
+    "word": "sirkus",
+    "origin": "ring",
+    "note": "latin circus – kappkjøringsbanen i Roma",
+    "key": "opphav:sirkus"
+   },
+   {
+    "word": "person",
+    "origin": "teatermaske",
+    "note": "latin persona",
+    "key": "opphav:person"
+   },
+   {
+    "word": "kalkun",
+    "origin": "fra Calicut",
+    "note": "byen Calicut i India – man trodde fuglen kom derfra",
+    "key": "opphav:kalkun"
+   },
+   {
+    "word": "triviell",
+    "origin": "veikryss",
+    "note": "latin trivium – der tre veier møtes og folk småprater",
+    "key": "opphav:triviell"
+   },
+   {
+    "word": "tennis",
+    "origin": "ta imot!",
+    "note": "fransk tenez! ropt ved serven",
+    "key": "opphav:tennis"
+   },
+   {
+    "word": "gymnastikk",
+    "origin": "naken trening",
+    "note": "gresk gymnos = naken",
+    "key": "opphav:gymnastikk"
+   },
+   {
+    "word": "lakris",
+    "origin": "søt rot",
+    "note": "gresk glykyrrhiza",
+    "key": "opphav:lakris"
+   },
+   {
+    "word": "paradis",
+    "origin": "inngjerdet hage",
+    "note": "persisk pairidaeza",
+    "key": "opphav:paradis"
+   },
+   {
+    "word": "magasin",
+    "origin": "lagerbygninger",
+    "note": "arabisk makhazin",
+    "key": "opphav:magasin"
+   },
+   {
+    "word": "admiral",
+    "origin": "befalingsmann",
+    "note": "arabisk amir al- (sjefen over …)",
+    "key": "opphav:admiral"
+   },
+   {
+    "word": "påske",
+    "origin": "å gå forbi",
+    "note": "hebraisk pesach – engelen gikk forbi israelittenes hus",
+    "key": "opphav:påske"
+   },
+   {
+    "word": "pinse",
+    "origin": "den femtiende dagen",
+    "note": "gresk pentekoste",
+    "key": "opphav:pinse"
+   },
+   {
+    "word": "kirke",
+    "origin": "Herrens hus",
+    "note": "gresk kyriakon",
+    "key": "opphav:kirke"
+   },
+   {
+    "word": "prest",
+    "origin": "eldste",
+    "note": "gresk presbyteros",
+    "key": "opphav:prest"
+   },
+   {
+    "word": "biskop",
+    "origin": "oppsynsmann",
+    "note": "gresk episkopos",
+    "key": "opphav:biskop"
+   },
+   {
+    "word": "engel",
+    "origin": "budbringer",
+    "note": "gresk angelos",
+    "key": "opphav:engel"
+   },
+   {
+    "word": "djevel",
+    "origin": "baktaler",
+    "note": "gresk diabolos – en som anklager",
+    "key": "opphav:djevel"
+   },
+   {
+    "word": "skole",
+    "origin": "fritid",
+    "note": "gresk skhole – tid til å tenke og lære",
+    "key": "opphav:skole"
+   },
+   {
+    "word": "økonomi",
+    "origin": "husholdning",
+    "note": "gresk oikos (hus) + nomos (lov)",
+    "key": "opphav:økonomi"
+   },
+   {
+    "word": "atom",
+    "origin": "udelelig",
+    "note": "gresk atomos",
+    "key": "opphav:atom"
+   },
+   {
+    "word": "elektrisitet",
+    "origin": "rav",
+    "note": "gresk elektron – rav blir statisk ladet",
+    "key": "opphav:elektrisitet"
+   },
+   {
+    "word": "oksygen",
+    "origin": "syremaker",
+    "note": "gresk oxys + gen",
+    "key": "opphav:oksygen"
+   },
+   {
+    "word": "hydrogen",
+    "origin": "vannmaker",
+    "note": "gresk hydor + gen",
+    "key": "opphav:hydrogen"
+   },
+   {
+    "word": "vulkan",
+    "origin": "en romersk ildgud",
+    "note": "Vulcanus, smedenes gud",
+    "key": "opphav:vulkan"
+   },
+   {
+    "word": "januar",
+    "origin": "en romersk gud med to ansikter",
+    "note": "Janus så både bakover og framover",
+    "key": "opphav:januar"
+   },
+   {
+    "word": "juli",
+    "origin": "Julius Cæsar",
+    "note": "måneden ble omdøpt til hans ære",
+    "key": "opphav:juli"
+   },
+   {
+    "word": "september",
+    "origin": "den sjuende måneden",
+    "note": "latin septem – det romerske året begynte i mars",
+    "key": "opphav:september"
+   },
+   {
+    "word": "kaos",
+    "origin": "gapende tomrom",
+    "note": "gresk khaos",
+    "key": "opphav:kaos"
+   },
+   {
+    "word": "kosmetikk",
+    "origin": "å ordne og smykke",
+    "note": "gresk kosmos = orden",
+    "key": "opphav:kosmetikk"
+   },
+   {
+    "word": "teater",
+    "origin": "et sted å se",
+    "note": "gresk theatron",
+    "key": "opphav:teater"
+   },
+   {
+    "word": "orkester",
+    "origin": "danseplassen foran scenen",
+    "note": "gresk orkhestra",
+    "key": "opphav:orkester"
+   },
+   {
+    "word": "piano",
+    "origin": "svakt",
+    "note": "kortform av pianoforte – kan spille både svakt og sterkt",
+    "key": "opphav:piano"
+   },
+   {
+    "word": "karneval",
+    "origin": "å fjerne kjøttet",
+    "note": "latin carnem levare – festen før fasten",
+    "key": "opphav:karneval"
+   },
+   {
+    "word": "leopard",
+    "origin": "løve-panter",
+    "note": "gresk leon + pardos",
+    "key": "opphav:leopard"
+   },
+   {
+    "word": "krokodille",
+    "origin": "rullesteinsorm",
+    "note": "gresk krokodeilos",
+    "key": "opphav:krokodille"
+   },
+   {
+    "word": "orangutang",
+    "origin": "skogens menneske",
+    "note": "malayisk orang hutan",
+    "key": "opphav:orangutang"
+   },
+   {
+    "word": "kanarifugl",
+    "origin": "hundeøya",
+    "note": "Kanariøyene – latin Canaria insula, øya med hunder",
+    "key": "opphav:kanarifugl"
+   },
+   {
+    "word": "ferie",
+    "origin": "helligdager",
+    "note": "latin feriae",
+    "key": "opphav:ferie"
+   },
+   {
+    "word": "sekretær",
+    "origin": "en som bevarer hemmeligheter",
+    "note": "latin secretarius",
+    "key": "opphav:sekretær"
+   },
+   {
+    "word": "minister",
+    "origin": "tjener",
+    "note": "latin minister",
+    "key": "opphav:minister"
+   },
+   {
+    "word": "doktor",
+    "origin": "lærer",
+    "note": "latin docere = å undervise",
+    "key": "opphav:doktor"
+   },
+   {
+    "word": "student",
+    "origin": "en som streber",
+    "note": "latin studere = å strebe etter",
+    "key": "opphav:student"
    }
   ],
   "takk": [
@@ -835,6 +1806,234 @@
     "lang": "hawaiisk",
     "region": "oseania",
     "key": "Mahalo"
+   },
+   {
+    "word": "Tak",
+    "lang": "dansk",
+    "region": "nord",
+    "key": "Tak"
+   },
+   {
+    "word": "Þakka þér",
+    "lang": "islandsk",
+    "region": "nord",
+    "key": "Þakka þér"
+   },
+   {
+    "word": "Qujanaq",
+    "lang": "grønlandsk",
+    "region": "nord",
+    "key": "Qujanaq"
+   },
+   {
+    "word": "Djakuju",
+    "lang": "ukrainsk",
+    "region": "ost",
+    "key": "Djakuju"
+   },
+   {
+    "word": "Blagodarja",
+    "lang": "bulgarsk",
+    "region": "ost",
+    "key": "Blagodarja"
+   },
+   {
+    "word": "Ďakujem",
+    "lang": "slovakisk",
+    "region": "ost",
+    "key": "Ďakujem"
+   },
+   {
+    "word": "Faleminderit",
+    "lang": "albansk",
+    "region": "ost",
+    "key": "Faleminderit"
+   },
+   {
+    "word": "Madloba",
+    "lang": "georgisk",
+    "region": "midt",
+    "key": "Madloba"
+   },
+   {
+    "word": "Shnorhakalutjun",
+    "lang": "armensk",
+    "region": "midt",
+    "key": "Shnorhakalutjun"
+   },
+   {
+    "word": "Spas",
+    "lang": "kurdisk",
+    "region": "midt",
+    "key": "Spas"
+   },
+   {
+    "word": "Rakhmet",
+    "lang": "kasakhisk",
+    "region": "asia",
+    "key": "Rakhmet"
+   },
+   {
+    "word": "Bajarlalaa",
+    "lang": "mongolsk",
+    "region": "asia",
+    "key": "Bajarlalaa"
+   },
+   {
+    "word": "Cảm ơn",
+    "lang": "vietnamesisk",
+    "region": "asia",
+    "key": "Cảm ơn"
+   },
+   {
+    "word": "Salamat",
+    "lang": "tagalog (Filippinene)",
+    "region": "asia",
+    "key": "Salamat"
+   },
+   {
+    "word": "Dhonnobad",
+    "lang": "bengali",
+    "region": "asia",
+    "key": "Dhonnobad"
+   },
+   {
+    "word": "Shukriya",
+    "lang": "urdu",
+    "region": "asia",
+    "key": "Shukriya"
+   },
+   {
+    "word": "Nandri",
+    "lang": "tamil",
+    "region": "asia",
+    "key": "Nandri"
+   },
+   {
+    "word": "Arkun",
+    "lang": "khmer (Kambodsja)",
+    "region": "asia",
+    "key": "Arkun"
+   },
+   {
+    "word": "Kyay zu tin ba de",
+    "lang": "burmesisk",
+    "region": "asia",
+    "key": "Kyay zu tin ba de"
+   },
+   {
+    "word": "Ameseginalehu",
+    "lang": "amharisk (Etiopia)",
+    "region": "afrika",
+    "key": "Ameseginalehu"
+   },
+   {
+    "word": "Ẹ ṣé",
+    "lang": "joruba (Nigeria)",
+    "region": "afrika",
+    "key": "Ẹ ṣé"
+   },
+   {
+    "word": "Na gode",
+    "lang": "hausa",
+    "region": "afrika",
+    "key": "Na gode"
+   },
+   {
+    "word": "Mahadsanid",
+    "lang": "somali",
+    "region": "afrika",
+    "key": "Mahadsanid"
+   },
+   {
+    "word": "Dankie",
+    "lang": "afrikaans",
+    "region": "afrika",
+    "key": "Dankie"
+   },
+   {
+    "word": "Enkosi",
+    "lang": "xhosa",
+    "region": "afrika",
+    "key": "Enkosi"
+   },
+   {
+    "word": "Misaotra",
+    "lang": "gassisk (Madagaskar)",
+    "region": "afrika",
+    "key": "Misaotra"
+   },
+   {
+    "word": "Kia ora",
+    "lang": "maori",
+    "region": "oseania",
+    "key": "Kia ora"
+   },
+   {
+    "word": "Faʻafetai",
+    "lang": "samoansk",
+    "region": "oseania",
+    "key": "Faʻafetai"
+   },
+   {
+    "word": "Dankon",
+    "lang": "esperanto",
+    "region": "vest",
+    "key": "Dankon"
+   },
+   {
+    "word": "Gratias tibi",
+    "lang": "latin",
+    "region": "sor",
+    "key": "Gratias tibi"
+   },
+   {
+    "word": "Eskerrik asko",
+    "lang": "baskisk",
+    "region": "sor",
+    "key": "Eskerrik asko"
+   },
+   {
+    "word": "Gràcies",
+    "lang": "katalansk",
+    "region": "sor",
+    "key": "Gràcies"
+   },
+   {
+    "word": "Grazzi",
+    "lang": "maltesisk",
+    "region": "sor",
+    "key": "Grazzi"
+   },
+   {
+    "word": "Tapadh leat",
+    "lang": "skotsk-gælisk",
+    "region": "vest",
+    "key": "Tapadh leat"
+   },
+   {
+    "word": "Trugarez",
+    "lang": "bretonsk",
+    "region": "vest",
+    "key": "Trugarez"
+   },
+   {
+    "word": "Sulpayki",
+    "lang": "quechua",
+    "region": "amerika",
+    "key": "Sulpayki"
+   },
+   {
+    "word": "Aguyje",
+    "lang": "guaraní",
+    "region": "amerika",
+    "key": "Aguyje"
+   },
+   {
+    "word": "Mèsi",
+    "lang": "haitisk kreol",
+    "region": "amerika",
+    "key": "Mèsi"
    }
   ],
   "laan": [
@@ -997,6 +2196,196 @@
     "word": "steppe",
     "lang": "russisk",
     "key": "steppe"
+   },
+   {
+    "word": "orkan",
+    "lang": "taíno (Karibia)",
+    "key": "orkan"
+   },
+   {
+    "word": "kano",
+    "lang": "taíno (Karibia)",
+    "key": "kano"
+   },
+   {
+    "word": "barbecue",
+    "lang": "taíno (Karibia)",
+    "key": "barbecue"
+   },
+   {
+    "word": "kaffe",
+    "lang": "arabisk",
+    "key": "kaffe"
+   },
+   {
+    "word": "sukker",
+    "lang": "sanskrit",
+    "key": "sukker"
+   },
+   {
+    "word": "mango",
+    "lang": "tamil",
+    "key": "mango"
+   },
+   {
+    "word": "katamaran",
+    "lang": "tamil",
+    "key": "katamaran"
+   },
+   {
+    "word": "karri",
+    "lang": "tamil",
+    "key": "karri"
+   },
+   {
+    "word": "bungalow",
+    "lang": "hindi",
+    "key": "bungalow"
+   },
+   {
+    "word": "guru",
+    "lang": "sanskrit",
+    "key": "guru"
+   },
+   {
+    "word": "karma",
+    "lang": "sanskrit",
+    "key": "karma"
+   },
+   {
+    "word": "kimono",
+    "lang": "japansk",
+    "key": "kimono"
+   },
+   {
+    "word": "sushi",
+    "lang": "japansk",
+    "key": "sushi"
+   },
+   {
+    "word": "judo",
+    "lang": "japansk",
+    "key": "judo"
+   },
+   {
+    "word": "te",
+    "lang": "kinesisk",
+    "key": "te"
+   },
+   {
+    "word": "kung fu",
+    "lang": "kinesisk",
+    "key": "kung fu"
+   },
+   {
+    "word": "zombie",
+    "lang": "kikongo (Sentral-Afrika)",
+    "key": "zombie"
+   },
+   {
+    "word": "sjimpanse",
+    "lang": "bantuspråk",
+    "key": "sjimpanse"
+   },
+   {
+    "word": "ballett",
+    "lang": "italiensk",
+    "key": "ballett"
+   },
+   {
+    "word": "pizza",
+    "lang": "italiensk",
+    "key": "pizza"
+   },
+   {
+    "word": "balkong",
+    "lang": "italiensk",
+    "key": "balkong"
+   },
+   {
+    "word": "yoghurt",
+    "lang": "tyrkisk",
+    "key": "yoghurt"
+   },
+   {
+    "word": "sjal",
+    "lang": "persisk",
+    "key": "sjal"
+   },
+   {
+    "word": "basar",
+    "lang": "persisk",
+    "key": "basar"
+   },
+   {
+    "word": "smørgåsbord",
+    "lang": "svensk",
+    "key": "smørgåsbord"
+   },
+   {
+    "word": "koala",
+    "lang": "australsk urfolksspråk",
+    "key": "koala"
+   },
+   {
+    "word": "jaguar",
+    "lang": "tupi-guaraní",
+    "key": "jaguar"
+   },
+   {
+    "word": "puma",
+    "lang": "quechua",
+    "key": "puma"
+   },
+   {
+    "word": "lama",
+    "lang": "quechua",
+    "key": "lama"
+   },
+   {
+    "word": "kondor",
+    "lang": "quechua",
+    "key": "kondor"
+   },
+   {
+    "word": "kakao",
+    "lang": "nahuatl (aztekisk)",
+    "key": "kakao"
+   },
+   {
+    "word": "tundra",
+    "lang": "samisk",
+    "key": "tundra"
+   },
+   {
+    "word": "sputnik",
+    "lang": "russisk",
+    "key": "sputnik"
+   },
+   {
+    "word": "kosher",
+    "lang": "hebraisk",
+    "key": "kosher"
+   },
+   {
+    "word": "amen",
+    "lang": "hebraisk",
+    "key": "amen"
+   },
+   {
+    "word": "marmelade",
+    "lang": "portugisisk",
+    "key": "marmelade"
+   },
+   {
+    "word": "siesta",
+    "lang": "spansk",
+    "key": "siesta"
+   },
+   {
+    "word": "alligator",
+    "lang": "spansk",
+    "key": "alligator"
    }
   ],
   "venner": [
@@ -1160,6 +2549,174 @@
     "meaning": "lei seg",
     "key": "dansk:ked af det",
     "adj": "danske"
+   },
+   {
+    "word": "by",
+    "lang": "svensk",
+    "meaning": "landsby",
+    "key": "svensk:by",
+    "adj": "svenske"
+   },
+   {
+    "word": "stad",
+    "lang": "svensk",
+    "meaning": "by",
+    "key": "svensk:stad",
+    "adj": "svenske"
+   },
+   {
+    "word": "lov",
+    "lang": "svensk",
+    "meaning": "skoleferie, fri",
+    "key": "svensk:lov",
+    "adj": "svenske"
+   },
+   {
+    "word": "kissa",
+    "lang": "svensk",
+    "meaning": "tisse",
+    "key": "svensk:kissa",
+    "adj": "svenske"
+   },
+   {
+    "word": "puss",
+    "lang": "svensk",
+    "meaning": "kyss",
+    "key": "svensk:puss",
+    "adj": "svenske"
+   },
+   {
+    "word": "skicka",
+    "lang": "svensk",
+    "meaning": "sende",
+    "key": "svensk:skicka",
+    "adj": "svenske"
+   },
+   {
+    "word": "kostym",
+    "lang": "svensk",
+    "meaning": "dress",
+    "key": "svensk:kostym",
+    "adj": "svenske"
+   },
+   {
+    "word": "fånig",
+    "lang": "svensk",
+    "meaning": "tåpelig",
+    "key": "svensk:fånig",
+    "adj": "svenske"
+   },
+   {
+    "word": "roa",
+    "lang": "svensk",
+    "meaning": "underholde",
+    "key": "svensk:roa",
+    "adj": "svenske"
+   },
+   {
+    "word": "spis",
+    "lang": "svensk",
+    "meaning": "peis",
+    "key": "svensk:spis",
+    "adj": "svenske"
+   },
+   {
+    "word": "hemsk",
+    "lang": "svensk",
+    "meaning": "forferdelig",
+    "key": "svensk:hemsk",
+    "adj": "svenske"
+   },
+   {
+    "word": "skratta",
+    "lang": "svensk",
+    "meaning": "le høyt",
+    "key": "svensk:skratta",
+    "adj": "svenske"
+   },
+   {
+    "word": "flink",
+    "lang": "dansk",
+    "meaning": "snill og vennlig",
+    "key": "dansk:flink",
+    "adj": "danske"
+   },
+   {
+    "word": "ræv",
+    "lang": "dansk",
+    "meaning": "rumpe",
+    "key": "dansk:ræv",
+    "adj": "danske"
+   },
+   {
+    "word": "grim",
+    "lang": "dansk",
+    "meaning": "stygg",
+    "key": "dansk:grim",
+    "adj": "danske"
+   },
+   {
+    "word": "slik",
+    "lang": "dansk",
+    "meaning": "godteri",
+    "key": "dansk:slik",
+    "adj": "danske"
+   },
+   {
+    "word": "is",
+    "lang": "dansk",
+    "meaning": "iskrem",
+    "key": "dansk:is",
+    "adj": "danske"
+   },
+   {
+    "word": "artig",
+    "lang": "dansk",
+    "meaning": "veloppdragen",
+    "key": "dansk:artig",
+    "adj": "danske"
+   },
+   {
+    "word": "loft",
+    "lang": "dansk",
+    "meaning": "tak (i et rom)",
+    "key": "dansk:loft",
+    "adj": "danske"
+   },
+   {
+    "word": "tak",
+    "lang": "dansk",
+    "meaning": "takk",
+    "key": "dansk:tak",
+    "adj": "danske"
+   },
+   {
+    "word": "lege",
+    "lang": "dansk",
+    "meaning": "leke",
+    "key": "dansk:lege",
+    "adj": "danske"
+   },
+   {
+    "word": "rask",
+    "lang": "dansk",
+    "meaning": "frisk, ikke syk",
+    "key": "dansk:rask",
+    "adj": "danske"
+   },
+   {
+    "word": "blød",
+    "lang": "dansk",
+    "meaning": "myk",
+    "key": "dansk:blød",
+    "adj": "danske"
+   },
+   {
+    "word": "svær",
+    "lang": "dansk",
+    "meaning": "vanskelig",
+    "key": "dansk:svær",
+    "adj": "danske"
    }
   ]
  },
@@ -1184,12 +2741,14 @@
    "answerText": "{start} {end}"
   },
   {
-   "id": "uttrykk",
-   "name": "Hva betyr uttrykket?",
+   "id": "opphav",
+   "name": "Hvor kommer ordet fra?",
    "gen": "choice",
-   "table": "uttrykk",
-   "text": "Hva betyr «{expr}»?",
-   "answer": "meaning"
+   "table": "opphav",
+   "text": "Hvor kommer ordet «{word}» fra – hva betydde det opprinnelig?",
+   "answer": "origin",
+   "answerText": "{word}: «{origin}» – {note}",
+   "weight": 2
   },
   {
    "id": "takk",

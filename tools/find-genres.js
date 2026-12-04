@@ -29,8 +29,12 @@ const sameTitle = (a, b) => { const x = norm(bare(a)), y = norm(bare(b)); return
 
 (async () => {
   const out = [], missing = [];
+  // Låter som allerede er funnet, gjenbrukes – da søker vi bare etter de nye (færre Spotify-kall)
+  let prev = new Map(); try { prev = new Map(JSON.parse(fs.readFileSync(path.join(__dirname, 'content', 'genres.json'), 'utf8')).map(x => [x.key, x])); } catch {}
   for (const g of genres) {
     for (const [artist, title] of g.songs) {
+      const key = `${g.id}-${artist}-${title}`;
+      if (prev.has(key)) { out.push(prev.get(key)); continue; }
       let items = await search(`track:"${bare(title)}" artist:"${artist}"`);
       if (!items.length) items = await search(`${title} ${artist}`);
       // Originalartisten, riktig tittel, spillbar – helst ikke live/remiks, og mest populær først

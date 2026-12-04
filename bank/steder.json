@@ -435,6 +435,606 @@
     "group": "oseania",
     "key": "Uluru",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/ULURU.jpg/1280px-ULURU.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Mont-Saint-Michel",
+    "wiki": "Mont-Saint-Michel",
+    "lat": 48.6361,
+    "lon": -1.5115,
+    "city": "Normandie",
+    "group": "europa",
+    "key": "Mont-Saint-Michel",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mont-Saint-Michel_vu_du_ciel.jpg/1280px-Mont-Saint-Michel_vu_du_ciel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Notre-Dame",
+    "wiki": "Notre-Dame de Paris",
+    "lat": 48.853,
+    "lon": 2.3499,
+    "city": "Paris",
+    "group": "europa",
+    "key": "Notre-Dame de Paris",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/1280px-Notre-Dame_de_Paris%2C_4_October_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Buckingham Palace",
+    "wiki": "Buckingham Palace",
+    "lat": 51.5014,
+    "lon": -0.1419,
+    "city": "London",
+    "group": "europa",
+    "key": "Buckingham Palace",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg/1280px-Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "London Eye",
+    "wiki": "London Eye",
+    "lat": 51.5033,
+    "lon": -0.1196,
+    "city": "London",
+    "group": "europa",
+    "key": "London Eye",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/London-Eye-2009.JPG/1280px-London-Eye-2009.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Trevifontenen",
+    "wiki": "Trevi Fountain",
+    "lat": 41.9009,
+    "lon": 12.4833,
+    "city": "Roma",
+    "group": "europa",
+    "key": "Trevi Fountain",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Trevi_Fountain_-_Roma.jpg/1280px-Trevi_Fountain_-_Roma.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Markusplassen",
+    "wiki": "St Mark's Square",
+    "lat": 45.4341,
+    "lon": 12.3388,
+    "city": "Venezia",
+    "group": "europa",
+    "key": "St Mark's Square",
+    "image": null
+   },
+   {
+    "name": "Kölnerdomen",
+    "wiki": "Cologne Cathedral",
+    "lat": 50.9413,
+    "lon": 6.9583,
+    "city": "Köln",
+    "group": "europa",
+    "key": "Cologne Cathedral",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg/1280px-K%C3%B6lner_Dom_-_Westfassade_2022_ohne_Ger%C3%BCst-0968_b.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Karlsbroen",
+    "wiki": "Charles Bridge",
+    "lat": 50.0865,
+    "lon": 14.4114,
+    "city": "Praha",
+    "group": "europa",
+    "key": "Charles Bridge",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg/1280px-Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den lille havfrue",
+    "wiki": "The Little Mermaid (statue)",
+    "lat": 55.6929,
+    "lon": 12.5993,
+    "city": "København",
+    "group": "europa",
+    "key": "The Little Mermaid (statue)",
+    "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/7/7a/Copenhagen_-_the_little_mermaid_statue_-_2013.jpg/1280px-Copenhagen_-_the_little_mermaid_statue_-_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Vasamuseet",
+    "wiki": "Vasa Museum",
+    "lat": 59.328,
+    "lon": 18.0914,
+    "city": "Stockholm",
+    "group": "europa",
+    "key": "Vasa Museum",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Stockholm_Vasa_Museum_and_Nordic_Museum_09.jpg/1280px-Stockholm_Vasa_Museum_and_Nordic_Museum_09.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Domkirken i Firenze",
+    "wiki": "Florence Cathedral",
+    "lat": 43.7731,
+    "lon": 11.256,
+    "city": "Firenze",
+    "group": "europa",
+    "key": "Florence Cathedral",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg/1280px-Cattedrale_di_Santa_Maria_del_Fiore_%E2%80%93_Il_Duomo_di_Firenze.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Matterhorn",
+    "wiki": "Matterhorn",
+    "lat": 45.9763,
+    "lon": 7.6586,
+    "city": "Sveits/Italia",
+    "group": "europa",
+    "key": "Matterhorn",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Matterhorn_from_Domh%C3%BCtte_-_2.jpg/1280px-Matterhorn_from_Domh%C3%BCtte_-_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Meteora",
+    "wiki": "Meteora",
+    "lat": 39.7217,
+    "lon": 21.6306,
+    "city": "Hellas",
+    "group": "europa",
+    "key": "Meteora",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Meteora%27s_monastery_2.jpg/1280px-Meteora%27s_monastery_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Plitvicesjøene",
+    "wiki": "Plitvice Lakes National Park",
+    "lat": 44.8654,
+    "lon": 15.582,
+    "city": "Kroatia",
+    "group": "europa",
+    "key": "Plitvice Lakes National Park",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/View_in_Plitvice_Lakes_National_Park.jpg/1280px-View_in_Plitvice_Lakes_National_Park.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Cliffs of Moher",
+    "wiki": "Cliffs of Moher",
+    "lat": 52.9715,
+    "lon": -9.4309,
+    "city": "Irland",
+    "group": "europa",
+    "key": "Cliffs of Moher",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Cliffs-Of-Moher-OBriens-From-South.JPG/1280px-Cliffs-Of-Moher-OBriens-From-South.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Giant's Causeway",
+    "wiki": "Giant's Causeway",
+    "lat": 55.2408,
+    "lon": -6.5116,
+    "city": "Nord-Irland",
+    "group": "europa",
+    "key": "Giant's Causeway",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Causeway-code_poet-4.jpg/1280px-Causeway-code_poet-4.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den blå moské",
+    "wiki": "Sultan Ahmed Mosque",
+    "lat": 41.0054,
+    "lon": 28.9768,
+    "city": "Istanbul",
+    "group": "europa",
+    "key": "Sultan Ahmed Mosque",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Istanbul_%2834223582516%29_%28cropped%29.jpg/1280px-Istanbul_%2834223582516%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Versailles",
+    "wiki": "Palace of Versailles",
+    "lat": 48.8049,
+    "lon": 2.1204,
+    "city": "Frankrike",
+    "group": "europa",
+    "key": "Palace of Versailles",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg/1280px-Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Sacré-Cœur",
+    "wiki": "Sacré-Cœur, Paris",
+    "lat": 48.8867,
+    "lon": 2.3431,
+    "city": "Paris",
+    "group": "europa",
+    "key": "Sacré-Cœur, Paris",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Le_sacre_coeur.jpg/1280px-Le_sacre_coeur.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Park Güell",
+    "wiki": "Park Güell",
+    "lat": 41.4145,
+    "lon": 2.1527,
+    "city": "Barcelona",
+    "group": "europa",
+    "key": "Park Güell",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Parc_guell_-_panoramio.jpg/1280px-Parc_guell_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Guggenheim-museet",
+    "wiki": "Guggenheim Museum Bilbao",
+    "lat": 43.2687,
+    "lon": -2.934,
+    "city": "Bilbao",
+    "group": "europa",
+    "key": "Guggenheim Museum Bilbao",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg/1280px-Museo_Guggenheim%2C_Bilbao_%2831273245344%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Belém-tårnet",
+    "wiki": "Belém Tower",
+    "lat": 38.6916,
+    "lon": -9.216,
+    "city": "Lisboa",
+    "group": "europa",
+    "key": "Belém Tower",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Torre_Bel%C3%A9m_April_2009-4a.jpg/1280px-Torre_Bel%C3%A9m_April_2009-4a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Geirangerfjorden",
+    "wiki": "Geirangerfjord",
+    "lat": 62.1049,
+    "lon": 7.0947,
+    "city": "Møre og Romsdal",
+    "group": "norge",
+    "key": "Geirangerfjord",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Geirangerfjord_.jpg/1280px-Geirangerfjord_.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Trolltunga",
+    "wiki": "Trolltunga",
+    "lat": 60.1241,
+    "lon": 6.74,
+    "city": "Vestland",
+    "group": "norge",
+    "key": "Trolltunga",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Trolltunga_2017.jpg/1280px-Trolltunga_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Kjeragbolten",
+    "wiki": "Kjeragbolten",
+    "lat": 59.0342,
+    "lon": 6.5781,
+    "city": "Rogaland",
+    "group": "norge",
+    "key": "Kjeragbolten",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Kjerakbolten_Freddy_Fish.jpg/1280px-Kjerakbolten_Freddy_Fish.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Urnes stavkirke",
+    "wiki": "Urnes Stave Church",
+    "lat": 61.298,
+    "lon": 7.3229,
+    "city": "Vestland",
+    "group": "norge",
+    "key": "Urnes Stave Church",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Urnes_Stave_Church_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Oslo rådhus",
+    "wiki": "Oslo City Hall",
+    "lat": 59.9118,
+    "lon": 10.7337,
+    "city": "Oslo",
+    "group": "norge",
+    "key": "Oslo City Hall",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Lh%C3%B4tel_de_ville_dOslo_%284854168964%29.jpg/1280px-Lh%C3%B4tel_de_ville_dOslo_%284854168964%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Slottet",
+    "wiki": "Royal Palace, Oslo",
+    "lat": 59.9169,
+    "lon": 10.7276,
+    "city": "Oslo",
+    "group": "norge",
+    "key": "Royal Palace, Oslo",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Slottet_i_Oslo_1.jpg/1280px-Slottet_i_Oslo_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Stortinget",
+    "wiki": "Storting building",
+    "lat": 59.9131,
+    "lon": 10.7402,
+    "city": "Oslo",
+    "group": "norge",
+    "key": "Storting building",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Storting_building.jpg/1280px-Storting_building.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Grand Canyon",
+    "wiki": "Grand Canyon",
+    "lat": 36.1069,
+    "lon": -112.1129,
+    "city": "Arizona",
+    "group": "amerika",
+    "key": "Grand Canyon",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Canyon_River_Tree_%28165872763%29.jpeg/1280px-Canyon_River_Tree_%28165872763%29.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Niagarafallene",
+    "wiki": "Niagara Falls",
+    "lat": 43.0896,
+    "lon": -79.0849,
+    "city": "USA/Canada",
+    "group": "amerika",
+    "key": "Niagara Falls",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/3Falls_Niagara.jpg/1280px-3Falls_Niagara.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Empire State Building",
+    "wiki": "Empire State Building",
+    "lat": 40.7484,
+    "lon": -73.9857,
+    "city": "New York",
+    "group": "amerika",
+    "key": "Empire State Building",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Empire_State_Building_%28aerial_view%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Hollywood-skiltet",
+    "wiki": "Hollywood Sign",
+    "lat": 34.1341,
+    "lon": -118.3215,
+    "city": "Los Angeles",
+    "group": "amerika",
+    "key": "Hollywood Sign",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Hollywood_sign_%288485145044%29.jpg/1280px-Hollywood_sign_%288485145044%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Space Needle",
+    "wiki": "Space Needle",
+    "lat": 47.6205,
+    "lon": -122.3493,
+    "city": "Seattle",
+    "group": "amerika",
+    "key": "Space Needle",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Space_Needle_2011-07-04.jpg/1280px-Space_Needle_2011-07-04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Kongressbygningen (Capitol)",
+    "wiki": "United States Capitol",
+    "lat": 38.8899,
+    "lon": -77.0091,
+    "city": "Washington",
+    "group": "amerika",
+    "key": "United States Capitol",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/US_Capitol_east_side.JPG/1280px-US_Capitol_east_side.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "CN Tower",
+    "wiki": "CN Tower",
+    "lat": 43.6426,
+    "lon": -79.3871,
+    "city": "Toronto",
+    "group": "amerika",
+    "key": "CN Tower",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/CN_Tower_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Tikal",
+    "wiki": "Tikal",
+    "lat": 17.222,
+    "lon": -89.6237,
+    "city": "Guatemala",
+    "group": "amerika",
+    "key": "Tikal",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Tikal_3.jpg/1280px-Tikal_3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Iguazú-fossene",
+    "wiki": "Iguazu Falls",
+    "lat": -25.6953,
+    "lon": -54.4367,
+    "city": "Argentina/Brasil",
+    "group": "amerika",
+    "key": "Iguazu Falls",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg/1280px-Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Teotihuacán",
+    "wiki": "Teotihuacan",
+    "lat": 19.6925,
+    "lon": -98.8438,
+    "city": "Mexico",
+    "group": "amerika",
+    "key": "Teotihuacan",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg/1280px-ZA77_Teotihuac%C3%A1n_edo_de_mex_Herberto_de_la_rosa.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Panamakanalen (Miraflores-slusene)",
+    "wiki": "Panama Canal",
+    "lat": 8.9967,
+    "lon": -79.5917,
+    "city": "Panama",
+    "group": "amerika",
+    "key": "Panama Canal",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Panama_Canal_Map_EN.svg/1280px-Panama_Canal_Map_EN.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Gateway Arch",
+    "wiki": "Gateway Arch",
+    "lat": 38.6247,
+    "lon": -90.1848,
+    "city": "St. Louis",
+    "group": "amerika",
+    "key": "Gateway Arch",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/St_Louis_night_expblend_cropped.jpg/1280px-St_Louis_night_expblend_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Kilimanjaro",
+    "wiki": "Mount Kilimanjaro",
+    "lat": -3.0674,
+    "lon": 37.3556,
+    "city": "Tanzania",
+    "group": "afrika",
+    "key": "Mount Kilimanjaro",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Kilimanjaro_from_Amboseli.jpg/1280px-Kilimanjaro_from_Amboseli.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Victoriafallene",
+    "wiki": "Victoria Falls",
+    "lat": -17.9243,
+    "lon": 25.8572,
+    "city": "Zambia/Zimbabwe",
+    "group": "afrika",
+    "key": "Victoria Falls",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_04.jpg/1280px-Cataratas_Victoria%2C_Zambia-Zimbabue%2C_2018-07-27%2C_DD_04.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Taffelberget",
+    "wiki": "Table Mountain",
+    "lat": -33.9628,
+    "lon": 18.4098,
+    "city": "Cape Town",
+    "group": "afrika",
+    "key": "Table Mountain",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Table_Mountain_DanieVDM.jpg/1280px-Table_Mountain_DanieVDM.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Abu Simbel",
+    "wiki": "Abu Simbel",
+    "lat": 22.3372,
+    "lon": 31.6258,
+    "city": "Egypt",
+    "group": "afrika",
+    "key": "Abu Simbel",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg/1280px-Ramsis%2C_Aswan_Governorate%2C_Egypt_-_panoramio.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den store moskeen i Djenné",
+    "wiki": "Great Mosque of Djenné",
+    "lat": 13.9054,
+    "lon": -4.5553,
+    "city": "Mali",
+    "group": "afrika",
+    "key": "Great Mosque of Djenné",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Djenne_great_mud_mosque.jpg/1280px-Djenne_great_mud_mosque.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Hassan II-moskeen",
+    "wiki": "Hassan II Mosque",
+    "lat": 33.6086,
+    "lon": -7.6327,
+    "city": "Casablanca",
+    "group": "afrika",
+    "key": "Hassan II Mosque",
+    "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/c/ce/Hassan_II_mosque%2C_Casablanca_2.jpg/1280px-Hassan_II_mosque%2C_Casablanca_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Fuji",
+    "wiki": "Mount Fuji",
+    "lat": 35.3606,
+    "lon": 138.7274,
+    "city": "Japan",
+    "group": "asia",
+    "key": "Mount Fuji",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/1280px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Petronas Towers",
+    "wiki": "Petronas Towers",
+    "lat": 3.1579,
+    "lon": 101.7116,
+    "city": "Kuala Lumpur",
+    "group": "asia",
+    "key": "Petronas Towers",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Petronas_Towers_Logo.svg/1280px-Petronas_Towers_Logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Borobudur",
+    "wiki": "Borobudur",
+    "lat": -7.6079,
+    "lon": 110.2038,
+    "city": "Indonesia",
+    "group": "asia",
+    "key": "Borobudur",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pradaksina.jpg/1280px-Pradaksina.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Halong-bukta",
+    "wiki": "Hạ Long Bay",
+    "lat": 20.9101,
+    "lon": 107.1839,
+    "city": "Vietnam",
+    "group": "asia",
+    "key": "Hạ Long Bay",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ha_Long_Bay_in_2019.jpg/1280px-Ha_Long_Bay_in_2019.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Sheikh Zayed-moskeen",
+    "wiki": "Sheikh Zayed Grand Mosque",
+    "lat": 24.4128,
+    "lon": 54.475,
+    "city": "Abu Dhabi",
+    "group": "asia",
+    "key": "Sheikh Zayed Grand Mosque",
+    "image": "https://upload.wikimedia.org/wikipedia/en/7/7d/Sheikh_Zayed_Mosque_view.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Fushimi Inari",
+    "wiki": "Fushimi Inari-taisha",
+    "lat": 34.9671,
+    "lon": 135.7727,
+    "city": "Kyoto",
+    "group": "asia",
+    "key": "Fushimi Inari-taisha",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg/1280px-Torii_path_with_lantern_at_Fushimi_Inari_Taisha_Shrine%2C_Kyoto%2C_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Shwedagon-pagoden",
+    "wiki": "Shwedagon Pagoda",
+    "lat": 16.7983,
+    "lon": 96.1497,
+    "city": "Yangon",
+    "group": "asia",
+    "key": "Shwedagon Pagoda",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Shwedagon_Pagoda_2017.jpg/1280px-Shwedagon_Pagoda_2017.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Potala-palasset",
+    "wiki": "Potala Palace",
+    "lat": 29.6578,
+    "lon": 91.1169,
+    "city": "Lhasa",
+    "group": "asia",
+    "key": "Potala Palace",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Potala.jpg/1280px-Potala.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Tokyo Tower",
+    "wiki": "Tokyo Tower",
+    "lat": 35.6586,
+    "lon": 139.7454,
+    "city": "Tokyo",
+    "group": "asia",
+    "key": "Tokyo Tower",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tokyo_Tower_2023.jpg/1280px-Tokyo_Tower_2023.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Harbour Bridge",
+    "wiki": "Sydney Harbour Bridge",
+    "lat": -33.8523,
+    "lon": 151.2108,
+    "city": "Sydney",
+    "group": "oseania",
+    "key": "Sydney Harbour Bridge",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Sydney_Harbour_Bridge-16_October_2025.jpg/1280px-Sydney_Harbour_Bridge-16_October_2025.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Milford Sound",
+    "wiki": "Milford Sound",
+    "lat": -44.6414,
+    "lon": 167.8974,
+    "city": "New Zealand",
+    "group": "oseania",
+    "key": "Milford Sound",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Milford_Sound_%28New_Zealand%29.JPG/1280px-Milford_Sound_%28New_Zealand%29.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Hobbiton",
+    "wiki": "Hobbiton Movie Set",
+    "lat": -37.8721,
+    "lon": 175.6829,
+    "city": "New Zealand",
+    "group": "oseania",
+    "key": "Hobbiton Movie Set",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Waterhouse_Lake_Front.jpg/1280px-Waterhouse_Lake_Front.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "De tolv apostlene",
+    "wiki": "The Twelve Apostles (Victoria)",
+    "lat": -38.6621,
+    "lon": 143.1051,
+    "city": "Australia",
+    "group": "oseania",
+    "key": "The Twelve Apostles (Victoria)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/The_Twelve_Apostles_2011.jpg/1280px-The_Twelve_Apostles_2011.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    }
   ],
   "byer": [
@@ -689,6 +1289,335 @@
     "lat": 21.281,
     "lon": -157.8374,
     "key": "Honolulu"
+   },
+   {
+    "name": "Oslo",
+    "country": "Norge",
+    "lat": 59.9127,
+    "lon": 10.7461,
+    "key": "Oslo"
+   },
+   {
+    "name": "Helsingfors",
+    "country": "Finland",
+    "lat": 60.1699,
+    "lon": 24.9384,
+    "key": "Helsingfors"
+   },
+   {
+    "name": "Berlin",
+    "country": "Tyskland",
+    "lat": 52.5219,
+    "lon": 13.4132,
+    "key": "Berlin"
+   },
+   {
+    "name": "Praha",
+    "country": "Tsjekkia",
+    "lat": 50.0875,
+    "lon": 14.4213,
+    "key": "Praha"
+   },
+   {
+    "name": "Wien",
+    "country": "Østerrike",
+    "lat": 48.2082,
+    "lon": 16.3738,
+    "key": "Wien"
+   },
+   {
+    "name": "Budapest",
+    "country": "Ungarn",
+    "lat": 47.4979,
+    "lon": 19.0402,
+    "key": "Budapest"
+   },
+   {
+    "name": "Lisboa",
+    "country": "Portugal",
+    "lat": 38.7077,
+    "lon": -9.1365,
+    "key": "Lisboa"
+   },
+   {
+    "name": "Edinburgh",
+    "country": "Storbritannia",
+    "lat": 55.9555,
+    "lon": -3.1826,
+    "key": "Edinburgh"
+   },
+   {
+    "name": "Brussel",
+    "country": "Belgia",
+    "lat": 50.8467,
+    "lon": 4.3525,
+    "key": "Brussel"
+   },
+   {
+    "name": "Athen",
+    "country": "Hellas",
+    "lat": 37.9755,
+    "lon": 23.7348,
+    "key": "Athen"
+   },
+   {
+    "name": "Moskva",
+    "country": "Russland",
+    "lat": 55.7539,
+    "lon": 37.6208,
+    "key": "Moskva"
+   },
+   {
+    "name": "St. Petersburg",
+    "country": "Russland",
+    "lat": 59.9398,
+    "lon": 30.3146,
+    "key": "St. Petersburg"
+   },
+   {
+    "name": "Firenze",
+    "country": "Italia",
+    "lat": 43.7629,
+    "lon": 11.265,
+    "key": "Firenze"
+   },
+   {
+    "name": "Napoli",
+    "country": "Italia",
+    "lat": 40.8518,
+    "lon": 14.2681,
+    "key": "Napoli"
+   },
+   {
+    "name": "Sevilla",
+    "country": "Spania",
+    "lat": 37.3826,
+    "lon": -5.9963,
+    "key": "Sevilla"
+   },
+   {
+    "name": "Madrid",
+    "country": "Spania",
+    "lat": 40.4168,
+    "lon": -3.7038,
+    "key": "Madrid"
+   },
+   {
+    "name": "Monaco",
+    "country": "Monaco",
+    "lat": 43.7384,
+    "lon": 7.4246,
+    "key": "Monaco"
+   },
+   {
+    "name": "Jerusalem",
+    "country": "Israel",
+    "lat": 31.7767,
+    "lon": 35.2345,
+    "key": "Jerusalem"
+   },
+   {
+    "name": "Beijing",
+    "country": "Kina",
+    "lat": 39.915,
+    "lon": 116.411,
+    "key": "Beijing"
+   },
+   {
+    "name": "Shanghai",
+    "country": "Kina",
+    "lat": 31.24,
+    "lon": 121.49,
+    "key": "Shanghai"
+   },
+   {
+    "name": "Seoul",
+    "country": "Sør-Korea",
+    "lat": 37.5665,
+    "lon": 126.978,
+    "key": "Seoul"
+   },
+   {
+    "name": "Kyoto",
+    "country": "Japan",
+    "lat": 35.0116,
+    "lon": 135.7681,
+    "key": "Kyoto"
+   },
+   {
+    "name": "Bangkok",
+    "country": "Thailand",
+    "lat": 13.7563,
+    "lon": 100.5018,
+    "key": "Bangkok"
+   },
+   {
+    "name": "Hanoi",
+    "country": "Vietnam",
+    "lat": 21.0285,
+    "lon": 105.8542,
+    "key": "Hanoi"
+   },
+   {
+    "name": "New Delhi",
+    "country": "India",
+    "lat": 28.6129,
+    "lon": 77.2295,
+    "key": "New Delhi"
+   },
+   {
+    "name": "Kathmandu",
+    "country": "Nepal",
+    "lat": 27.7172,
+    "lon": 85.324,
+    "key": "Kathmandu"
+   },
+   {
+    "name": "Buenos Aires",
+    "country": "Argentina",
+    "lat": -34.6037,
+    "lon": -58.3816,
+    "key": "Buenos Aires"
+   },
+   {
+    "name": "Lima",
+    "country": "Peru",
+    "lat": -12.0464,
+    "lon": -77.0428,
+    "key": "Lima"
+   },
+   {
+    "name": "Bogotá",
+    "country": "Colombia",
+    "lat": 4.5981,
+    "lon": -74.0758,
+    "key": "Bogotá"
+   },
+   {
+    "name": "Chicago",
+    "country": "USA",
+    "lat": 41.8827,
+    "lon": -87.6233,
+    "key": "Chicago"
+   },
+   {
+    "name": "Los Angeles",
+    "country": "USA",
+    "lat": 34.0522,
+    "lon": -118.2437,
+    "key": "Los Angeles"
+   },
+   {
+    "name": "Washington D.C.",
+    "country": "USA",
+    "lat": 38.9072,
+    "lon": -77.0369,
+    "key": "Washington D.C."
+   },
+   {
+    "name": "Toronto",
+    "country": "Canada",
+    "lat": 43.6532,
+    "lon": -79.3832,
+    "key": "Toronto"
+   },
+   {
+    "name": "Vancouver",
+    "country": "Canada",
+    "lat": 49.2827,
+    "lon": -123.1207,
+    "key": "Vancouver"
+   },
+   {
+    "name": "Montréal",
+    "country": "Canada",
+    "lat": 45.5017,
+    "lon": -73.5673,
+    "key": "Montréal"
+   },
+   {
+    "name": "Nairobi",
+    "country": "Kenya",
+    "lat": -1.2864,
+    "lon": 36.8172,
+    "key": "Nairobi"
+   },
+   {
+    "name": "Lagos",
+    "country": "Nigeria",
+    "lat": 6.4541,
+    "lon": 3.3947,
+    "key": "Lagos"
+   },
+   {
+    "name": "Melbourne",
+    "country": "Australia",
+    "lat": -37.8136,
+    "lon": 144.9631,
+    "key": "Melbourne"
+   },
+   {
+    "name": "Auckland",
+    "country": "New Zealand",
+    "lat": -36.8485,
+    "lon": 174.7633,
+    "key": "Auckland"
+   },
+   {
+    "name": "Doha",
+    "country": "Qatar",
+    "lat": 25.2854,
+    "lon": 51.531,
+    "key": "Doha"
+   },
+   {
+    "name": "Tallinn",
+    "country": "Estland",
+    "lat": 59.437,
+    "lon": 24.7536,
+    "key": "Tallinn"
+   },
+   {
+    "name": "Riga",
+    "country": "Latvia",
+    "lat": 56.9496,
+    "lon": 24.1052,
+    "key": "Riga"
+   },
+   {
+    "name": "Kraków",
+    "country": "Polen",
+    "lat": 50.0614,
+    "lon": 19.9366,
+    "key": "Kraków"
+   },
+   {
+    "name": "Salzburg",
+    "country": "Østerrike",
+    "lat": 47.8095,
+    "lon": 13.055,
+    "key": "Salzburg"
+   },
+   {
+    "name": "Nice",
+    "country": "Frankrike",
+    "lat": 43.7102,
+    "lon": 7.262,
+    "key": "Nice"
+   },
+   {
+    "name": "Bodø",
+    "country": "Norge",
+    "lat": 67.2804,
+    "lon": 14.4049,
+    "key": "Bodø"
+   },
+   {
+    "name": "Kristiansand",
+    "country": "Norge",
+    "lat": 58.1467,
+    "lon": 7.9956,
+    "key": "Kristiansand"
    }
   ],
   "norge": [
@@ -1291,6 +2220,638 @@
     "lon": 9.8,
     "key": "norge-Rondane",
     "label": "Rondane (nasjonalpark)"
+   },
+   {
+    "name": "Sandnes",
+    "desc": "",
+    "lat": 58.852,
+    "lon": 5.735,
+    "key": "norge-Sandnes",
+    "label": "Sandnes"
+   },
+   {
+    "name": "Bryne",
+    "desc": "på Jæren",
+    "lat": 58.736,
+    "lon": 5.648,
+    "key": "norge-Bryne",
+    "label": "Bryne (på Jæren)"
+   },
+   {
+    "name": "Sandefjord",
+    "desc": "",
+    "lat": 59.131,
+    "lon": 10.216,
+    "key": "norge-Sandefjord",
+    "label": "Sandefjord"
+   },
+   {
+    "name": "Horten",
+    "desc": "",
+    "lat": 59.417,
+    "lon": 10.483,
+    "key": "norge-Horten",
+    "label": "Horten"
+   },
+   {
+    "name": "Moss",
+    "desc": "",
+    "lat": 59.434,
+    "lon": 10.658,
+    "key": "norge-Moss",
+    "label": "Moss"
+   },
+   {
+    "name": "Jessheim",
+    "desc": "",
+    "lat": 60.142,
+    "lon": 11.175,
+    "key": "norge-Jessheim",
+    "label": "Jessheim"
+   },
+   {
+    "name": "Lillestrøm",
+    "desc": "",
+    "lat": 59.956,
+    "lon": 11.05,
+    "key": "norge-Lillestrøm",
+    "label": "Lillestrøm"
+   },
+   {
+    "name": "Ski",
+    "desc": "",
+    "lat": 59.719,
+    "lon": 10.836,
+    "key": "norge-Ski",
+    "label": "Ski"
+   },
+   {
+    "name": "Asker",
+    "desc": "",
+    "lat": 59.833,
+    "lon": 10.435,
+    "key": "norge-Asker",
+    "label": "Asker"
+   },
+   {
+    "name": "Hønefoss",
+    "desc": "",
+    "lat": 60.168,
+    "lon": 10.257,
+    "key": "norge-Hønefoss",
+    "label": "Hønefoss"
+   },
+   {
+    "name": "Notodden",
+    "desc": "",
+    "lat": 59.56,
+    "lon": 9.258,
+    "key": "norge-Notodden",
+    "label": "Notodden"
+   },
+   {
+    "name": "Porsgrunn",
+    "desc": "",
+    "lat": 59.141,
+    "lon": 9.656,
+    "key": "norge-Porsgrunn",
+    "label": "Porsgrunn"
+   },
+   {
+    "name": "Kragerø",
+    "desc": "",
+    "lat": 58.869,
+    "lon": 9.415,
+    "key": "norge-Kragerø",
+    "label": "Kragerø"
+   },
+   {
+    "name": "Risør",
+    "desc": "",
+    "lat": 58.721,
+    "lon": 9.234,
+    "key": "norge-Risør",
+    "label": "Risør"
+   },
+   {
+    "name": "Grimstad",
+    "desc": "",
+    "lat": 58.341,
+    "lon": 8.593,
+    "key": "norge-Grimstad",
+    "label": "Grimstad"
+   },
+   {
+    "name": "Lillesand",
+    "desc": "",
+    "lat": 58.25,
+    "lon": 8.378,
+    "key": "norge-Lillesand",
+    "label": "Lillesand"
+   },
+   {
+    "name": "Farsund",
+    "desc": "",
+    "lat": 58.095,
+    "lon": 6.805,
+    "key": "norge-Farsund",
+    "label": "Farsund"
+   },
+   {
+    "name": "Leirvik",
+    "desc": "på Stord",
+    "lat": 59.779,
+    "lon": 5.5,
+    "key": "norge-Leirvik",
+    "label": "Leirvik (på Stord)"
+   },
+   {
+    "name": "Odda",
+    "desc": "",
+    "lat": 60.067,
+    "lon": 6.546,
+    "key": "norge-Odda",
+    "label": "Odda"
+   },
+   {
+    "name": "Voss",
+    "desc": "",
+    "lat": 60.628,
+    "lon": 6.418,
+    "key": "norge-Voss",
+    "label": "Voss"
+   },
+   {
+    "name": "Sogndal",
+    "desc": "",
+    "lat": 61.23,
+    "lon": 7.1,
+    "key": "norge-Sogndal",
+    "label": "Sogndal"
+   },
+   {
+    "name": "Stryn",
+    "desc": "",
+    "lat": 61.904,
+    "lon": 6.716,
+    "key": "norge-Stryn",
+    "label": "Stryn"
+   },
+   {
+    "name": "Måløy",
+    "desc": "",
+    "lat": 61.935,
+    "lon": 5.114,
+    "key": "norge-Måløy",
+    "label": "Måløy"
+   },
+   {
+    "name": "Ørsta",
+    "desc": "",
+    "lat": 62.199,
+    "lon": 6.13,
+    "key": "norge-Ørsta",
+    "label": "Ørsta"
+   },
+   {
+    "name": "Åndalsnes",
+    "desc": "",
+    "lat": 62.567,
+    "lon": 7.687,
+    "key": "norge-Åndalsnes",
+    "label": "Åndalsnes"
+   },
+   {
+    "name": "Sunndalsøra",
+    "desc": "",
+    "lat": 62.675,
+    "lon": 8.551,
+    "key": "norge-Sunndalsøra",
+    "label": "Sunndalsøra"
+   },
+   {
+    "name": "Orkanger",
+    "desc": "",
+    "lat": 63.306,
+    "lon": 9.851,
+    "key": "norge-Orkanger",
+    "label": "Orkanger"
+   },
+   {
+    "name": "Stjørdal",
+    "desc": "",
+    "lat": 63.47,
+    "lon": 10.918,
+    "key": "norge-Stjørdal",
+    "label": "Stjørdal"
+   },
+   {
+    "name": "Verdal",
+    "desc": "",
+    "lat": 63.793,
+    "lon": 11.483,
+    "key": "norge-Verdal",
+    "label": "Verdal"
+   },
+   {
+    "name": "Brønnøysund",
+    "desc": "",
+    "lat": 65.474,
+    "lon": 12.212,
+    "key": "norge-Brønnøysund",
+    "label": "Brønnøysund"
+   },
+   {
+    "name": "Sandnessjøen",
+    "desc": "",
+    "lat": 66.021,
+    "lon": 12.632,
+    "key": "norge-Sandnessjøen",
+    "label": "Sandnessjøen"
+   },
+   {
+    "name": "Fauske",
+    "desc": "",
+    "lat": 67.259,
+    "lon": 15.392,
+    "key": "norge-Fauske",
+    "label": "Fauske"
+   },
+   {
+    "name": "Sortland",
+    "desc": "i Vesterålen",
+    "lat": 68.698,
+    "lon": 15.413,
+    "key": "norge-Sortland",
+    "label": "Sortland (i Vesterålen)"
+   },
+   {
+    "name": "Leknes",
+    "desc": "i Lofoten",
+    "lat": 68.148,
+    "lon": 13.611,
+    "key": "norge-Leknes",
+    "label": "Leknes (i Lofoten)"
+   },
+   {
+    "name": "Andenes",
+    "desc": "på Andøya",
+    "lat": 69.314,
+    "lon": 16.119,
+    "key": "norge-Andenes",
+    "label": "Andenes (på Andøya)"
+   },
+   {
+    "name": "Finnsnes",
+    "desc": "",
+    "lat": 69.229,
+    "lon": 17.981,
+    "key": "norge-Finnsnes",
+    "label": "Finnsnes"
+   },
+   {
+    "name": "Honningsvåg",
+    "desc": "",
+    "lat": 70.982,
+    "lon": 25.97,
+    "key": "norge-Honningsvåg",
+    "label": "Honningsvåg"
+   },
+   {
+    "name": "Berlevåg",
+    "desc": "",
+    "lat": 70.857,
+    "lon": 29.087,
+    "key": "norge-Berlevåg",
+    "label": "Berlevåg"
+   },
+   {
+    "name": "Båtsfjord",
+    "desc": "",
+    "lat": 70.634,
+    "lon": 29.718,
+    "key": "norge-Båtsfjord",
+    "label": "Båtsfjord"
+   },
+   {
+    "name": "Tana bru",
+    "desc": "",
+    "lat": 70.198,
+    "lon": 28.188,
+    "key": "norge-Tana bru",
+    "label": "Tana bru"
+   },
+   {
+    "name": "Lakselv",
+    "desc": "",
+    "lat": 70.051,
+    "lon": 24.971,
+    "key": "norge-Lakselv",
+    "label": "Lakselv"
+   },
+   {
+    "name": "Skjervøy",
+    "desc": "",
+    "lat": 70.033,
+    "lon": 20.977,
+    "key": "norge-Skjervøy",
+    "label": "Skjervøy"
+   },
+   {
+    "name": "Dombås",
+    "desc": "",
+    "lat": 62.074,
+    "lon": 9.123,
+    "key": "norge-Dombås",
+    "label": "Dombås"
+   },
+   {
+    "name": "Otta",
+    "desc": "",
+    "lat": 61.773,
+    "lon": 9.539,
+    "key": "norge-Otta",
+    "label": "Otta"
+   },
+   {
+    "name": "Lom",
+    "desc": "",
+    "lat": 61.838,
+    "lon": 8.568,
+    "key": "norge-Lom",
+    "label": "Lom"
+   },
+   {
+    "name": "Fagernes",
+    "desc": "",
+    "lat": 60.986,
+    "lon": 9.232,
+    "key": "norge-Fagernes",
+    "label": "Fagernes"
+   },
+   {
+    "name": "Gol",
+    "desc": "",
+    "lat": 60.7,
+    "lon": 8.94,
+    "key": "norge-Gol",
+    "label": "Gol"
+   },
+   {
+    "name": "Hemsedal",
+    "desc": "",
+    "lat": 60.862,
+    "lon": 8.552,
+    "key": "norge-Hemsedal",
+    "label": "Hemsedal"
+   },
+   {
+    "name": "Trysil",
+    "desc": "",
+    "lat": 61.315,
+    "lon": 12.264,
+    "key": "norge-Trysil",
+    "label": "Trysil"
+   },
+   {
+    "name": "Tynset",
+    "desc": "",
+    "lat": 62.276,
+    "lon": 10.782,
+    "key": "norge-Tynset",
+    "label": "Tynset"
+   },
+   {
+    "name": "Henningsvær",
+    "desc": "i Lofoten",
+    "lat": 68.153,
+    "lon": 14.205,
+    "key": "norge-Henningsvær",
+    "label": "Henningsvær (i Lofoten)"
+   },
+   {
+    "name": "Å",
+    "desc": "helt ytterst i Lofoten",
+    "lat": 67.879,
+    "lon": 12.978,
+    "key": "norge-Å",
+    "label": "Å (helt ytterst i Lofoten)"
+   },
+   {
+    "name": "Nusfjord",
+    "desc": "i Lofoten",
+    "lat": 68.034,
+    "lon": 13.346,
+    "key": "norge-Nusfjord",
+    "label": "Nusfjord (i Lofoten)"
+   },
+   {
+    "name": "Kjerringøy",
+    "desc": "handelssted nord for Bodø",
+    "lat": 67.521,
+    "lon": 14.763,
+    "key": "norge-Kjerringøy",
+    "label": "Kjerringøy (handelssted nord for Bodø)"
+   },
+   {
+    "name": "Nærøyfjorden",
+    "desc": "verdensarv",
+    "lat": 60.87,
+    "lon": 6.85,
+    "key": "norge-Nærøyfjorden",
+    "label": "Nærøyfjorden (verdensarv)"
+   },
+   {
+    "name": "Flåm",
+    "desc": "der Flåmsbana ender",
+    "lat": 60.863,
+    "lon": 7.114,
+    "key": "norge-Flåm",
+    "label": "Flåm (der Flåmsbana ender)"
+   },
+   {
+    "name": "Borgund stavkirke",
+    "desc": "",
+    "lat": 61.047,
+    "lon": 7.812,
+    "key": "norge-Borgund stavkirke",
+    "label": "Borgund stavkirke"
+   },
+   {
+    "name": "Steinsdalsfossen",
+    "desc": "fossen man kan gå bak",
+    "lat": 60.371,
+    "lon": 6.098,
+    "key": "norge-Steinsdalsfossen",
+    "label": "Steinsdalsfossen (fossen man kan gå bak)"
+   },
+   {
+    "name": "Låtefossen",
+    "desc": "tvillingfoss i Hardanger",
+    "lat": 59.948,
+    "lon": 6.584,
+    "key": "norge-Låtefossen",
+    "label": "Låtefossen (tvillingfoss i Hardanger)"
+   },
+   {
+    "name": "Kjosfossen",
+    "desc": "ved Flåmsbana",
+    "lat": 60.745,
+    "lon": 7.138,
+    "key": "norge-Kjosfossen",
+    "label": "Kjosfossen (ved Flåmsbana)"
+   },
+   {
+    "name": "Briksdalsbreen",
+    "desc": "brearm fra Jostedalsbreen",
+    "lat": 61.663,
+    "lon": 6.857,
+    "key": "norge-Briksdalsbreen",
+    "label": "Briksdalsbreen (brearm fra Jostedalsbreen)"
+   },
+   {
+    "name": "Folgefonna",
+    "desc": "isbre",
+    "lat": 60,
+    "lon": 6.333,
+    "key": "norge-Folgefonna",
+    "label": "Folgefonna (isbre)"
+   },
+   {
+    "name": "Gaustatoppen",
+    "desc": "",
+    "lat": 59.851,
+    "lon": 8.649,
+    "key": "norge-Gaustatoppen",
+    "label": "Gaustatoppen"
+   },
+   {
+    "name": "Senja",
+    "desc": "Norges nest største øy (utenom Svalbard)",
+    "lat": 69.3,
+    "lon": 17.3,
+    "key": "norge-Senja",
+    "label": "Senja (Norges nest største øy (utenom Svalbard))"
+   },
+   {
+    "name": "Torghatten",
+    "desc": "fjellet med hull",
+    "lat": 65.396,
+    "lon": 12.098,
+    "key": "norge-Torghatten",
+    "label": "Torghatten (fjellet med hull)"
+   },
+   {
+    "name": "Lyngsalpene",
+    "desc": "",
+    "lat": 69.6,
+    "lon": 20.2,
+    "key": "norge-Lyngsalpene",
+    "label": "Lyngsalpene"
+   },
+   {
+    "name": "Vestkapp",
+    "desc": "på Stadlandet",
+    "lat": 62.2,
+    "lon": 5.12,
+    "key": "norge-Vestkapp",
+    "label": "Vestkapp (på Stadlandet)"
+   },
+   {
+    "name": "Eidsvollsbygningen",
+    "desc": "der Grunnloven ble skrevet",
+    "lat": 60.312,
+    "lon": 11.234,
+    "key": "norge-Eidsvollsbygningen",
+    "label": "Eidsvollsbygningen (der Grunnloven ble skrevet)"
+   },
+   {
+    "name": "Borrehaugene",
+    "desc": "gravhauger fra vikingtiden",
+    "lat": 59.387,
+    "lon": 10.456,
+    "key": "norge-Borrehaugene",
+    "label": "Borrehaugene (gravhauger fra vikingtiden)"
+   },
+   {
+    "name": "Stiklestad",
+    "desc": "der Olav den hellige falt",
+    "lat": 63.797,
+    "lon": 11.556,
+    "key": "norge-Stiklestad",
+    "label": "Stiklestad (der Olav den hellige falt)"
+   },
+   {
+    "name": "Sverd i fjell",
+    "desc": "ved Hafrsfjord",
+    "lat": 58.938,
+    "lon": 5.632,
+    "key": "norge-Sverd i fjell",
+    "label": "Sverd i fjell (ved Hafrsfjord)"
+   },
+   {
+    "name": "Utsira",
+    "desc": "Norges minste kommune i folketall",
+    "lat": 59.306,
+    "lon": 4.882,
+    "key": "norge-Utsira",
+    "label": "Utsira (Norges minste kommune i folketall)"
+   },
+   {
+    "name": "Hvaler",
+    "desc": "øykommune",
+    "lat": 59.07,
+    "lon": 11.02,
+    "key": "norge-Hvaler",
+    "label": "Hvaler (øykommune)"
+   },
+   {
+    "name": "Polarsirkelsenteret",
+    "desc": "på Saltfjellet",
+    "lat": 66.552,
+    "lon": 15.32,
+    "key": "norge-Polarsirkelsenteret",
+    "label": "Polarsirkelsenteret (på Saltfjellet)"
+   },
+   {
+    "name": "Lofotr vikingmuseum",
+    "desc": "høvdinggården på Borg",
+    "lat": 68.247,
+    "lon": 13.783,
+    "key": "norge-Lofotr vikingmuseum",
+    "label": "Lofotr vikingmuseum (høvdinggården på Borg)"
+   },
+   {
+    "name": "Svinesundbrua",
+    "desc": "grensa mot Sverige",
+    "lat": 59.097,
+    "lon": 11.268,
+    "key": "norge-Svinesundbrua",
+    "label": "Svinesundbrua (grensa mot Sverige)"
+   },
+   {
+    "name": "Hardangerbrua",
+    "desc": "",
+    "lat": 60.47,
+    "lon": 6.828,
+    "key": "norge-Hardangerbrua",
+    "label": "Hardangerbrua"
+   },
+   {
+    "name": "Stalheimskleiva",
+    "desc": "en av Nord-Europas bratteste veier",
+    "lat": 60.835,
+    "lon": 6.68,
+    "key": "norge-Stalheimskleiva",
+    "label": "Stalheimskleiva (en av Nord-Europas bratteste veier)"
+   },
+   {
+    "name": "Jotunheimen",
+    "desc": "nasjonalpark",
+    "lat": 61.6,
+    "lon": 8.4,
+    "key": "norge-Jotunheimen",
+    "label": "Jotunheimen (nasjonalpark)"
    }
   ]
  },

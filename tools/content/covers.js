@@ -137,4 +137,6 @@ const rows = [
   ['3MsQ7pcpHTaCtZFuB0ULu8', 'Rock the Casbah', 'The Clash', 1980, 'Rachid Taha'],
   ['07Ck50FLlFZBQU6l5c9JVp', 'Girls & Boys', 'Blur', 1990, 'Jamie Lancaster'],
 ];
-module.exports = rows.map(([id, title, artist, decade, cover]) => ({ uri: 'spotify:track:' + id, title, artist, decade, cover, key: 'cover-' + id }));
+// Flere funnet med tools/find-covers.js (covers2.json)
+const extra = (() => { try { return require('./covers2.json'); } catch { return []; } })();
+module.exports = [...rows.map(([id, title, artist, decade, cover]) => ({ uri: 'spotify:track:' + id, title, artist, decade, cover, key: 'cover-' + id })), ...extra];

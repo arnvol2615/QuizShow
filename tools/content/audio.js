@@ -23,3 +23,34 @@ exports.oldPhotos = [
   ['File:Piccadilly Circus, London, England-LCCN2002696938.jpg', 'Piccadilly Circus, London', 1900, 51.5101, -0.1340],
   ['File:Berlin Brandenburger Tor um 1900.jpeg', 'Brandenburger Tor, Berlin', 1900, 52.5163, 13.3777],
 ].map(([file, name, year, lat, lon]) => ({ file, name, year, lat, lon, key: file }));
+
+// Utvidelse (desember 2026) – filnavn funnet med tools/search-audio.js
+exports.speeches.push(...[
+  ['File:Fireside Chat 1 On the Banking Crisis (March 12, 1933) Franklin Delano Roosevelt.ogg', 30, 'Franklin D. Roosevelt', 'Den første «peisprat» på radio, om bankkrisen', 1933],
+  ['File:JFK inaugural address.ogg', 0, 'John F. Kennedy', 'Innsettelsestalen «Ask not what your country can do for you»', 1961],
+  ['File:Reagan Brandenburg Gate speech.ogg', 0, 'Ronald Reagan', '«Tear down this wall!» ved Brandenburger Tor', 1987],
+  ['File:Eisenhower farewell address.ogg', 0, 'Dwight D. Eisenhower', 'Avskjedstalen som advarte mot «det militærindustrielle kompleks»', 1961],
+  ['File:Apollo 8 genesis reading.ogg', 0, 'Mannskapet på Apollo 8', 'Leser fra skapelsesberetningen i bane rundt Månen på julaften', 1968],
+  ['File:Apollo13-wehaveaproblem.ogg', 0, 'Mannskapet på Apollo 13', '«Houston, we\'ve had a problem»', 1970],
+  ['File:Lenin - An Appeal to the Red Army.ogg', 0, 'Vladimir Lenin', 'Appell til Den røde armé', 1919],
+  ['File:Gandhi - His Spiritual Message to the World, 17 October 1931.mp3', 0, 'Mahatma Gandhi', 'Et åndelig budskap til verden', 1931],
+  ['File:Florence Nightingale voice - 1576A 2nd Rendition.ogg', 0, 'Florence Nightingale', 'Hilsen på voksrull fra sykepleiens pioner', 1890],
+  ['File:Truman on Hiroshima.oga', 0, 'Harry S. Truman', 'Kunngjør at atombomben er sluppet over Hiroshima', 1945],
+  ['File:LightBrigade-Tennyson.ogg', 0, 'Alfred Tennyson', 'Leser sitt eget dikt «The Charge of the Light Brigade»', 1890],
+  ['File:Edward VIII abdication speech.ogg', 0, 'Kong Edward VIII', 'Abdiserer for å gifte seg med Wallis Simpson', 1936],
+  ['File:Chamberlain-war-declaration.ogg', 0, 'Neville Chamberlain', 'Storbritannia erklærer krig mot Tyskland', 1939],
+  ['File:Farewell Address (January 15, 1953) Harry S. Truman.ogg', 0, 'Harry S. Truman', 'Avskjedstalen som president', 1953],
+].map(([file, start, who, what, year]) => ({ file, start, who, what, year, key: file })));
+
+exports.oldPhotos.push(...[
+  ['File:Provisional assembly of the Statue of Liberty in Paris, 1883.jpg', 'Frihetsgudinnen bygges i Paris', 1883, 48.8780, 2.3010],
+  ['File:Tower Bridge, London Under Construction 1.jpg', 'Tower Bridge, London', 1892, 51.5055, -0.0754],
+  ['File:Mount Rushmore under construction (circa 1932).jpg', 'Mount Rushmore, South Dakota', 1932, 43.8791, -103.4591],
+  ['File:Trafalgar Square, 1890.jpg', 'Trafalgar Square, London', 1890, 51.5080, -0.1281],
+  ['File:Krasnaya Ploshad-1900-N.jpg', 'Den røde plass, Moskva', 1900, 55.7539, 37.6208],
+  ['File:Colosseum 19th century.jpg', 'Colosseum, Roma', 1880, 41.8902, 12.4922],
+  ['File:Paris Avenue des Champs-Élysées um 1900.jpg', 'Champs-Élysées, Paris', 1900, 48.8698, 2.3075],
+  ['File:Grand Canal photochrom 2c.jpg', 'Canal Grande, Venezia', 1890, 45.4381, 12.3358],
+  ['File:2934. Bergen, Tyskebryggen (5987273004).jpg', 'Bryggen, Bergen', 1890, 60.3975, 5.3241],
+  ['File:Christiania Stortingsbygningen.jpg', 'Stortinget, Oslo', 1890, 59.9127, 10.7404],
+].map(([file, name, year, lat, lon]) => ({ file, name, year, lat, lon, key: file })));

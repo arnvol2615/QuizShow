@@ -52,3 +52,64 @@ exports.genres = [
     ['Social Distortion', 'Ball and Chain'], ['The Damned', 'New Rose'], ['Turbonegro', 'I Got Erection'], ['Jokke & Valentinerne', 'Her kommer vinteren'],
   ] },
 ];
+
+// Utvidelse (desember 2026)
+const more = {
+  techno: [['Daft Punk', 'Da Funk'], ['The Prodigy', 'Out of Space'], ['The Chemical Brothers', 'Hey Boy Hey Girl'], ['Fatboy Slim', 'Praise You'],
+    ['Basement Jaxx', "Where's Your Head At"], ['Moby', 'Porcelain'], ['Moby', 'Natural Blues'], ['Modjo', 'Lady (Hear Me Tonight)'],
+    ['Armand Van Helden', "You Don't Know Me"], ['Eric Prydz', 'Pjanoo'], ['deadmau5', "Ghosts 'n' Stuff"], ['Skrillex', 'Bangarang'],
+    ['Todd Terje', 'Inspector Norse'], ['Lindstrøm', 'I Feel Space'], ['Röyksopp', 'Poor Leno'], ['Swedish House Mafia', 'One']],
+  metal: [['Metallica', 'Enter Sandman'], ['Metallica', 'One'], ['Iron Maiden', 'Run to the Hills'], ['Iron Maiden', 'The Number of the Beast'],
+    ['Rammstein', 'Du hast'], ['Rammstein', 'Engel'], ['Slipknot', 'Psychosocial'], ['Korn', 'Freak on a Leash'], ['Avenged Sevenfold', 'Hail to the King'],
+    ['Black Sabbath', 'War Pigs'], ['Megadeth', 'Holy Wars... The Punishment Due'], ['Motörhead', 'Overkill']],
+  svenskvise: [['Evert Taube', 'Flickan i Havanna'], ['Evert Taube', 'Brevet från Lillan'], ['Povel Ramel', 'Far, jag kan inte få upp min kokosnöt'],
+    ['Lasse Berghagen', 'Sträck ut din hand'], ['Björn Afzelius', 'Sång till friheten'], ['Ted Gärdestad', 'Satellit'], ['Ulf Lundell', 'Kom igen Lena!'],
+    ['Nationalteatern', 'Barn av vår tid'], ['Hasse Andersson', 'Änglahund'], ['Allan Edwall', 'Grön kväll i Margretelund']],
+  norskvise: [['Alf Prøysen', 'Teddybjørnens vise'], ['Alf Prøysen', 'Steinrøysa'], ['Lillebjørn Nilsen', 'Stilleste gutt i klassen'],
+    ['Øystein Sunde', 'Det året det var så bratt'], ['Vamp', 'Månemannen'], ['Vamp', 'Pilegrimen'], ['Åge Aleksandersen', 'Fire pils og en pizza'],
+    ['Åge Aleksandersen', 'Levva livet'], ['Bjørn Eidsvåg', 'Eg ser'], ['Bjørn Eidsvåg', 'Floden'], ['Odd Nordstoga', 'Kveldssong for deg og meg'],
+    ['Thorbjørn Egner', 'Kardemommesangen']],
+  irsk: [['The Dubliners', 'Black Velvet Band'], ['The Dubliners', 'Dicey Riley'], ['The Pogues', 'A Pair of Brown Eyes'], ['Dropkick Murphys', 'Rose Tattoo'],
+    ['Flogging Molly', 'Seven Deadly Sins'], ['The Clancy Brothers', "Finnegan's Wake"], ['The Saw Doctors', 'N17'], ['The Pogues', 'Sally MacLennane'],
+    ['The Dubliners', 'The Rare Ould Times']],
+  country: [['Johnny Cash', 'A Boy Named Sue'], ['Johnny Cash', 'Hurt'], ['Willie Nelson', 'Always on My Mind'], ['Kenny Rogers', 'Lucille'],
+    ['Garth Brooks', 'The Dance'], ['Luke Combs', 'Fast Car'], ['Chris Stapleton', 'Tennessee Whiskey'], ['Lil Nas X', 'Old Town Road'],
+    ['Taylor Swift', 'Love Story'], ['Shania Twain', "That Don't Impress Me Much"], ['The Chicks', 'Goodbye Earl']],
+  punk: [['Ramones', 'Sheena Is a Punk Rocker'], ['Sex Pistols', 'Pretty Vacant'], ['The Clash', 'I Fought the Law'], ['Green Day', 'When I Come Around'],
+    ['Green Day', 'Longview'], ['The Offspring', "The Kids Aren't Alright"], ['Rancid', 'Ruby Soho'], ['Bad Religion', '21st Century (Digital Boy)'],
+    ['Ramones', 'Rockaway Beach'], ['Turbonegro', 'All My Friends Are Dead']],
+};
+for (const g of exports.genres) if (more[g.id]) g.songs.push(...more[g.id]);
+exports.genres.push(
+  { id: 'eurodance', name: 'Eurodance', start: 45, songs: [
+    ['Haddaway', 'What Is Love'], ['2 Unlimited', 'No Limit'], ['2 Unlimited', 'Get Ready for This'], ['Snap!', 'Rhythm Is a Dancer'], ['Culture Beat', 'Mr. Vain'],
+    ['Corona', 'The Rhythm of the Night'], ['Dr. Alban', "It's My Life"], ['Dr. Alban', 'Sing Hallelujah!'], ['La Bouche', 'Be My Lover'], ['Captain Hollywood Project', 'More and More'],
+    ['Real McCoy', 'Another Night'], ['Ace of Base', 'All That She Wants'], ['Ace of Base', 'The Sign'], ['Aqua', 'Barbie Girl'], ['Vengaboys', "We Like to Party! (The Vengabus)"],
+    ['Eiffel 65', 'Blue (Da Ba Dee)'], ['Alice Deejay', 'Better Off Alone'], ['DJ BoBo', 'Chihuahua'], ['Scatman John', "Scatman (Ski-Ba-Bop-Ba-Dop-Bop)"], ['Whigfield', 'Saturday Night'],
+    ['Daddy DJ', 'Daddy DJ'], ["Gigi D'Agostino", "L'Amour Toujours"], ['Cascada', 'Everytime We Touch'], ['Mr. President', 'Coco Jamboo'], ['Rednex', 'Cotton Eye Joe'],
+    ['E-Type', 'This Is the Way'], ['Masterboy', 'Feel the Heat of the Night'], ['Haddaway', 'Life'], ["Livin' Joy", 'Dreamer'], ['Haddaway', 'Rock My Heart'],
+  ] },
+  { id: 'disco', name: 'Disco', start: 40, songs: [
+    ['Bee Gees', "Stayin' Alive"], ['Donna Summer', 'I Feel Love'], ['Donna Summer', 'Hot Stuff'], ['Gloria Gaynor', 'I Will Survive'], ['Chic', 'Le Freak'],
+    ['Chic', 'Good Times'], ['Sister Sledge', 'We Are Family'], ['Village People', 'Y.M.C.A.'], ['Earth, Wind & Fire', 'September'], ['Kool & The Gang', 'Celebration'],
+    ['KC and the Sunshine Band', "That's the Way (I Like It)"], ['Boney M.', 'Daddy Cool'], ['Boney M.', 'Rivers of Babylon'], ['Diana Ross', "I'm Coming Out"], ['The Trammps', 'Disco Inferno'],
+    ['Patrick Hernandez', 'Born to Be Alive'], ['Michael Jackson', "Don't Stop 'Til You Get Enough"], ['Anita Ward', 'Ring My Bell'], ['Cheryl Lynn', 'Got to Be Real'], ['Lipps Inc.', 'Funkytown'],
+    ['Gibson Brothers', 'Cuba'], ['Baccara', 'Yes Sir, I Can Boogie'], ['Amii Stewart', 'Knock on Wood'], ['Carl Douglas', 'Kung Fu Fighting'], ['Hot Chocolate', 'You Sexy Thing'],
+    ['Bee Gees', 'Night Fever'], ['Earth, Wind & Fire', 'Boogie Wonderland'], ['ABBA', 'Voulez-Vous'],
+  ] },
+  { id: 'reggae', name: 'Reggae', start: 30, songs: [
+    ['Bob Marley & The Wailers', 'One Love / People Get Ready'], ['Bob Marley & The Wailers', 'Three Little Birds'], ['Bob Marley & The Wailers', 'No Woman, No Cry'], ['Bob Marley & The Wailers', 'Could You Be Loved'],
+    ['Bob Marley & The Wailers', 'Buffalo Soldier'], ['Bob Marley & The Wailers', 'Is This Love'], ['Bob Marley & The Wailers', 'Redemption Song'], ['Bob Marley & The Wailers', 'Jamming'],
+    ['Bob Marley & The Wailers', 'Get Up, Stand Up'], ['Jimmy Cliff', 'The Harder They Come'], ['Johnny Nash', 'I Can See Clearly Now'], ['Toots & The Maytals', 'Pressure Drop'],
+    ['Desmond Dekker', 'Israelites'], ['UB40', 'Red Red Wine'], ['UB40', 'Kingston Town'], ['Inner Circle', 'Bad Boys'], ['Shaggy', 'Boombastic'], ['Shaggy', "It Wasn't Me"],
+    ['Sean Paul', 'Get Busy'], ['Sean Paul', 'Temperature'], ['Damian Marley', 'Welcome to Jamrock'], ['Musical Youth', 'Pass the Dutchie'], ['Eddy Grant', 'Electric Avenue'],
+    ['Ini Kamoze', 'Here Comes the Hotstepper'], ['Chaka Demus & Pliers', 'Tease Me'], ['Big Mountain', 'Baby, I Love Your Way'],
+  ] },
+  { id: 'hiphop', name: 'Hiphop-klassikere', start: 30, songs: [
+    ['Run-DMC', 'Walk This Way'], ['The Sugarhill Gang', "Rapper's Delight"], ['Grandmaster Flash and the Furious Five', 'The Message'], ['Beastie Boys', '(You Gotta) Fight for Your Right (To Party!)'],
+    ['Beastie Boys', 'Sabotage'], ['Public Enemy', 'Fight the Power'], ['Dr. Dre', 'Still D.R.E.'], ['2Pac', 'California Love'], ['The Notorious B.I.G.', 'Juicy'],
+    ['Wu-Tang Clan', 'C.R.E.A.M.'], ['Nas', 'N.Y. State of Mind'], ['Snoop Dogg', "Drop It Like It's Hot"], ['OutKast', 'Ms. Jackson'], ['Eminem', 'The Real Slim Shady'],
+    ['50 Cent', 'In Da Club'], ['JAY-Z', '99 Problems'], ['Kanye West', 'Stronger'], ['Missy Elliott', 'Get Ur Freak On'], ['House of Pain', 'Jump Around'],
+    ['Salt-N-Pepa', 'Push It'], ['Vanilla Ice', 'Ice Ice Baby'], ['MC Hammer', "U Can't Touch This"], ['Kendrick Lamar', 'HUMBLE.'], ['Cypress Hill', 'Insane in the Brain'],
+  ] },
+);

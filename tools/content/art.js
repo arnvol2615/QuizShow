@@ -35,3 +35,29 @@ module.exports = [
   ['Sixtinske Madonna', 'Rafael', 'Sistine Madonna', 1512],
   ['Athen-skolen', 'Rafael', 'The School of Athens', 1511],
 ].map(([name, artist, wiki, year]) => ({ name, artist, wiki, year }));
+
+// Utvidelse (desember 2026) – bare verk med frie bilder (eldre enn ca. 1925)
+module.exports.push(...[
+  ['Vinternatt i Rondane', 'Harald Sohlberg', 'Winter Night in the Mountains', 1914], ['Livets dans', 'Edvard Munch', 'The Dance of Life', 1900],
+  ['Pikene på broen', 'Edvard Munch', 'The Girls on the Bridge', 1901], ['Melankoli', 'Edvard Munch', 'Melancholy (Munch)', 1894],
+  ['Vampyr', 'Edvard Munch', 'Vampire (Munch)', 1895], ['Utsikt fra Stalheim', 'J.C. Dahl', 'View from Stalheim', 1842],
+  ['Vinter ved Sognefjorden', 'J.C. Dahl', 'Winter at the Sognefjord', 1827], ['Sommerkveld ved Skagen sønderstrand', 'P.S. Krøyer', "Summer Evening on Skagen's Southern Beach", 1893],
+  ['Den kjempende «Téméraire»', 'William Turner', 'The Fighting Temeraire', 1839], ['Høyvogna', 'John Constable', 'The Hay Wain', 1821],
+  ['Ofelia', 'John Everett Millais', 'Ophelia (painting)', 1852], ['Damen med røyskatten', 'Leonardo da Vinci', 'Lady with an Ermine', 1490],
+  ['Primavera', 'Sandro Botticelli', 'Primavera (Botticelli)', 1482], ['Babels tårn', 'Pieter Bruegel den eldre', 'The Tower of Babel (Bruegel)', 1563],
+  ['Dødens triumf', 'Pieter Bruegel den eldre', 'The Triumph of Death', 1562], ['Saturn fortærer sin sønn', 'Francisco Goya', 'Saturn Devouring His Son', 1823],
+  ['Den nakne Maja', 'Francisco Goya', 'La maja desnuda', 1800], ['Venus fra Urbino', 'Tizian', 'Venus of Urbino', 1538],
+  ['Judit halshugger Holofernes', 'Caravaggio', 'Judith Beheading Holofernes', 1599], ['Matteus’ kall', 'Caravaggio', 'The Calling of Saint Matthew', 1600],
+  ['Hveteåker med kråker', 'Vincent van Gogh', 'Wheatfield with Crows', 1890], ['Potetspiserne', 'Vincent van Gogh', 'The Potato Eaters', 1885],
+  ['Soverommet i Arles', 'Vincent van Gogh', 'Bedroom in Arles', 1888], ['Frokost i det grønne', 'Édouard Manet', "Le Déjeuner sur l'herbe", 1863],
+  ['En bar i Folies-Bergère', 'Édouard Manet', 'A Bar at the Folies-Bergère', 1882], ['Kortspillerne', 'Paul Cézanne', 'The Card Players', 1893],
+  ['Hvor kommer vi fra? Hva er vi? Hvor går vi?', 'Paul Gauguin', 'Where Do We Come From? What Are We? Where Are We Going?', 1897],
+  ['Absint', 'Edgar Degas', "L'Absinthe", 1876], ['Paraplyene', 'Pierre-Auguste Renoir', 'The Umbrellas', 1886],
+  ['Whistlers mor', 'James McNeill Whistler', "Whistler's Mother", 1871], ['Napoleon krysser Alpene', 'Jacques-Louis David', 'Napoleon Crossing the Alps', 1801],
+  ['Marats død', 'Jacques-Louis David', 'The Death of Marat', 1793], ['Den store odalisken', 'Jean-Auguste-Dominique Ingres', 'Grande Odalisque', 1814],
+  ['De dødes øy', 'Arnold Böcklin', 'Isle of the Dead (painting)', 1880], ['Den niende bølgen', 'Ivan Ajvazovskij', 'The Ninth Wave', 1850],
+  ['Kunstnerens atelier', 'Gustave Courbet', "The Painter's Studio", 1855], ['Ivan den grusomme og sønnen', 'Ilja Repin', 'Ivan the Terrible and His Son Ivan', 1885],
+  ['Lekterslepere på Volga', 'Ilja Repin', 'Barge Haulers on the Volga', 1873], ['Adele Bloch-Bauer I', 'Gustav Klimt', 'Portrait of Adele Bloch-Bauer I', 1907],
+  ['Ambassadørene', 'Hans Holbein den yngre', 'The Ambassadors (Holbein)', 1533], ['Henrik VIII', 'Hans Holbein den yngre', 'Portrait of Henry VIII', 1537],
+  ['Ung hare', 'Albrecht Dürer', 'Young Hare', 1502], ['Selvportrett i pels', 'Albrecht Dürer', 'Self-Portrait (Dürer, Munich)', 1500],
+].map(([name, artist, wiki, year]) => ({ name, artist, wiki, year })));

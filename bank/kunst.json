@@ -277,6 +277,310 @@
     "year": 1511,
     "key": "The School of Athens",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg/1280px-%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Vinternatt i Rondane",
+    "artist": "Harald Sohlberg",
+    "wiki": "Winter Night in the Mountains",
+    "year": 1914,
+    "key": "Winter Night in the Mountains",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Harald_Sohlberg_-_Winter_Night_in_the_Mountains_-_Google_Art_Project.jpg/1280px-Harald_Sohlberg_-_Winter_Night_in_the_Mountains_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Melankoli",
+    "artist": "Edvard Munch",
+    "wiki": "Melancholy (Munch)",
+    "year": 1894,
+    "key": "Melancholy (Munch)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Edvard_Munch_-_Melancholy_-_NG.M.02813_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg/1280px-Edvard_Munch_-_Melancholy_-_NG.M.02813_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Vampyr",
+    "artist": "Edvard Munch",
+    "wiki": "Vampire (Munch)",
+    "year": 1895,
+    "key": "Vampire (Munch)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Edvard_Munch_-_Vampire_%281895%29_-_Google_Art_Project.jpg/1280px-Edvard_Munch_-_Vampire_%281895%29_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Utsikt fra Stalheim",
+    "artist": "J.C. Dahl",
+    "wiki": "View from Stalheim",
+    "year": 1842,
+    "key": "View from Stalheim",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Johan_Christian_Claussen_Dahl_%E2%80%93_View_from_Stalheim_%E2%80%93_Google_Art_Project.jpg/1280px-Johan_Christian_Claussen_Dahl_%E2%80%93_View_from_Stalheim_%E2%80%93_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Vinter ved Sognefjorden",
+    "artist": "J.C. Dahl",
+    "wiki": "Winter at the Sognefjord",
+    "year": 1827,
+    "key": "Winter at the Sognefjord",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Johan_Christian_Dahl_-_Winter_at_the_Sognefjord_-_Google_Art_Project.jpg/1280px-Johan_Christian_Dahl_-_Winter_at_the_Sognefjord_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Sommerkveld ved Skagen sønderstrand",
+    "artist": "P.S. Krøyer",
+    "wiki": "Summer Evening on Skagen's Southern Beach",
+    "year": 1893,
+    "key": "Summer Evening on Skagen's Southern Beach",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/P.S._Kr%C3%B8yer_-_Summer_evening_on_Skagen%27s_Beach._Anna_Ancher_and_Marie_Kr%C3%B8yer_walking_together._-_Google_Art_Project.jpg/1280px-P.S._Kr%C3%B8yer_-_Summer_evening_on_Skagen%27s_Beach._Anna_Ancher_and_Marie_Kr%C3%B8yer_walking_together._-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den kjempende «Téméraire»",
+    "artist": "William Turner",
+    "wiki": "The Fighting Temeraire",
+    "year": 1839,
+    "key": "The Fighting Temeraire",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg/1280px-The_Fighting_Temeraire%2C_JMW_Turner%2C_National_Gallery.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Høyvogna",
+    "artist": "John Constable",
+    "wiki": "The Hay Wain",
+    "year": 1821,
+    "key": "The Hay Wain",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/John_Constable_-_The_Hay_Wain_%281821%29.jpg/1280px-John_Constable_-_The_Hay_Wain_%281821%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Damen med røyskatten",
+    "artist": "Leonardo da Vinci",
+    "wiki": "Lady with an Ermine",
+    "year": 1490,
+    "key": "Lady with an Ermine",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Lady_with_an_Ermine_-_Leonardo_da_Vinci_%28adjusted_levels%29.jpg/1280px-Lady_with_an_Ermine_-_Leonardo_da_Vinci_%28adjusted_levels%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Primavera",
+    "artist": "Sandro Botticelli",
+    "wiki": "Primavera (Botticelli)",
+    "year": 1482,
+    "key": "Primavera (Botticelli)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Botticelli-primavera.jpg/1280px-Botticelli-primavera.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Babels tårn",
+    "artist": "Pieter Bruegel den eldre",
+    "wiki": "The Tower of Babel (Bruegel)",
+    "year": 1563,
+    "key": "The Tower of Babel (Bruegel)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg/1280px-Pieter_Bruegel_the_Elder_-_The_Tower_of_Babel_%28Vienna%29_-_Google_Art_Project_-_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Dødens triumf",
+    "artist": "Pieter Bruegel den eldre",
+    "wiki": "The Triumph of Death",
+    "year": 1562,
+    "key": "The Triumph of Death",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Triumph_of_Death_Brueghel.jpg/1280px-Triumph_of_Death_Brueghel.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Saturn fortærer sin sønn",
+    "artist": "Francisco Goya",
+    "wiki": "Saturn Devouring His Son",
+    "year": 1823,
+    "key": "Saturn Devouring His Son",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg/1280px-Francisco_de_Goya%2C_Saturno_devorando_a_su_hijo_%281819-1823%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den nakne Maja",
+    "artist": "Francisco Goya",
+    "wiki": "La maja desnuda",
+    "year": 1800,
+    "key": "La maja desnuda",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Goya_Maja_naga2.jpg/1280px-Goya_Maja_naga2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Venus fra Urbino",
+    "artist": "Tizian",
+    "wiki": "Venus of Urbino",
+    "year": 1538,
+    "key": "Venus of Urbino",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg/1280px-Tiziano_-_Venere_di_Urbino_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Judit halshugger Holofernes",
+    "artist": "Caravaggio",
+    "wiki": "Judith Beheading Holofernes",
+    "year": 1599,
+    "key": "Judith Beheading Holofernes",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Judit_decapitando_a_Holofernes%2C_por_Artemisia_Gentileschi.jpg/1280px-Judit_decapitando_a_Holofernes%2C_por_Artemisia_Gentileschi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Matteus’ kall",
+    "artist": "Caravaggio",
+    "wiki": "The Calling of Saint Matthew",
+    "year": 1600,
+    "key": "The Calling of Saint Matthew",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg/1280px-Caravaggio_%E2%80%94_The_Calling_of_Saint_Matthew.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Hveteåker med kråker",
+    "artist": "Vincent van Gogh",
+    "wiki": "Wheatfield with Crows",
+    "year": 1890,
+    "key": "Wheatfield with Crows",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg/1280px-Korenveld_met_kraaien_-_s0149V1962_-_Van_Gogh_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Potetspiserne",
+    "artist": "Vincent van Gogh",
+    "wiki": "The Potato Eaters",
+    "year": 1885,
+    "key": "The Potato Eaters",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg/1280px-De_aardappeleters_-_s0005V1962_-_Van_Gogh_Museum.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Soverommet i Arles",
+    "artist": "Vincent van Gogh",
+    "wiki": "Bedroom in Arles",
+    "year": 1888,
+    "key": "Bedroom in Arles",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_De_slaapkamer_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Frokost i det grønne",
+    "artist": "Édouard Manet",
+    "wiki": "Le Déjeuner sur l'herbe",
+    "year": 1863,
+    "key": "Le Déjeuner sur l'herbe",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg/1280px-Edouard_Manet_-_Luncheon_on_the_Grass_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "En bar i Folies-Bergère",
+    "artist": "Édouard Manet",
+    "wiki": "A Bar at the Folies-Bergère",
+    "year": 1882,
+    "key": "A Bar at the Folies-Bergère",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_%281882%29.jpg/1280px-%22Un_Bar_aux_Folies-Berg%C3%A8re%22_by_%C3%89douard_Manet_%281882%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Kortspillerne",
+    "artist": "Paul Cézanne",
+    "wiki": "The Card Players",
+    "year": 1893,
+    "key": "The Card Players",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg/1280px-Les_Joueurs_de_cartes%2C_par_Paul_C%C3%A9zanne.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Hvor kommer vi fra? Hva er vi? Hvor går vi?",
+    "artist": "Paul Gauguin",
+    "wiki": "Where Do We Come From? What Are We? Where Are We Going?",
+    "year": 1897,
+    "key": "Where Do We Come From? What Are We? Where Are We Going?",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_%281897-98%29.jpg/1280px-Gauguin_-_Where_Do_We_Come_From%3F_What_Are_We%3F_Where_Are_We_Going%3F_%281897-98%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Absint",
+    "artist": "Edgar Degas",
+    "wiki": "L'Absinthe",
+    "year": 1876,
+    "key": "L'Absinthe",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg/1280px-Edgar_Degas_-_In_a_Caf%C3%A9_-_Google_Art_Project_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Whistlers mor",
+    "artist": "James McNeill Whistler",
+    "wiki": "Whistler's Mother",
+    "year": 1871,
+    "key": "Whistler's Mother",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Whistlers_Mother_high_res.jpg/1280px-Whistlers_Mother_high_res.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Marats død",
+    "artist": "Jacques-Louis David",
+    "wiki": "The Death of Marat",
+    "year": 1793,
+    "key": "The Death of Marat",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Death_of_Marat_by_David.jpg/1280px-Death_of_Marat_by_David.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den store odalisken",
+    "artist": "Jean-Auguste-Dominique Ingres",
+    "wiki": "Grande Odalisque",
+    "year": 1814,
+    "key": "Grande Odalisque",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg/1280px-La_grande_odalisque_-_Jean-Auguste_Dominique_Ingres_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1158.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "De dødes øy",
+    "artist": "Arnold Böcklin",
+    "wiki": "Isle of the Dead (painting)",
+    "year": 1880,
+    "key": "Isle of the Dead (painting)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Arnold_B%C3%B6cklin_-_Die_Toteninsel_I_%28Basel%2C_Kunstmuseum%29.jpg/1280px-Arnold_B%C3%B6cklin_-_Die_Toteninsel_I_%28Basel%2C_Kunstmuseum%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den niende bølgen",
+    "artist": "Ivan Ajvazovskij",
+    "wiki": "The Ninth Wave",
+    "year": 1850,
+    "key": "The Ninth Wave",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg/1280px-Hovhannes_Aivazovsky_-_The_Ninth_Wave_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Kunstnerens atelier",
+    "artist": "Gustave Courbet",
+    "wiki": "The Painter's Studio",
+    "year": 1855,
+    "key": "The Painter's Studio",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Courbet_LAtelier_du_peintre.jpg/1280px-Courbet_LAtelier_du_peintre.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Ivan den grusomme og sønnen",
+    "artist": "Ilja Repin",
+    "wiki": "Ivan the Terrible and His Son Ivan",
+    "year": 1885,
+    "key": "Ivan the Terrible and His Son Ivan",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Iv%C3%A1n_el_Terrible_y_su_hijo%2C_por_Ili%C3%A1_Repin.jpg/1280px-Iv%C3%A1n_el_Terrible_y_su_hijo%2C_por_Ili%C3%A1_Repin.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Lekterslepere på Volga",
+    "artist": "Ilja Repin",
+    "wiki": "Barge Haulers on the Volga",
+    "year": 1873,
+    "key": "Barge Haulers on the Volga",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ilia_Efimovich_Repin_%281844-1930%29_-_Volga_Boatmen_%281870-1873%29.jpg/1280px-Ilia_Efimovich_Repin_%281844-1930%29_-_Volga_Boatmen_%281870-1873%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Adele Bloch-Bauer I",
+    "artist": "Gustav Klimt",
+    "wiki": "Portrait of Adele Bloch-Bauer I",
+    "year": 1907,
+    "key": "Portrait of Adele Bloch-Bauer I",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Gustav_Klimt%2C_1907%2C_Adele_Bloch-Bauer_I%2C_Neue_Galerie_New_York.jpg/1280px-Gustav_Klimt%2C_1907%2C_Adele_Bloch-Bauer_I%2C_Neue_Galerie_New_York.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Ambassadørene",
+    "artist": "Hans Holbein den yngre",
+    "wiki": "The Ambassadors (Holbein)",
+    "year": 1533,
+    "key": "The Ambassadors (Holbein)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg/1280px-Hans_Holbein_the_Younger_-_The_Ambassadors_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Henrik VIII",
+    "artist": "Hans Holbein den yngre",
+    "wiki": "Portrait of Henry VIII",
+    "year": 1537,
+    "key": "Portrait of Henry VIII",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Remigius_van_Leemput_-_Whitehall_Mural.jpg/1280px-Remigius_van_Leemput_-_Whitehall_Mural.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Ung hare",
+    "artist": "Albrecht Dürer",
+    "wiki": "Young Hare",
+    "year": 1502,
+    "key": "Young Hare",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg/1280px-Albrecht_D%C3%BCrer_-_Hare%2C_1502_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Selvportrett i pels",
+    "artist": "Albrecht Dürer",
+    "wiki": "Self-Portrait (Dürer, Munich)",
+    "year": 1500,
+    "key": "Self-Portrait (Dürer, Munich)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/D%C3%BCrer_Alte_Pinakothek.jpg/1280px-D%C3%BCrer_Alte_Pinakothek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    }
   ]
  },

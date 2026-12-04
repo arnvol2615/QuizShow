@@ -1391,6 +1391,1535 @@
     "region": "norden",
     "key": "Jordan",
     "logo": null
+   },
+   {
+    "name": "Bugatti",
+    "wiki": "Bugatti Automobiles",
+    "group": "bil",
+    "country": "Frankrike",
+    "year": 1909,
+    "slogan": null,
+    "region": "europa",
+    "key": "Bugatti",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2022_Bugatti_wordmark.svg/960px-2022_Bugatti_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Bentley",
+    "wiki": "Bentley",
+    "group": "bil",
+    "country": "Storbritannia",
+    "year": 1919,
+    "slogan": null,
+    "region": "europa",
+    "key": "Bentley",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Bentley_badge_and_hood_ornament-BW.jpg/960px-Bentley_badge_and_hood_ornament-BW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Rolls-Royce",
+    "wiki": "Rolls-Royce Motor Cars",
+    "group": "bil",
+    "country": "Storbritannia",
+    "year": 1904,
+    "slogan": null,
+    "region": "europa",
+    "key": "Rolls-Royce",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Rolls-Royce_Motor_Cars_logo.svg/960px-Rolls-Royce_Motor_Cars_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Aston Martin",
+    "wiki": "Aston Martin",
+    "group": "bil",
+    "country": "Storbritannia",
+    "year": 1913,
+    "slogan": null,
+    "region": "europa",
+    "key": "Aston Martin",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/1923_Aston_Martin_Razor_Blade_team_car_in_Morges_2013_-_AM_logo_and_radiator_calormeter_closeup.jpg/960px-1923_Aston_Martin_Razor_Blade_team_car_in_Morges_2013_-_AM_logo_and_radiator_calormeter_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Mini",
+    "wiki": "Mini (marque)",
+    "group": "bil",
+    "country": "Storbritannia",
+    "year": 1959,
+    "slogan": null,
+    "region": "europa",
+    "key": "Mini",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/MINI_logo.svg/960px-MINI_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Lotus",
+    "wiki": "Lotus Cars",
+    "group": "bil",
+    "country": "Storbritannia",
+    "year": 1948,
+    "slogan": null,
+    "region": "europa",
+    "key": "Lotus",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Flying_Lotus_logo.svg/960px-Flying_Lotus_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "McLaren",
+    "wiki": "McLaren Automotive",
+    "group": "bil",
+    "country": "Storbritannia",
+    "year": 1985,
+    "slogan": null,
+    "region": "europa",
+    "key": "McLaren",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/McLaren_logo_%282026%29.svg/960px-McLaren_logo_%282026%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Seat",
+    "wiki": "SEAT",
+    "group": "bil",
+    "country": "Spania",
+    "year": 1950,
+    "slogan": null,
+    "region": "europa",
+    "key": "Seat",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/SEAT_S.A._logo.svg/960px-SEAT_S.A._logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Dacia",
+    "wiki": "Dacia",
+    "group": "bil",
+    "country": "Romania",
+    "year": 1966,
+    "slogan": null,
+    "region": "europa",
+    "key": "Dacia",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Dacia_2008_wordmark.svg/960px-Dacia_2008_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Lexus",
+    "wiki": "Lexus",
+    "group": "bil",
+    "country": "Japan",
+    "year": 1989,
+    "slogan": "The pursuit of perfection",
+    "region": "asia",
+    "key": "Lexus",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Lexus_Logo.svg/960px-Lexus_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Suzuki",
+    "wiki": "Suzuki",
+    "group": "bil",
+    "country": "Japan",
+    "year": 1909,
+    "slogan": null,
+    "region": "asia",
+    "key": "Suzuki",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Suzuki_logo_2025_%28vertical%29.svg/960px-Suzuki_logo_2025_%28vertical%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Polestar",
+    "wiki": "Polestar",
+    "group": "bil",
+    "country": "Sverige",
+    "year": 1996,
+    "slogan": null,
+    "region": "norden",
+    "key": "Polestar",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Polestar_Logo.svg/960px-Polestar_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Jeep",
+    "wiki": "Jeep",
+    "group": "bil",
+    "country": "USA",
+    "year": 1941,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Jeep",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Jeep_wordmark.svg/960px-Jeep_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Cadillac",
+    "wiki": "Cadillac",
+    "group": "bil",
+    "country": "USA",
+    "year": 1902,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Cadillac",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Cadillac_1921-0707_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Dodge",
+    "wiki": "Dodge",
+    "group": "bil",
+    "country": "USA",
+    "year": 1900,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Dodge",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Dodge_2022_logo.svg/960px-Dodge_2022_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Harley-Davidson",
+    "wiki": "Harley-Davidson",
+    "group": "bil",
+    "country": "USA",
+    "year": 1903,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Harley-Davidson",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Harley_Davidson_orange_logo.svg/960px-Harley_Davidson_orange_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Ducati",
+    "wiki": "Ducati",
+    "group": "bil",
+    "country": "Italia",
+    "year": 1926,
+    "slogan": null,
+    "region": "europa",
+    "key": "Ducati",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Ducati_red_logo.svg/960px-Ducati_red_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Yamaha",
+    "wiki": "Yamaha Corporation",
+    "group": "bil",
+    "country": "Japan",
+    "year": 1887,
+    "slogan": null,
+    "region": "asia",
+    "key": "Yamaha",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Yamaha_logo.svg/960px-Yamaha_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Scania",
+    "wiki": "Scania AB",
+    "group": "bil",
+    "country": "Sverige",
+    "year": 1891,
+    "slogan": null,
+    "region": "norden",
+    "key": "Scania",
+    "logo": null
+   },
+   {
+    "name": "BYD",
+    "wiki": "BYD Auto",
+    "group": "bil",
+    "country": "Kina",
+    "year": 2003,
+    "slogan": "Build Your Dreams",
+    "region": "asia",
+    "key": "BYD",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/BYD_Auto_2022_logo.svg/960px-BYD_Auto_2022_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Sprite",
+    "wiki": "Sprite (drink)",
+    "group": "mat",
+    "country": "USA",
+    "year": 1961,
+    "slogan": "Obey your thirst",
+    "region": "amerika",
+    "key": "Sprite",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Sprite_Logo.svg/960px-Sprite_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "7 Up",
+    "wiki": "7 Up",
+    "group": "mat",
+    "country": "USA",
+    "year": 1929,
+    "slogan": null,
+    "region": "amerika",
+    "key": "7 Up",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/7Up_logo_%282024%29.svg/960px-7Up_logo_%282024%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Dr Pepper",
+    "wiki": "Dr Pepper",
+    "group": "mat",
+    "country": "USA",
+    "year": 1885,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Dr Pepper",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Dr_Pepper_Logo_neu.png/960px-Dr_Pepper_Logo_neu.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Monster Energy",
+    "wiki": "Monster Energy",
+    "group": "mat",
+    "country": "USA",
+    "year": 2002,
+    "slogan": "Unleash the beast",
+    "region": "amerika",
+    "key": "Monster Energy",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Logo_Monster_Energy.webp?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Nescafé",
+    "wiki": "Nescafé",
+    "group": "mat",
+    "country": "Sveits",
+    "year": 1938,
+    "slogan": null,
+    "region": "europa",
+    "key": "Nescafé",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Nescafe_logo_2014.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Lipton",
+    "wiki": "Lipton",
+    "group": "mat",
+    "country": "Storbritannia",
+    "year": 1890,
+    "slogan": null,
+    "region": "europa",
+    "key": "Lipton",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Lipton_logo_%282014-2026%29.svg/960px-Lipton_logo_%282014-2026%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Nutella",
+    "wiki": "Nutella",
+    "group": "mat",
+    "country": "Italia",
+    "year": 1964,
+    "slogan": null,
+    "region": "europa",
+    "key": "Nutella",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Logo_Nutella.svg/960px-Logo_Nutella.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Ferrero Rocher",
+    "wiki": "Ferrero Rocher",
+    "group": "mat",
+    "country": "Italia",
+    "year": 1982,
+    "slogan": null,
+    "region": "europa",
+    "key": "Ferrero Rocher",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Ferrerorocher_brand_logo.png/960px-Ferrerorocher_brand_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Kinder",
+    "wiki": "Kinder (brand)",
+    "group": "mat",
+    "country": "Italia",
+    "year": 1968,
+    "slogan": null,
+    "region": "europa",
+    "key": "Kinder",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/Kinder_%28Wortmarke%29_logo.svg/960px-Kinder_%28Wortmarke%29_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "M&M's",
+    "wiki": "M&M's",
+    "group": "mat",
+    "country": "USA",
+    "year": 1941,
+    "slogan": "Melts in your mouth, not in your hands",
+    "region": "amerika",
+    "key": "M&M's",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/M%26M%27s_logo.svg/960px-M%26M%27s_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Mars",
+    "wiki": "Mars (chocolate bar)",
+    "group": "mat",
+    "country": "USA",
+    "year": 1932,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Mars",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mars_Logo.svg/960px-Mars_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Snickers",
+    "wiki": "Snickers",
+    "group": "mat",
+    "country": "USA",
+    "year": 1930,
+    "slogan": "You're not you when you're hungry",
+    "region": "amerika",
+    "key": "Snickers",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Snickers_logo_%282000-2005%29.svg/960px-Snickers_logo_%282000-2005%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Pringles",
+    "wiki": "Pringles",
+    "group": "mat",
+    "country": "USA",
+    "year": 1968,
+    "slogan": "Once you pop, you can't stop",
+    "region": "amerika",
+    "key": "Pringles",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Pringles_logo.png/960px-Pringles_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Oreo",
+    "wiki": "Oreo",
+    "group": "mat",
+    "country": "USA",
+    "year": 1912,
+    "slogan": "Milk's favorite cookie",
+    "region": "amerika",
+    "key": "Oreo",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Oreologo2001.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Milka",
+    "wiki": "Milka",
+    "group": "mat",
+    "country": "Tyskland",
+    "year": 1901,
+    "slogan": null,
+    "region": "europa",
+    "key": "Milka",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Milka_purple_logo18.svg/960px-Milka_purple_logo18.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Lindt",
+    "wiki": "Lindt & Sprüngli",
+    "group": "mat",
+    "country": "Sveits",
+    "year": 1845,
+    "slogan": null,
+    "region": "europa",
+    "key": "Lindt",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/8/82/Lindt_sprungli_textlogo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Guinness",
+    "wiki": "Guinness",
+    "group": "mat",
+    "country": "Irland",
+    "year": 1759,
+    "slogan": "Good things come to those who wait",
+    "region": "europa",
+    "key": "Guinness",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e1/New_Guinness_Ghana_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Budweiser",
+    "wiki": "Budweiser",
+    "group": "mat",
+    "country": "USA",
+    "year": 1876,
+    "slogan": "King of Beers",
+    "region": "amerika",
+    "key": "Budweiser",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Budweiser_Anheuser-Busch_logo.svg/960px-Budweiser_Anheuser-Busch_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Corona",
+    "wiki": "Corona (beer)",
+    "group": "mat",
+    "country": "Mexico",
+    "year": 1925,
+    "slogan": null,
+    "region": "europa",
+    "key": "Corona",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Marca_Corona_Logo_rebrand_2018.png/960px-Marca_Corona_Logo_rebrand_2018.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Ringnes",
+    "wiki": "no:Ringnes",
+    "group": "mat",
+    "country": "Norge",
+    "year": 1876,
+    "slogan": null,
+    "region": "norden",
+    "key": "Ringnes",
+    "logo": null
+   },
+   {
+    "name": "Taco Bell",
+    "wiki": "Taco Bell",
+    "group": "mat",
+    "country": "USA",
+    "year": 1962,
+    "slogan": "Think outside the bun",
+    "region": "amerika",
+    "key": "Taco Bell",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Homepage_of_TACO_BELL_Website_magnified_on_logo_with_magnifying_glass_%2853146954106%29.jpg/960px-Homepage_of_TACO_BELL_Website_magnified_on_logo_with_magnifying_glass_%2853146954106%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Wendy's",
+    "wiki": "Wendy's",
+    "group": "mat",
+    "country": "USA",
+    "year": 1969,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Wendy's",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Wendy%27s_logo_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Ben & Jerry's",
+    "wiki": "Ben & Jerry's",
+    "group": "mat",
+    "country": "USA",
+    "year": 1978,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Ben & Jerry's",
+    "logo": null
+   },
+   {
+    "name": "Kvikk Lunsj",
+    "wiki": "no:Kvikk Lunsj",
+    "group": "mat",
+    "country": "Norge",
+    "year": 1937,
+    "slogan": null,
+    "region": "norden",
+    "key": "Kvikk Lunsj",
+    "logo": null
+   },
+   {
+    "name": "Tropicana",
+    "wiki": "Tropicana Products",
+    "group": "mat",
+    "country": "USA",
+    "year": 1947,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Tropicana",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Tropicana_brand_logo.svg/960px-Tropicana_brand_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Uniqlo",
+    "wiki": "Uniqlo",
+    "group": "klær",
+    "country": "Japan",
+    "year": 1949,
+    "slogan": null,
+    "region": "asia",
+    "key": "Uniqlo",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Uniqlo_logo_Japanese.svg/960px-Uniqlo_logo_Japanese.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Prada",
+    "wiki": "Prada",
+    "group": "klær",
+    "country": "Italia",
+    "year": 1913,
+    "slogan": null,
+    "region": "europa",
+    "key": "Prada",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Prada-Logo.svg/960px-Prada-Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Versace",
+    "wiki": "Versace",
+    "group": "klær",
+    "country": "Italia",
+    "year": 1978,
+    "slogan": null,
+    "region": "europa",
+    "key": "Versace",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Versace_old_logo.svg/960px-Versace_old_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Dior",
+    "wiki": "Dior",
+    "group": "klær",
+    "country": "Frankrike",
+    "year": 1946,
+    "slogan": null,
+    "region": "europa",
+    "key": "Dior",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Dior_Logo.svg/960px-Dior_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Hermès",
+    "wiki": "Hermès",
+    "group": "klær",
+    "country": "Frankrike",
+    "year": 1837,
+    "slogan": null,
+    "region": "europa",
+    "key": "Hermès",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/9/96/LOGO-HERMES.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Burberry",
+    "wiki": "Burberry",
+    "group": "klær",
+    "country": "Storbritannia",
+    "year": 1856,
+    "slogan": null,
+    "region": "europa",
+    "key": "Burberry",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Burberry_Logo.svg/960px-Burberry_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Tommy Hilfiger",
+    "wiki": "Tommy Hilfiger (company)",
+    "group": "klær",
+    "country": "USA",
+    "year": 1985,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Tommy Hilfiger",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Tommy_Hilfiger_logo.svg/960px-Tommy_Hilfiger_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Ralph Lauren",
+    "wiki": "Ralph Lauren Corporation",
+    "group": "klær",
+    "country": "USA",
+    "year": 1967,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Ralph Lauren",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Ralph_Lauren_logo.svg/960px-Ralph_Lauren_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Calvin Klein",
+    "wiki": "Calvin Klein (fashion house)",
+    "group": "klær",
+    "country": "USA",
+    "year": 1968,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Calvin Klein",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Calvin_Klein_logo.svg/960px-Calvin_Klein_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Hugo Boss",
+    "wiki": "Hugo Boss",
+    "group": "klær",
+    "country": "Tyskland",
+    "year": 1924,
+    "slogan": null,
+    "region": "europa",
+    "key": "Hugo Boss",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Hugo_Boss_logo_2021.svg/960px-Hugo_Boss_logo_2021.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Diesel",
+    "wiki": "Diesel (brand)",
+    "group": "klær",
+    "country": "Italia",
+    "year": 1978,
+    "slogan": null,
+    "region": "europa",
+    "key": "Diesel",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Diesel_Logo_2015.png/960px-Diesel_Logo_2015.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Timberland",
+    "wiki": "Timberland (company)",
+    "group": "klær",
+    "country": "USA",
+    "year": 1952,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Timberland",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Timberland-logo.png/960px-Timberland-logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Dr. Martens",
+    "wiki": "Dr. Martens",
+    "group": "klær",
+    "country": "Storbritannia",
+    "year": 1947,
+    "slogan": null,
+    "region": "europa",
+    "key": "Dr. Martens",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Dr._Martens_Logo.svg/960px-Dr._Martens_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Crocs",
+    "wiki": "Crocs",
+    "group": "klær",
+    "country": "USA",
+    "year": 2002,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Crocs",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Crocs_wordmark.svg/960px-Crocs_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Patagonia",
+    "wiki": "Patagonia, Inc.",
+    "group": "klær",
+    "country": "USA",
+    "year": 1973,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Patagonia",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Patagonia_%28Unternehmen%29_logo.svg/960px-Patagonia_%28Unternehmen%29_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Fjällräven",
+    "wiki": "Fjällräven",
+    "group": "klær",
+    "country": "Sverige",
+    "year": 1960,
+    "slogan": null,
+    "region": "norden",
+    "key": "Fjällräven",
+    "logo": null
+   },
+   {
+    "name": "Swarovski",
+    "wiki": "Swarovski",
+    "group": "klær",
+    "country": "Østerrike",
+    "year": 1895,
+    "slogan": null,
+    "region": "europa",
+    "key": "Swarovski",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Swarovski_new_logo.svg/960px-Swarovski_new_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Tiffany & Co.",
+    "wiki": "Tiffany & Co.",
+    "group": "klær",
+    "country": "USA",
+    "year": 1837,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Tiffany & Co.",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Tiffany_%26_Co._2024_logo.svg/960px-Tiffany_%26_Co._2024_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Omega",
+    "wiki": "Omega SA",
+    "group": "klær",
+    "country": "Sveits",
+    "year": 1848,
+    "slogan": null,
+    "region": "europa",
+    "key": "Omega",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Omega_Logo.svg/960px-Omega_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Ray-Ban",
+    "wiki": "Ray-Ban",
+    "group": "klær",
+    "country": "USA",
+    "year": 1937,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Ray-Ban",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Ray-Ban_logo.svg/960px-Ray-Ban_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Swatch",
+    "wiki": "Swatch",
+    "group": "klær",
+    "country": "Sveits",
+    "year": 1983,
+    "slogan": null,
+    "region": "europa",
+    "key": "Swatch",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Swatch_Logo_RGB.svg/960px-Swatch_Logo_RGB.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Dell",
+    "wiki": "Dell",
+    "group": "tek",
+    "country": "USA",
+    "year": 1984,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Dell",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Dell_Logo.svg/960px-Dell_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "HP",
+    "wiki": "HP Inc.",
+    "group": "tek",
+    "country": "USA",
+    "year": 1939,
+    "slogan": null,
+    "region": "amerika",
+    "key": "HP",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/HP_logo_2025.svg/960px-HP_logo_2025.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Lenovo",
+    "wiki": "Lenovo",
+    "group": "tek",
+    "country": "Kina",
+    "year": 1984,
+    "slogan": null,
+    "region": "asia",
+    "key": "Lenovo",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Lenovo_Logo.svg/960px-Lenovo_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Huawei",
+    "wiki": "Huawei",
+    "group": "tek",
+    "country": "Kina",
+    "year": 1987,
+    "slogan": null,
+    "region": "asia",
+    "key": "Huawei",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4b/HuaweiDeveloperDayLogo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Xiaomi",
+    "wiki": "Xiaomi",
+    "group": "tek",
+    "country": "Kina",
+    "year": 2010,
+    "slogan": null,
+    "region": "asia",
+    "key": "Xiaomi",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Xiaomi_logo_%282021-%29.svg/960px-Xiaomi_logo_%282021-%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "LG",
+    "wiki": "LG Electronics",
+    "group": "tek",
+    "country": "Sør-Korea",
+    "year": 1958,
+    "slogan": "Life's Good",
+    "region": "asia",
+    "key": "LG",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/LG_Electronics_Logo_%28modern%29.svg/960px-LG_Electronics_Logo_%28modern%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Panasonic",
+    "wiki": "Panasonic",
+    "group": "tek",
+    "country": "Japan",
+    "year": 1918,
+    "slogan": null,
+    "region": "asia",
+    "key": "Panasonic",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Panasonic_Group_logo.svg/960px-Panasonic_Group_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Philips",
+    "wiki": "Philips",
+    "group": "tek",
+    "country": "Nederland",
+    "year": 1891,
+    "slogan": "Innovation and you",
+    "region": "europa",
+    "key": "Philips",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Philips_logo.svg/960px-Philips_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Siemens",
+    "wiki": "Siemens",
+    "group": "tek",
+    "country": "Tyskland",
+    "year": 1847,
+    "slogan": null,
+    "region": "europa",
+    "key": "Siemens",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Siemens_AG_logo.svg/960px-Siemens_AG_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Bosch",
+    "wiki": "Robert Bosch GmbH",
+    "group": "tek",
+    "country": "Tyskland",
+    "year": 1886,
+    "slogan": "Invented for life",
+    "region": "europa",
+    "key": "Bosch",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bosch-logo.svg/960px-Bosch-logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Electrolux",
+    "wiki": "Electrolux",
+    "group": "tek",
+    "country": "Sverige",
+    "year": 1919,
+    "slogan": null,
+    "region": "norden",
+    "key": "Electrolux",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Electrolux_logo.svg/960px-Electrolux_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Ericsson",
+    "wiki": "Ericsson",
+    "group": "tek",
+    "country": "Sverige",
+    "year": 1876,
+    "slogan": null,
+    "region": "norden",
+    "key": "Ericsson",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Ericsson_logo.svg/960px-Ericsson_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Bang & Olufsen",
+    "wiki": "Bang & Olufsen",
+    "group": "tek",
+    "country": "Danmark",
+    "year": 1925,
+    "slogan": null,
+    "region": "norden",
+    "key": "Bang & Olufsen",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Bang%26olufsen-Logo.svg/960px-Bang%26olufsen-Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Nvidia",
+    "wiki": "Nvidia",
+    "group": "tek",
+    "country": "USA",
+    "year": 1993,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Nvidia",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/NVIDIA_logo.svg/960px-NVIDIA_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "AMD",
+    "wiki": "AMD",
+    "group": "tek",
+    "country": "USA",
+    "year": 1969,
+    "slogan": null,
+    "region": "amerika",
+    "key": "AMD",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/AMD_Logo.svg/960px-AMD_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Oracle",
+    "wiki": "Oracle Corporation",
+    "group": "tek",
+    "country": "USA",
+    "year": 1977,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Oracle",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Oracle_logo.svg/960px-Oracle_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Adobe",
+    "wiki": "Adobe Inc.",
+    "group": "tek",
+    "country": "USA",
+    "year": 1982,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Adobe",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Adobe_Acrobat_DC_logo_2020.svg/960px-Adobe_Acrobat_DC_logo_2020.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "LinkedIn",
+    "wiki": "LinkedIn",
+    "group": "tek",
+    "country": "USA",
+    "year": 2002,
+    "slogan": null,
+    "region": "amerika",
+    "key": "LinkedIn",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/LinkedIn_Logo_2013_%282%29.svg/960px-LinkedIn_Logo_2013_%282%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Pinterest",
+    "wiki": "Pinterest",
+    "group": "tek",
+    "country": "USA",
+    "year": 2010,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Pinterest",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Pinterest_Logo.svg/960px-Pinterest_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Reddit",
+    "wiki": "Reddit",
+    "group": "tek",
+    "country": "USA",
+    "year": 2005,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Reddit",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Reddit_logo.png/960px-Reddit_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Discord",
+    "wiki": "Discord",
+    "group": "tek",
+    "country": "USA",
+    "year": 2015,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Discord",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Discord_Color_Text_Logo_%282015-2021%29.svg/960px-Discord_Color_Text_Logo_%282015-2021%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Twitch",
+    "wiki": "Twitch (service)",
+    "group": "tek",
+    "country": "USA",
+    "year": 2011,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Twitch",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Twitch_logo_2019.svg/960px-Twitch_logo_2019.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Uber",
+    "wiki": "Uber",
+    "group": "tek",
+    "country": "USA",
+    "year": 2009,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Uber",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Uber_logo_2018.svg/960px-Uber_logo_2018.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Airbnb",
+    "wiki": "Airbnb",
+    "group": "tek",
+    "country": "USA",
+    "year": 2008,
+    "slogan": "Belong anywhere",
+    "region": "amerika",
+    "key": "Airbnb",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Airbnb_Logo_B%C3%A9lo.svg/960px-Airbnb_Logo_B%C3%A9lo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "eBay",
+    "wiki": "eBay",
+    "group": "tek",
+    "country": "USA",
+    "year": 1995,
+    "slogan": null,
+    "region": "amerika",
+    "key": "eBay",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/EBay_logo.svg/960px-EBay_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Firefox",
+    "wiki": "Firefox",
+    "group": "tek",
+    "country": "USA",
+    "year": 2004,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Firefox",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Firefox_logo%2C_2019.svg/960px-Firefox_logo%2C_2019.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Opera",
+    "wiki": "Opera (web browser)",
+    "group": "tek",
+    "country": "Norge",
+    "year": 1995,
+    "slogan": null,
+    "region": "norden",
+    "key": "Opera",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Opera_Software_logo.png/960px-Opera_Software_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Vipps",
+    "wiki": "no:Vipps",
+    "group": "tek",
+    "country": "Norge",
+    "year": 2015,
+    "slogan": null,
+    "region": "norden",
+    "key": "Vipps",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Vipps_logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Finn.no",
+    "wiki": "no:FINN.no",
+    "group": "tek",
+    "country": "Norge",
+    "year": 2000,
+    "slogan": null,
+    "region": "norden",
+    "key": "Finn.no",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Finn.no-logo.svg/960px-Finn.no-logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Kahoot!",
+    "wiki": "Kahoot!",
+    "group": "tek",
+    "country": "Norge",
+    "year": 2013,
+    "slogan": null,
+    "region": "norden",
+    "key": "Kahoot!",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Kahoot_Logo.svg/960px-Kahoot_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Rovio",
+    "wiki": "Rovio Entertainment",
+    "group": "tek",
+    "country": "Finland",
+    "year": 2003,
+    "slogan": null,
+    "region": "norden",
+    "key": "Rovio",
+    "logo": null
+   },
+   {
+    "name": "Ubisoft",
+    "wiki": "Ubisoft",
+    "group": "tek",
+    "country": "Frankrike",
+    "year": 1986,
+    "slogan": null,
+    "region": "europa",
+    "key": "Ubisoft",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Ubisoft_logo.svg/960px-Ubisoft_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Electronic Arts",
+    "wiki": "Electronic Arts",
+    "group": "tek",
+    "country": "USA",
+    "year": 1982,
+    "slogan": "Challenge everything",
+    "region": "amerika",
+    "key": "Electronic Arts",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Electronic_Arts_Logo_Blue.svg/960px-Electronic_Arts_Logo_Blue.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Activision",
+    "wiki": "Activision",
+    "group": "tek",
+    "country": "USA",
+    "year": 1979,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Activision",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Activision_Blizzard_logo.svg/960px-Activision_Blizzard_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Steam",
+    "wiki": "Steam (service)",
+    "group": "tek",
+    "country": "USA",
+    "year": 2003,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Steam",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Steam_2016_logo_black.svg/960px-Steam_2016_logo_black.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Paramount",
+    "wiki": "Paramount Pictures",
+    "group": "annet",
+    "country": "USA",
+    "year": 1912,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Paramount",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Paramount_Communications_wordmark.svg/960px-Paramount_Communications_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "20th Century Fox",
+    "wiki": "20th Century Studios",
+    "group": "annet",
+    "country": "USA",
+    "year": 1935,
+    "slogan": null,
+    "region": "amerika",
+    "key": "20th Century Fox",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/20th_Century_Fox_logo.svg/960px-20th_Century_Fox_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Universal",
+    "wiki": "Universal Pictures",
+    "group": "annet",
+    "country": "USA",
+    "year": 1912,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Universal",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Universal_Pictures_logo.svg/960px-Universal_Pictures_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "DreamWorks",
+    "wiki": "DreamWorks Pictures",
+    "group": "annet",
+    "country": "USA",
+    "year": 1994,
+    "slogan": null,
+    "region": "amerika",
+    "key": "DreamWorks",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/DreamWorks_Home_Entertainment_logo.svg/960px-DreamWorks_Home_Entertainment_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Marvel",
+    "wiki": "Marvel Comics",
+    "group": "annet",
+    "country": "USA",
+    "year": 1939,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Marvel",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Marvel_Comics_2024_logo.svg/960px-Marvel_Comics_2024_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "HBO",
+    "wiki": "HBO",
+    "group": "annet",
+    "country": "USA",
+    "year": 1972,
+    "slogan": "It's not TV. It's HBO.",
+    "region": "amerika",
+    "key": "HBO",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "BBC",
+    "wiki": "BBC",
+    "group": "annet",
+    "country": "Storbritannia",
+    "year": 1922,
+    "slogan": null,
+    "region": "europa",
+    "key": "BBC",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/BBC_Logo_2021.svg/960px-BBC_Logo_2021.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "CNN",
+    "wiki": "CNN",
+    "group": "annet",
+    "country": "USA",
+    "year": 1980,
+    "slogan": null,
+    "region": "amerika",
+    "key": "CNN",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/CNN_Logo_%282014%29.svg/960px-CNN_Logo_%282014%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Hasbro",
+    "wiki": "Hasbro",
+    "group": "annet",
+    "country": "USA",
+    "year": 1923,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Hasbro",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Hasbro_logo.svg/960px-Hasbro_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Playmobil",
+    "wiki": "Playmobil",
+    "group": "annet",
+    "country": "Tyskland",
+    "year": 1974,
+    "slogan": null,
+    "region": "europa",
+    "key": "Playmobil",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Playmobil_logo.svg/960px-Playmobil_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Boeing",
+    "wiki": "Boeing",
+    "group": "annet",
+    "country": "USA",
+    "year": 1916,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Boeing",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Boeing_full_logo.svg/960px-Boeing_full_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Airbus",
+    "wiki": "Airbus",
+    "group": "annet",
+    "country": "Frankrike",
+    "year": 1970,
+    "slogan": null,
+    "region": "europa",
+    "key": "Airbus",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Airbus_Logo_2017.svg/960px-Airbus_Logo_2017.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "KLM",
+    "wiki": "KLM",
+    "group": "annet",
+    "country": "Nederland",
+    "year": 1919,
+    "slogan": null,
+    "region": "europa",
+    "key": "KLM",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/KLM_logo.svg/960px-KLM_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Ryanair",
+    "wiki": "Ryanair",
+    "group": "annet",
+    "country": "Irland",
+    "year": 1984,
+    "slogan": null,
+    "region": "europa",
+    "key": "Ryanair",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Ryanair_logo.svg/960px-Ryanair_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Emirates",
+    "wiki": "Emirates (airline)",
+    "group": "annet",
+    "country": "De forente arabiske emirater",
+    "year": 1985,
+    "slogan": "Fly Better",
+    "region": "europa",
+    "key": "Emirates",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Emirates_Logo.svg/960px-Emirates_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Widerøe",
+    "wiki": "Widerøe",
+    "group": "annet",
+    "country": "Norge",
+    "year": 1934,
+    "slogan": null,
+    "region": "norden",
+    "key": "Widerøe",
+    "logo": null
+   },
+   {
+    "name": "Hurtigruten",
+    "wiki": "Hurtigruten",
+    "group": "annet",
+    "country": "Norge",
+    "year": 1893,
+    "slogan": null,
+    "region": "norden",
+    "key": "Hurtigruten",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Hurtigruten_AS_Logo.png/960px-Hurtigruten_AS_Logo.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Maersk",
+    "wiki": "Maersk",
+    "group": "annet",
+    "country": "Danmark",
+    "year": 1904,
+    "slogan": null,
+    "region": "norden",
+    "key": "Maersk",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Maersk_Group_Logo.svg/960px-Maersk_Group_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Esso",
+    "wiki": "Esso",
+    "group": "annet",
+    "country": "USA",
+    "year": 1911,
+    "slogan": "Put a tiger in your tank",
+    "region": "amerika",
+    "key": "Esso",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Esso_textlogo.svg/960px-Esso_textlogo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Circle K",
+    "wiki": "Circle K",
+    "group": "annet",
+    "country": "USA",
+    "year": 1951,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Circle K",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Circle_K_logo.svg/960px-Circle_K_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Kiwi",
+    "wiki": "no:Kiwi (dagligvarekjede)",
+    "group": "annet",
+    "country": "Norge",
+    "year": 1979,
+    "slogan": null,
+    "region": "norden",
+    "key": "Kiwi",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Kiwi_Farms_Logo_Onion_New.svg/960px-Kiwi_Farms_Logo_Onion_New.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Coop",
+    "wiki": "no:Coop Norge",
+    "group": "annet",
+    "country": "Norge",
+    "year": 1906,
+    "slogan": null,
+    "region": "norden",
+    "key": "Coop",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Coop_Italia_logo.svg/960px-Coop_Italia_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Vinmonopolet",
+    "wiki": "Vinmonopolet",
+    "group": "annet",
+    "country": "Norge",
+    "year": 1922,
+    "slogan": null,
+    "region": "norden",
+    "key": "Vinmonopolet",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Vinmonopolets_logo.jpg/960px-Vinmonopolets_logo.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Posten",
+    "wiki": "Posten Norge",
+    "group": "annet",
+    "country": "Norge",
+    "year": 1647,
+    "slogan": null,
+    "region": "norden",
+    "key": "Posten",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Posten-Norge-Logo.svg/960px-Posten-Norge-Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "DNB",
+    "wiki": "DNB ASA",
+    "group": "annet",
+    "country": "Norge",
+    "year": 1822,
+    "slogan": null,
+    "region": "norden",
+    "key": "DNB",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/DNB_Logo.svg/960px-DNB_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "American Express",
+    "wiki": "American Express",
+    "group": "annet",
+    "country": "USA",
+    "year": 1850,
+    "slogan": "Don't leave home without it",
+    "region": "amerika",
+    "key": "American Express",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/American_Express_logo_%282018%29.svg/960px-American_Express_logo_%282018%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Duracell",
+    "wiki": "Duracell",
+    "group": "annet",
+    "country": "USA",
+    "year": 1924,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Duracell",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Duracell_logo.svg/960px-Duracell_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Colgate",
+    "wiki": "Colgate (toothpaste)",
+    "group": "annet",
+    "country": "USA",
+    "year": 1873,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Colgate",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/7/70/Logo_Colgate_-_Pamolive.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Dove",
+    "wiki": "Dove (brand)",
+    "group": "annet",
+    "country": "Storbritannia",
+    "year": 1957,
+    "slogan": null,
+    "region": "europa",
+    "key": "Dove",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/1/10/Dove-logo-2012.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Nivea",
+    "wiki": "Nivea",
+    "group": "annet",
+    "country": "Tyskland",
+    "year": 1911,
+    "slogan": null,
+    "region": "europa",
+    "key": "Nivea",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/NIVEA_logo_2021.svg/960px-NIVEA_logo_2021.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Pampers",
+    "wiki": "Pampers",
+    "group": "annet",
+    "country": "USA",
+    "year": 1961,
+    "slogan": null,
+    "region": "amerika",
+    "key": "Pampers",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/EKOenergy-logo-on-pampers-package-France.jpg/960px-EKOenergy-logo-on-pampers-package-France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Maybelline",
+    "wiki": "Maybelline",
+    "group": "annet",
+    "country": "USA",
+    "year": 1915,
+    "slogan": "Maybe she's born with it. Maybe it's Maybelline.",
+    "region": "amerika",
+    "key": "Maybelline",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Maybelline-Logo.svg/960px-Maybelline-Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "De Beers",
+    "wiki": "De Beers",
+    "group": "annet",
+    "country": "Sør-Afrika",
+    "year": 1888,
+    "slogan": "A diamond is forever",
+    "region": "europa",
+    "key": "De Beers",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/De_Beers_Group_-_Logo.svg/960px-De_Beers_Group_-_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Skittles",
+    "wiki": "Skittles (confectionery)",
+    "group": "mat",
+    "country": "Storbritannia",
+    "year": 1974,
+    "slogan": "Taste the rainbow",
+    "region": "europa",
+    "key": "Skittles",
+    "logo": null
+   },
+   {
+    "name": "Bounty",
+    "wiki": "Bounty (chocolate bar)",
+    "group": "mat",
+    "country": "USA",
+    "year": 1951,
+    "slogan": "A taste of paradise",
+    "region": "amerika",
+    "key": "Bounty",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Nature%27s_Bounty_Co._logo.svg/960px-Nature%27s_Bounty_Co._logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Energizer",
+    "wiki": "Energizer",
+    "group": "annet",
+    "country": "USA",
+    "year": 1980,
+    "slogan": "It keeps going and going and going",
+    "region": "amerika",
+    "key": "Energizer",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Energizer_holdings_inc_logo.svg/960px-Energizer_holdings_inc_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Tesco",
+    "wiki": "Tesco",
+    "group": "annet",
+    "country": "Storbritannia",
+    "year": 1919,
+    "slogan": "Every little helps",
+    "region": "europa",
+    "key": "Tesco",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Tesco_2026_logo.svg/960px-Tesco_2026_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+   },
+   {
+    "name": "Avis",
+    "wiki": "Avis Car Rental",
+    "group": "annet",
+    "country": "USA",
+    "year": 1946,
+    "slogan": "We try harder",
+    "region": "amerika",
+    "key": "Avis",
+    "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Avis_logo.svg/960px-Avis_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
    }
   ],
   "navn": [
@@ -1553,6 +3082,186 @@
     "name": "Tine",
     "meaning": "Et gammelt trekar til å bære mat og melk i",
     "key": "navn-Tine"
+   },
+   {
+    "name": "Adobe",
+    "meaning": "En bekk bak huset til en av grunnleggerne",
+    "key": "navn-Adobe"
+   },
+   {
+    "name": "Pepsi-Cola",
+    "meaning": "Fordøyelsesenzymet pepsin og kolanøtter",
+    "key": "navn-Pepsi-Cola"
+   },
+   {
+    "name": "Coca-Cola",
+    "meaning": "Kokablader og kolanøtter, de to opprinnelige smaksingrediensene",
+    "key": "navn-Coca-Cola"
+   },
+   {
+    "name": "Hyundai",
+    "meaning": "«Moderne tid» på koreansk",
+    "key": "navn-Hyundai"
+   },
+   {
+    "name": "Toyota",
+    "meaning": "Grunnleggerfamilien Toyoda – skrevet om fordi det ga et heldig antall strøk",
+    "key": "navn-Toyota"
+   },
+   {
+    "name": "Nintendo",
+    "meaning": "Omtrent «overlat lykken til himmelen» på japansk",
+    "key": "navn-Nintendo"
+   },
+   {
+    "name": "Sega",
+    "meaning": "Forkortelse for Service Games",
+    "key": "navn-Sega"
+   },
+   {
+    "name": "Atari",
+    "meaning": "Et uttrykk fra brettspillet go – omtrent «nå treffer jeg»",
+    "key": "navn-Atari"
+   },
+   {
+    "name": "Lego Duplo",
+    "meaning": "«Dobbel» på latin – klossene er dobbelt så store",
+    "key": "navn-Lego Duplo"
+   },
+   {
+    "name": "Reebok",
+    "meaning": "En afrikansk antilope (rhebok)",
+    "key": "navn-Reebok"
+   },
+   {
+    "name": "Puma",
+    "meaning": "Kattedyret – valgt av Rudolf Dassler etter bruddet med broren",
+    "key": "navn-Puma"
+   },
+   {
+    "name": "Asus",
+    "meaning": "De siste bokstavene i Pegasus, den bevingede hesten",
+    "key": "navn-Asus"
+   },
+   {
+    "name": "Volkswagen",
+    "meaning": "«Folkets bil» på tysk",
+    "key": "navn-Volkswagen"
+   },
+   {
+    "name": "Nissan",
+    "meaning": "Forkortelse for Nihon Sangyo – «japansk industri»",
+    "key": "navn-Nissan"
+   },
+   {
+    "name": "Vodafone",
+    "meaning": "Voice, data, phone",
+    "key": "navn-Vodafone"
+   },
+   {
+    "name": "Fanta",
+    "meaning": "Fra tysk «Fantasie» – fantasi",
+    "key": "navn-Fanta"
+   },
+   {
+    "name": "Spotify",
+    "meaning": "Et feilhørt navn grunnleggerne ropte – senere forklart som «spot» + «identify»",
+    "key": "navn-Spotify"
+   },
+   {
+    "name": "Hotmail",
+    "meaning": "Laget så det inneholder HTML (HoTMaiL)",
+    "key": "navn-Hotmail"
+   },
+   {
+    "name": "Yahoo!",
+    "meaning": "Yet Another Hierarchical Officious Oracle – og et uttrykk fra Gullivers reiser",
+    "key": "navn-Yahoo!"
+   },
+   {
+    "name": "Kvikk Lunsj",
+    "meaning": "Mat til en rask lunsj på tur",
+    "key": "navn-Kvikk Lunsj"
+   },
+   {
+    "name": "Telenor",
+    "meaning": "Televerket + Norge",
+    "key": "navn-Telenor"
+   },
+   {
+    "name": "Equinor",
+    "meaning": "Equi (likhet/balanse) + Nor (Norge)",
+    "key": "navn-Equinor"
+   },
+   {
+    "name": "Statoil",
+    "meaning": "Den norske stats oljeselskap",
+    "key": "navn-Statoil"
+   },
+   {
+    "name": "Lacoste",
+    "meaning": "Tennisspilleren René Lacoste, med kallenavnet «krokodillen»",
+    "key": "navn-Lacoste"
+   },
+   {
+    "name": "Ricola",
+    "meaning": "Richterich & Compagnie, Laufen",
+    "key": "navn-Ricola"
+   },
+   {
+    "name": "Durex",
+    "meaning": "Durability, reliability, excellence",
+    "key": "navn-Durex"
+   },
+   {
+    "name": "Mattel",
+    "meaning": "Grunnleggerne Harold Matson og Elliot Handler – «Matt-El»",
+    "key": "navn-Mattel"
+   },
+   {
+    "name": "Haribo Goldbären",
+    "meaning": "Gullbjørnen – gummibjørnen som ble Haribos maskot",
+    "key": "navn-Haribo Goldbären"
+   },
+   {
+    "name": "Tupperware",
+    "meaning": "Oppfinneren Earl Tupper",
+    "key": "navn-Tupperware"
+   },
+   {
+    "name": "BIC",
+    "meaning": "Grunnleggeren Marcel Bich – uten h",
+    "key": "navn-BIC"
+   },
+   {
+    "name": "Jeep",
+    "meaning": "Uttalen av G.P. – «general purpose», et kjøretøy til alt",
+    "key": "navn-Jeep"
+   },
+   {
+    "name": "Aldi",
+    "meaning": "Albrecht Diskont – etter brødrene Albrecht",
+    "key": "navn-Aldi"
+   },
+   {
+    "name": "Esso",
+    "meaning": "Uttalen av S.O. – Standard Oil",
+    "key": "navn-Esso"
+   },
+   {
+    "name": "Mercedes",
+    "meaning": "Datteren til forretningsmannen Emil Jellinek",
+    "key": "navn-Mercedes"
+   },
+   {
+    "name": "Dacia",
+    "meaning": "Romernes navn på området som i dag er Romania",
+    "key": "navn-Dacia"
+   },
+   {
+    "name": "SEAT",
+    "meaning": "Sociedad Española de Automóviles de Turismo",
+    "key": "navn-SEAT"
    }
   ]
  },

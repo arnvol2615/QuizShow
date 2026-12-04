@@ -100,6 +100,146 @@
     "quote": "Nobody puts Baby in a corner",
     "film": "Dirty Dancing",
     "key": "Nobody puts Baby in a corner"
+   },
+   {
+    "quote": "Here's Johnny!",
+    "film": "Ondskapens hotell",
+    "key": "Here's Johnny!"
+   },
+   {
+    "quote": "You talking to me?",
+    "film": "Taxi Driver",
+    "key": "You talking to me?"
+   },
+   {
+    "quote": "I'm gonna make him an offer he can't refuse",
+    "film": "Gudfaren",
+    "key": "I'm gonna make him an offer he can't refuse"
+   },
+   {
+    "quote": "Frankly, my dear, I don't give a damn",
+    "film": "Tatt av vinden",
+    "key": "Frankly, my dear, I don't give a damn"
+   },
+   {
+    "quote": "You can't handle the truth!",
+    "film": "A Few Good Men",
+    "key": "You can't handle the truth!"
+   },
+   {
+    "quote": "I feel the need – the need for speed!",
+    "film": "Top Gun",
+    "key": "I feel the need – the need for speed!"
+   },
+   {
+    "quote": "Show me the money!",
+    "film": "Jerry Maguire",
+    "key": "Show me the money!"
+   },
+   {
+    "quote": "There can be only one",
+    "film": "Highlander",
+    "key": "There can be only one"
+   },
+   {
+    "quote": "Roads? Where we're going, we don't need roads",
+    "film": "Tilbake til fremtiden",
+    "key": "Roads? Where we're going, we don't need roads"
+   },
+   {
+    "quote": "Bond. James Bond.",
+    "film": "Dr. No",
+    "key": "Bond. James Bond."
+   },
+   {
+    "quote": "Inconceivable!",
+    "film": "Prinsessebruden",
+    "key": "Inconceivable!"
+   },
+   {
+    "quote": "I am Groot",
+    "film": "Guardians of the Galaxy",
+    "key": "I am Groot"
+   },
+   {
+    "quote": "Avengers … assemble!",
+    "film": "Avengers: Endgame",
+    "key": "Avengers … assemble!"
+   },
+   {
+    "quote": "I'm Batman",
+    "film": "Batman",
+    "key": "I'm Batman"
+   },
+   {
+    "quote": "You shall not pass!",
+    "film": "Ringenes herre",
+    "key": "You shall not pass!"
+   },
+   {
+    "quote": "Hello, Clarice",
+    "film": "Når lammene tier",
+    "key": "Hello, Clarice"
+   },
+   {
+    "quote": "Yippee-ki-yay",
+    "film": "Die Hard",
+    "key": "Yippee-ki-yay"
+   },
+   {
+    "quote": "They may take our lives, but they will never take our freedom!",
+    "film": "Braveheart",
+    "key": "They may take our lives, but they will never take our freedom!"
+   },
+   {
+    "quote": "Are you not entertained?",
+    "film": "Gladiator",
+    "key": "Are you not entertained?"
+   },
+   {
+    "quote": "This is Sparta!",
+    "film": "300",
+    "key": "This is Sparta!"
+   },
+   {
+    "quote": "The first rule of Fight Club is: you do not talk about Fight Club",
+    "film": "Fight Club",
+    "key": "The first rule of Fight Club is: you do not talk about Fight Club"
+   },
+   {
+    "quote": "Well, nobody's perfect",
+    "film": "Noen liker det hett",
+    "key": "Well, nobody's perfect"
+   },
+   {
+    "quote": "I'll have what she's having",
+    "film": "Når Harry møtte Sally",
+    "key": "I'll have what she's having"
+   },
+   {
+    "quote": "Keep the change, ya filthy animal",
+    "film": "Alene hjemme",
+    "key": "Keep the change, ya filthy animal"
+   },
+   {
+    "quote": "It's alive! It's alive!",
+    "film": "Frankenstein",
+    "key": "It's alive! It's alive!"
+   },
+   {
+    "quote": "Ogres are like onions",
+    "film": "Shrek",
+    "key": "Ogres are like onions"
+   },
+   {
+    "quote": "Wakanda forever!",
+    "film": "Black Panther",
+    "key": "Wakanda forever!"
+   },
+   {
+    "quote": "With great power comes great responsibility",
+    "film": "Spider-Man",
+    "key": "With great power comes great responsibility"
    }
   ]
  },
@@ -316,6 +456,216 @@
       "Mel Gibson"
      ],
      "correct": 1
+    },
+    {
+     "text": "Hva heter hotellet i «Ondskapens hotell»?",
+     "choices": [
+      "Bates Motel",
+      "Grand Budapest Hotel",
+      "Overlook Hotel",
+      "Hotel California"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvem spiller Jack Sparrow i «Pirates of the Caribbean»?",
+     "choices": [
+      "Orlando Bloom",
+      "Geoffrey Rush",
+      "Javier Bardem",
+      "Johnny Depp"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken animasjonsfilm fra 2013 har sangen «Let It Go»?",
+     "choices": [
+      "Vaiana",
+      "Rapunzel",
+      "Modig",
+      "Frost"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvem regisserte «Verdens verste menneske» (2021)?",
+     "choices": [
+      "Erik Poppe",
+      "Bent Hamer",
+      "Joachim Trier",
+      "Joachim Rønning"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter faren i «The Simpsons»?",
+     "choices": [
+      "Homer",
+      "Peter",
+      "Stan",
+      "Hank"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken serie handler om en vennegjeng i Hawkins, Indiana?",
+     "choices": [
+      "Stranger Things",
+      "Dark",
+      "Riverdale",
+      "The OA"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter «dragenes mor» i «Game of Thrones»?",
+     "choices": [
+      "Cersei Lannister",
+      "Sansa Stark",
+      "Daenerys Targaryen",
+      "Margaery Tyrell"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvem spilte Hermine Grang i Harry Potter-filmene?",
+     "choices": [
+      "Emma Stone",
+      "Bonnie Wright",
+      "Evanna Lynch",
+      "Emma Watson"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter roboten WALL-E forelsker seg i?",
+     "choices": [
+      "EVE",
+      "AUTO",
+      "MO",
+      "BB-8"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken norsk film fra 2015 handler om en flodbølge i Geiranger?",
+     "choices": [
+      "Skjelvet",
+      "Kon-Tiki",
+      "Max Manus",
+      "Bølgen"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvem regisserte «Pulp Fiction»?",
+     "choices": [
+      "Martin Scorsese",
+      "Quentin Tarantino",
+      "Steven Soderbergh",
+      "Guy Ritchie"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "I hvilken by foregår «Seinfeld»?",
+     "choices": [
+      "New York",
+      "Los Angeles",
+      "Chicago",
+      "Boston"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter de små gule hjelperne i «Grusomme meg»?",
+     "choices": [
+      "Smurfene",
+      "Oompa-Loompaene",
+      "Gremlins",
+      "Minions"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken serie handler om kokken Carmy Berzatto?",
+     "choices": [
+      "Boiling Point",
+      "Kitchen Confidential",
+      "The Bear",
+      "Burnt"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter skurken i «Løvenes konge»?",
+     "choices": [
+      "Jafar",
+      "Ursula",
+      "Hades",
+      "Scar"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket år kom den første Harry Potter-filmen?",
+     "choices": [
+      "1999",
+      "2003",
+      "2005",
+      "2001"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvem spilte Forrest Gump?",
+     "choices": [
+      "Kevin Costner",
+      "Robin Williams",
+      "Tom Hanks",
+      "Bill Murray"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken serie handler om det britiske kongehuset under Elizabeth II?",
+     "choices": [
+      "Downton Abbey",
+      "The Crown",
+      "Victoria",
+      "The Tudors"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem skapte Mikke Mus?",
+     "choices": [
+      "William Hanna",
+      "Walt Disney",
+      "Chuck Jones",
+      "Stan Lee"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter Batmans butler?",
+     "choices": [
+      "Alfred",
+      "Jarvis",
+      "Jeeves",
+      "Lucius"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "I hvilken film fra 1994 får Jim Carrey superkrefter av en gammel maske?",
+     "choices": [
+      "The Mask",
+      "Ace Ventura",
+      "Dum og dummere",
+      "Liar Liar"
+     ],
+     "correct": 0
     }
    ]
   },
@@ -474,6 +824,171 @@
       "South Park"
      ],
      "correct": 2
+    },
+    {
+     "text": "Hvilken film?",
+     "media": {
+      "kind": "spotify",
+      "track": "Hans Zimmer Time Inception",
+      "start": 0
+     },
+     "choices": [
+      "Inception",
+      "Interstellar",
+      "Dunkirk",
+      "Tenet"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken film?",
+     "media": {
+      "kind": "spotify",
+      "track": "John Williams Hedwig's Theme",
+      "start": 0
+     },
+     "choices": [
+      "Narnia",
+      "Ringenes herre",
+      "Harry Potter",
+      "Hook"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken film?",
+     "media": {
+      "kind": "spotify",
+      "track": "John Williams Theme from Jurassic Park",
+      "start": 0
+     },
+     "choices": [
+      "King Kong",
+      "Godzilla",
+      "Jurassic Park",
+      "Indiana Jones"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken film?",
+     "media": {
+      "kind": "spotify",
+      "track": "Vangelis Chariots of Fire",
+      "start": 0
+     },
+     "choices": [
+      "Rocky",
+      "Ildvognene",
+      "Blade Runner",
+      "Gandhi"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken film?",
+     "media": {
+      "kind": "spotify",
+      "track": "Ennio Morricone The Good, the Bad and the Ugly Main Theme",
+      "start": 0
+     },
+     "choices": [
+      "Django",
+      "Høyt på en hest",
+      "Den gode, den onde og den grusomme",
+      "Unforgiven"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken film?",
+     "media": {
+      "kind": "spotify",
+      "track": "Bill Conti Gonna Fly Now",
+      "start": 0
+     },
+     "choices": [
+      "Rocky",
+      "Karate Kid",
+      "Creed",
+      "Raging Bull"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken film?",
+     "media": {
+      "kind": "spotify",
+      "track": "Lalo Schifrin Mission: Impossible Theme",
+      "start": 0
+     },
+     "choices": [
+      "James Bond",
+      "The Bourne Identity",
+      "Mission: Impossible",
+      "Ocean’s Eleven"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken filmserie?",
+     "media": {
+      "kind": "spotify",
+      "track": "Monty Norman James Bond Theme",
+      "start": 0
+     },
+     "choices": [
+      "James Bond",
+      "Mission: Impossible",
+      "Kingsman",
+      "Austin Powers"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken film?",
+     "media": {
+      "kind": "spotify",
+      "track": "Henry Mancini The Pink Panther Theme",
+      "start": 0
+     },
+     "choices": [
+      "Inspektør Clouseau i Hongkong",
+      "Den rosa panteren",
+      "Tom & Jerry",
+      "Garfield"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken film?",
+     "media": {
+      "kind": "spotify",
+      "track": "John Williams Main Title Jaws",
+      "start": 0
+     },
+     "choices": [
+      "Orca",
+      "Piranha",
+      "The Meg",
+      "Haisommer"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken film?",
+     "media": {
+      "kind": "spotify",
+      "track": "Howard Shore Concerning the Hobbits",
+      "start": 0
+     },
+     "choices": [
+      "Ringenes herre",
+      "Narnia",
+      "Willow",
+      "Harry Potter"
+     ],
+     "correct": 0
     }
    ]
   }

@@ -31,7 +31,7 @@ input {
 
 /* ---------- TV ---------- */
 body.tv { height: 100vh; overflow: hidden; }
-.tv-grid { display: grid; grid-template-columns: 1fr 340px; gap: 2vw; height: 100vh; padding: 3vw; }
+.tv-grid { display: grid; grid-template-columns: 1fr clamp(340px, 27vw, 560px); gap: 2vw; height: 100vh; padding: 3vw; }
 .tv-main { display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; position: relative; }
 .tv-title { font-size: 5vw; font-weight: 800; margin: 0 0 .3em; letter-spacing: -.02em; }
 .tv-round { font-size: 2.2vw; color: var(--accent); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
@@ -59,12 +59,13 @@ body.tv { height: 100vh; overflow: hidden; }
 .buzz-overlay .who { font-size: 9vw; font-weight: 900; }
 .buzz-overlay .lbl { font-size: 2.5vw; opacity: .85; }
 @keyframes pop { from { transform: scale(1.15); opacity: 0 } to { transform: scale(1); opacity: 1 } }
-.board h2 { margin: 0 0 .6em; font-size: 1.4rem; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
+.board h2 { margin: 0 0 .6em; font-size: clamp(1.4rem, 1.5vw, 2rem); color: var(--muted); text-transform: uppercase; letter-spacing: .08em; }
 .board ol { list-style: none; margin: 0; padding: 0; }
 .board li { display: flex; justify-content: space-between; padding: .6em .8em; border-radius: 10px; margin-bottom: .4em;
-  background: var(--panel2); font-size: 1.4rem; }
+  background: var(--panel2); font-size: clamp(1.7rem, 2vw, 2.8rem); }
 .board li.out { opacity: .4; text-decoration: line-through; }
 .board li .s { font-weight: 800; color: var(--gold); }
+.board li > span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .board li .s { margin-left: .5em; }
 .setup { max-width: 640px; margin: 8vh auto; line-height: 1.5; }
 .setup code { background: var(--panel2); padding: .1em .4em; border-radius: 6px; }
 .tv-status { position: fixed; left: 1rem; bottom: .8rem; font-size: .9rem; color: var(--muted); }

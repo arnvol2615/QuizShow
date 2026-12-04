@@ -278,3 +278,8 @@ body.play { min-height: 100vh; display: flex; flex-direction: column; }
 /* Spillvariant på TV-ens startskjerm */
 .game-line { font-size: 1.3vw; color: var(--muted); margin: -.4vw 0 .8vw; }
 .game-line a { color: var(--text); text-decoration: none; border-bottom: 1px dashed var(--muted); }
+.sfx-note { position: fixed; left: 50%; bottom: 3vw; transform: translateX(-50%); background: var(--panel2); padding: .6em 1.2em; border-radius: 999px; font-size: 1.6rem; z-index: 20; animation: pop .25s ease-out; }
+.sound-toggles { position: fixed; left: 1vw; bottom: 1vw; display: flex; gap: .4rem; z-index: 15; opacity: .35; transition: opacity .2s; }
+.sound-toggles:hover { opacity: 1; }
+.sound-toggles button { font-size: 1.3rem; padding: .25rem .5rem; border-radius: 10px; background: var(--panel2); border: 0; cursor: pointer; }
+.sound-toggles button.off { filter: grayscale(1); opacity: .5; }

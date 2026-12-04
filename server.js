@@ -168,7 +168,8 @@ function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
   const media = { kind: 'none', ...(q.media || {}) };
   let steps = [];
   const autoFree = auto && ['text', 'number', 'map', 'order', 'bluff'].includes(q.mode || (q.items ? 'order' : ''));   // fritt svar i autopilot
-  const autoTimer = auto ? (Number(q.timer) || (q.mode === 'bluff' ? 60 : autoFree ? Math.max(30, auto.timer) : auto.timer)) : 0;
+  const MAP_EXTRA = 8;   // kartoppgaver: litt ekstra tid til å finne fram og sette nålen
+  const autoTimer = auto ? (Number(q.timer) || (q.mode === 'bluff' ? 60 : autoFree ? Math.max(30, auto.timer) + (q.mode === 'map' ? MAP_EXTRA : 0) : auto.timer)) : 0;
   if (media.kind === 'spotify') steps = asArray(media.steps, [auto ? autoTimer : 10]);
   else if (media.kind === 'youtube') {
     const len = media.end ? Math.max(1, media.end - (media.start || 0)) : 15;
@@ -212,7 +213,7 @@ function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
     unit: q.unit || '',
     points: auto ? [auto.maxPoints] : asArray(q.points, mode === 'buzz' && steps.length > 1 ? Array.from({ length: nPts }, (_, i) => nPts - i) : mode === 'order' ? [3] : [2]),
     speedBonus: q.speedBonus ?? (mode === 'choice'),
-    timer: auto ? autoTimer : (Number(q.timer) || (mode === 'choice' ? 20 : mode === 'text' || mode === 'number' || mode === 'order' ? 40 : mode === 'map' ? 45 : mode === 'bluff' ? 60 : 0)),
+    timer: auto ? autoTimer : (Number(q.timer) || (mode === 'choice' ? 20 : mode === 'text' || mode === 'number' || mode === 'order' ? 40 : mode === 'map' ? 45 + MAP_EXTRA : mode === 'bluff' ? 60 : 0)),
     voteTimer: Number(q.voteTimer) || 25,   // bløff: tid til å stemme
     fakes: q.fakes || [],                   // bløff: husets egne løgner, fyller opp når det er få lag
     location,                           // [lat, lon] for kartspørsmål

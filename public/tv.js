@@ -603,6 +603,7 @@ socket.on('cmd', (c) => {
 });
 socket.on('state', (s) => {
   S = s; clockOffset = s.serverNow - Date.now();
+  if (started) { phaseSfx(s); bgmUpdate(); }
   if (started && (needSetup || s.qIndex !== lastQ)) { lastQ = s.qIndex; needSetup = false; setupMedia(); }
   multiStep();
   render();
@@ -625,6 +626,121 @@ function beep(f1 = 440, f2 = 880, dur = 0.45) {
     o.connect(g).connect(actx.destination); o.start(); o.stop(actx.currentTime + dur + 0.05);
   } catch { /* ingen lyd */ }
 }
+
+// Små syntetiserte effekter i overgangene (ingen lydfiler). Av/på med M-tasten – huskes i nettleseren.
+let sfxOn = localStorage.getItem('sfx') !== 'off';
+function tone(freq, at, dur, { type = 'triangle', vol = 0.12, glide = 0 } = {}) {
+  const o = actx.createOscillator(), g = actx.createGain(), t = actx.currentTime + at;
+  o.type = type; o.frequency.setValueAtTime(freq, t);
+  if (glide) o.frequency.exponentialRampToValueAtTime(freq * glide, t + dur);
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(vol, t + 0.02);           // myk start – ingen klikk
+  g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+  o.connect(g).connect(actx.destination); o.start(t); o.stop(t + dur + 0.05);
+}
+const SFX = {
+  // Rundeintro: stigende tre-tone-«swoosh»
+  round: () => { [523, 659, 784].forEach((f, i) => tone(f, i * 0.09, 0.35, { vol: 0.1 })); tone(1047, 0.27, 0.6, { vol: 0.08, type: 'sine' }); },
+  // Sluttresultat: trommevirvel og fanfare (C-dur, «messing» av sagtann)
+  fanfare: () => {
+    for (let i = 0; i < 18; i++) tone(90 + (i % 2) * 6, i * 0.055, 0.05, { type: 'square', vol: 0.03 + i * 0.002 });
+    const s = 1.05, brass = { type: 'sawtooth', vol: 0.05 };
+    [[523, 0, 0.14], [523, 0.16, 0.14], [523, 0.32, 0.14], [659, 0.48, 0.42], [587, 0.95, 0.14], [659, 1.12, 0.14]]
+      .forEach(([f, at, d]) => tone(f, s + at, d, brass));
+    [523, 659, 784, 1047].forEach(f => tone(f, s + 1.3, 1.6, { ...brass, vol: 0.035 }));
+    tone(2093, s + 1.3, 1.4, { type: 'sine', vol: 0.03 });
+  },
+};
+function sfx(name) {
+  if (!sfxOn) return;
+  try { actx ||= new AudioContext(); SFX[name](); } catch { /* ingen lyd */ }
+}
+let sfxPrev = null;
+function phaseSfx(s) {
+  const key = s.phase + ':' + s.qIndex, prev = sfxPrev;
+  sfxPrev = key;
+  if (!prev || key === prev) return;                         // første tilstand etter lasting: ingen lyd
+  if (s.phase === 'roundIntro') sfx('round');                // overgang til ny runde
+  else if (s.phase === 'end') sfx('fanfare');                // sluttsummene avsløres
+}
+
+// Valgfri bakgrunnsmelodi under spørsmål uten egen lyd: rolig, syntetisert loop (C – Am – F – G), lavt volum.
+let bgOn = localStorage.getItem('bgm') === 'on';
+const bgm = { gain: null, timer: null, next: 0, step: 0 };
+const BGM_CHORDS = [[262, 330, 392], [220, 262, 330], [175, 220, 262], [196, 247, 294]];
+const BGM_STEP = 0.32;   // sekunder per åttendedel (~94 bpm)
+function bgmNote(freq, t, dur, type, vol) {
+  const o = actx.createOscillator(), g = actx.createGain();
+  o.type = type; o.frequency.value = freq;
+  g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(vol, t + 0.03); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+  o.connect(g).connect(bgm.gain); o.start(t); o.stop(t + dur + 0.05);
+}
+function bgmTick() {
+  while (bgm.next < actx.currentTime + 0.6) {          // planlegg litt fram i tid, så takten holder seg jevn
+    const bar = Math.floor(bgm.step / 8) % BGM_CHORDS.length, i = bgm.step % 8, ch = BGM_CHORDS[bar];
+    const arp = [0, 1, 2, 1, 0, 2, 1, 2][i];
+    bgmNote(ch[arp] * 2, bgm.next, BGM_STEP * 1.6, 'triangle', 0.5);
+    if (i === 0 || i === 4) bgmNote(ch[0] / 2, bgm.next, BGM_STEP * 3.5, 'sine', 0.9);
+    bgm.next += BGM_STEP; bgm.step++;
+  }
+}
+function bgmStart() {
+  if (bgm.timer) return;
+  try {
+    actx ||= new AudioContext();
+    bgm.gain = actx.createGain(); bgm.gain.connect(actx.destination);
+    bgm.gain.gain.setValueAtTime(0.0001, actx.currentTime); bgm.gain.gain.exponentialRampToValueAtTime(0.05, actx.currentTime + 1.5);
+    bgm.next = actx.currentTime + 0.05; bgm.step = 0;
+    bgmTick(); bgm.timer = setInterval(bgmTick, 200);
+  } catch { /* ingen lyd */ }
+}
+function bgmStop() {
+  if (!bgm.timer) return;
+  clearInterval(bgm.timer); bgm.timer = null;
+  const g = bgm.gain, t = actx.currentTime;
+  g.gain.cancelScheduledValues(t); g.gain.setValueAtTime(g.gain.value, t); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.8);
+  setTimeout(() => g.disconnect(), 1200);
+}
+const hasSound = (q) => !!q && (['spotify', 'audio', 'youtube'].includes(q.mediaKind)
+  || (q.mediaKind === 'multi' && (q.media?.parts || []).some(p => ['spotify', 'audio', 'youtube'].includes(p.kind))));
+function bgmUpdate() {
+  const want = started && bgOn && S && ['question', 'closed', 'answers', 'reveal'].includes(S.phase) && !hasSound(S.question);
+  want ? bgmStart() : bgmStop();
+}
+
+// Av/på: knapper nederst i hjørnet, eller tastene M (effekter) og B (bakgrunnsmelodi). Valget huskes.
+function soundNote(text) {
+  const n = document.createElement('div');
+  n.className = 'sfx-note'; n.textContent = text;
+  document.body.append(n); setTimeout(() => n.remove(), 1800);
+}
+function toggleSfx() {
+  sfxOn = !sfxOn; localStorage.setItem('sfx', sfxOn ? 'on' : 'off');
+  soundNote(sfxOn ? '🔊 Lydeffekter på' : '🔇 Lydeffekter av'); soundButtons();
+  if (sfxOn) sfx('round');
+}
+function toggleBgm() {
+  bgOn = !bgOn; localStorage.setItem('bgm', bgOn ? 'on' : 'off');
+  soundNote(bgOn ? '🎶 Bakgrunnsmelodi på (spørsmål uten lyd)' : '🎶 Bakgrunnsmelodi av'); soundButtons();
+  bgmUpdate();
+}
+function soundButtons() {
+  let box = document.getElementById('soundToggles');
+  if (!box) {
+    box = document.createElement('div'); box.id = 'soundToggles'; box.className = 'sound-toggles';
+    box.innerHTML = '<button data-s="sfx"></button><button data-s="bgm"></button>';
+    box.addEventListener('click', (e) => { const b = e.target.closest('button'); if (b) (b.dataset.s === 'sfx' ? toggleSfx : toggleBgm)(); });
+    document.body.append(box);
+  }
+  const [a, b] = box.children;
+  a.textContent = sfxOn ? '🔊' : '🔇'; a.title = 'Lydeffekter (M)'; a.classList.toggle('off', !sfxOn);
+  b.textContent = '🎶'; b.title = 'Bakgrunnsmelodi (B)'; b.classList.toggle('off', !bgOn);
+}
+addEventListener('keydown', (e) => {
+  if (/input|textarea|select/i.test(e.target.tagName) || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === 'm' || e.key === 'M') toggleSfx();
+  if (e.key === 'b' || e.key === 'B') toggleBgm();
+});
 
 // =====================================================================
 // Visning
@@ -948,7 +1064,7 @@ setInterval(() => { if (S?.autoNextAt) document.querySelectorAll('[data-countdow
       await Promise.race([playerReady, sleep(10000)]);
       if (!deviceId) status('Spotify koblet ikke til – sjekk Premium/innlogging', false);
     } else status('Klar (uten Spotify) ✓');
-    started = true;
+    started = true; soundButtons();
     $('startGate').classList.add('hidden');
     $('screen').classList.remove('hidden');
     lastQ = S?.qIndex ?? -1; setupMedia();

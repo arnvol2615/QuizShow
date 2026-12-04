@@ -236,8 +236,9 @@ lagene blir med via QR, **TV-en (med mus) eller spilleder-laget 👑 trykker «S
   plassering – nærmest får mest (4 lag: 100 / 75 / 50 / 25), likt avvik deler plass, eksakt svar gir +20 %. Standardtid 30 s.
 - Nedtellingen starter først når låta/videoen faktisk spiller (svarknappene er låst til da). Bilder blir tydeligere mens tiden går.
 - Fasit vises med en gang alle lag har svart, ellers når tiden er ute.
-- Innstillinger øverst i fila: `"autopilot": { "intro": 8, "reveal": 8, "timer": 20, "maxPoints": 100 }`. `timer` kan også settes per spørsmål.
+- Innstillinger øverst i fila: `"autopilot": { "intro": 8, "reveal": 8, "timer": 20, "maxPoints": 100 }`. `timer` kan også settes per spørsmål. Kartoppgaver får 8 sekunder ekstra (38 s i autopilot, 53 s med quizmaster).
 - Quizmasterpanelet kan fortsatt åpnes for å hoppe over spørsmål eller justere poeng, men trengs ikke.
+- **Lyd på TV-en:** en kort jingle når en ny runde starter og trommevirvel med fanfare når resultatet vises. En valgfri, rolig bakgrunnsmelodi spiller under spørsmål uten egen lyd (ikke under musikk, video eller lydklipp). Slå av og på med knappene nederst til venstre, eller tastene **M** (effekter) og **B** (melodi). Effektene er på og melodien av som standard; valget huskes. Gjelder også quiz med quizmaster.
 
 ## Tester
 

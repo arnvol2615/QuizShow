@@ -121,16 +121,28 @@ function standing() {
   const i = S.teams.findIndex(t => t.id === me.teamId);
   if (i < 0) return '';
   const mine = S.teams[i].score, above = S.teams[i - 1], below = S.teams[i + 1];
+  const rank = (score) => S.teams.filter(t => t.score > score).length + 1;   // likt antall poeng = delt plass
   const txt = i === 0
     ? (below.score === mine ? `🤝 Delt ledelse med ${esc(below.name)}` : `👑 Dere leder med ${mine - below.score} poeng`)
-    : above.score === mine ? `${i + 1}. plass av ${S.teams.length} · likt med ${esc(above.name)}`
-      : `${i + 1}. plass av ${S.teams.length} · ${above.score - mine} bak ${esc(above.name)}`;
-  return `<div class="standing">${txt}</div>`;
+    : above.score === mine ? `Delt ${rank(mine)}. plass av ${S.teams.length} · likt med ${esc(above.name)}`
+      : `${rank(mine)}. plass av ${S.teams.length} · ${above.score - mine} bak ${esc(above.name)}`;
+  // Minitabell: laget foran, oss og laget bak
+  const row = (t) => t ? `<li class="${t.id === me.teamId ? 'me' : ''}"><span>${rank(t.score)}. ${t.id === me.teamId ? 'Dere' : esc(t.name)}</span><b>${t.score}</b></li>` : '';
+  return `<div class="standing">${txt}<ol class="mini-board">${row(above)}${row(S.teams[i])}${row(below)}</ol></div>`;
+}
+// Eget svar på fasitskjermen (vises når det ikke var riktig, så laget ser hva de svarte)
+function ownAnswer(q, mode) {
+  const a = q.answers?.[me.teamId];
+  if (!a || a.value == null || ['map', 'order', 'buzz', 'oral'].includes(mode)) return '';
+  const v = mode === 'choice' ? `${LETTERS[a.value]}: ${q.choices?.[a.value] ?? ''}`
+    : mode === 'number' ? Number(a.value).toLocaleString('nb-NO') + (q.unit ? ' ' + q.unit : '') : String(a.value);
+  return `<p class="own-answer">Dere svarte: <b>${esc(v)}</b></p>`;
 }
 function render() {
   if (!S || !me) return;
   const team = S.teams.find(t => t.id === me.teamId);
   const q = S.question;
+  $('leave').classList.toggle('hidden', !['lobby', 'end', 'roundIntro'].includes(S.phase));   // ikke midt i et spørsmål – lett å trykke på ved et uhell
   $('score').textContent = S.scoresHidden ? '? p' : (team?.score ?? 0) + ' p';
   $('jokerBadge').textContent = q?.finale && team?.jokerRound == null ? '' : team?.jokerRound != null ? (q && team.jokerRound === q.roundIndex ? '🃏 aktiv' : '🃏 brukt') : '🃏';
 
@@ -144,7 +156,9 @@ function render() {
   const phase = S.phase, mode = q?.mode;
   const lead = !!S.autopilot && S.leader === me.teamId;   // 👑 spilleder: kan velge og starte fra mobilen
   $('teamName').textContent = (lead ? '👑 ' : '') + me.name;
-  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia, S.setup, S.building, S.playlistInfo, S.leader, S.game?.id, q?.bluff?.stage, q?.bluff?.options?.length, bluffMine.lie != null ? (q?.bluff?.written || []).length : '', S.hurry, ['lobby', 'end'].includes(phase) ? S.teams.map(t => t.id + t.name + t.connected).join() : ''].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
+  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia, S.setup, S.building, S.playlistInfo, S.leader, S.game?.id, q?.bluff?.stage, q?.bluff?.options?.length, bluffMine.lie != null ? (q?.bluff?.written || []).length : '', ['lobby', 'end'].includes(phase) ? S.teams.map(t => t.id + t.name + t.connected).join() : ''].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
+  // «Skriv nå!» oppdateres uten å tegne på nytt – ellers mister tekstfeltet fokus (og tastaturet lukkes) midt i skrivingen
+  if (S.hurry && mode === 'bluff' && q?.bluff?.stage === 'write' && bluffMine.lie == null) $('msg').textContent = '⏱ Alle de andre har levert – skriv løgnen deres nå!';
   if (key === viewKey) return;     // ikke tegn på nytt (bevarer tekst man skriver)
   viewKey = key;
 
@@ -173,7 +187,7 @@ function render() {
   } else if (phase === 'roundIntro') {
     area.innerHTML = `<div class="round-card"><div class="muted">Runde ${q.roundNo} av ${q.roundCount}</div><h2>${esc(q.round)}</h2>
       ${q.roundInfo ? `<p class="muted">${esc(q.roundInfo)}</p>` : ''}</div>
-      ${q.finale ? `<div class="big-note">🏆<br><small>Finale – dobbel poeng!</small></div><p class="muted" style="text-align:center">Første spørsmål kommer straks – gjør dere klare!</p>${standing()}`
+      ${q.finale ? `<div class="big-note">🏆<br><small>${q.finaleLeader === me.teamId ? 'Finale! Dere leder og får vanlige poeng – forsvar ledelsen!' : 'Finale – dobbel poeng!'}</small></div><p class="muted" style="text-align:center">Første spørsmål kommer straks – gjør dere klare!</p>${standing()}`
         : team?.jokerRound == null ? `<button class="gold joker-btn" id="joker">🃏 Bruk joker – dobbel poeng denne runden${q.roundNo === q.roundCount - 1 && q.roundCount >= 3 && S.autopilot ? '<br><small>Siste sjanse – ikke i finalen</small>' : ''}</button>`
         : team.jokerRound === q.roundIndex ? `<div class="big-note">🃏<br><small>Joker aktiv!</small></div>` : `<p class="muted">Jokeren er brukt.</p>`}`;
     $('joker')?.addEventListener('click', () => {
@@ -204,6 +218,7 @@ function render() {
     const dist = q.answers?.[me.teamId]?.dist;
     area.innerHTML = `<div class="big-note">${verdict}<br><small>${aw > 0 ? '+' + aw + ' poeng' : ''}</small></div>
       <div class="reveal-answer">${esc(q.answer)}</div>
+      ${aw > 0 && mode !== 'number' ? '' : ownAnswer(q, mode)}
       ${mode === 'order' && q.answers?.[me.teamId]?.frac != null ? `<p class="muted" style="text-align:center">${Math.round(q.answers[me.teamId].frac * 100)} % av parene stod riktig</p>` : ''}
       ${mode === 'map' && dist != null ? `<p class="muted" style="text-align:center">Dere bommet med ${fmtKm(dist)}</p>` : ''}
       ${mode === 'oral' || mode === 'buzz' ? '' : standing()}`;

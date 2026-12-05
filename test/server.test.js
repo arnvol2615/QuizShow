@@ -340,7 +340,7 @@ test('autopilot: siste runde er finale med dobbel poeng, og jokeren kan ikke bru
   const r = (n) => ({ name: 'Runde ' + n, questions: [{ text: 'Spm ' + n, choices: ['Ja', 'Nei'], correct: 0 }] });
   fs.writeFileSync(quizFile, JSON.stringify({ title: 'Finale', autopilot: { intro: 2, reveal: 1, timer: 20 }, rounds: [r(1), r(2), r(3)] }));
   const p2 = await freePort();
-  const s = startServer(p2, { QUIZ_SPEED: '0.25' }, [quizFile]);
+  const s = startServer(p2, { QUIZ_SPEED: '0.25', QUIZ_CATCHUP: '0' }, [quizFile]);   // innhentingen testes for seg
   try {
     await s.ready;
     const u = `http://127.0.0.1:${p2}`;
@@ -366,5 +366,41 @@ test('autopilot: siste runde er finale med dobbel poeng, og jokeren kan ikke bru
     assert.ok(gains[0] > 50 && gains[1] > 50, `vanlige runder: ${gains}`);
     assert.ok(gains[2] > 1.7 * Math.max(gains[0], gains[1]), `finalen skal gi dobbelt: ${gains}`);
     pl.close();
+  } finally { s.kill(); }
+});
+
+test('autopilot: lederen når finalen starter, får vanlige poeng – de andre dobbelt', { timeout: 30000 }, async () => {
+  const quizFile = path.join(DATA, 'innhenting.json');
+  const r = (n) => ({ name: 'Runde ' + n, questions: [{ text: 'Spm ' + n, choices: ['Ja', 'Nei'], correct: 0 }] });
+  fs.writeFileSync(quizFile, JSON.stringify({ title: 'Innhenting', autopilot: { intro: 2, reveal: 1, timer: 20 }, rounds: [r(1), r(2), r(3)] }));
+  const p2 = await freePort();
+  const s = startServer(p2, { QUIZ_SPEED: '0.25' }, [quizFile]);
+  try {
+    await s.ready;
+    const u = `http://127.0.0.1:${p2}`;
+    const mk = async (name) => {
+      const p = io(u, { query: { role: 'player' }, transports: ['websocket'], forceNew: true, reconnection: false });
+      sockets.push(p); p.st = null; p.on('state', (x) => { p.st = x; });
+      await new Promise((res) => p.once('connect', res));
+      p.id_ = (await call(p, 'join', { name })).teamId;
+      return p;
+    };
+    const lead = await mk('Lederne'), chase = await mk('Jegerne');
+    lead.emit('autoStart');
+    const gains = { lead: [], chase: [] };
+    for (let round = 0; round < 3; round++) {
+      while (!(lead.st?.phase === 'question' && lead.st.deadline && lead.st.question?.roundIndex === round)) await pause(20);
+      if (round === 2) assert.equal(lead.st.question.finaleLeader, lead.id_);
+      const b = { l: team(lead.st, 'Lederne').score, c: team(lead.st, 'Jegerne').score };
+      await call(lead, 'answer', 0);                       // lederen svarer riktig hver gang
+      if (round === 2) await call(chase, 'answer', 0);     // jegerne bare i finalen
+      else await call(chase, 'answer', 1);
+      while (lead.st?.phase !== 'reveal') await pause(20);
+      gains.lead.push(team(lead.st, 'Lederne').score - b.l);
+      gains.chase.push(team(lead.st, 'Jegerne').score - b.c);
+    }
+    assert.ok(gains.lead[2] < 1.3 * gains.lead[0], `lederen skal ikke få dobbelt i finalen: ${gains.lead}`);
+    assert.ok(gains.chase[2] > 1.5 * gains.lead[0], `jegerne skal få dobbelt: ${gains.chase}`);
+    lead.close(); chase.close();
   } finally { s.kill(); }
 });

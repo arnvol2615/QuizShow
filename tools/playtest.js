@@ -66,7 +66,7 @@ function startServer(port, data) {
   if (OPT.game === 'auto') args.push('--auto');
   if (OPT.game === 'bloff') args.push('--bloff');
   const child = spawn(process.execPath, args, {
-    cwd: ROOT, env: { ...process.env, PORT: String(port), QUIZ_DATA_DIR: data, QUIZ_SPEED: String(OPT.speed), ...(process.argv.includes('--no-finale') ? { QUIZ_FINALE: '0' } : {}), ...(process.argv.includes('--no-hurry') ? { QUIZ_HURRY: '0' } : {}), PUBLIC_HOST: '', QUIZ_IP: '' },
+    cwd: ROOT, env: { ...process.env, PORT: String(port), QUIZ_DATA_DIR: data, QUIZ_SPEED: String(OPT.speed), ...(process.argv.includes('--no-finale') ? { QUIZ_FINALE: '0' } : {}), ...(process.argv.includes('--no-hurry') ? { QUIZ_HURRY: '0' } : {}), ...(process.argv.includes('--no-catchup') ? { QUIZ_CATCHUP: '0' } : {}), PUBLIC_HOST: '', QUIZ_IP: '' },
   });
   let out = '';
   child.stdout.on('data', d => { out += d; });
@@ -179,7 +179,7 @@ async function playOnce(run) {
     function onState(s) {
       const q = s.current;
       const stage = q?.mode === 'bluff' ? s.bluffHost?.stage : '';
-      const key = `${s.qIndex}|${s.phase}|${stage}|${s.deadline ? 1 : 0}|${s.hurry ? 1 : 0}`;
+      const key = `${s.qIndex}|${s.phase}|${stage}|${s.deadline}|${s.hurry ? 1 : 0}`;   // ny frist (kortet ned) = planlegg på nytt
       if (key === lastKey || !teams.length) return;
       lastKey = key; lastChange = Date.now();
       log.timeline.push({ t: Date.now() - t0, q: s.qIndex, phase: s.phase, stage, open: !!s.deadline });
@@ -203,9 +203,9 @@ async function playOnce(run) {
         for (const t of teams) {
           const id = t.name + stageKey;
           if (c.done.has(id)) continue;
-          // Planlagt svartid. Kortes tiden ned (⏱ «venter på siste lag»), skynder laget seg som et menneske ville gjort.
+          // Planlagt svartid. Kortes tiden ned (fristen flyttes), skynder laget seg som et menneske ville gjort.
           const now = Date.now(), plan = s.qIndex + stageKey;
-          const at = s.hurry && t.planStage === plan ? Math.min(t.planAt, now + (deadline - now) * (0.3 + 0.6 * rnd()))
+          const at = t.planStage === plan ? Math.min(t.planAt, now + (deadline - now) * (0.3 + 0.6 * rnd()))
             : now + THINK[kind] * t.pace * (0.5 + rnd()) * 1000 * OPT.speed;
           const token = t.token = (t.token || 0) + 1;
           t.planAt = at; t.planStage = plan;
@@ -221,9 +221,10 @@ async function playOnce(run) {
               const allowed = opts.map((o, i) => i).filter(i => !opts[i].by.includes(t.id));
               v = rnd() < skillFor(t, q.roundIndex) && allowed.includes(truth) ? truth : pick(allowed);
             } else v = makeAnswer(q, t, H);
+            c.done.add(id);   // merk som sendt før svaret kommer – ellers kan en ny frist planlegge og sende én gang til
             const r = await call(t.s, 'answer', v);
-            if (r?.error) c.ackErrors.push(`${t.name}: ${r.error}`);
-            else { c.done.add(id); c.answered[id] = think; }
+            if (r?.error) { c.done.delete(id); c.ackErrors.push(`${t.name}: ${r.error}`); }
+            else c.answered[id] = think;
           }, at - now);
         }
       }

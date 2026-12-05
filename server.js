@@ -327,12 +327,14 @@ function numberWinners(q) {
 const isMeasured = (q) => q.mode === 'number' || q.mode === 'map';
 // Finale: siste runde i autopilot (med minst 3 runder) gir dobbel poeng – så alle har en sjanse helt til slutt
 const FINALE = process.env.QUIZ_FINALE !== '0';   // QUIZ_FINALE=0 slår den av (brukes av playtest --no-finale for å sammenligne)
+// Innhenting: laget som leder når finalen starter, spiller for vanlige poeng (QUIZ_CATCHUP=0 slår av, playtest --no-catchup)
+const CATCHUP = process.env.QUIZ_CATCHUP !== '0';
 const isFinale = (q) => !!(FINALE && quiz.auto && q && quiz.rounds.length >= 3 && q.roundIndex === quiz.rounds.length - 1);
 function award(teamId, pts) {
   const t = state.teams[teamId]; const q = cur();
   if (!t || !q) return;
   if (pts > 0 && t.jokerRound === q.roundIndex) pts *= 2;   // joker dobler
-  if (pts > 0 && isFinale(q)) pts *= 2;                      // finalen dobler
+  if (pts > 0 && isFinale(q) && !(CATCHUP && teamId === state.finaleLeader)) pts *= 2;   // finalen dobler – men ikke for lederen
   t.score += pts;
   state.awarded[teamId] = (state.awarded[teamId] || 0) + pts;
 }
@@ -437,7 +439,7 @@ function publicState(forTv) {
   if (q) {
     s.question = {
       roundIndex: q.roundIndex, round: q.round, roundInfo: q.roundInfo, firstInRound: q.firstInRound,
-      roundNo: q.roundIndex + 1, roundCount: quiz.rounds.length, finale: isFinale(q),
+      roundNo: q.roundIndex + 1, roundCount: quiz.rounds.length, finale: isFinale(q), finaleLeader: isFinale(q) && CATCHUP ? state.finaleLeader : null,
       text: q.text, mode: q.mode, choices: q.choices, steps: q.steps, points: q.points, unit: q.unit, timer: q.timer,
       mediaKind: q.media.kind,
       mapView: q.mode === 'map' ? q.mapView : null,
@@ -737,13 +739,13 @@ function autoAfterLoad() {
 }
 // Kort ned gjenværende tid (f.eks. når bare ett lag mangler i Bløff). Forlenger aldri.
 const BLUFF_HURRY = process.env.QUIZ_HURRY === '0' ? 0 : 15;   // QUIZ_HURRY=0 slår av (playtest --no-hurry)
-function hurryDeadline(secs) {
+function hurryDeadline(secs, quiet = false) {
   const q = cur();
   const ms = secs * 1000 * SPEED;
   if (!secs || !q || !state.deadline || state.deadline - Date.now() <= ms) return;
   const voting = q.mode === 'bluff' && state.bluff?.stage === 'vote';
   state.deadline = Date.now() + ms;
-  state.hurry = true;
+  if (!quiet) state.hurry = true;   // «venter på siste lag» vises bare når det gjelder ett lag
   clearTimeout(deadlineTimer);
   deadlineTimer = setTimeout(() => { state.deadline = 0; q.mode === 'bluff' && !voting ? bluffVote() : reveal(); }, ms);
   broadcast();
@@ -756,6 +758,7 @@ function autoMaybeAllAnswered() {
     const done = active.filter(t => state.bluff.lies[t.id]).length;
     if (done === active.length) after(1, bluffVote);
     else if (active.length >= 3 && done === active.length - 1) hurryDeadline(BLUFF_HURRY);   // bare ett lag igjen: ikke la de andre vente lenge
+    else if (active.length >= 3 && done * 2 >= active.length) hurryDeadline(BLUFF_HURRY * 2, true);   // halvparten har levert: maks 30 s igjen
     return;
   }
   if (active.every(t => state.answers[t.id])) after(1, reveal);
@@ -797,6 +800,12 @@ function loadQuestion(i, skipIntro = false) {
   if (i >= quiz.questions.length) { endQuiz(); return; }
   clearDeadline();
   state.qIndex = i;
+  // Finalen starter: noter lederen (bare ved én klar leder – ved delt ledelse får alle dobbelt)
+  if (isFinale(quiz.questions[i]) && quiz.questions[i].firstInRound) {
+    const top = Object.values(state.teams).sort((a, b) => b.score - a.score);
+    // Bare ved en klar ledelse (minst 15 % av lederens poeng) – i jevne spill får alle dobbelt, ellers taper lederen nesten alltid
+    state.finaleLeader = top[0] && top[0].score > 0 && (!top[1] || top[0].score - top[1].score >= 0.15 * top[0].score) ? top[0].id : null;
+  } else if (!isFinale(quiz.questions[i])) state.finaleLeader = null;
   const q = cur();
   state.phase = (q.firstInRound || introFromSkipped) && !skipIntro ? 'roundIntro' : 'question';
   state.step = ['image', 'satellite', 'none'].includes(q.media.kind) ? 0 : -1;

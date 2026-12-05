@@ -858,7 +858,7 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
       <div class="tv-qnum">Runde ${q.roundNo} av ${q.roundCount}</div>
       <h1 class="tv-title">${q.roundIcon ? q.roundIcon + ' ' : ''}${esc(q.round)}</h1>
       ${q.roundInfo ? `<div class="tv-roundinfo">${esc(q.roundInfo)}</div>` : ''}
-      ${q.finale ? `<div class="finale-call">🏆 FINALE – <b>dobbel poeng</b> på alle spørsmål!<small>Alt kan fortsatt skje</small></div>`
+      ${q.finale ? `<div class="finale-call">🏆 FINALE – <b>dobbel poeng</b> på alle spørsmål!<small>${q.finaleLeader ? `👑 ${esc(teamName(q.finaleLeader))} leder klart${leadBy(q.finaleLeader)} og spiller for vanlige poeng – alle andre får dobbelt!` : 'Alt kan fortsatt skje'}</small></div>`
         : `<div class="joker-call">🃏 ${q.roundNo === q.roundCount - 1 && q.roundCount >= 3 && S.autopilot ? '<b>Siste sjanse</b> for jokeren – den kan ikke brukes i finalen!' : 'Vil dere doble poengene i denne runden? Bruk jokeren på mobilen <b>nå</b>!'}</div>`}
       ${jokers.length ? `<div class="joker-list">${jokers.map(t => `<span>🃏 ${esc(t.name)}</span>`).join('')}</div>` : ''}
       ${S.autoNextAt ? `<div class="auto-count">Starter om <span data-countdown></span> s</div>` : ''}`;
@@ -919,7 +919,7 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
     } else if (q.mode === 'bluff') {
       const b = q.bluff || {};
       foot.innerHTML = `<div class="answered">${b.stage === 'write'
-        ? `✍️ Skriv et troverdig – men falskt – svar på mobilen · ${(b.written || []).length} av ${S.teams.length} lag har levert${S.hurry ? ' · ⏱ <b>Venter på siste lag!</b>' : ''}`
+        ? `✍️ Skriv et troverdig – men falskt – svar på mobilen · ${(b.written || []).length} av ${S.teams.length} lag har levert${S.hurry ? ' · ⏱ <b>Venter på siste lag!</b>' : ''}<div class="written-list">${S.teams.filter(t => t.connected).map(t => `<span class="${(b.written || []).includes(t.id) ? 'done' : ''}">${(b.written || []).includes(t.id) ? '✓' : '✍️'} ${esc(t.name)}</span>`).join('')}</div>`
         : `${phase === 'closed' ? '🔒 Stemmene er låst' : '🗳️ Hva er sant? Stem på mobilen'} · ${S.answeredBy.length} av ${S.teams.length} lag har stemt`}</div>`;
     } else if (q.mode === 'order' && phase !== 'answers') {
       foot.innerHTML = `<div class="answered">${phase === 'closed' ? '🔒 Svarene er låst' : '📱 Trykk i riktig rekkefølge på mobilen'} · ${S.answeredBy.length} av ${S.teams.length} lag har svart</div>`;
@@ -960,6 +960,11 @@ function renderBoardEtc(q, phase, inQuestion) {
 
 // Emoji-rebus: teksten er bare emojier og er hele spørsmålet – vises stort
 const onlyEmoji = (t) => /\p{Extended_Pictographic}/u.test(t) && /^[\p{Extended_Pictographic}\p{Emoji_Component}‍️\s]+$/u.test(t);
+// «(240 poeng foran)» – viser hvorfor lederen ikke får dobbelt
+function leadBy(id) {
+  const sc = S.teams.map(t => t.score).sort((a, b) => b - a), me = S.teams.find(t => t.id === id);
+  return me && sc.length > 1 ? ` (${me.score - sc[1]} poeng foran)` : '';
+}
 function answerGrid(q) {
   const ans = q.answers || {};
   const ids = S.teams.map(t => t.id).filter(id => ans[id]);
@@ -971,13 +976,16 @@ function answerGrid(q) {
       <div class="dbar c${i} ${S.phase === 'reveal' && q.correct === i ? 'right' : ''} ${S.phase === 'reveal' && q.correct !== i ? 'dim' : ''}">
         <div class="dfill" style="height:${counts[i] / ids.length * 100}%"></div><b>${LETTERS[i]}</b><span>${counts[i]}</span></div>`).join('')}</div>`;
   }
-  return dist + `<div class="agrid ${ids.length > 4 ? 'many' : ''}">${ids.map(id => {
+  // Lag som ikke rakk å svare, får et grått kort – så ingen forsvinner fra fasiten (og rommet kan erte dem litt)
+  const silent = S.phase === 'reveal' ? S.teams.filter(t => t.connected && !ans[t.id]).map(t => t.id) : [];
+  const none = silent.map(id => `<div class="acard none"><div class="aname"><span>${esc(teamName(id))}</span></div><div class="aval">💤 Ikke svart</div></div>`).join('');
+  return dist + `<div class="agrid ${ids.length + silent.length > 4 ? 'many' : ''}">${ids.map(id => {
     const a = ans[id];
     let cls = '';
     if (S.phase === 'reveal') cls = q.mode === 'number' ? ((q.winners || []).includes(id) ? 'right' : 'wrong') : (a.correct ? 'right' : 'wrong');
     const pts = S.phase === 'reveal' && q.awarded?.[id] ? `<b class="apts">+${q.awarded[id]}</b>` : '';   // poengene står på kortet (ingen egen poenglinje under fasiten)
     return `<div class="acard ${cls}"><div class="aname"><span>${esc(teamName(id))}</span>${pts}</div><div class="aval">${esc(fmtAnswer(q, a.value))}</div></div>`;
-  }).join('')}</div>`;
+  }).join('')}${none}</div>`;
 }
 // Bløff: alternativene (alle løgnene + sannheten). Ved fasit: hvem skrev hva, og hvem ble lurt.
 function bluffView(q, phase) {

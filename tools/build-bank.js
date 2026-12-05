@@ -18,6 +18,7 @@ const lang = require('./content/language');
 const S = require('./content/static');
 const K = require('./content/knowledge');
 const geoTricky = require('./content/geo-tricky');
+require('./content/more-knowledge');   // fyller på listene over (utvidelse nr. 2)
 const { geoExtremes } = require('./geo-extremes');
 const norway = require('./content/norway');
 const sport = require('./content/sport');
@@ -157,7 +158,7 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
       { id: 'mat', name: 'Mat og drikke', gen: 'static', questions: [...S.mat, ...K.mat] },
       { id: 'finurlig', name: 'Finurlig geografi', gen: 'static', questions: geoTricky },
       // «Hvilket lands nordligste punkt ligger lengst sør?» – regnet ut fra kartdata (tools/build-outlines.js → extents.json)
-      { id: 'ytterpunkter', name: 'Lengst nord, sør, øst og vest', gen: 'static', questions: geoExtremes(read('countries.json', []), read('extents.json', {}), 20) },
+      { id: 'ytterpunkter', name: 'Lengst nord, sør, øst og vest', gen: 'static', questions: geoExtremes(read('countries.json', []), read('extents.json', {}), 40) },
       { id: 'rommet', name: 'Verdensrommet', gen: 'static', questions: K.rommet },
       { id: 'kroppen', name: 'Kroppen', gen: 'static', questions: K.kroppen },
       { id: 'norge', name: 'Norge', gen: 'static', questions: K.norge },
@@ -185,8 +186,15 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
   // Avstand i luftlinje mellom byer (regnet ut her) og folketall
   const hav = (a, b) => { const r = Math.PI / 180, x = Math.sin((b.lat - a.lat) * r / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin((b.lon - a.lon) * r / 2) ** 2; return 6371 * 2 * Math.asin(Math.sqrt(x)); };
   const pairs = [];
-  for (let i = 0; i < cities.length; i++) for (let j = i + 1; j < cities.length; j++) {
-    const a = cities[i], b = cities[j];
+  // I tillegg til byene i places.js: hovedstedene i de 50 folkerikeste landene som ikke allerede er med
+  const popAll = require('./content/population');
+  const cityNames = new Set(cities.map(c => c.name));
+  const capitals = read('countries.json', []).filter(c => c.capital && c.lat != null && !cityNames.has(c.capital))
+    .sort((a, b) => (popAll[b.name] || 0) - (popAll[a.name] || 0)).slice(0, 50)
+    .map(c => ({ name: c.capital, lat: c.lat, lon: c.lon }));
+  const distCities = [...cities, ...capitals];
+  for (let i = 0; i < distCities.length; i++) for (let j = i + 1; j < distCities.length; j++) {
+    const a = distCities[i], b = distCities[j];
     if (a.name === 'Machu Picchu' || b.name === 'Machu Picchu') continue;
     const km = hav(a, b);
     if (km > 150) pairs.push({ key: a.name + '|' + b.name, a: a.name, b: b.name, km: Math.round(km / 10) * 10 });
@@ -194,13 +202,13 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
   const pop = require('./content/population');
   const popRows = Object.entries(pop).map(([name, mill]) => ({ key: name, name, mill }));
   write('gjett', {
-    id: 'gjett', name: 'Gjett tallet', icon: '📏', order: 6, info: 'Lengde, høyde, avstand og folketall. Nærmest får mest!',
+    id: 'gjett', name: 'Gjett tallet', icon: '📏', order: 6, info: 'Lengde, høyde, avstand og folketall i land og regioner. Nærmest får mest!',
     tables: { tall: S.numbers, avstand: pairs, folk: popRows },
     variants: [
       { id: 'tall', name: 'Gjett tallet', gen: 'number', table: 'tall', text: '{text}', answer: 'answer', unit: '{unit}', weight: 2 },
       { id: 'avstand', name: 'Luftlinje', gen: 'number', table: 'avstand', text: 'Hvor langt er det i luftlinje fra {a} til {b}?', answer: 'km', unit: 'km' },
       { id: 'folk', name: 'Folketall', gen: 'number', table: 'folk', text: 'Hvor mange millioner innbyggere har {name} (ca.)?', answer: 'mill', unit: 'millioner' },
-      { id: 'sorter', name: 'Størst først', gen: 'order', table: 'folk', count: 4, minRatio: 1.6, text: 'Sorter landene etter folketall – færrest først!', label: '{name}', value: 'mill', unit: 'mill.' },
+      { id: 'sorter', name: 'Størst først', gen: 'order', table: 'folk', count: 4, minRatio: 1.6, text: 'Sorter stedene etter folketall – færrest først!', label: '{name}', value: 'mill', unit: 'mill.' },
     ],
   });
 

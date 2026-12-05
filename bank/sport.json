@@ -5490,6 +5490,836 @@
      "correct": 1
     },
     {
+     "text": "Hvor mange spillere har et fotballag på banen?",
+     "choices": [
+      "10",
+      "11",
+      "9",
+      "12"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange spillere har et ishockeylag på isen (med keeper)?",
+     "choices": [
+      "5",
+      "7",
+      "6",
+      "8"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor mange spillere har et basketballag på banen?",
+     "choices": [
+      "6",
+      "7",
+      "5",
+      "4"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor mange spillere har et volleyballag på banen?",
+     "choices": [
+      "5",
+      "6",
+      "7",
+      "9"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor lenge varer en vanlig fotballkamp (uten tillegg)?",
+     "choices": [
+      "80 minutter",
+      "100 minutter",
+      "120 minutter",
+      "90 minutter"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvor mange perioder har en ishockeykamp?",
+     "choices": [
+      "3",
+      "2",
+      "4",
+      "5"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvor mange runder (holes) har en vanlig golfrunde?",
+     "choices": [
+      "9",
+      "12",
+      "24",
+      "18"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva kalles det å bruke ett slag mindre enn par i golf?",
+     "choices": [
+      "Eagle",
+      "Bogey",
+      "Albatross",
+      "Birdie"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva kalles det å bruke to slag mindre enn par i golf?",
+     "choices": [
+      "Birdie",
+      "Eagle",
+      "Albatross",
+      "Condor"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er høyeste poengsum i én serie i bowling?",
+     "choices": [
+      "300",
+      "200",
+      "250",
+      "400"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva er maks-break i snooker?",
+     "choices": [
+      "100",
+      "147",
+      "155",
+      "180"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva er høyeste mulige poeng med tre piler i dart?",
+     "choices": [
+      "180",
+      "150",
+      "120",
+      "200"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva kalles null poeng i tennis?",
+     "choices": [
+      "Nil",
+      "Zero",
+      "Love",
+      "Deuce"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva kalles stillingen 40–40 i tennis?",
+     "choices": [
+      "Advantage",
+      "Love",
+      "Deuce",
+      "Match ball"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken Grand Slam-turnering i tennis spilles på grus?",
+     "choices": [
+      "French Open (Roland-Garros)",
+      "Wimbledon",
+      "US Open",
+      "Australian Open"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken Grand Slam-turnering spilles på gress?",
+     "choices": [
+      "US Open",
+      "French Open",
+      "Australian Open",
+      "Wimbledon"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvem har vunnet flest Grand Slam-titler i herresingle?",
+     "choices": [
+      "Rafael Nadal",
+      "Novak Djokovic",
+      "Roger Federer",
+      "Pete Sampras"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem har vunnet French Open flest ganger?",
+     "choices": [
+      "Novak Djokovic",
+      "Björn Borg",
+      "Rafael Nadal",
+      "Roger Federer"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken norsk tennisspiller nådde finalen i French Open i 2022 og 2023?",
+     "choices": [
+      "Viktor Durasovic",
+      "Christian Ruud",
+      "Nicolai Budkov Kjær",
+      "Casper Ruud"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvor ble fotball-VM for herrer arrangert i 2022?",
+     "choices": [
+      "Russland",
+      "Saudi-Arabia",
+      "De forente arabiske emirater",
+      "Qatar"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvem vant fotball-VM for kvinner i 2023?",
+     "choices": [
+      "Spania",
+      "England",
+      "USA",
+      "Sverige"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket år vant Norge VM-gull i fotball for kvinner?",
+     "choices": [
+      "1995",
+      "1991",
+      "1999",
+      "2000"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilket år vant Norges kvinner OL-gull i fotball?",
+     "choices": [
+      "2000",
+      "1996",
+      "2004",
+      "2008"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken norsk spiller vant Ballon d'Or for kvinner (den første)?",
+     "choices": [
+      "Caroline Graham Hansen",
+      "Ada Hegerberg",
+      "Guro Reiten",
+      "Hege Riise"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken norsk spiller har scoret flest mål i en Premier League-sesong?",
+     "choices": [
+      "Ole Gunnar Solskjær",
+      "Tore André Flo",
+      "Erling Braut Haaland",
+      "John Carew"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken klubb spilte Ole Gunnar Solskjær for i Premier League?",
+     "choices": [
+      "Chelsea",
+      "Liverpool",
+      "Arsenal",
+      "Manchester United"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken klubb vant Champions League flest ganger?",
+     "choices": [
+      "AC Milan",
+      "Barcelona",
+      "Real Madrid",
+      "Bayern München"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken klubb kalles «The Gunners»?",
+     "choices": [
+      "Tottenham",
+      "Arsenal",
+      "West Ham",
+      "Chelsea"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken klubb kalles «The Red Devils»?",
+     "choices": [
+      "Liverpool",
+      "Manchester United",
+      "Arsenal",
+      "Nottingham Forest"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken klubb kalles «The Toffees»?",
+     "choices": [
+      "Fulham",
+      "Everton",
+      "Burnley",
+      "Aston Villa"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken klubb spiller på Anfield?",
+     "choices": [
+      "Everton",
+      "Liverpool",
+      "Manchester City",
+      "Leeds"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken klubb spiller på Camp Nou?",
+     "choices": [
+      "Real Madrid",
+      "Valencia",
+      "Atlético Madrid",
+      "Barcelona"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken klubb spiller på San Siro (sammen med Inter)?",
+     "choices": [
+      "Juventus",
+      "Roma",
+      "Napoli",
+      "AC Milan"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken norsk klubb har vunnet flest seriemesterskap?",
+     "choices": [
+      "Bodø/Glimt",
+      "Rosenborg",
+      "Viking",
+      "Fredrikstad"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange OL-gull vant Ole Einar Bjørndalen?",
+     "choices": [
+      "8",
+      "5",
+      "6",
+      "10"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken norsk skiskytter vant flest VM-gull?",
+     "choices": [
+      "Ole Einar Bjørndalen",
+      "Tarjei Bø",
+      "Emil Hegle Svendsen",
+      "Johannes Thingnes Bø"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken norsk langrennsløper vant tre gull i OL i Beijing 2022?",
+     "choices": [
+      "Heidi Weng",
+      "Tiril Udnes Weng",
+      "Ingvild Flugstad Østberg",
+      "Therese Johaug"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken norsk utøver har verdensrekord på 400 meter hekk?",
+     "choices": [
+      "Jakob Ingebrigtsen",
+      "Amalie Iuel",
+      "Sondre Guttormsen",
+      "Karsten Warholm"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken distanse vant Jakob Ingebrigtsen OL-gull på i Tokyo?",
+     "choices": [
+      "1500 meter",
+      "5000 meter",
+      "800 meter",
+      "10 000 meter"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvor lang er en maraton (avrundet)?",
+     "choices": [
+      "42,2 km",
+      "40 km",
+      "45 km",
+      "50 km"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvem satte verdensrekord på 100 meter med 9,58?",
+     "choices": [
+      "Tyson Gay",
+      "Usain Bolt",
+      "Yohan Blake",
+      "Justin Gatlin"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken idrett utøver Magnus Carlsen?",
+     "choices": [
+      "Poker",
+      "Sjakk",
+      "Go",
+      "Bridge"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken idrett utøver Aleksander Aamodt Kilde?",
+     "choices": [
+      "Langrenn",
+      "Alpint",
+      "Hopp",
+      "Skiskyting"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken idrett utøver Anders Mol?",
+     "choices": [
+      "Volleyball",
+      "Sandvolleyball",
+      "Padel",
+      "Håndball"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken idrett utøvde Kjetil André Aamodt?",
+     "choices": [
+      "Langrenn",
+      "Alpint",
+      "Skihopp",
+      "Kombinert"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken idrett er Stine Bredal Oftedal kjent for?",
+     "choices": [
+      "Fotball",
+      "Basketball",
+      "Håndball",
+      "Volleyball"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken idrett utøver Birk Ruud?",
+     "choices": [
+      "Snowboard",
+      "Alpint",
+      "Freeski",
+      "Skihopp"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken idrett utøver Marcus Kleveland?",
+     "choices": [
+      "Freeski",
+      "Snowboard",
+      "Skateboard",
+      "Alpint"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva heter det kjente sykkelrittet i Frankrike?",
+     "choices": [
+      "Giro d'Italia",
+      "Vuelta a España",
+      "Paris–Roubaix",
+      "Tour de France"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken farge har ledertrøya i Tour de France?",
+     "choices": [
+      "Rosa",
+      "Rød",
+      "Grønn",
+      "Gul"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken farge har ledertrøya i Giro d'Italia?",
+     "choices": [
+      "Gul",
+      "Rød",
+      "Blå",
+      "Rosa"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvor vant Thor Hushovd VM-gull på landevei i 2010?",
+     "choices": [
+      "Geelong (Australia)",
+      "Bergen",
+      "Madrid",
+      "Stuttgart"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvor ble sykkel-VM arrangert i Norge i 2017?",
+     "choices": [
+      "Oslo",
+      "Bergen",
+      "Trondheim",
+      "Stavanger"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket år ble vinter-OL arrangert i Oslo?",
+     "choices": [
+      "1948",
+      "1956",
+      "1952",
+      "1964"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor arrangeres vinter-OL i 2026?",
+     "choices": [
+      "Sapporo",
+      "Milano og Cortina d'Ampezzo",
+      "Salt Lake City",
+      "Stockholm"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor arrangeres sommer-OL i 2028?",
+     "choices": [
+      "Los Angeles",
+      "Brisbane",
+      "Paris",
+      "Madrid"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva kalles den største ligaen i amerikansk fotball?",
+     "choices": [
+      "NBA",
+      "MLB",
+      "NHL",
+      "NFL"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter trofeet i NHL?",
+     "choices": [
+      "Larry O'Brien Trophy",
+      "Lombardi Trophy",
+      "Stanley Cup",
+      "Commissioner's Trophy"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter finalen i amerikansk baseball (MLB)?",
+     "choices": [
+      "Super Bowl",
+      "Stanley Cup",
+      "World Series",
+      "Grand Final"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken basketballspiller kalles «King James»?",
+     "choices": [
+      "Michael Jordan",
+      "Kobe Bryant",
+      "Stephen Curry",
+      "LeBron James"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket nummer brukte Michael Jordan i Chicago Bulls?",
+     "choices": [
+      "32",
+      "33",
+      "24",
+      "23"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket land er best i cricket med flest VM-titler (ODI)?",
+     "choices": [
+      "India",
+      "England",
+      "Pakistan",
+      "Australia"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilket land er rugbyens «All Blacks»?",
+     "choices": [
+      "Australia",
+      "Sør-Afrika",
+      "New Zealand",
+      "Fiji"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken idrett spilles i Wimbledon?",
+     "choices": [
+      "Cricket",
+      "Golf",
+      "Tennis",
+      "Polo"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken idrett spilles på Augusta National under The Masters?",
+     "choices": [
+      "Tennis",
+      "Golf",
+      "Hesteveddeløp",
+      "Polo"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land er kjent som opphavet til judo?",
+     "choices": [
+      "Kina",
+      "Japan",
+      "Korea",
+      "Thailand"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilket land er kjent som opphavet til taekwondo?",
+     "choices": [
+      "Japan",
+      "Sør-Korea",
+      "Kina",
+      "Vietnam"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor mange ringer har det olympiske flagget?",
+     "choices": [
+      "4",
+      "6",
+      "5",
+      "7"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvor lang er et standard svømmebasseng i OL?",
+     "choices": [
+      "50 meter",
+      "25 meter",
+      "100 meter",
+      "33 meter"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvor mange spillere har et håndballag på banen (med keeper)?",
+     "choices": [
+      "7",
+      "6",
+      "8",
+      "11"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvor mange spillere har et bandylag på banen?",
+     "choices": [
+      "6",
+      "11",
+      "9",
+      "7"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor lang er en ishockeykamp i effektiv spilletid?",
+     "choices": [
+      "45 minutter",
+      "60 minutter",
+      "80 minutter",
+      "90 minutter"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvor høyt er nettet i volleyball for menn?",
+     "choices": [
+      "2,43 meter",
+      "2,10 meter",
+      "2,60 meter",
+      "2,24 meter"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva kalles en serve som motstanderen ikke berører i tennis?",
+     "choices": [
+      "Let",
+      "Ess",
+      "Volley",
+      "Lob"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hva kalles det når keeperen ikke slipper inn mål?",
+     "choices": [
+      "Hat-trick",
+      "Clean sheet (holdt nullen)",
+      "Shutout-trick",
+      "Walk-over"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken klubb vant Premier League sesongen 2015/16 som stor overraskelse?",
+     "choices": [
+      "Tottenham",
+      "Leicester City",
+      "Southampton",
+      "West Ham"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken klubb kalles «The Blues» og spiller på Stamford Bridge?",
+     "choices": [
+      "Everton",
+      "Chelsea",
+      "Manchester City",
+      "Birmingham"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken klubb spiller på Old Trafford?",
+     "choices": [
+      "Manchester City",
+      "Manchester United",
+      "Liverpool",
+      "Leeds"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken klubb er Erling Braut Haaland kjent fra i Premier League?",
+     "choices": [
+      "Manchester United",
+      "Chelsea",
+      "Manchester City",
+      "Arsenal"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken klubb spiller Martin Ødegaard for (kaptein)?",
+     "choices": [
+      "Arsenal",
+      "Real Madrid",
+      "Tottenham",
+      "Manchester City"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken klubb i Tyskland spilte Haaland for før Manchester City?",
+     "choices": [
+      "Bayern München",
+      "RB Leipzig",
+      "Schalke 04",
+      "Borussia Dortmund"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken idrett utøvde Petter Northug?",
+     "choices": [
+      "Skiskyting",
+      "Langrenn",
+      "Kombinert",
+      "Skøyter"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken idrett utøvde Grete Waitz?",
+     "choices": [
+      "Langløp/maraton",
+      "Langrenn",
+      "Skøyter",
+      "Orientering"
+     ],
+     "correct": 0
+    },
+    {
      "text": "Hvor mange spillere har et håndballag på banen (med keeper)?",
      "choices": [
       "5",

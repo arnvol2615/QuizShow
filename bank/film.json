@@ -666,6 +666,436 @@
       "Liar Liar"
      ],
      "correct": 0
+    },
+    {
+     "text": "Hvem regisserte «Jaws» (Haisommer)?",
+     "choices": [
+      "George Lucas",
+      "James Cameron",
+      "Ridley Scott",
+      "Steven Spielberg"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvem regisserte «Pulp Fiction»?",
+     "choices": [
+      "Martin Scorsese",
+      "Quentin Tarantino",
+      "Guy Ritchie",
+      "Coen-brødrene"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem regisserte «Inception»?",
+     "choices": [
+      "Denis Villeneuve",
+      "Christopher Nolan",
+      "David Fincher",
+      "Ridley Scott"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem regisserte «Psycho» (1960)?",
+     "choices": [
+      "Stanley Kubrick",
+      "Orson Welles",
+      "Billy Wilder",
+      "Alfred Hitchcock"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvem regisserte «Avatar»?",
+     "choices": [
+      "Steven Spielberg",
+      "James Cameron",
+      "Peter Jackson",
+      "Michael Bay"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem regisserte «Ringenes herre»-filmene?",
+     "choices": [
+      "Peter Jackson",
+      "Guillermo del Toro",
+      "Chris Columbus",
+      "Sam Raimi"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvem regisserte «The Shining»?",
+     "choices": [
+      "John Carpenter",
+      "Stanley Kubrick",
+      "Wes Craven",
+      "Alfred Hitchcock"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem spilte Jack i «Titanic»?",
+     "choices": [
+      "Brad Pitt",
+      "Matt Damon",
+      "Leonardo DiCaprio",
+      "Johnny Depp"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvem spilte Forrest Gump?",
+     "choices": [
+      "Robin Williams",
+      "Kevin Costner",
+      "Tom Hanks",
+      "Jim Carrey"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvem spilte Neo i «The Matrix»?",
+     "choices": [
+      "Laurence Fishburne",
+      "Brad Pitt",
+      "Will Smith",
+      "Keanu Reeves"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvem spilte Jokeren i «The Dark Knight»?",
+     "choices": [
+      "Joaquin Phoenix",
+      "Heath Ledger",
+      "Jared Leto",
+      "Jack Nicholson"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem spilte Wolverine i X-Men-filmene?",
+     "choices": [
+      "Russell Crowe",
+      "Chris Hemsworth",
+      "Hugh Jackman",
+      "Ryan Reynolds"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvem spiller Iron Man i Marvel-filmene?",
+     "choices": [
+      "Chris Evans",
+      "Robert Downey Jr.",
+      "Mark Ruffalo",
+      "Chris Pratt"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem spilte Ellen Ripley i «Alien»?",
+     "choices": [
+      "Jamie Lee Curtis",
+      "Sigourney Weaver",
+      "Linda Hamilton",
+      "Carrie Fisher"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvem spilte Indiana Jones?",
+     "choices": [
+      "Kevin Costner",
+      "Mel Gibson",
+      "Tom Selleck",
+      "Harrison Ford"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter skurken i «Løvenes konge»?",
+     "choices": [
+      "Jafar",
+      "Shere Khan",
+      "Mufasa",
+      "Scar"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter snømannen i «Frost»?",
+     "choices": [
+      "Sven",
+      "Kristoffer",
+      "Hans",
+      "Olaf"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter klovnefisken i «Oppdrag Nemo»s far?",
+     "choices": [
+      "Dory",
+      "Gill",
+      "Marlin",
+      "Bruce"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva heter cowboyen i «Toy Story»?",
+     "choices": [
+      "Woody",
+      "Buzz",
+      "Jessie",
+      "Rex"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter det fiktive landet i «Black Panther»?",
+     "choices": [
+      "Zamunda",
+      "Wakanda",
+      "Genovia",
+      "Latveria"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken film vant første Oscar for beste film?",
+     "choices": [
+      "«Gone with the Wind»",
+      "«Wings» (1927)",
+      "«Casablanca»",
+      "«Ben-Hur»"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken film har vunnet flest Oscar-statuetter (11), sammen med to andre?",
+     "choices": [
+      "«Titanic»",
+      "«Avatar»",
+      "«Gudfaren»",
+      "«Gladiator»"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken serie handler om kjemilæreren Walter White?",
+     "choices": [
+      "«Ozark»",
+      "«The Wire»",
+      "«Breaking Bad»",
+      "«Dexter»"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken serie handler om familiene Stark og Lannister?",
+     "choices": [
+      "«The Witcher»",
+      "«Vikings»",
+      "«The Crown»",
+      "«Game of Thrones»"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken serie foregår i den lille byen Hawkins?",
+     "choices": [
+      "«Dark»",
+      "«Riverdale»",
+      "«Twin Peaks»",
+      "«Stranger Things»"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken serie handler om dødelige barneleker i Sør-Korea?",
+     "choices": [
+      "«Alice in Borderland»",
+      "«Kingdom»",
+      "«Squid Game»",
+      "«Sweet Home»"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "I hvilken serie jobber Michael Scott i et papirfirma?",
+     "choices": [
+      "«Parks and Recreation»",
+      "«Superstore»",
+      "«The Office»",
+      "«Brooklyn Nine-Nine»"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "I hvilken serie bor seks venner i New York og drikker kaffe på Central Perk?",
+     "choices": [
+      "«Seinfeld»",
+      "«How I Met Your Mother»",
+      "«Will & Grace»",
+      "«Friends»"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken norsk serie handler om ungdom på Hartvig Nissens skole?",
+     "choices": [
+      "«Rådebank»",
+      "«Exit»",
+      "«Skam»",
+      "«Lilyhammer»"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken norsk serie har Steven Van Zandt i hovedrollen som mafioso på Lillehammer?",
+     "choices": [
+      "«Okkupert»",
+      "«Beforeigners»",
+      "«Lilyhammer»",
+      "«Mammon»"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken norsk serie handler om finansfolk i Oslo og ble kjent for sin råe stil?",
+     "choices": [
+      "«Skam»",
+      "«Nobel»",
+      "«Exit»",
+      "«Atlantic Crossing»"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken norsk Netflix-film fra 2022 handler om et troll som våkner i Dovre?",
+     "choices": [
+      "«Troll»",
+      "«Trolljegeren»",
+      "«Bølgen»",
+      "«Askeladden»"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken norsk film er blant de mest sette, med Reodor Felgen?",
+     "choices": [
+      "«Flåklypa Grand Prix»",
+      "«Olsenbanden»",
+      "«Kurt Josef Wagle»",
+      "«Elling»"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvem spilte hovedrollen i «Verdens verste menneske» og vant pris i Cannes?",
+     "choices": [
+      "Ingrid Bolsø Berdal",
+      "Renate Reinsve",
+      "Agnes Kittelsen",
+      "Noomi Rapace"
+     ],
+     "correct": 1
+    },
+    {
+     "text": "Hvilken norsk skuespiller spilte Tormund i «Game of Thrones»?",
+     "choices": [
+      "Aksel Hennie",
+      "Anders Baasmo",
+      "Tobias Santelmann",
+      "Kristofer Hivju"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hva heter filmseriens agent med lisens til å drepe?",
+     "choices": [
+      "James Bond",
+      "Jason Bourne",
+      "Ethan Hunt",
+      "Jack Ryan"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hva heter Bonds sjef?",
+     "choices": [
+      "Q",
+      "Moneypenny",
+      "M",
+      "C"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hva er Bonds favorittdrink?",
+     "choices": [
+      "Vodka martini",
+      "Gin og tonic",
+      "Whisky",
+      "Mojito"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken film handler om skipet som traff et isfjell i 1912?",
+     "choices": [
+      "«Poseidon»",
+      "«Master and Commander»",
+      "«Titanic»",
+      "«Dunkirk»"
+     ],
+     "correct": 2
+    },
+    {
+     "text": "Hvilken animasjonsfilm handler om en rotte som vil bli kokk i Paris?",
+     "choices": [
+      "«Flushed Away»",
+      "«Stuart Little»",
+      "«Bolt»",
+      "«Ratatouille»"
+     ],
+     "correct": 3
+    },
+    {
+     "text": "Hvilken film handler om en hai som terroriserer en badeby?",
+     "choices": [
+      "«Haisommer» (Jaws)",
+      "«The Meg»",
+      "«Deep Blue Sea»",
+      "«47 Meters Down»"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken film har replikken «Houston, vi har et problem»?",
+     "choices": [
+      "«Apollo 13»",
+      "«Gravity»",
+      "«Interstellar»",
+      "«The Martian»"
+     ],
+     "correct": 0
+    },
+    {
+     "text": "Hvilken film handler om en astronaut som dyrker poteter på Mars?",
+     "choices": [
+      "«Interstellar»",
+      "«Gravity»",
+      "«Ad Astra»",
+      "«The Martian»"
+     ],
+     "correct": 3
     }
    ]
   },

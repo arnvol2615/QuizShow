@@ -119,7 +119,7 @@ av kategoriens varianter**. Hvert spill trekkes nytt: det som er spilt sist, leg
 | ✍️ Skriv svaret | Allmennkunnskap · Hovedstaden · Hvilket land? (flagg/omriss) · Hvem er dette? · Hvilket merke? · Anagram – ingen alternativer, lagene skriver svaret |
 | 🧠 Allmennkunnskap | Geografi · Natur og vitenskap · Mat og drikke · Finurlig geografi · Lengst nord, sør, øst og vest · Verdensrommet · Kroppen · Norge · Teknologi |
 | ⚽ Sport | Fotballklubber (hvilken by?) · Ishockeyklubber · Hvilken idrett? (lag i USA og Canada) · Klubben på kartet · Hjemmebanen · Hvilken idrett? (utøvere) · Sportsquiz |
-| 📏 Gjett tallet | Gjett tallet · Luftlinje mellom byer · Folketall · Sorter land etter folketall |
+| 📏 Gjett tallet | Gjett tallet · Luftlinje mellom byer og hovedsteder · Folketall (land, delstater og regioner) · Sorter etter folketall |
 | 🎨 Kunst | Hvilket maleri? (pikselert) · Hvem malte? · Detaljen (zoom) · Når ble det malt? |
 | 🗺️ Kjente steder | Bit for bit · Fra lufta (satellitt) · Hvor ligger det? (kartnål) · Hvor i verden? · Hvor i Norge? (kartnål, kart uten stedsnavn) · Hvilken by? |
 | 📜 Historie | Tidslinja (sortering) · **Tidsmaskinen** (låt → bilde → avisoverskrift: gjett året) · Hvilket år? · Hvor skjedde det? · Hva skjedde her? · Hør historien / Hva hører vi? (ekte opptak) · Før og nå · Sant eller usant · Avisforsiden |

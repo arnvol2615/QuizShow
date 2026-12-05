@@ -144,6 +144,8 @@ Nye merker i `tools/content/brands.js`: kjør først `node tools/build-logos.js`
 (`tools/build-countries.js` henter flagg og nasjonalsanger, `tools/check-videos.js` sjekker YouTube-id-er.)
 Man kan også redigere `bank/*.json` direkte – se kommentaren øverst i `bank.js` for formatet.
 
+**Testbot:** `node tools/playtest.js` spiller et helt autopilot-spill med falske lag på en egen server (rører ikke `played.json`) og måler tempo, ventetid, variasjon og spenning. Se `ROADMAP.md` for forbedringsloopen og backloggen, og `tools/rubric.md` for vurderingsskjemaet.
+
 | Side | Hvor | Adresse |
 |---|---|---|
 | **TV** | Bærbar PC koblet til TV-en med HDMI (F11 = fullskjerm). Chrome eller Edge. | `http://localhost:8080/tv` |

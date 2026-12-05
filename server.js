@@ -688,7 +688,9 @@ function clearDeadline() { clearTimeout(deadlineTimer); state.deadline = 0; }
 // stenger når alle har svart eller tiden er ute -> fasit (auto) -> neste spørsmål ...
 let autoTimers = [];
 function clearAuto() { autoTimers.forEach(clearTimeout); autoTimers = []; state.autoNextAt = 0; state.waitingMedia = false; }
-function after(secs, fn) { autoTimers.push(setTimeout(fn, secs * 1000)); }
+// QUIZ_SPEED (f.eks. 0.1) kjører autopiloten raskere – brukes av tools/playtest.js
+const SPEED = Math.max(0.01, Number(process.env.QUIZ_SPEED) || 1);
+function after(secs, fn) { autoTimers.push(setTimeout(fn, secs * 1000 * SPEED)); }
 function startDeadline() {
   const q = cur();
   if (!q || state.phase !== 'question' || state.deadline) return;
@@ -696,10 +698,10 @@ function startDeadline() {
   const voting = q.mode === 'bluff' && state.bluff?.stage === 'vote';
   const secs = voting ? q.voteTimer : (q.timer || 20);
   state.openedAt = Date.now();
-  state.deadline = state.openedAt + secs * 1000;
+  state.deadline = state.openedAt + secs * 1000 * SPEED;
   clearTimeout(deadlineTimer);
   // Bløff: skrivetiden ute -> avstemning; ellers -> fasit
-  deadlineTimer = setTimeout(() => { state.deadline = 0; q.mode === 'bluff' && !voting ? bluffVote() : reveal(); }, secs * 1000);
+  deadlineTimer = setTimeout(() => { state.deadline = 0; q.mode === 'bluff' && !voting ? bluffVote() : reveal(); }, secs * 1000 * SPEED);
   // Bilder avsløres gradvis mens tiden går
   if (['image', 'satellite', 'multi'].includes(q.media.kind) && q.steps.length > 1) {
     for (let k = 1; k < q.steps.length; k++) after(secs * k / q.steps.length, () => {
@@ -724,7 +726,7 @@ function autoBeginQuestion() {
 function autoAfterLoad() {
   if (!quiz.auto) return;
   if (state.phase === 'roundIntro') {
-    state.autoNextAt = Date.now() + quiz.auto.intro * 1000;
+    state.autoNextAt = Date.now() + quiz.auto.intro * 1000 * SPEED;
     after(quiz.auto.intro, startRound);
     broadcast();
   } else after(1.5, autoBeginQuestion);   // gi TV-en et øyeblikk til å laste låta
@@ -822,7 +824,7 @@ function reveal() {
   tvCmd({ type: 'reveal' });
   clearAuto();
   if (quiz.auto) {
-    state.autoNextAt = Date.now() + quiz.auto.reveal * 1000;
+    state.autoNextAt = Date.now() + quiz.auto.reveal * 1000 * SPEED;
     after(quiz.auto.reveal, () => loadQuestion(state.qIndex + 1));
   }
   broadcast();

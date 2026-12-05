@@ -783,6 +783,7 @@ function render() {
   if (q?.media?.audioOnly && phase !== 'reveal' && kind === 'youtube') $('ytCurtain').classList.remove('hidden');
   renderResults(q, mapResults);
   const noVisual = kind === 'none' || kind === 'spotify' || kind === 'audio' || (kind === 'multi' && !multiImg && !multiSat);
+  $('screen').dataset.phase = phase;
   $('stage').classList.toggle('compact', inQuestion && noVisual && !showAnswerGrid && !mapResults && q?.mode !== 'order' && !(q?.mode === 'bluff' && q.bluff?.stage === 'vote'));
 
   // Bygg innholdet i midlertidige strenger og bytt bare ut det som faktisk endres
@@ -874,7 +875,7 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
     head.innerHTML = `
       <div class="tv-round">${q.roundIcon ? q.roundIcon + ' ' : ''}${esc(q.round)}${q.variant && q.variant !== q.round ? ' · ' + esc(q.variant) : ''}</div>
       <div class="tv-qnum">Spørsmål ${S.qIndex + 1} av ${S.qCount}</div>
-      ${q.text ? `<div class="tv-qtext ${kind === 'none' && !q.choices ? ([...q.text].length <= 12 ? 'huge' : 'large') : ''}">${esc(q.text)}</div>` : ''}`;
+      ${q.text ? `<div class="tv-qtext ${kind === 'none' && !q.choices ? ([...q.text].length <= 12 ? 'huge' : 'large') : onlyEmoji(q.text) ? 'emoji' : ''}">${esc(q.text)}</div>` : ''}`;
 
     const visual = kind === 'image' || kind === 'youtube' || kind === 'satellite' || kind === 'multi';
     if (showAnswerGrid && !(phase === 'reveal' && visual)) {
@@ -904,7 +905,7 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
       foot.innerHTML = `<div class="answer">${q.mode === 'order' ? 'Riktig rekkefølge' : q.mode === 'bluff' ? '✅ ' + esc(ansMain) : esc(ansMain)}</div>
         ${ansNote.length ? `<div class="answer-note">${esc(ansNote.join(' '))}</div>` : ''}
         ${kind === 'spotify' && r && q.mode !== 'number' ? `<div class="muted" style="font-size:1.4vw">${esc(r.artist)} – ${esc(r.name)} (${esc(r.year)})</div>` : ''}
-        ${q.mode === 'order' ? orderChips(q) : (showAnswerGrid && visual) || q.mode === 'map' ? resultChips(q) : awardLine(q)}
+        ${q.mode === 'order' ? orderChips(q) : (showAnswerGrid && visual) || q.mode === 'map' ? resultChips(q) : showAnswerGrid ? '' : awardLine(q)}
         ${S.autoNextAt ? `<div class="auto-count">${S.qIndex + 1 < S.qCount ? 'Neste spørsmål' : 'Resultat'} om <span data-countdown></span> s</div>` : ''}`;
     } else if (q.mode === 'buzz') {
       const levels = kind === 'image' || kind === 'satellite';
@@ -956,6 +957,8 @@ function renderBoardEtc(q, phase, inQuestion) {
   if (bt) $('buzzWho').textContent = bt.name;
 }
 
+// Emoji-rebus: teksten er bare emojier og er hele spørsmålet – vises stort
+const onlyEmoji = (t) => /\p{Extended_Pictographic}/u.test(t) && /^[\p{Extended_Pictographic}\p{Emoji_Component}‍️\s]+$/u.test(t);
 function answerGrid(q) {
   const ans = q.answers || {};
   const ids = S.teams.map(t => t.id).filter(id => ans[id]);
@@ -967,11 +970,12 @@ function answerGrid(q) {
       <div class="dbar c${i} ${S.phase === 'reveal' && q.correct === i ? 'right' : ''} ${S.phase === 'reveal' && q.correct !== i ? 'dim' : ''}">
         <div class="dfill" style="height:${counts[i] / ids.length * 100}%"></div><b>${LETTERS[i]}</b><span>${counts[i]}</span></div>`).join('')}</div>`;
   }
-  return dist + `<div class="agrid">${ids.map(id => {
+  return dist + `<div class="agrid ${ids.length > 4 ? 'many' : ''}">${ids.map(id => {
     const a = ans[id];
     let cls = '';
     if (S.phase === 'reveal') cls = q.mode === 'number' ? ((q.winners || []).includes(id) ? 'right' : 'wrong') : (a.correct ? 'right' : 'wrong');
-    return `<div class="acard ${cls}"><div class="aname">${esc(teamName(id))}</div><div class="aval">${esc(fmtAnswer(q, a.value))}</div></div>`;
+    const pts = S.phase === 'reveal' && q.awarded?.[id] ? `<b class="apts">+${q.awarded[id]}</b>` : '';   // poengene står på kortet (ingen egen poenglinje under fasiten)
+    return `<div class="acard ${cls}">${pts}<div class="aname">${esc(teamName(id))}</div><div class="aval">${esc(fmtAnswer(q, a.value))}</div></div>`;
   }).join('')}</div>`;
 }
 // Bløff: alternativene (alle løgnene + sannheten). Ved fasit: hvem skrev hva, og hvem ble lurt.

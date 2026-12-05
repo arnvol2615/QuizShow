@@ -161,7 +161,8 @@ function render() {
   } else if (phase === 'roundIntro') {
     area.innerHTML = `<div class="round-card"><div class="muted">Runde ${q.roundNo} av ${q.roundCount}</div><h2>${esc(q.round)}</h2>
       ${q.roundInfo ? `<p class="muted">${esc(q.roundInfo)}</p>` : ''}</div>
-      ${team?.jokerRound == null ? `<button class="gold joker-btn" id="joker">🃏 Bruk joker – dobbel poeng denne runden</button>`
+      ${q.finale ? `<div class="big-note">🏆<br><small>Finale – dobbel poeng!</small></div>`
+        : team?.jokerRound == null ? `<button class="gold joker-btn" id="joker">🃏 Bruk joker – dobbel poeng denne runden${q.roundNo === q.roundCount - 1 && q.roundCount >= 3 && S.autopilot ? '<br><small>Siste sjanse – ikke i finalen</small>' : ''}</button>`
         : team.jokerRound === q.roundIndex ? `<div class="big-note">🃏<br><small>Joker aktiv!</small></div>` : `<p class="muted">Jokeren er brukt.</p>`}`;
     $('joker')?.addEventListener('click', () => {
       if (confirm('Bruke jokeren på denne runden? Den kan bare brukes én gang.')) socket.emit('joker', (r) => { if (r?.error) alert(r.error); });

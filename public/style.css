@@ -120,6 +120,9 @@ body.tv { height: 100vh; overflow: hidden; }
 .awards b { color: var(--gold); }
 .awards .chip-right { background: var(--accent); color: #062b13; } .awards .chip-right b { color: #062b13; }
 .awards .chip-wrong { opacity: .5; text-decoration: line-through; }
+.finale-call { margin-top: 3vw; font-size: 2.6vw; background: linear-gradient(90deg, #b8860b, var(--gold), #b8860b); color: #2b2100; padding: 1.2vw 2.4vw; border-radius: 16px; font-weight: 800; animation: pop .5s ease-out both; }
+.finale-call small { display: block; font-size: 1.4vw; font-weight: 600; opacity: .8; }
+.finale-tag { background: var(--gold); color: #2b2100; padding: .05em .5em; border-radius: 99px; margin-left: .3em; }
 .joker-call { margin-top: 3vw; font-size: 2vw; background: var(--panel); padding: 1vw 2vw; border-radius: 16px; }
 .joker-list { display: flex; gap: 1vw; margin-top: 1.5vw; font-size: 1.8vw; flex-wrap: wrap; justify-content: center; }
 .joker-list span { background: var(--gold); color: #2b2100; padding: .3em .8em; border-radius: 99px; font-weight: 700; }

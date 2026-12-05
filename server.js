@@ -325,10 +325,13 @@ function numberWinners(q) {
   return ids;
 }
 const isMeasured = (q) => q.mode === 'number' || q.mode === 'map';
+// Finale: siste runde i autopilot (med minst 3 runder) gir dobbel poeng – så alle har en sjanse helt til slutt
+const isFinale = (q) => !!(quiz.auto && q && quiz.rounds.length >= 3 && q.roundIndex === quiz.rounds.length - 1);
 function award(teamId, pts) {
   const t = state.teams[teamId]; const q = cur();
   if (!t || !q) return;
   if (pts > 0 && t.jokerRound === q.roundIndex) pts *= 2;   // joker dobler
+  if (pts > 0 && isFinale(q)) pts *= 2;                      // finalen dobler
   t.score += pts;
   state.awarded[teamId] = (state.awarded[teamId] || 0) + pts;
 }
@@ -433,7 +436,7 @@ function publicState(forTv) {
   if (q) {
     s.question = {
       roundIndex: q.roundIndex, round: q.round, roundInfo: q.roundInfo, firstInRound: q.firstInRound,
-      roundNo: q.roundIndex + 1, roundCount: quiz.rounds.length,
+      roundNo: q.roundIndex + 1, roundCount: quiz.rounds.length, finale: isFinale(q),
       text: q.text, mode: q.mode, choices: q.choices, steps: q.steps, points: q.points, unit: q.unit, timer: q.timer,
       mediaKind: q.media.kind,
       mapView: q.mode === 'map' ? q.mapView : null,
@@ -1065,6 +1068,7 @@ io.on('connection', (socket) => {
   socket.on('joker', (ack) => {
     const t = mine(); const q = cur();
     if (!t || !q || state.phase !== 'roundIntro' || t.jokerRound != null) return ack?.({ error: 'Joker kan bare brukes på rundens startskjerm' });
+    if (isFinale(q)) return ack?.({ error: 'Finalen gir allerede dobbel poeng – jokeren kan ikke brukes her' });
     t.jokerRound = q.roundIndex;
     ack?.({ ok: true });
     broadcast();

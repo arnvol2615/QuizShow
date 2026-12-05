@@ -660,7 +660,7 @@ function phaseSfx(s) {
   const key = s.phase + ':' + s.qIndex, prev = sfxPrev;
   sfxPrev = key;
   if (!prev || key === prev) return;                         // første tilstand etter lasting: ingen lyd
-  if (s.phase === 'roundIntro') sfx('round');                // overgang til ny runde
+  if (s.phase === 'roundIntro') sfx(s.question?.finale ? 'fanfare' : 'round');   // ny runde (finalen får fanfare)
   else if (s.phase === 'end') sfx('fanfare');                // sluttsummene avsløres
 }
 
@@ -858,7 +858,8 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
       <div class="tv-qnum">Runde ${q.roundNo} av ${q.roundCount}</div>
       <h1 class="tv-title">${q.roundIcon ? q.roundIcon + ' ' : ''}${esc(q.round)}</h1>
       ${q.roundInfo ? `<div class="tv-roundinfo">${esc(q.roundInfo)}</div>` : ''}
-      <div class="joker-call">🃏 Vil dere doble poengene i denne runden? Bruk jokeren på mobilen <b>nå</b>!</div>
+      ${q.finale ? `<div class="finale-call">🏆 FINALE – <b>dobbel poeng</b> på alle spørsmål!<small>Alt kan fortsatt skje</small></div>`
+        : `<div class="joker-call">🃏 ${q.roundNo === q.roundCount - 1 && q.roundCount >= 3 && S.autopilot ? '<b>Siste sjanse</b> for jokeren – den kan ikke brukes i finalen!' : 'Vil dere doble poengene i denne runden? Bruk jokeren på mobilen <b>nå</b>!'}</div>`}
       ${jokers.length ? `<div class="joker-list">${jokers.map(t => `<span>🃏 ${esc(t.name)}</span>`).join('')}</div>` : ''}
       ${S.autoNextAt ? `<div class="auto-count">Starter om <span data-countdown></span> s</div>` : ''}`;
   } else if (phase === 'end') {
@@ -873,7 +874,7 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
   } else {
     // ---------- Spørsmål ----------
     head.innerHTML = `
-      <div class="tv-round">${q.roundIcon ? q.roundIcon + ' ' : ''}${esc(q.round)}${q.variant && q.variant !== q.round ? ' · ' + esc(q.variant) : ''}</div>
+      <div class="tv-round">${q.roundIcon ? q.roundIcon + ' ' : ''}${esc(q.round)}${q.variant && q.variant !== q.round ? ' · ' + esc(q.variant) : ''}${q.finale ? ' <span class="finale-tag">🏆 FINALE ×2</span>' : ''}</div>
       <div class="tv-qnum">Spørsmål ${S.qIndex + 1} av ${S.qCount}</div>
       ${q.text ? `<div class="tv-qtext ${kind === 'none' && !q.choices ? ([...q.text].length <= 12 ? 'huge' : 'large') : onlyEmoji(q.text) ? 'emoji' : ''}">${esc(q.text)}</div>` : ''}`;
 

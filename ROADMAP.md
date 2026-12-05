@@ -35,7 +35,9 @@ Effekt og innsats er 1–5. Prioritet = effekt ÷ innsats. Status: ny · pågår
 | 0f | **Svarkortene på fasitskjermen**: større lagnavn og «+poeng» (i dag ~25 px på 1080p), bedre kontrast på feil svar, og la emojiene beholde størrelsen ved fasit | grensesnitt | 4 | 1 | 4.0 | ny | Kritiker runde 1: navn og poeng kan ikke leses fra sofaen; feile kort ser tomme ut; rebusen krymper akkurat i «aha»-øyeblikket |
 | 0g | **Vis endring på poengtavla** ved fasit (+poeng og ▲▼ plass) | spenning | 3 | 2 | 1.5 | ny | Kritiker runde 1: lista sorteres om uten at man ser hva som skjedde |
 | 0e | **Mobilen blir med på feil lag etter omstart av serveren**: den husker lag-ID fra forrige gang, og ID-en kan nå tilhøre et annet lag | feil | 3 | 1 | 3.0 | ny | Sett i runde 1: mobilen ble automatisk «Sisteplass FK». Løsning: serveren gir en økt-ID som mobilen lagrer sammen med lag-ID-en |
-| 1 | **Finalerunde med dobbel poeng** i autopilot (siste runde, tydelig annonsert på TV) | mekanikk | 5 | 1 | 5.0 | ny | Playtest: lederen etter spørsmål 1 vant i 2 av 3 spill. Gir sisteplassen en sjanse og en topp på slutten |
+| 1b | **Playtest med jevne lag** (`--even`) og mange spill, og mål margin før og etter finalen | verktøy | 3 | 1 | 3.0 | ny | Kritiker runde 2: med ferdighet 0.8–0.3 vinner det sterkeste laget nesten alltid, så tallene kan ikke vise om spenningen blir bedre |
+| 1c | **Innhenting i finalen**: lederen får ikke dobbel poeng, eller bonus for riktig svar når få lag svarer riktig | spenning | 4 | 2 | 2.0 | ny | Kritiker runde 2: dobbel poeng gjør ofte bare et stort forsprang større |
+| 1 | **Finalerunde med dobbel poeng** i autopilot (siste runde, tydelig annonsert på TV) | mekanikk | 5 | 1 | 5.0 | ferdig (runde 2) | Playtest: lederen etter spørsmål 1 vant i 2 av 3 spill. Gir sisteplassen en sjanse og en topp på slutten |
 | 2 | **👍/👎 etter hver runde** på mobilen, lagret i `feedback.json` og oppsummert på sluttskjermen | måling | 4 | 2 | 2.0 | ny | Ekte spillere er det eneste gode målet på «gøy». Gir loopen data fra quizkveldene |
 | 3 | **Bland inn andre svartyper** i flervalgsrunder i autopilot (tall, skriv, sorter, kart der kategorien har det) | variasjon | 4 | 2 | 2.0 | ny | Playtest: 12–15 flervalg på rad i alle tre spill (23 av 25 i ett av dem) |
 | 4 | **Kveldens kåringer** på sluttskjermen: raskeste lag, nærmeste gjetning, beste bløffer, flest riktige på rad | moro | 4 | 2 | 2.0 | ny | Alle lag får noe å glede seg over, ikke bare vinneren |
@@ -61,6 +63,7 @@ Effekt og innsats er 1–5. Prioritet = effekt ÷ innsats. Status: ny · pågår
 |---|---|---|---|
 | 2026-12-05 | 0 | Satte opp loopen: `tools/playtest.js`, `tools/rubric.md`, denne fila, `QUIZ_SPEED` i serveren | Grunnlinje: se under |
 | 2026-12-05 | 1 | Fasitskjermen overlapper ikke lenger (søylene krymper, kompakte kort ved 5+ lag, poeng på kortene i stedet for egen linje); emoji-rebus 6vw | **Beholdt.** Tester 75/75. Playtest uendret (ingen feil, 49–53 % svartid). Kritiker: lesbart 3→4, robust 2→4, forstått 3→3, latter 3→3. Funnet underveis: 0e, 0f, 0g |
+| 2026-12-05 | 2 | Finale: siste runde i autopilot (≥ 3 runder) gir dobbel poeng, med banner, fanfare og «FINALE ×2». Jokeren kan ikke brukes i finalen («siste sjanse» runden før). Ny servertest | **Beholdt.** Tester 76/76. Playtest 6 spill: avgjort på siste spørsmål i 2 av 6 (før 0 av 6), men fortsatt etter spørsmål 1 i 3 av 6. Bløff avgjort ved 8/10 (før 4/10). Kritiker: spenning 2→3 med forbehold, de andre uendret. Nye punkter: 1b, 1c |
 
 ### Grunnlinje (runde 0)
 

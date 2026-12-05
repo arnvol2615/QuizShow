@@ -323,3 +323,37 @@ test('vanlig oppstart med spørsmålsbanken: tre spillvarianter og kategorier', 
     assert.ok(st.categories.length >= 10, `bare ${st.categories.length} kategorier`);
   } finally { s.kill(); }
 });
+
+test('autopilot: siste runde er finale med dobbel poeng, og jokeren kan ikke brukes der', { timeout: 30000 }, async () => {
+  const quizFile = path.join(DATA, 'finale.json');
+  const r = (n) => ({ name: 'Runde ' + n, questions: [{ text: 'Spm ' + n, choices: ['Ja', 'Nei'], correct: 0 }] });
+  fs.writeFileSync(quizFile, JSON.stringify({ title: 'Finale', autopilot: { intro: 2, reveal: 1, timer: 20 }, rounds: [r(1), r(2), r(3)] }));
+  const p2 = await freePort();
+  const s = startServer(p2, { QUIZ_SPEED: '0.25' }, [quizFile]);
+  try {
+    await s.ready;
+    const u = `http://127.0.0.1:${p2}`;
+    const pl = io(u, { query: { role: 'player' }, transports: ['websocket'], forceNew: true, reconnection: false });
+    sockets.push(pl);
+    let st = null;
+    pl.on('state', (x) => { st = x; });
+    await new Promise((res) => pl.once('connect', res));
+    await call(pl, 'join', { name: 'Finalistene' });
+    pl.emit('autoStart');
+    const gains = [];
+    for (let round = 0; round < 3; round++) {
+      // Rundeintro: jokeren avvises bare i finalen
+      while (!(st?.phase === 'roundIntro' && st.question?.roundIndex === round)) await pause(20);
+      assert.equal(st.question.finale, round === 2);
+      if (round === 2) assert.match((await call(pl, 'joker')).error, /Finalen/);
+      while (!(st?.phase === 'question' && st.deadline)) await pause(20);
+      const before = team(st, 'Finalistene').score;
+      assert.deepEqual(await call(pl, 'answer', 0), { ok: true });
+      while (st?.phase !== 'reveal') await pause(20);
+      gains.push(team(st, 'Finalistene').score - before);
+    }
+    assert.ok(gains[0] > 50 && gains[1] > 50, `vanlige runder: ${gains}`);
+    assert.ok(gains[2] > 1.7 * Math.max(gains[0], gains[1]), `finalen skal gi dobbelt: ${gains}`);
+    pl.close();
+  } finally { s.kill(); }
+});

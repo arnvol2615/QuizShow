@@ -103,3 +103,23 @@ test('makeRounds: ukjente kategorier og rare tall krasjer ikke', async () => {
   const r2 = await bank.makeRounds({ cats: [cats.find(offline).id], perRound: -5 }, { auto: false, spotifyOk: false });
   assert.ok(r2.rounds[0].questions.length >= 1);
 });
+
+test('«Hvem er dette?» og «Hvem er artisten?»: alle alternativene har samme kjønn som fasiten', async () => {
+  const kjonn = {};
+  for (const c of bank.loadBank()) for (const t of Object.values(c.tables || {})) for (const r of t) {
+    if (r.kjonn && r.name) kjonn[r.name] = r.kjonn;
+    if (r.kjonn && r.artist) kjonn[r.artist] = r.kjonn;
+  }
+  let n = 0;
+  for (let i = 0; i < 5; i++) {
+    const r = await bank.makeRounds({ cats: ['ansikter', 'musikkvideo'], perRound: 15 }, { auto: true, spotifyOk: false });
+    for (const q of r.rounds.flatMap(x => x.questions)) {
+      if (!q.choices || !/^Hvem er (dette|artisten)\?/.test(q.text)) continue;
+      const g = kjonn[q.choices[q.correct]];
+      if (!g) continue;
+      n++;
+      assert.deepEqual(q.choices.map(c => kjonn[c]), q.choices.map(() => g), `blandet kjønn: ${q.choices.join(' / ')}`);
+    }
+  }
+  assert.ok(n >= 10, `for få spørsmål å sjekke (${n})`);
+});

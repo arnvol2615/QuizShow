@@ -93,7 +93,9 @@ async function makeSource(cat, v, ctx) {
             const y = Number(r[v.answer]), now = new Date().getFullYear();
             wrong = shuffle([-12, -9, -7, -5, -4, -3, -2, 2, 3, 4, 5, 7, 9, 12].map(o => y + o).filter(x => x <= now)).slice(0, 3).map(String);
           } else {
-            const others = rows.filter(x => normKey(ansOf(x)) !== normKey(ans));
+            let others = rows.filter(x => normKey(ansOf(x)) !== normKey(ans));
+            // «same»: feltene som MÅ være like (f.eks. kjønn på «Hvem er dette?») – faller tilbake til alle om det er for få
+            if (v.same) { const pool = others.filter(x => v.same.every(f => x[f] === r[f])); if (pool.length >= 3) others = pool; }
             // Lure alternativer: først rader i samme gruppe (f.eks. flagg som ligner), så neste gruppe (f.eks. region)
             const groups = v.groups || (v.group ? [v.group] : []);
             const same = groups.flatMap(g => r[g] != null ? shuffle(others.filter(x => x[g] === r[g])) : []);

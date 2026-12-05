@@ -11,1715 +11,2205 @@
     "id": "dQw4w9WgXcQ",
     "start": 25,
     "title": "Never Gonna Give You Up",
-    "artist": "Rick Astley"
+    "artist": "Rick Astley",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "9bZkp7q19f0",
     "id": "9bZkp7q19f0",
     "start": 20,
     "title": "Gangnam Style",
-    "artist": "PSY"
+    "artist": "PSY",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "djV11Xbc914",
     "id": "djV11Xbc914",
     "start": 60,
     "title": "Take On Me",
-    "artist": "a-ha"
+    "artist": "a-ha",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "kJQP7kiw5Fk",
     "id": "kJQP7kiw5Fk",
     "start": 30,
     "title": "Despacito",
-    "artist": "Luis Fonsi"
+    "artist": "Luis Fonsi",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "JGwWNGJdvx8",
     "id": "JGwWNGJdvx8",
     "start": 30,
     "title": "Shape of You",
-    "artist": "Ed Sheeran"
+    "artist": "Ed Sheeran",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "fJ9rUzIMcZQ",
     "id": "fJ9rUzIMcZQ",
     "start": 60,
     "title": "Bohemian Rhapsody",
-    "artist": "Queen"
+    "artist": "Queen",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "OPf0YbXqDm0",
     "id": "OPf0YbXqDm0",
     "start": 40,
     "title": "Uptown Funk",
-    "artist": "Mark Ronson"
+    "artist": "Mark Ronson",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "RgKAFK5djSk",
     "id": "RgKAFK5djSk",
     "start": 30,
     "title": "See You Again",
-    "artist": "Wiz Khalifa"
+    "artist": "Wiz Khalifa",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "YQHsXMglC9A",
     "id": "YQHsXMglC9A",
     "start": 60,
     "title": "Hello",
-    "artist": "Adele"
+    "artist": "Adele",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "60ItHLz5WEA",
     "id": "60ItHLz5WEA",
     "start": 30,
     "title": "Faded",
-    "artist": "Alan Walker"
+    "artist": "Alan Walker",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "pRpeEdMmmQ0",
     "id": "pRpeEdMmmQ0",
     "start": 30,
     "title": "Waka Waka",
-    "artist": "Shakira"
+    "artist": "Shakira",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "nfWlot6h_JM",
     "id": "nfWlot6h_JM",
     "start": 30,
     "title": "Shake It Off",
-    "artist": "Taylor Swift"
+    "artist": "Taylor Swift",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "09R8_2nJtjg",
     "id": "09R8_2nJtjg",
     "start": 40,
     "title": "Sugar",
-    "artist": "Maroon 5"
+    "artist": "Maroon 5",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "KQ6zr6kCPj8",
     "id": "KQ6zr6kCPj8",
     "start": 40,
     "title": "Party Rock Anthem",
-    "artist": "LMFAO"
+    "artist": "LMFAO",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "CevxZvSJLk8",
     "id": "CevxZvSJLk8",
     "start": 30,
     "title": "Roar",
-    "artist": "Katy Perry"
+    "artist": "Katy Perry",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "hT_nvWreIhg",
     "id": "hT_nvWreIhg",
     "start": 30,
     "title": "Counting Stars",
-    "artist": "OneRepublic"
+    "artist": "OneRepublic",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "lp-EO5I60KA",
     "id": "lp-EO5I60KA",
     "start": 30,
     "title": "Thinking Out Loud",
-    "artist": "Ed Sheeran"
+    "artist": "Ed Sheeran",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "YykjpeuMNEk",
     "id": "YykjpeuMNEk",
     "start": 30,
     "title": "Hymn for the Weekend",
-    "artist": "Coldplay"
+    "artist": "Coldplay",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "1G4isv_Fylg",
     "id": "1G4isv_Fylg",
     "start": 40,
     "title": "Paradise",
-    "artist": "Coldplay"
+    "artist": "Coldplay",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "kXYiU_JCYtU",
     "id": "kXYiU_JCYtU",
     "start": 30,
     "title": "Numb",
-    "artist": "Linkin Park"
+    "artist": "Linkin Park",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "hTWKbfoikeg",
     "id": "hTWKbfoikeg",
     "start": 30,
     "title": "Smells Like Teen Spirit",
-    "artist": "Nirvana"
+    "artist": "Nirvana",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "Zi_XLOBDo_Y",
     "id": "Zi_XLOBDo_Y",
     "start": 40,
     "title": "Billie Jean",
-    "artist": "Michael Jackson"
+    "artist": "Michael Jackson",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "sOnqjkJTMaA",
     "id": "sOnqjkJTMaA",
     "start": 120,
     "title": "Thriller",
-    "artist": "Michael Jackson"
+    "artist": "Michael Jackson",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "1w7OgIMMRc4",
     "id": "1w7OgIMMRc4",
     "start": 30,
     "title": "Sweet Child O' Mine",
-    "artist": "Guns N' Roses"
+    "artist": "Guns N' Roses",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "btPJPFnesV4",
     "id": "btPJPFnesV4",
     "start": 30,
     "title": "Eye of the Tiger",
-    "artist": "Survivor"
+    "artist": "Survivor",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "3JWTaaS7LdU",
     "id": "3JWTaaS7LdU",
     "start": 60,
     "title": "I Will Always Love You",
-    "artist": "Whitney Houston"
+    "artist": "Whitney Houston",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "xFrGuyw1V8s",
     "id": "xFrGuyw1V8s",
     "start": 20,
     "title": "Dancing Queen",
-    "artist": "ABBA"
+    "artist": "ABBA",
+    "kjonn": "x",
+    "type": "gruppe"
    },
    {
     "key": "QJO3ROT-A4E",
     "id": "QJO3ROT-A4E",
     "start": 30,
     "title": "What Makes You Beautiful",
-    "artist": "One Direction"
+    "artist": "One Direction",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "2vjPBrBU-TM",
     "id": "2vjPBrBU-TM",
     "start": 40,
     "title": "Chandelier",
-    "artist": "Sia"
+    "artist": "Sia",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "uelHwf8o7_U",
     "id": "uelHwf8o7_U",
     "start": 40,
     "title": "Love The Way You Lie",
-    "artist": "Eminem"
+    "artist": "Eminem",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "fWNaR-rxAic",
     "id": "fWNaR-rxAic",
     "start": 30,
     "title": "Call Me Maybe",
-    "artist": "Carly Rae Jepsen"
+    "artist": "Carly Rae Jepsen",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "ru0K8uYEZWw",
     "id": "ru0K8uYEZWw",
     "start": 40,
     "title": "Can't Stop the Feeling!",
-    "artist": "Justin Timberlake"
+    "artist": "Justin Timberlake",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "rYEDA3JcQqw",
     "id": "rYEDA3JcQqw",
     "start": 30,
     "title": "Rolling in the Deep",
-    "artist": "Adele"
+    "artist": "Adele",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "hLQl3WQQoQ0",
     "id": "hLQl3WQQoQ0",
     "start": 40,
     "title": "Someone Like You",
-    "artist": "Adele"
+    "artist": "Adele",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "4NRXx6U8ABQ",
     "id": "4NRXx6U8ABQ",
     "start": 30,
     "title": "Blinding Lights",
-    "artist": "The Weeknd"
+    "artist": "The Weeknd",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "TUVcZfQe-Kw",
     "id": "TUVcZfQe-Kw",
     "start": 30,
     "title": "Levitating",
-    "artist": "Dua Lipa"
+    "artist": "Dua Lipa",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "oygrmJFKYZY",
     "id": "oygrmJFKYZY",
     "start": 30,
     "title": "Don't Start Now",
-    "artist": "Dua Lipa"
+    "artist": "Dua Lipa",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "DyDfgMOUjCI",
     "id": "DyDfgMOUjCI",
     "start": 30,
     "title": "bad guy",
-    "artist": "Billie Eilish"
+    "artist": "Billie Eilish",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "lWA2pjMjpBs",
     "id": "lWA2pjMjpBs",
     "start": 40,
     "title": "Diamonds",
-    "artist": "Rihanna"
+    "artist": "Rihanna",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "bx1Bh8ZvH84",
     "id": "bx1Bh8ZvH84",
     "start": 30,
     "title": "Wonderwall",
-    "artist": "Oasis"
+    "artist": "Oasis",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "CvBfHwUxHIk",
     "id": "CvBfHwUxHIk",
     "start": 30,
     "title": "Umbrella",
-    "artist": "Rihanna"
+    "artist": "Rihanna",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "YR5ApYxkU-U",
     "id": "YR5ApYxkU-U",
     "start": 60,
     "title": "Another Brick in the Wall",
-    "artist": "Pink Floyd"
+    "artist": "Pink Floyd",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "L_jWHffIx5E",
     "id": "L_jWHffIx5E",
     "start": 30,
     "title": "All Star",
-    "artist": "Smash Mouth"
+    "artist": "Smash Mouth",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "ZbZSe6N_BXs",
     "id": "ZbZSe6N_BXs",
     "start": 40,
     "title": "Happy",
-    "artist": "Pharrell Williams"
+    "artist": "Pharrell Williams",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "fKopy74weus",
     "id": "fKopy74weus",
     "start": 30,
     "title": "Thunder",
-    "artist": "Imagine Dragons"
+    "artist": "Imagine Dragons",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "ktvTqknDobU",
     "id": "ktvTqknDobU",
     "start": 40,
     "title": "Radioactive",
-    "artist": "Imagine Dragons"
+    "artist": "Imagine Dragons",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "gGdGFtwCNBE",
     "id": "gGdGFtwCNBE",
     "start": 30,
     "title": "Mr. Brightside",
-    "artist": "The Killers"
+    "artist": "The Killers",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "pAgnJDJN4VA",
     "id": "pAgnJDJN4VA",
     "start": 30,
     "title": "Back in Black",
-    "artist": "AC/DC"
+    "artist": "AC/DC",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "gJLIiF15wjQ",
     "id": "gJLIiF15wjQ",
     "start": 30,
     "title": "Wannabe",
-    "artist": "Spice Girls"
+    "artist": "Spice Girls",
+    "kjonn": "k",
+    "type": "gruppe"
    },
    {
     "key": "ZyhrYis509A",
     "id": "ZyhrYis509A",
     "start": 40,
     "title": "Barbie Girl",
-    "artist": "Aqua"
+    "artist": "Aqua",
+    "kjonn": "x",
+    "type": "gruppe"
    },
    {
     "key": "C-u5WLJ9Yk4",
     "id": "C-u5WLJ9Yk4",
     "start": 30,
     "title": "Baby One More Time",
-    "artist": "Britney Spears"
+    "artist": "Britney Spears",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "oRdxUFDoQe0",
     "id": "oRdxUFDoQe0",
     "start": 60,
     "title": "Beat It",
-    "artist": "Michael Jackson"
+    "artist": "Michael Jackson",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "h_D3VFfhvs4",
     "id": "h_D3VFfhvs4",
     "start": 90,
     "title": "Smooth Criminal",
-    "artist": "Michael Jackson"
+    "artist": "Michael Jackson",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "F2AitTPI5U0",
     "id": "F2AitTPI5U0",
     "start": 60,
     "title": "Black or White",
-    "artist": "Michael Jackson"
+    "artist": "Michael Jackson",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "79fzeNUqQbQ",
     "id": "79fzeNUqQbQ",
     "start": 60,
     "title": "Like a Prayer",
-    "artist": "Madonna"
+    "artist": "Madonna",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "GuJQSAiODqI",
     "id": "GuJQSAiODqI",
     "start": 60,
     "title": "Vogue",
-    "artist": "Madonna"
+    "artist": "Madonna",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "f4Mc-NYPHaQ",
     "id": "f4Mc-NYPHaQ",
     "start": 40,
     "title": "I Want to Break Free",
-    "artist": "Queen"
+    "artist": "Queen",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "wTP2RUD_cL0",
     "id": "wTP2RUD_cL0",
     "start": 120,
     "title": "Money for Nothing",
-    "artist": "Dire Straits"
+    "artist": "Dire Straits",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "OJWJE0x7T4Q",
     "id": "OJWJE0x7T4Q",
     "start": 30,
     "title": "Sledgehammer",
-    "artist": "Peter Gabriel"
+    "artist": "Peter Gabriel",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "oJL-lCzEXgI",
     "id": "oJL-lCzEXgI",
     "start": 40,
     "title": "Hungry Like the Wolf",
-    "artist": "Duran Duran"
+    "artist": "Duran Duran",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "PIb6AZdTr-A",
     "id": "PIb6AZdTr-A",
     "start": 30,
     "title": "Girls Just Want to Have Fun",
-    "artist": "Cyndi Lauper"
+    "artist": "Cyndi Lauper",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "FTQbiNvZqaY",
     "id": "FTQbiNvZqaY",
     "start": 40,
     "title": "Africa",
-    "artist": "Toto"
+    "artist": "Toto",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "lcOxhH8N3Bo",
     "id": "lcOxhH8N3Bo",
     "start": 60,
     "title": "Total Eclipse of the Heart",
-    "artist": "Bonnie Tyler"
+    "artist": "Bonnie Tyler",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "9jK-NcRmVcw",
     "id": "9jK-NcRmVcw",
     "start": 40,
     "title": "The Final Countdown",
-    "artist": "Europe"
+    "artist": "Europe",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "lDK9QqIzhwk",
     "id": "lDK9QqIzhwk",
     "start": 40,
     "title": "Livin' on a Prayer",
-    "artist": "Bon Jovi"
+    "artist": "Bon Jovi",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "8SbUC-UaAxE",
     "id": "8SbUC-UaAxE",
     "start": 120,
     "title": "November Rain",
-    "artist": "Guns N' Roses"
+    "artist": "Guns N' Roses",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "CD-E-LDc384",
     "id": "CD-E-LDc384",
     "start": 40,
     "title": "Enter Sandman",
-    "artist": "Metallica"
+    "artist": "Metallica",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "xwtdhWltSIg",
     "id": "xwtdhWltSIg",
     "start": 40,
     "title": "Losing My Religion",
-    "artist": "R.E.M."
+    "artist": "R.E.M.",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "0-EF60neguk",
     "id": "0-EF60neguk",
     "start": 40,
     "title": "Nothing Compares 2 U",
-    "artist": "Sinéad O'Connor"
+    "artist": "Sinéad O'Connor",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "4fndeDfaWCg",
     "id": "4fndeDfaWCg",
     "start": 40,
     "title": "I Want It That Way",
-    "artist": "Backstreet Boys"
+    "artist": "Backstreet Boys",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "6M6samPEMpM",
     "id": "6M6samPEMpM",
     "start": 60,
     "title": "Everybody (Backstreet's Back)",
-    "artist": "Backstreet Boys"
+    "artist": "Backstreet Boys",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "LOZuxwVk7TU",
     "id": "LOZuxwVk7TU",
     "start": 40,
     "title": "Toxic",
-    "artist": "Britney Spears"
+    "artist": "Britney Spears",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "YVkUvmDQ3HY",
     "id": "YVkUvmDQ3HY",
     "start": 40,
     "title": "Without Me",
-    "artist": "Eminem"
+    "artist": "Eminem",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "eJO5HU_7_1w",
     "id": "eJO5HU_7_1w",
     "start": 40,
     "title": "The Real Slim Shady",
-    "artist": "Eminem"
+    "artist": "Eminem",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "PWgvGjAhvIw",
     "id": "PWgvGjAhvIw",
     "start": 60,
     "title": "Hey Ya!",
-    "artist": "OutKast"
+    "artist": "OutKast",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "4m1EFMoRFvY",
     "id": "4m1EFMoRFvY",
     "start": 30,
     "title": "Single Ladies",
-    "artist": "Beyoncé"
+    "artist": "Beyoncé",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "qrO4YZeyl0I",
     "id": "qrO4YZeyl0I",
     "start": 60,
     "title": "Bad Romance",
-    "artist": "Lady Gaga"
+    "artist": "Lady Gaga",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "8UVNT4wvIGY",
     "id": "8UVNT4wvIGY",
     "start": 40,
     "title": "Somebody That I Used to Know",
-    "artist": "Gotye"
+    "artist": "Gotye",
+    "kjonn": "x",
+    "type": "solo"
    },
    {
     "key": "jofNR_WkoCE",
     "id": "jofNR_WkoCE",
     "start": 40,
     "title": "The Fox",
-    "artist": "Ylvis"
+    "artist": "Ylvis",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "wCDIYvFmgW8",
     "id": "wCDIYvFmgW8",
     "start": 60,
     "title": "Weapon of Choice",
-    "artist": "Fatboy Slim"
+    "artist": "Fatboy Slim",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "Sj_9CiNkkn4",
     "id": "Sj_9CiNkkn4",
     "start": 20,
     "title": "Waterloo",
-    "artist": "ABBA"
+    "artist": "ABBA",
+    "kjonn": "x",
+    "type": "gruppe"
    },
    {
     "key": "I_izvAbhExY",
     "id": "I_izvAbhExY",
     "start": 30,
     "title": "Stayin' Alive",
-    "artist": "Bee Gees"
+    "artist": "Bee Gees",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "-1pMMIe4hb4",
     "id": "-1pMMIe4hb4",
     "start": 40,
     "title": "Wuthering Heights",
-    "artist": "Kate Bush"
+    "artist": "Kate Bush",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "mOYZaiDZ7BM",
     "id": "mOYZaiDZ7BM",
     "start": 30,
     "title": "Cotton Eye Joe",
-    "artist": "Rednex"
+    "artist": "Rednex",
+    "kjonn": "x",
+    "type": "gruppe"
    },
    {
     "key": "arZZw8NyPq8",
     "id": "arZZw8NyPq8",
     "start": 40,
     "title": "The Ketchup Song",
-    "artist": "Las Ketchup"
+    "artist": "Las Ketchup",
+    "kjonn": "k",
+    "type": "gruppe"
    },
    {
     "key": "zWaymcVmJ-A",
     "id": "zWaymcVmJ-A",
     "start": 30,
     "title": "Macarena",
-    "artist": "Los del Río"
+    "artist": "Los del Río",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "68ugkg9RePc",
     "id": "68ugkg9RePc",
     "start": 30,
     "title": "Blue (Da Ba Dee)",
-    "artist": "Eiffel 65"
+    "artist": "Eiffel 65",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "6Zbi0XmGtMw",
     "id": "6Zbi0XmGtMw",
     "start": 30,
     "title": "We Like to Party",
-    "artist": "Vengaboys"
+    "artist": "Vengaboys",
+    "kjonn": "x",
+    "type": "gruppe"
    },
    {
     "key": "HEXWRTEbj1I",
     "id": "HEXWRTEbj1I",
     "start": 40,
     "title": "What Is Love",
-    "artist": "Haddaway"
+    "artist": "Haddaway",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "WXwgZL4zx9o",
     "id": "WXwgZL4zx9o",
     "start": 30,
     "title": "Fairytale",
-    "artist": "Alexander Rybak"
+    "artist": "Alexander Rybak",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "b1kbLwvqugk",
     "id": "b1kbLwvqugk",
     "start": 40,
     "title": "Anti-Hero",
-    "artist": "Taylor Swift"
+    "artist": "Taylor Swift",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "e-ORhEE9VVg",
     "id": "e-ORhEE9VVg",
     "start": 40,
     "title": "Blank Space",
-    "artist": "Taylor Swift"
+    "artist": "Taylor Swift",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "H5v3kku4y6Q",
     "id": "H5v3kku4y6Q",
     "start": 30,
     "title": "As It Was",
-    "artist": "Harry Styles"
+    "artist": "Harry Styles",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "G7KNmW9a75Y",
     "id": "G7KNmW9a75Y",
     "start": 30,
     "title": "Flowers",
-    "artist": "Miley Cyrus"
+    "artist": "Miley Cyrus",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "My2FRPA3Gf8",
     "id": "My2FRPA3Gf8",
     "start": 60,
     "title": "Wrecking Ball",
-    "artist": "Miley Cyrus"
+    "artist": "Miley Cyrus",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "ZmDBbnmKpqQ",
     "id": "ZmDBbnmKpqQ",
     "start": 60,
     "title": "drivers license",
-    "artist": "Olivia Rodrigo"
+    "artist": "Olivia Rodrigo",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "gNi_6U5Pm_o",
     "id": "gNi_6U5Pm_o",
     "start": 30,
     "title": "good 4 u",
-    "artist": "Olivia Rodrigo"
+    "artist": "Olivia Rodrigo",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "w2Ov5jzm3j8",
     "id": "w2Ov5jzm3j8",
     "start": 60,
     "title": "Old Town Road",
-    "artist": "Lil Nas X"
+    "artist": "Lil Nas X",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "pok8H_KF1FA",
     "id": "pok8H_KF1FA",
     "start": 40,
     "title": "Say So",
-    "artist": "Doja Cat"
+    "artist": "Doja Cat",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "UqyT8IEBkvY",
     "id": "UqyT8IEBkvY",
     "start": 30,
     "title": "24K Magic",
-    "artist": "Bruno Mars"
+    "artist": "Bruno Mars",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "adLGHcj_fmA",
     "id": "adLGHcj_fmA",
     "start": 40,
     "title": "Leave the Door Open",
-    "artist": "Silk Sonic"
+    "artist": "Silk Sonic",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "orJSJGHjBLI",
     "id": "orJSJGHjBLI",
     "start": 30,
     "title": "Bad Habits",
-    "artist": "Ed Sheeran"
+    "artist": "Ed Sheeran",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "eVli-tstM5E",
     "id": "eVli-tstM5E",
     "start": 30,
     "title": "Espresso",
-    "artist": "Sabrina Carpenter"
+    "artist": "Sabrina Carpenter",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "ekr2nIex040",
     "id": "ekr2nIex040",
     "start": 30,
     "title": "APT.",
-    "artist": "ROSÉ & Bruno Mars"
+    "artist": "ROSÉ & Bruno Mars",
+    "kjonn": "x",
+    "type": "gruppe"
    },
    {
     "key": "kPa7bsKwL-c",
     "id": "kPa7bsKwL-c",
     "start": 40,
     "title": "Die With A Smile",
-    "artist": "Lady Gaga & Bruno Mars"
+    "artist": "Lady Gaga & Bruno Mars",
+    "kjonn": "x",
+    "type": "gruppe"
    },
    {
     "key": "H58vbez_m4E",
     "id": "H58vbez_m4E",
     "start": 60,
     "title": "Not Like Us",
-    "artist": "Kendrick Lamar"
+    "artist": "Kendrick Lamar",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "Oa_RSwwpPaA",
     "id": "Oa_RSwwpPaA",
     "start": 40,
     "title": "Beautiful Things",
-    "artist": "Benson Boone"
+    "artist": "Benson Boone",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "9gWIIIr2Asw",
     "id": "9gWIIIr2Asw",
     "start": 40,
     "title": "Lose Control",
-    "artist": "Teddy Swims"
+    "artist": "Teddy Swims",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "IXXxciRUMzE",
     "id": "IXXxciRUMzE",
     "start": 30,
     "title": "About Damn Time",
-    "artist": "Lizzo"
+    "artist": "Lizzo",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "mRD0-GxqHVo",
     "id": "mRD0-GxqHVo",
     "start": 40,
     "title": "Heat Waves",
-    "artist": "Glass Animals"
+    "artist": "Glass Animals",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "q0hyYWKXF0Q",
     "id": "q0hyYWKXF0Q",
     "start": 30,
     "title": "Dance Monkey",
-    "artist": "Tones and I"
+    "artist": "Tones and I",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "zABLecsR5UE",
     "id": "zABLecsR5UE",
     "start": 40,
     "title": "Someone You Loved",
-    "artist": "Lewis Capaldi"
+    "artist": "Lewis Capaldi",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "IcrbM1l_BoI",
     "id": "IcrbM1l_BoI",
     "start": 60,
     "title": "Wake Me Up",
-    "artist": "Avicii"
+    "artist": "Avicii",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "gdZLi9oWNZg",
     "id": "gdZLi9oWNZg",
     "start": 30,
     "title": "Dynamite",
-    "artist": "BTS"
+    "artist": "BTS",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "CS9OO0S5w2k",
     "id": "CS9OO0S5w2k",
     "start": 30,
     "title": "Y.M.C.A.",
-    "artist": "Village People"
+    "artist": "Village People",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "rAn-AWXtHv0",
     "id": "rAn-AWXtHv0",
     "start": 30,
     "title": "Imagine",
-    "artist": "John Lennon"
+    "artist": "John Lennon",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "iXQUu5Dti4g",
     "id": "iXQUu5Dti4g",
     "start": 30,
     "title": "Stairway to Heaven",
-    "artist": "Led Zeppelin"
+    "artist": "Led Zeppelin",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "wNECV2h-y58",
     "id": "wNECV2h-y58",
     "start": 30,
     "title": "1944",
-    "artist": "Jamala"
+    "artist": "Jamala",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "bESGLojNYSo",
     "id": "bESGLojNYSo",
     "start": 30,
     "title": "Poker Face",
-    "artist": "Lady Gaga"
+    "artist": "Lady Gaga",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "d2smz_1L2_0",
     "id": "d2smz_1L2_0",
     "start": 30,
     "title": "Paparazzi",
-    "artist": "Lady Gaga"
+    "artist": "Lady Gaga",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "niqrrmev4mA",
     "id": "niqrrmev4mA",
     "start": 30,
     "title": "Alejandro",
-    "artist": "Lady Gaga"
+    "artist": "Lady Gaga",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "93ugDwiBVzA",
     "id": "93ugDwiBVzA",
     "start": 30,
     "title": "Satellite",
-    "artist": "Lena Meyer-Landrut"
+    "artist": "Lena Meyer-Landrut",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "T-sxSd1uwoU",
     "id": "T-sxSd1uwoU",
     "start": 30,
     "title": "I Wanna Go",
-    "artist": "Britney Spears"
+    "artist": "Britney Spears",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "EVBsypHzF3U",
     "id": "EVBsypHzF3U",
     "start": 30,
     "title": "Telephone",
-    "artist": "Lady Gaga"
+    "artist": "Lady Gaga",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "wagn8Wrmzuc",
     "id": "wagn8Wrmzuc",
     "start": 30,
     "title": "Judas",
-    "artist": "Lady Gaga"
+    "artist": "Lady Gaga",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "-Edv8Onsrgg",
     "id": "-Edv8Onsrgg",
     "start": 30,
     "title": "Hold It Against Me",
-    "artist": "Britney Spears"
+    "artist": "Britney Spears",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "XAi3VTSdTxU",
     "id": "XAi3VTSdTxU",
     "start": 30,
     "title": "Earth Song",
-    "artist": "Michael Jackson"
+    "artist": "Michael Jackson",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "kAVlvCiySms",
     "id": "kAVlvCiySms",
     "start": 30,
     "title": "Till the World Ends",
-    "artist": "Britney Spears"
+    "artist": "Britney Spears",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "t99KH0TR-J4",
     "id": "t99KH0TR-J4",
     "start": 30,
     "title": "The Show Must Go On",
-    "artist": "Queen"
+    "artist": "Queen",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "-6Xl9tBWt54",
     "id": "-6Xl9tBWt54",
     "start": 30,
     "title": "Hard Rock Hallelujah",
-    "artist": "Lordi"
+    "artist": "Lordi",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "0FUo6EWDB2E",
     "id": "0FUo6EWDB2E",
     "start": 30,
     "title": "Rise Like a Phoenix",
-    "artist": "Conchita Wurst"
+    "artist": "Conchita Wurst",
+    "kjonn": "x",
+    "type": "solo"
    },
    {
     "key": "atLK2RIZzWk",
     "id": "atLK2RIZzWk",
     "start": 30,
     "title": "Let It Be",
-    "artist": "The Beatles"
+    "artist": "The Beatles",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "10LSq_J5ol4",
     "id": "10LSq_J5ol4",
     "start": 30,
     "title": "Strawberry Fields Forever",
-    "artist": "The Beatles"
+    "artist": "The Beatles",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "3Vk4HYUatv8",
     "id": "3Vk4HYUatv8",
     "start": 30,
     "title": "Running Scared",
-    "artist": "Ell & Nikki"
+    "artist": "Ell & Nikki",
+    "kjonn": "x",
+    "type": "gruppe"
    },
    {
     "key": "kijpcUv-b8M",
     "id": "kijpcUv-b8M",
     "start": 30,
     "title": "Somebody to Love",
-    "artist": "Queen"
+    "artist": "Queen",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "n4RjJKxsamQ",
     "id": "n4RjJKxsamQ",
     "start": 30,
     "title": "Wind of Change",
-    "artist": "Scorpions"
+    "artist": "Scorpions",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "eVTXPUF4Oz4",
     "id": "eVTXPUF4Oz4",
     "start": 30,
     "title": "In the End",
-    "artist": "Linkin Park"
+    "artist": "Linkin Park",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "ymFVfzu-2mw",
     "id": "ymFVfzu-2mw",
     "start": 30,
     "title": "Amar pelos dois",
-    "artist": "Salvador Sobral"
+    "artist": "Salvador Sobral",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "CziHrYYSyPc",
     "id": "CziHrYYSyPc",
     "start": 30,
     "title": "Toy",
-    "artist": "Netta Barzilai"
+    "artist": "Netta Barzilai",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "rY0WxgSXdEE",
     "id": "rY0WxgSXdEE",
     "start": 30,
     "title": "Another One Bites the Dust",
-    "artist": "Queen"
+    "artist": "Queen",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "-nbq6Ur103Q",
     "id": "-nbq6Ur103Q",
     "start": 30,
     "title": "Heroes",
-    "artist": "Måns Zelmerlöw"
+    "artist": "Måns Zelmerlöw",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "QNJL6nfu__Q",
     "id": "QNJL6nfu__Q",
     "start": 30,
     "title": "They Don't Care About Us",
-    "artist": "Michael Jackson"
+    "artist": "Michael Jackson",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "2ZBtPf7FOoM",
     "id": "2ZBtPf7FOoM",
     "start": 30,
     "title": "Killer Queen",
-    "artist": "Queen"
+    "artist": "Queen",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "YPwtJ89jes4",
     "id": "YPwtJ89jes4",
     "start": 30,
     "title": "Can't Get You Out of My Head",
-    "artist": "Kylie Minogue"
+    "artist": "Kylie Minogue",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "pAyKJAtDNCw",
     "id": "pAyKJAtDNCw",
     "start": 30,
     "title": "You Are Not Alone",
-    "artist": "Michael Jackson"
+    "artist": "Michael Jackson",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "hFDcoX7s6rE",
     "id": "hFDcoX7s6rE",
     "start": 30,
     "title": "I Want It All",
-    "artist": "Queen"
+    "artist": "Queen",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "tAGnKpE4NCI",
     "id": "tAGnKpE4NCI",
     "start": 30,
     "title": "Nothing Else Matters",
-    "artist": "Metallica"
+    "artist": "Metallica",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "tAp9BKosZXs",
     "id": "tAp9BKosZXs",
     "start": 30,
     "title": "I Kissed a Girl",
-    "artist": "Katy Perry"
+    "artist": "Katy Perry",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "aAQZPBwz2CI",
     "id": "aAQZPBwz2CI",
     "start": 30,
     "title": "4 Minutes",
-    "artist": "Madonna"
+    "artist": "Madonna",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "QN1odfjtMoo",
     "id": "QN1odfjtMoo",
     "start": 30,
     "title": "Zitti e buoni",
-    "artist": "Måneskin"
+    "artist": "Måneskin",
+    "kjonn": "x",
+    "type": "gruppe"
    },
    {
     "key": "cIdA--lQtHI",
     "id": "cIdA--lQtHI",
     "start": 30,
     "title": "Shine On You Crazy Diamond",
-    "artist": "Pink Floyd"
+    "artist": "Pink Floyd",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "bnVUHWCynig",
     "id": "bnVUHWCynig",
     "start": 30,
     "title": "Halo",
-    "artist": "Beyoncé"
+    "artist": "Beyoncé",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "ViwtNLUqkMY",
     "id": "ViwtNLUqkMY",
     "start": 30,
     "title": "Crazy in Love",
-    "artist": "Beyoncé"
+    "artist": "Beyoncé",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "Eztx7Wr8PtE",
     "id": "Eztx7Wr8PtE",
     "start": 30,
     "title": "Arcade",
-    "artist": "Duncan Laurence"
+    "artist": "Duncan Laurence",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "aLEhh_XpJ-0",
     "id": "aLEhh_XpJ-0",
     "start": 30,
     "title": "Say Say Say",
-    "artist": "Paul McCartney"
+    "artist": "Paul McCartney",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "FSueQN1QvV4",
     "id": "FSueQN1QvV4",
     "start": 30,
     "title": "Molitva",
-    "artist": "Marija Šerifović"
+    "artist": "Marija Šerifović",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "kTHNpusq654",
     "id": "kTHNpusq654",
     "start": 30,
     "title": "Hot n Cold",
-    "artist": "Katy Perry"
+    "artist": "Katy Perry",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "dsUXAEzaC3Q",
     "id": "dsUXAEzaC3Q",
     "start": 30,
     "title": "Bad",
-    "artist": "Michael Jackson"
+    "artist": "Michael Jackson",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "Gd9OhYroLN0",
     "id": "Gd9OhYroLN0",
     "start": 30,
     "title": "Crawling",
-    "artist": "Linkin Park"
+    "artist": "Linkin Park",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "hjpF8ukSrvk",
     "id": "hjpF8ukSrvk",
     "start": 30,
     "title": "Wish You Were Here",
-    "artist": "Pink Floyd"
+    "artist": "Pink Floyd",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "4qlCC1GOwFw",
     "id": "4qlCC1GOwFw",
     "start": 30,
     "title": "One Step Closer",
-    "artist": "Linkin Park"
+    "artist": "Linkin Park",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "1-7ABIM2qjU",
     "id": "1-7ABIM2qjU",
     "start": 30,
     "title": "You Rock My World",
-    "artist": "Michael Jackson"
+    "artist": "Michael Jackson",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "uE9oiDOsEmU",
     "id": "uE9oiDOsEmU",
     "start": 30,
     "title": "Believe",
-    "artist": "Dima Bilan"
+    "artist": "Dima Bilan",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "YnopHCL1Jk8",
     "id": "YnopHCL1Jk8",
     "start": 30,
     "title": "Dragostea din tei",
-    "artist": "O-Zone"
+    "artist": "O-Zone",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "4lD0-1Uplms",
     "id": "4lD0-1Uplms",
     "start": 30,
     "title": "Tattoo",
-    "artist": "Loreen"
+    "artist": "Loreen",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "kiGDvM14Kwg",
     "id": "kiGDvM14Kwg",
     "start": 30,
     "title": "The Code",
-    "artist": "Nemo"
+    "artist": "Nemo",
+    "kjonn": "x",
+    "type": "solo"
    },
    {
     "key": "6-IRnDofg6Y",
     "id": "6-IRnDofg6Y",
     "start": 30,
     "title": "Gangsta's Paradise",
-    "artist": "Coolio"
+    "artist": "Coolio",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "F57P9C4SAW4",
     "id": "F57P9C4SAW4",
     "start": 30,
     "title": "California Gurls",
-    "artist": "Katy Perry"
+    "artist": "Katy Perry",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "QGJuMBdaqIw",
     "id": "QGJuMBdaqIw",
     "start": 30,
     "title": "Firework",
-    "artist": "Katy Perry"
+    "artist": "Katy Perry",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "8sgycukafqQ",
     "id": "8sgycukafqQ",
     "start": 30,
     "title": "What I've Done",
-    "artist": "Linkin Park"
+    "artist": "Linkin Park",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "3YxaaGgTQYM",
     "id": "3YxaaGgTQYM",
     "start": 30,
     "title": "Bring Me to Life",
-    "artist": "Evanescence"
+    "artist": "Evanescence",
+    "kjonn": "x",
+    "type": "gruppe"
    },
    {
     "key": "usNsCeOV4GM",
     "id": "usNsCeOV4GM",
     "start": 30,
     "title": "A Day in the Life",
-    "artist": "The Beatles"
+    "artist": "The Beatles",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "AW55J2zE3N4",
     "id": "AW55J2zE3N4",
     "start": 30,
     "title": "Now and Then",
-    "artist": "The Beatles"
+    "artist": "The Beatles",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "Bg59q4puhmg",
     "id": "Bg59q4puhmg",
     "start": 30,
     "title": "Girlfriend",
-    "artist": "Avril Lavigne"
+    "artist": "Avril Lavigne",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "Y_V6y1ZCg_8",
     "id": "Y_V6y1ZCg_8",
     "start": 30,
     "title": "Norwegian Wood",
-    "artist": "The Beatles"
+    "artist": "The Beatles",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "O4irXQhgMqg",
     "id": "O4irXQhgMqg",
     "start": 30,
     "title": "Paint It Black",
-    "artist": "The Rolling Stones"
+    "artist": "The Rolling Stones",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "t6wjCcWC2aE",
     "id": "t6wjCcWC2aE",
     "start": 30,
     "title": "Non, je ne regrette rien",
-    "artist": "Édith Piaf"
+    "artist": "Édith Piaf",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "0J2QdDbelmY",
     "id": "0J2QdDbelmY",
     "start": 30,
     "title": "Seven Nation Army",
-    "artist": "The White Stripes"
+    "artist": "The White Stripes",
+    "kjonn": "x",
+    "type": "gruppe"
    },
    {
     "key": "8ucz_pm3LX8",
     "id": "8ucz_pm3LX8",
     "start": 30,
     "title": "Baby Boy",
-    "artist": "Beyoncé"
+    "artist": "Beyoncé",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "kffacxfA7G4",
     "id": "kffacxfA7G4",
     "start": 30,
     "title": "Baby",
-    "artist": "Justin Bieber"
+    "artist": "Justin Bieber",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "oTs6oQx1WJY",
     "id": "oTs6oQx1WJY",
     "start": 30,
     "title": "3",
-    "artist": "Britney Spears"
+    "artist": "Britney Spears",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "3tmd-ClpJxA",
     "id": "3tmd-ClpJxA",
     "start": 30,
     "title": "Look What You Made Me Do",
-    "artist": "Taylor Swift"
+    "artist": "Taylor Swift",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "Omrp4QR_Rpo",
     "id": "Omrp4QR_Rpo",
     "start": 30,
     "title": "Slow",
-    "artist": "Kylie Minogue"
+    "artist": "Kylie Minogue",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "WM8bTdBs-cw",
     "id": "WM8bTdBs-cw",
     "start": 30,
     "title": "One",
-    "artist": "Metallica"
+    "artist": "Metallica",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "5nRQWc4YKGU",
     "id": "5nRQWc4YKGU",
     "start": 30,
     "title": "Stefania",
-    "artist": "Kalush Orchestra"
+    "artist": "Kalush Orchestra",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "t5Sd5c4o9UM",
     "id": "t5Sd5c4o9UM",
     "start": 30,
     "title": "E.T.",
-    "artist": "Katy Perry"
+    "artist": "Katy Perry",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "EDwb9jOVRtU",
     "id": "EDwb9jOVRtU",
     "start": 30,
     "title": "Hung Up",
-    "artist": "Madonna"
+    "artist": "Madonna",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "LjhCEhWiKXk",
     "id": "LjhCEhWiKXk",
     "start": 30,
     "title": "Just the Way You Are",
-    "artist": "Bruno Mars"
+    "artist": "Bruno Mars",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "zsCD5XCu6CM",
     "id": "zsCD5XCu6CM",
     "start": 30,
     "title": "Somewhere I Belong",
-    "artist": "Linkin Park"
+    "artist": "Linkin Park",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "Ri7-vnrJD3k",
     "id": "Ri7-vnrJD3k",
     "start": 30,
     "title": "Set Fire to the Rain",
-    "artist": "Adele"
+    "artist": "Adele",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "TIy3n2b7V9k",
     "id": "TIy3n2b7V9k",
     "start": 30,
     "title": "Sk8er Boi",
-    "artist": "Avril Lavigne"
+    "artist": "Avril Lavigne",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "OjETibEMbJY",
     "id": "OjETibEMbJY",
     "start": 30,
     "title": "In Your Eyes",
-    "artist": "Kylie Minogue"
+    "artist": "Kylie Minogue",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "tQmEd_UeeIk",
     "id": "tQmEd_UeeIk",
     "start": 30,
     "title": "What the Hell",
-    "artist": "Avril Lavigne"
+    "artist": "Avril Lavigne",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "CSvFpBOe8eY",
     "id": "CSvFpBOe8eY",
     "start": 30,
     "title": "Chop Suey!",
-    "artist": "System of a Down"
+    "artist": "System of a Down",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "FHhZPp08s74",
     "id": "FHhZPp08s74",
     "start": 30,
     "title": "I Will Survive",
-    "artist": "Gloria Gaynor"
+    "artist": "Gloria Gaynor",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "ASO_zypdnsQ",
     "id": "ASO_zypdnsQ",
     "start": 30,
     "title": "Gentleman",
-    "artist": "PSY"
+    "artist": "PSY",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "Nhj-kJQwNYA",
     "id": "Nhj-kJQwNYA",
     "start": 30,
     "title": "We Are Never Ever Getting Back Together",
-    "artist": "Taylor Swift"
+    "artist": "Taylor Swift",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "s6b33PTbGxk",
     "id": "s6b33PTbGxk",
     "start": 30,
     "title": "Criminal",
-    "artist": "Britney Spears"
+    "artist": "Britney Spears",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "Soa3gO7tL-c",
     "id": "Soa3gO7tL-c",
     "start": 30,
     "title": "Boulevard of Broken Dreams",
-    "artist": "Green Day"
+    "artist": "Green Day",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "QUwxKWT6m7U",
     "id": "QUwxKWT6m7U",
     "start": 30,
     "title": "Back to December",
-    "artist": "Taylor Swift"
+    "artist": "Taylor Swift",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "nZaLpZue7us",
     "id": "nZaLpZue7us",
     "start": 30,
     "title": "Red Blooded Woman",
-    "artist": "Kylie Minogue"
+    "artist": "Kylie Minogue",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "7pOr3dBFAeY",
     "id": "7pOr3dBFAeY",
     "start": 30,
     "title": "Still Loving You",
-    "artist": "Scorpions"
+    "artist": "Scorpions",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "ZSM3w1v-A_Y",
     "id": "ZSM3w1v-A_Y",
     "start": 30,
     "title": "Apologize",
-    "artist": "OneRepublic"
+    "artist": "OneRepublic",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "_Yhyp-_hX2s",
     "id": "_Yhyp-_hX2s",
     "start": 30,
     "title": "Lose Yourself",
-    "artist": "Eminem"
+    "artist": "Eminem",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "YrLk4vdY28Q",
     "id": "YrLk4vdY28Q",
     "start": 30,
     "title": "Hallelujah",
-    "artist": "Leonard Cohen"
+    "artist": "Leonard Cohen",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "u1xrNaTO1bI",
     "id": "u1xrNaTO1bI",
     "start": 30,
     "title": "Personal Jesus",
-    "artist": "Depeche Mode"
+    "artist": "Depeche Mode",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "s__rX_WL100",
     "id": "s__rX_WL100",
     "start": 30,
     "title": "Like a Virgin",
-    "artist": "Madonna"
+    "artist": "Madonna",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "yd8jh9QYfEs",
     "id": "yd8jh9QYfEs",
     "start": 30,
     "title": "Don't Stop the Music",
-    "artist": "Rihanna"
+    "artist": "Rihanna",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "VuNIsY6JdUw",
     "id": "VuNIsY6JdUw",
     "start": 30,
     "title": "You Belong with Me",
-    "artist": "Taylor Swift"
+    "artist": "Taylor Swift",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "SR6iYWJxHqs",
     "id": "SR6iYWJxHqs",
     "start": 30,
     "title": "Grenade",
-    "artist": "Bruno Mars"
+    "artist": "Bruno Mars",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "iP6XpLQM2Cs",
     "id": "iP6XpLQM2Cs",
     "start": 30,
     "title": "Tik Tok",
-    "artist": "Kesha"
+    "artist": "Kesha",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "NU9JoFKlaZ0",
     "id": "NU9JoFKlaZ0",
     "start": 30,
     "title": "Wake Me Up When September Ends",
-    "artist": "Green Day"
+    "artist": "Green Day",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "QcIy9NiNbmo",
     "id": "QcIy9NiNbmo",
     "start": 30,
     "title": "Bad Blood",
-    "artist": "Taylor Swift"
+    "artist": "Taylor Swift",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "KUmZp8pR1uc",
     "id": "KUmZp8pR1uc",
     "start": 30,
     "title": "Rehab",
-    "artist": "Amy Winehouse"
+    "artist": "Amy Winehouse",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "t1DWBKk5xHQ",
     "id": "t1DWBKk5xHQ",
     "start": 30,
     "title": "Spinning Around",
-    "artist": "Kylie Minogue"
+    "artist": "Kylie Minogue",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "tg00YEETFzg",
     "id": "tg00YEETFzg",
     "start": 30,
     "title": "We Found Love",
-    "artist": "Rihanna"
+    "artist": "Rihanna",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "oEauWw9ZGrA",
     "id": "oEauWw9ZGrA",
     "start": 30,
     "title": "Pon de Replay",
-    "artist": "Rihanna"
+    "artist": "Rihanna",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "cItHOl5LRWg",
     "id": "cItHOl5LRWg",
     "start": 30,
     "title": "Give Me All Your Luvin'",
-    "artist": "Madonna"
+    "artist": "Madonna",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "dGR65RWwzg8",
     "id": "dGR65RWwzg8",
     "start": 30,
     "title": "I'm with You",
-    "artist": "Avril Lavigne"
+    "artist": "Avril Lavigne",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "E1mU6h4Xdxc",
     "id": "E1mU6h4Xdxc",
     "start": 30,
     "title": "Disturbia",
-    "artist": "Rihanna"
+    "artist": "Rihanna",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "Zc8TYsYb5i0",
     "id": "Zc8TYsYb5i0",
     "start": 30,
     "title": "Do They Know It's Christmas?",
-    "artist": "Band Aid"
+    "artist": "Band Aid",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "r0CmpaSV0tc",
     "id": "r0CmpaSV0tc",
     "start": 30,
     "title": "My Number One",
-    "artist": "Helena Paparizou"
+    "artist": "Helena Paparizou",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "9b9Z5HSCXOI",
     "id": "9b9Z5HSCXOI",
     "start": 30,
     "title": "Espresso Macchiato",
-    "artist": "Tommy Cash"
+    "artist": "Tommy Cash",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "eH3giaIzONA",
     "id": "eH3giaIzONA",
     "start": 30,
     "title": "I Wanna Dance with Somebody",
-    "artist": "Whitney Houston"
+    "artist": "Whitney Houston",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "tYkwziTrv5o",
     "id": "tYkwziTrv5o",
     "start": 30,
     "title": "Girl Gone Wild",
-    "artist": "Madonna"
+    "artist": "Madonna",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "aGSKrC7dGcY",
     "id": "aGSKrC7dGcY",
     "start": 30,
     "title": "Enjoy the Silence",
-    "artist": "Depeche Mode"
+    "artist": "Depeche Mode",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "7_weSk0BonM",
     "id": "7_weSk0BonM",
     "start": 30,
     "title": "Bleeding Love",
-    "artist": "Leona Lewis"
+    "artist": "Leona Lewis",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "gOMhN-hfMtY",
     "id": "gOMhN-hfMtY",
     "start": 30,
     "title": "Stan",
-    "artist": "Eminem"
+    "artist": "Eminem",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "lJZTgynPGT8",
     "id": "lJZTgynPGT8",
     "start": 30,
     "title": "Riders on the Storm",
-    "artist": "The Doors"
+    "artist": "The Doors",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "4pBo-GL9SRg",
     "id": "4pBo-GL9SRg",
     "start": 30,
     "title": "All Good Things (Come to an End)",
-    "artist": "Nelly Furtado"
+    "artist": "Nelly Furtado",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "W3q8Od5qJio",
     "id": "W3q8Od5qJio",
     "start": 30,
     "title": "Du hast",
-    "artist": "Rammstein"
+    "artist": "Rammstein",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "Ra-Om7UMSJc",
     "id": "Ra-Om7UMSJc",
     "start": 30,
     "title": "Because of You",
-    "artist": "Kelly Clarkson"
+    "artist": "Kelly Clarkson",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "q0wdxj8-mAU",
     "id": "q0wdxj8-mAU",
     "start": 30,
     "title": "Barcelona",
-    "artist": "Freddie Mercury"
+    "artist": "Freddie Mercury",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "apBWI6xrbLY",
     "id": "apBWI6xrbLY",
     "start": 30,
     "title": "Good Vibrations",
-    "artist": "The Beach Boys"
+    "artist": "The Beach Boys",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "e82VE8UtW8A",
     "id": "e82VE8UtW8A",
     "start": 30,
     "title": "Rude Boy",
-    "artist": "Rihanna"
+    "artist": "Rihanna",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "xaZOVYCb9uY",
     "id": "xaZOVYCb9uY",
     "start": 30,
     "title": "Diva",
-    "artist": "Dana International"
+    "artist": "Dana International",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "UIt3dx4an9c",
     "id": "UIt3dx4an9c",
     "start": 30,
     "title": "I'll Be There",
-    "artist": "The Jackson 5"
+    "artist": "The Jackson 5",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "r8OipmKFDeM",
     "id": "r8OipmKFDeM",
     "start": 30,
     "title": "Don't Look Back in Anger",
-    "artist": "Oasis"
+    "artist": "Oasis",
+    "kjonn": "m",
+    "type": "gruppe"
    },
    {
     "key": "7AozapCttk8",
     "id": "7AozapCttk8",
     "start": 30,
     "title": "Tom Pillibi",
-    "artist": "Jacqueline Boyer"
+    "artist": "Jacqueline Boyer",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "wp43OdtAAkM",
     "id": "wp43OdtAAkM",
     "start": 30,
     "title": "Running Up That Hill",
-    "artist": "Kate Bush"
+    "artist": "Kate Bush",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "BKwUNILu2P8",
     "id": "BKwUNILu2P8",
     "start": 30,
     "title": "Con te partirò",
-    "artist": "Andrea Bocelli"
+    "artist": "Andrea Bocelli",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "9f06QZCVUHg",
     "id": "9f06QZCVUHg",
     "start": 30,
     "title": "Summer of '69",
-    "artist": "Bryan Adams"
+    "artist": "Bryan Adams",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "EHkozMIXZ8w",
     "id": "EHkozMIXZ8w",
     "start": 30,
     "title": "The Monster",
-    "artist": "Eminem"
+    "artist": "Eminem",
+    "kjonn": "m",
+    "type": "solo"
    },
    {
     "key": "t4H_Zoh7G5A",
     "id": "t4H_Zoh7G5A",
     "start": 30,
     "title": "On the Floor",
-    "artist": "Jennifer Lopez"
+    "artist": "Jennifer Lopez",
+    "kjonn": "k",
+    "type": "solo"
    },
    {
     "key": "RcZn2-bGXqQ",
     "id": "RcZn2-bGXqQ",
     "start": 30,
     "title": "Angie",
-    "artist": "The Rolling Stones"
+    "artist": "The Rolling Stones",
+    "kjonn": "m",
+    "type": "gruppe"
    }
   ]
  },
@@ -1753,6 +2243,12 @@
     "mute": true
    },
    "answer": "artist",
+   "same": [
+    "kjonn"
+   ],
+   "groups": [
+    "type"
+   ],
    "answerText": "{artist} – {title}"
   },
   {

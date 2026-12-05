@@ -69,3 +69,16 @@ module.exports.push(...[
   ['Ingvar Kamprad', 'Ingvar Kamprad', 'naeringsliv'], ['Olav Thon', 'Olav Thon', 'naeringsliv'],
   ['Fredrik Skavlan', 'Fredrik Skavlan', 'tv'], ['Gordon Ramsay', 'Gordon Ramsay', 'tv'], ['Ellen DeGeneres', 'Ellen DeGeneres', 'tv'], ['Anne-Kat. Hærland', 'Anne-Kat. Hærland', 'tv'],
 ].map(([name, wiki, group]) => ({ name, wiki, group })));
+
+// Kjønn: alternativene på «Hvem er dette?» skal ha samme kjønn som fasiten (ellers er det lett å utelukke)
+const KVINNER = new Set([
+  'Marie Curie', 'Ada Lovelace', 'Angela Merkel', 'Gro Harlem Brundtland', 'Dronning Elizabeth II', 'Dronning Sonja', 'Prinsesse Diana',
+  'Madonna', 'Beyoncé', 'Taylor Swift', 'Dolly Parton', 'Lady Gaga', 'Adele', 'Sigrid', 'Aurora', 'Marilyn Monroe', 'Audrey Hepburn',
+  'Meryl Streep', 'Angelina Jolie', 'Scarlett Johansson', 'Liv Ullmann', 'Oprah Winfrey', 'Serena Williams', 'Marit Bjørgen', 'Therese Johaug',
+  'Grete Waitz', 'Sonja Henie', 'Amelia Earhart', 'Frida Kahlo', 'Astrid Lindgren', 'Jane Goodall', 'Erna Solberg', 'Margaret Thatcher',
+  'Malala Yousafzai', 'Greta Thunberg', 'Kronprinsesse Mette-Marit', 'Dronning Margrethe II', 'Prinsesse Ingrid Alexandra', 'Rihanna',
+  'Billie Eilish', 'Whitney Houston', 'Amy Winehouse', 'Sissel Kyrkjebø', 'Astrid S', 'Cher', 'Agnetha Fältskog', 'Julia Roberts',
+  'Nicole Kidman', 'Emma Watson', 'Jennifer Lawrence', 'Greta Garbo', 'Renate Reinsve', 'Simone Biles', 'Ada Hegerberg', 'Liv Arnesen',
+  'J.K. Rowling', 'Sigrid Undset', 'Coco Chanel', 'Ellen DeGeneres', 'Anne-Kat. Hærland',
+]);
+for (const p of module.exports) p.kjonn = KVINNER.has(p.name) ? 'k' : 'm';

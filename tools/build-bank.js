@@ -12,6 +12,7 @@ const write = (name, obj) => { fs.writeFileSync(path.join(BANK, name + '.json'),
 const events = require('./content/events');
 const tm = require('./content/timemachine');
 const people = require('./content/people');
+const artistInfo = require('./content/artists');
 const art = require('./content/art');
 const { landmarks, cities } = require('./content/places');
 const lang = require('./content/language');
@@ -123,10 +124,10 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
   const videos = read('videos.json', []).filter(v => v.status === 'ok');
   write('musikkvideo', {
     id: 'musikkvideo', name: 'Musikkvideoer', icon: '🎬', order: 2, info: 'Kjente musikkvideoer fra YouTube. Virker også uten Spotify.',
-    tables: { videoer: videos.map(v => ({ key: v.id, id: v.id, start: v.start, title: v.title, artist: v.artist })) },
+    tables: { videoer: videos.map(v => ({ key: v.id, id: v.id, start: v.start, title: v.title, artist: v.artist, ...artistInfo(v.artist) })) },
     variants: [
       { id: 'uten-lyd', name: 'Uten lyd', gen: 'choice', table: 'videoer', text: 'Hvilken låt er dette?', media: { kind: 'youtube', id: '{id}', start: '{start}', mute: true }, answer: 'title', answerText: '{artist} – {title}', weight: 2 },
-      { id: 'hvem', name: 'Hvem er artisten?', gen: 'choice', table: 'videoer', text: 'Hvem er artisten?', media: { kind: 'youtube', id: '{id}', start: '{start}', mute: true }, answer: 'artist', answerText: '{artist} – {title}' },
+      { id: 'hvem', name: 'Hvem er artisten?', gen: 'choice', table: 'videoer', text: 'Hvem er artisten?', media: { kind: 'youtube', id: '{id}', start: '{start}', mute: true }, answer: 'artist', same: ['kjonn'], groups: ['type'], answerText: '{artist} – {title}' },
       { id: 'bare-lyd', name: 'Bare lyd', gen: 'choice', table: 'videoer', text: 'Lytt! Hvilken låt er det?', media: { kind: 'youtube', id: '{id}', start: '{start}', audioOnly: true }, answer: 'title', answerText: '{artist} – {title}' },
     ],
   });
@@ -303,9 +304,9 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
     id: 'ansikter', name: 'Kjente ansikter', icon: '🕵️', order: 12, info: 'Hvem skjuler seg bak pikslene?',
     tables: { personer: pplRows },
     variants: [
-      { id: 'piksel', name: 'Pikselert', gen: 'choice', table: 'personer', text: 'Hvem er dette?', media: { kind: 'image', src: '{image}', reveal: 'pixelate', levels: 5 }, answer: 'name', groups: ['group'], weight: 2 },
-      { id: 'bit', name: 'Bit for bit', gen: 'choice', table: 'personer', text: 'Hvem er dette?', media: { kind: 'image', src: '{image}', reveal: 'blocks', levels: 5 }, answer: 'name', groups: ['group'] },
-      { id: 'uskarp', name: 'Uskarpt', gen: 'choice', table: 'personer', text: 'Hvem er dette?', media: { kind: 'image', src: '{image}', reveal: 'blur', levels: 5 }, answer: 'name', groups: ['group'] },
+      { id: 'piksel', name: 'Pikselert', gen: 'choice', table: 'personer', text: 'Hvem er dette?', media: { kind: 'image', src: '{image}', reveal: 'pixelate', levels: 5 }, answer: 'name', same: ['kjonn'], groups: ['group'], weight: 2 },
+      { id: 'bit', name: 'Bit for bit', gen: 'choice', table: 'personer', text: 'Hvem er dette?', media: { kind: 'image', src: '{image}', reveal: 'blocks', levels: 5 }, answer: 'name', same: ['kjonn'], groups: ['group'] },
+      { id: 'uskarp', name: 'Uskarpt', gen: 'choice', table: 'personer', text: 'Hvem er dette?', media: { kind: 'image', src: '{image}', reveal: 'blur', levels: 5 }, answer: 'name', same: ['kjonn'], groups: ['group'] },
     ],
   });
   // ---------- Logoer og merker ----------

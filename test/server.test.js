@@ -130,6 +130,17 @@ test('rare meldinger fra en mobil stopper ikke serveren', async () => {
   p.close();
 });
 
+test('husket lag-ID med et annet navn (etter omstart) gir ikke et annet lag', async () => {
+  const a = await connect('player'), b = await connect('player');
+  const ra = await call(a, 'join', { name: 'Haiene' });
+  const rb = await call(b, 'join', { name: 'Gamle laget', teamId: ra.teamId });
+  assert.notEqual(rb.teamId, ra.teamId);
+  assert.equal(rb.name, 'Gamle laget');
+  const rc = await call(b, 'join', { name: 'haiene', teamId: ra.teamId });   // samme navn: samme lag
+  assert.equal(rc.teamId, ra.teamId);
+  a.close(); b.close();
+});
+
 test('svar før man har blitt med avvises', async () => {
   const p = await connect('player');
   assert.ok((await call(p, 'answer', 'Oslo')).error);

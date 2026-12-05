@@ -115,12 +115,24 @@ const buzz = (e) => {
   navigator.vibrate?.(80);
 };
 
+// Plassering ved fasit: avstanden til laget foran (eller ledelsen) – laget ser mest på mobilen mellom spørsmålene
+function standing() {
+  if (S.scoresHidden || S.teams.length < 2) return '';
+  const i = S.teams.findIndex(t => t.id === me.teamId);
+  if (i < 0) return '';
+  const mine = S.teams[i].score, above = S.teams[i - 1], below = S.teams[i + 1];
+  const txt = i === 0
+    ? (below.score === mine ? `🤝 Delt ledelse med ${esc(below.name)}` : `👑 Dere leder med ${mine - below.score} poeng`)
+    : above.score === mine ? `${i + 1}. plass av ${S.teams.length} · likt med ${esc(above.name)}`
+      : `${i + 1}. plass av ${S.teams.length} · ${above.score - mine} bak ${esc(above.name)}`;
+  return `<div class="standing">${txt}</div>`;
+}
 function render() {
   if (!S || !me) return;
   const team = S.teams.find(t => t.id === me.teamId);
   const q = S.question;
   $('score').textContent = S.scoresHidden ? '? p' : (team?.score ?? 0) + ' p';
-  $('jokerBadge').textContent = team?.jokerRound != null ? (q && team.jokerRound === q.roundIndex ? '🃏 aktiv' : '🃏 brukt') : '🃏';
+  $('jokerBadge').textContent = q?.finale && team?.jokerRound == null ? '' : team?.jokerRound != null ? (q && team.jokerRound === q.roundIndex ? '🃏 aktiv' : '🃏 brukt') : '🃏';
 
   // Nedtelling
   const tm = $('timer');
@@ -132,7 +144,7 @@ function render() {
   const phase = S.phase, mode = q?.mode;
   const lead = !!S.autopilot && S.leader === me.teamId;   // 👑 spilleder: kan velge og starte fra mobilen
   $('teamName').textContent = (lead ? '👑 ' : '') + me.name;
-  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia, S.setup, S.building, S.playlistInfo, S.leader, S.game?.id, q?.bluff?.stage, q?.bluff?.options?.length, ['lobby', 'end'].includes(phase) ? S.teams.map(t => t.id + t.name + t.connected).join() : ''].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
+  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia, S.setup, S.building, S.playlistInfo, S.leader, S.game?.id, q?.bluff?.stage, q?.bluff?.options?.length, bluffMine.lie != null ? (q?.bluff?.written || []).length : '', S.hurry, ['lobby', 'end'].includes(phase) ? S.teams.map(t => t.id + t.name + t.connected).join() : ''].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
   if (key === viewKey) return;     // ikke tegn på nytt (bevarer tekst man skriver)
   viewKey = key;
 
@@ -161,7 +173,7 @@ function render() {
   } else if (phase === 'roundIntro') {
     area.innerHTML = `<div class="round-card"><div class="muted">Runde ${q.roundNo} av ${q.roundCount}</div><h2>${esc(q.round)}</h2>
       ${q.roundInfo ? `<p class="muted">${esc(q.roundInfo)}</p>` : ''}</div>
-      ${q.finale ? `<div class="big-note">🏆<br><small>Finale – dobbel poeng!</small></div>`
+      ${q.finale ? `<div class="big-note">🏆<br><small>Finale – dobbel poeng!</small></div><p class="muted" style="text-align:center">Første spørsmål kommer straks – gjør dere klare!</p>${standing()}`
         : team?.jokerRound == null ? `<button class="gold joker-btn" id="joker">🃏 Bruk joker – dobbel poeng denne runden${q.roundNo === q.roundCount - 1 && q.roundCount >= 3 && S.autopilot ? '<br><small>Siste sjanse – ikke i finalen</small>' : ''}</button>`
         : team.jokerRound === q.roundIndex ? `<div class="big-note">🃏<br><small>Joker aktiv!</small></div>` : `<p class="muted">Jokeren er brukt.</p>`}`;
     $('joker')?.addEventListener('click', () => {
@@ -182,7 +194,8 @@ function render() {
     const fooled = opts.filter(o => o.by?.includes(me.teamId)).flatMap(o => o.voters || []).filter(id => id !== me.teamId);
     area.innerHTML = `<div class="big-note">${aw > 0 ? '🎉' : '🤷'}<br><small>${aw > 0 ? '+' + aw + ' poeng' : 'Ingen poeng denne gangen'}</small></div>
       <div class="reveal-answer">✅ ${esc(q.answer)}</div>
-      <p class="muted" style="text-align:center">${found ? 'Dere fant sannheten! ' : 'Dere ble lurt. '}${fooled.length ? `Løgnen deres lurte ${fooled.map(id => esc(S.teams.find(t => t.id === id)?.name || '?')).join(', ')} 😈` : bluffMine.lie ? 'Ingen gikk på løgnen deres.' : ''}</p>`;
+      <p class="muted" style="text-align:center">${found ? 'Dere fant sannheten! ' : 'Dere ble lurt. '}${fooled.length ? `Løgnen deres lurte ${fooled.map(id => esc(S.teams.find(t => t.id === id)?.name || '?')).join(', ')} 😈` : bluffMine.lie ? 'Ingen gikk på løgnen deres.' : ''}</p>
+      ${standing()}`;
     msg = 'Se hvem som lurte hvem på TV-en';
   } else if (phase === 'reveal') {
     const aw = q.awarded?.[me.teamId] || 0;
@@ -192,7 +205,8 @@ function render() {
     area.innerHTML = `<div class="big-note">${verdict}<br><small>${aw > 0 ? '+' + aw + ' poeng' : ''}</small></div>
       <div class="reveal-answer">${esc(q.answer)}</div>
       ${mode === 'order' && q.answers?.[me.teamId]?.frac != null ? `<p class="muted" style="text-align:center">${Math.round(q.answers[me.teamId].frac * 100)} % av parene stod riktig</p>` : ''}
-      ${mode === 'map' && dist != null ? `<p class="muted" style="text-align:center">Dere bommet med ${fmtKm(dist)}</p>` : ''}`;
+      ${mode === 'map' && dist != null ? `<p class="muted" style="text-align:center">Dere bommet med ${fmtKm(dist)}</p>` : ''}
+      ${mode === 'oral' || mode === 'buzz' ? '' : standing()}`;
     msg = 'Fasit vises på TV-en';
   } else if (mode === 'buzz') {
     let label = 'BUZZ!', enabled = false, cls = '';
@@ -231,7 +245,8 @@ function render() {
             bluffMine.lie = v; bluffMine.draft = ''; navigator.vibrate?.(40); viewKey = ''; render();
           });
         };
-        msg = sent ? `✔ Løgn levert: «${bluffMine.lie ?? '…'}» – venter på de andre` : 'Lur de andre! Poeng for hvert lag som går på løgnen deres';
+        msg = sent ? `✔ Løgn levert: «${bluffMine.lie ?? '…'}» – ${(b.written || []).length} av ${S.teams.length} lag har levert`
+          : S.hurry ? '⏱ Alle de andre har levert – skriv løgnen deres nå!' : 'Lur de andre! Poeng for hvert lag som går på løgnen deres';
       } else {
         // 2) Stem på det dere tror er sant (ikke deres egen løgn)
         const open = phase === 'question' && !(S.autopilot && bluffMine.vote != null);

@@ -4,6 +4,7 @@
 //
 //   node tools/playtest.js                      – 4 lag, 5 tilfeldige kategorier à 5 spørsmål
 //   node tools/playtest.js --runs 3             – tre spill, med samlet oversikt
+//   node tools/playtest.js --runs 20 --even     – 20 spill med jevne lag (4 om gangen; --parallel N)
 //   node tools/playtest.js --game bloff --teams 6 --cats 3 --per 4 --speed 0.05 --seed 7
 //   node tools/playtest.js --cats geografi,film  – bestemte kategorier (id)
 //   node tools/playtest.js --watch --port 8090 --wait 30 --teams 3
@@ -29,6 +30,8 @@ const OPT = {
   wait: Number(arg('wait', 0)),
   speed: Number(arg('speed', process.argv.includes('--watch') ? 1 : 0.1)),
   runs: Number(arg('runs', 1)),
+  parallel: Number(arg('parallel', 4)),
+  even: process.argv.includes('--even'),
   seed: Number(arg('seed', Date.now() % 100000)),
 };
 
@@ -49,6 +52,8 @@ const PERSONAS = [
   { name: 'Besteforeldrene', skill: 0.65, pace: 1.8 },
   { name: 'Tilfeldigheten', skill: 0.2, pace: 0.9 },
 ];
+// --even: lag med nesten lik ferdighet
+const EVEN = [0.6, 0.55, 0.5, 0.45, 0.58, 0.52, 0.48, 0.42];
 // Typisk betenkningstid i ekte sekunder per svartype
 const THINK = { choice: 7, text: 12, number: 11, map: 20, order: 18, bluffWrite: 32, bluffVote: 10 };
 
@@ -61,7 +66,7 @@ function startServer(port, data) {
   if (OPT.game === 'auto') args.push('--auto');
   if (OPT.game === 'bloff') args.push('--bloff');
   const child = spawn(process.execPath, args, {
-    cwd: ROOT, env: { ...process.env, PORT: String(port), QUIZ_DATA_DIR: data, QUIZ_SPEED: String(OPT.speed), PUBLIC_HOST: '', QUIZ_IP: '' },
+    cwd: ROOT, env: { ...process.env, PORT: String(port), QUIZ_DATA_DIR: data, QUIZ_SPEED: String(OPT.speed), ...(process.argv.includes('--no-finale') ? { QUIZ_FINALE: '0' } : {}), ...(process.argv.includes('--no-hurry') ? { QUIZ_HURRY: '0' } : {}), PUBLIC_HOST: '', QUIZ_IP: '' },
   });
   let out = '';
   child.stdout.on('data', d => { out += d; });
@@ -147,7 +152,8 @@ async function playOnce(run) {
 
     // Lagene
     for (let i = 0; i < OPT.teams; i++) {
-      const p = PERSONAS[i % PERSONAS.length];
+      const p = { ...PERSONAS[i % PERSONAS.length] };
+      if (OPT.even) p.skill = EVEN[i % EVEN.length];   // jevne lag: spenningen skal komme fra spillet, ikke fra botten
       const s = sock('player');
       await new Promise(r => s.once('connect', r));
       const r = await call(s, 'join', { name: p.name + (i >= PERSONAS.length ? ' ' + (i + 1) : '') });
@@ -173,7 +179,7 @@ async function playOnce(run) {
     function onState(s) {
       const q = s.current;
       const stage = q?.mode === 'bluff' ? s.bluffHost?.stage : '';
-      const key = `${s.qIndex}|${s.phase}|${stage}|${s.deadline ? 1 : 0}`;
+      const key = `${s.qIndex}|${s.phase}|${stage}|${s.deadline ? 1 : 0}|${s.hurry ? 1 : 0}`;
       if (key === lastKey || !teams.length) return;
       lastKey = key; lastChange = Date.now();
       log.timeline.push({ t: Date.now() - t0, q: s.qIndex, phase: s.phase, stage, open: !!s.deadline });
@@ -181,7 +187,7 @@ async function playOnce(run) {
       if (s.phase === 'roundIntro' || (s.phase === 'question' && (!cur || cur.i !== s.qIndex))) {
         if (!cur || cur.i !== s.qIndex) {
           cur = { i: s.qIndex, round: q.round, roundIndex: q.roundIndex, mode: q.mode, variant: q.variant, media: q.media.kind, timer: q.timer,
-            tLoad: Date.now(), tOpen: null, tReveal: null, tNext: null, answered: {}, ackErrors: [], intro: s.phase === 'roundIntro' };
+            tLoad: Date.now(), tOpen: null, tVote: null, tReveal: null, tNext: null, answered: {}, done: new Set(), ackErrors: [], intro: s.phase === 'roundIntro' };
           const prev = log.questions[log.questions.length - 1];
           if (prev && !prev.tNext) prev.tNext = Date.now();
           log.questions.push(cur);
@@ -190,13 +196,23 @@ async function playOnce(run) {
       if (s.phase === 'question' && s.deadline && q) {
         if (!cur.tOpen) cur.tOpen = Date.now();
         const voting = q.mode === 'bluff' && stage === 'vote';
+        if (voting && !cur.tVote) cur.tVote = Date.now();
         const kind = q.mode === 'bluff' ? (voting ? 'bluffVote' : 'bluffWrite') : q.mode;
         const deadline = s.deadline - s.serverNow + Date.now();
+        const stageKey = voting ? ':stem' : '', stageStart = voting ? cur.tVote : cur.tOpen, c = cur;
         for (const t of teams) {
-          const think = THINK[kind] * t.pace * (0.5 + rnd());
-          const ms = think * 1000 * OPT.speed;
-          if (Date.now() + ms > deadline - 50) { cur.answered[t.name + (voting ? ':stem' : '')] = null; continue; }   // rakk det ikke
+          const id = t.name + stageKey;
+          if (c.done.has(id)) continue;
+          // Planlagt svartid. Kortes tiden ned (⏱ «venter på siste lag»), skynder laget seg som et menneske ville gjort.
+          const now = Date.now(), plan = s.qIndex + stageKey;
+          const at = s.hurry && t.planStage === plan ? Math.min(t.planAt, now + (deadline - now) * (0.3 + 0.6 * rnd()))
+            : now + THINK[kind] * t.pace * (0.5 + rnd()) * 1000 * OPT.speed;
+          const token = t.token = (t.token || 0) + 1;
+          t.planAt = at; t.planStage = plan;
+          const think = Math.round(realS(at - stageStart) * 10) / 10;
+          if (at > deadline - 50) { c.answered[id] = null; continue; }   // rakk det ikke
           setTimeout(async () => {
+            if (t.token !== token) return;   // planen ble endret
             let v;
             if (q.mode === 'bluff' && !voting) v = `${pick(['Faktisk', 'Egentlig', 'Visstnok'])} ${t.name.toLowerCase()} nr. ${s.qIndex}`;
             else if (voting) {
@@ -206,9 +222,9 @@ async function playOnce(run) {
               v = rnd() < skillFor(t, q.roundIndex) && allowed.includes(truth) ? truth : pick(allowed);
             } else v = makeAnswer(q, t, H);
             const r = await call(t.s, 'answer', v);
-            if (r?.error) cur.ackErrors.push(`${t.name}: ${r.error}`);
-            else cur.answered[t.name + (voting ? ':stem' : '')] = Math.round(think * 10) / 10;
-          }, ms);
+            if (r?.error) c.ackErrors.push(`${t.name}: ${r.error}`);
+            else { c.done.add(id); c.answered[id] = think; }
+          }, at - now);
         }
       }
       if (s.phase === 'reveal' && !cur.tReveal) {
@@ -268,10 +284,21 @@ function analyse(log, realS, run) {
     if (top.length && top[0][1] > 0 && top[0][0] !== leader && (top.length < 2 || top[0][1] > top[1][1])) { if (leader) changes++; leader = top[0][0]; lastChange = k + 1; }
   });
   const final = [...(log.final || [])].sort((a, b) => b.score - a.score);
+  // Før siste runde: hvem ledet, og med hvor mye? Snudde siste runde (finalen) resultatet?
+  const lastRound = per.length ? per[per.length - 1].runde : null;
+  const before = [...per].reverse().find(p => p.runde !== lastRound);
+  const topBefore = Object.entries(before?.stilling || {}).sort((a, b) => b[1] - a[1]);
+  const marginBefore = topBefore.length > 1 ? topBefore[0][1] - topBefore[1][1] : 0;
+  const flipped = !!(topBefore.length && final.length && topBefore[0][0] !== final[0].name);
   const maxQ = Math.max(1, ...per.map(p => Math.max(0, ...Object.values(p.gevinst || {}))));
   // Venting for de raske: tid fra eget svar til fasit, i snitt (kjedsomhetssignal)
   const idle = [];
-  for (const q of qs) for (const [k, v] of Object.entries(q.answered)) if (v != null && !k.endsWith(':stem')) idle.push(Math.max(0, realS(q.tReveal - q.tOpen) - v));
+  for (const q of qs) for (const [k, v] of Object.entries(q.answered)) {
+    if (v == null) continue;
+    // Bløff har to steg: venting etter løgnen = til avstemningen starter; etter stemmen = til fasit
+    const span = k.endsWith(':stem') ? q.tReveal - q.tVote : (q.tVote || q.tReveal) - q.tOpen;
+    idle.push(Math.max(0, realS(span) - v));
+  }
   const modes = per.map(p => p.type.split('/')[0]);
   let run_ = 1, longest = 1;
   for (let k = 1; k < modes.length; k++) { run_ = modes[k] === modes[k - 1] ? run_ + 1 : 1; longest = Math.max(longest, run_); }
@@ -281,7 +308,7 @@ function analyse(log, realS, run) {
     andelSvartid: Math.round(100 * answering / Math.max(1, total)),
     snittVentEtterSvar: r1(avg(idle)),
     tidsfristUte: per.filter(p => p.rakkIkke.length).length,
-    ledelsesbytter: changes, avgjortVedSporsmal: lastChange,
+    ledelsesbytter: changes, avgjortVedSporsmal: lastChange, marginForSisteRunde: marginBefore, sisteRundeSnudde: flipped,
     vinnerMargin: final.length > 1 ? final[0].score - final[1].score : 0,
     spredning: final.length ? final[0].score - final[final.length - 1].score : 0,
     margInnenEttSporsmal: final.length > 1 && final[0].score - final[1].score <= maxQ,
@@ -293,10 +320,23 @@ function analyse(log, realS, run) {
 
 function markdown(results) {
   const L = [`# Playtest ${new Date().toISOString().slice(0, 16).replace('T', ' ')}`, '',
-    `Spill: **${OPT.game}** · ${OPT.teams} lag · kategorier: ${OPT.cats} · ${OPT.per} per runde · fart ${OPT.speed} · seed ${OPT.seed}`, ''];
-  L.push('| Spill | Spm | Min | Svartid % | Venting etter svar (s) | Tidsfrist ute | Ledelsesbytter | Avgjort ved | Margin | Spredning | Lengste like type | Låst | Feil |');
-  L.push('|---|---|---|---|---|---|---|---|---|---|---|---|---|');
-  for (const r of results) L.push(`| ${r.run} | ${r.sporsmal} | ${r.minutter} | ${r.andelSvartid} | ${r.snittVentEtterSvar} | ${r.tidsfristUte} | ${r.ledelsesbytter} | ${r.avgjortVedSporsmal}/${r.sporsmal} | ${r.vinnerMargin} | ${r.spredning} | ${r.lengsteLikeType} | ${r.laast || 'nei'} | ${r.feil.length + r.ackFeil.length} |`);
+    `Spill: **${OPT.game}** · ${OPT.teams} lag${OPT.even ? ' (jevne)' : ''} · kategorier: ${OPT.cats} · ${OPT.per} per runde · fart ${OPT.speed} · seed ${OPT.seed}`, ''];
+  // Samlet over alle spillene
+  const n = results.length, mean = (f) => Math.round(10 * results.reduce((a, r) => a + f(r), 0) / Math.max(1, n)) / 10;
+  const median = (f) => { const v = results.map(f).sort((a, b) => a - b); return v.length ? v[Math.floor(v.length / 2)] : 0; };
+  L.push('**Samlet:** ' + [
+    `${n} spill`, `ledelsesbytter i snitt ${mean(r => r.ledelsesbytter)}`,
+    `avgjort i siste fjerdedel: ${results.filter(r => r.avgjortVedSporsmal > 0.75 * r.sporsmal).length}/${n}`,
+    `avgjort i første halvdel: ${results.filter(r => r.avgjortVedSporsmal <= 0.5 * r.sporsmal).length}/${n}`,
+    `siste runde snudde resultatet: ${results.filter(r => r.sisteRundeSnudde).length}/${n}`,
+    `median margin før siste runde ${median(r => r.marginForSisteRunde)} → til slutt ${median(r => r.vinnerMargin)}`,
+    `svartid ${mean(r => r.andelSvartid)} %`, `venting etter svar ${mean(r => r.snittVentEtterSvar)} s`,
+    `lengste like type i snitt ${mean(r => r.lengsteLikeType)}`,
+    `feil ${results.reduce((a, r) => a + r.feil.length + r.ackFeil.length, 0)}, låst ${results.filter(r => r.laast).length}`,
+  ].join(' · '), '');
+  L.push('| Spill | Spm | Min | Svartid % | Venting etter svar (s) | Tidsfrist ute | Ledelsesbytter | Avgjort ved | Margin før siste runde | Margin | Spredning | Lengste like type | Låst | Feil |');
+  L.push('|---|---|---|---|---|---|---|---|---|---|---|---|---|---|');
+  for (const r of results) L.push(`| ${r.run} | ${r.sporsmal} | ${r.minutter} | ${r.andelSvartid} | ${r.snittVentEtterSvar} | ${r.tidsfristUte} | ${r.ledelsesbytter} | ${r.avgjortVedSporsmal}/${r.sporsmal} | ${r.marginForSisteRunde}${r.sisteRundeSnudde ? ' (snudd)' : ''} | ${r.vinnerMargin} | ${r.spredning} | ${r.lengsteLikeType} | ${r.laast || 'nei'} | ${r.feil.length + r.ackFeil.length} |`);
   for (const r of results) {
     L.push('', `## Spill ${r.run}`, '', `Kategorier: ${(r.kategorier || []).join(', ')}`, `Runder: ${(r.runder || []).join(' → ')}`,
       `Sluttstilling: ${r.slutt.map(t => `${t.name} ${t.score}`).join(' · ')}`, `Typer: ${Object.entries(r.typer).map(([k, v]) => `${k} ${v}`).join(', ')}`);
@@ -315,19 +355,25 @@ function markdown(results) {
 
 (async () => {
   const results = [];
-  for (let k = 1; k <= OPT.runs; k++) {
-    process.stdout.write(`Spill ${k}/${OPT.runs} … `);
-    const r = await playOnce(k);
-    console.log(`${r.sporsmal} spørsmål, ${r.minutter} min, ${r.ledelsesbytter} ledelsesbytter${r.laast ? ', LÅST: ' + r.laast : ''}${r.feil.length ? `, ${r.feil.length} feil` : ''}`);
-    results.push(r);
-  }
+  // Flere spill samtidig (hver på sin egen server); med --watch/--port alltid ett om gangen
+  let next = 1;
+  const worker = async () => {
+    while (next <= OPT.runs) {
+      const k = next++;
+      const r = await playOnce(k);
+      console.log(`Spill ${k}/${OPT.runs}: ${r.sporsmal} spørsmål, ${r.minutter} min, ${r.ledelsesbytter} ledelsesbytter${r.laast ? ', LÅST: ' + r.laast : ''}${r.feil.length ? `, ${r.feil.length} feil` : ''}`);
+      results.push(r);
+    }
+  };
+  await Promise.all(Array.from({ length: OPT.watch || OPT.port ? 1 : Math.max(1, OPT.parallel) }, worker));
+  results.sort((a, b) => a.run - b.run);
   const dir = path.join(ROOT, 'tools', 'out', 'playtest');
   fs.mkdirSync(dir, { recursive: true });
   const stamp = new Date().toISOString().replace(/[:.]/g, '-').slice(0, 19);
   const md = markdown(results);
   fs.writeFileSync(path.join(dir, stamp + '.md'), md);
   fs.writeFileSync(path.join(dir, stamp + '.json'), JSON.stringify({ opt: OPT, results }, null, 1));
-  console.log('\n' + md.split('\n').slice(0, 6 + results.length).join('\n'));
+  console.log('\n' + md.split('\n').slice(0, 8 + results.length).join('\n'));
   console.log(`\nRapport: tools/out/playtest/${stamp}.md`);
   process.exit(results.some(r => r.laast || r.feil.length) ? 1 : 0);
 })();

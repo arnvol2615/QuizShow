@@ -919,7 +919,7 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
     } else if (q.mode === 'bluff') {
       const b = q.bluff || {};
       foot.innerHTML = `<div class="answered">${b.stage === 'write'
-        ? `✍️ Skriv et troverdig – men falskt – svar på mobilen · ${(b.written || []).length} av ${S.teams.length} lag har levert`
+        ? `✍️ Skriv et troverdig – men falskt – svar på mobilen · ${(b.written || []).length} av ${S.teams.length} lag har levert${S.hurry ? ' · ⏱ <b>Venter på siste lag!</b>' : ''}`
         : `${phase === 'closed' ? '🔒 Stemmene er låst' : '🗳️ Hva er sant? Stem på mobilen'} · ${S.answeredBy.length} av ${S.teams.length} lag har stemt`}</div>`;
     } else if (q.mode === 'order' && phase !== 'answers') {
       foot.innerHTML = `<div class="answered">${phase === 'closed' ? '🔒 Svarene er låst' : '📱 Trykk i riktig rekkefølge på mobilen'} · ${S.answeredBy.length} av ${S.teams.length} lag har svart</div>`;
@@ -976,7 +976,7 @@ function answerGrid(q) {
     let cls = '';
     if (S.phase === 'reveal') cls = q.mode === 'number' ? ((q.winners || []).includes(id) ? 'right' : 'wrong') : (a.correct ? 'right' : 'wrong');
     const pts = S.phase === 'reveal' && q.awarded?.[id] ? `<b class="apts">+${q.awarded[id]}</b>` : '';   // poengene står på kortet (ingen egen poenglinje under fasiten)
-    return `<div class="acard ${cls}">${pts}<div class="aname">${esc(teamName(id))}</div><div class="aval">${esc(fmtAnswer(q, a.value))}</div></div>`;
+    return `<div class="acard ${cls}"><div class="aname"><span>${esc(teamName(id))}</span>${pts}</div><div class="aval">${esc(fmtAnswer(q, a.value))}</div></div>`;
   }).join('')}</div>`;
 }
 // Bløff: alternativene (alle løgnene + sannheten). Ved fasit: hvem skrev hva, og hvem ble lurt.

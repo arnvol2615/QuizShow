@@ -326,7 +326,8 @@ function numberWinners(q) {
 }
 const isMeasured = (q) => q.mode === 'number' || q.mode === 'map';
 // Finale: siste runde i autopilot (med minst 3 runder) gir dobbel poeng – så alle har en sjanse helt til slutt
-const isFinale = (q) => !!(quiz.auto && q && quiz.rounds.length >= 3 && q.roundIndex === quiz.rounds.length - 1);
+const FINALE = process.env.QUIZ_FINALE !== '0';   // QUIZ_FINALE=0 slår den av (brukes av playtest --no-finale for å sammenligne)
+const isFinale = (q) => !!(FINALE && quiz.auto && q && quiz.rounds.length >= 3 && q.roundIndex === quiz.rounds.length - 1);
 function award(teamId, pts) {
   const t = state.teams[teamId]; const q = cur();
   if (!t || !q) return;
@@ -423,7 +424,7 @@ function publicState(forTv) {
     qIndex: state.qIndex, qCount: quiz.questions.length,
     phase: state.phase, step: state.step, playing: state.playing,
     buzz: state.buzz, lockedOut: state.lockedOut,
-    deadline: state.deadline,
+    deadline: state.deadline, hurry: !!state.hurry,
     answeredBy: Object.keys(state.answers),
     tv: state.tv,
     autopilot: !!quiz.auto, autoNextAt: state.autoNextAt, waitingMedia: state.waitingMedia, playlistInfo: state.playlistInfo,
@@ -684,7 +685,7 @@ function expandPlaylists() {
 
 // ---------- Flyt ----------
 let deadlineTimer = null;
-function clearDeadline() { clearTimeout(deadlineTimer); state.deadline = 0; }
+function clearDeadline() { clearTimeout(deadlineTimer); state.deadline = 0; state.hurry = false; }
 
 // ---------- Autopilot (uten quizmaster) ----------
 // lobby -> (en mobil trykker Start) -> rundeintro (auto) -> spørsmål: media starter, nedtelling,
@@ -734,12 +735,27 @@ function autoAfterLoad() {
     broadcast();
   } else after(1.5, autoBeginQuestion);   // gi TV-en et øyeblikk til å laste låta
 }
+// Kort ned gjenværende tid (f.eks. når bare ett lag mangler i Bløff). Forlenger aldri.
+const BLUFF_HURRY = process.env.QUIZ_HURRY === '0' ? 0 : 15;   // QUIZ_HURRY=0 slår av (playtest --no-hurry)
+function hurryDeadline(secs) {
+  const q = cur();
+  const ms = secs * 1000 * SPEED;
+  if (!secs || !q || !state.deadline || state.deadline - Date.now() <= ms) return;
+  const voting = q.mode === 'bluff' && state.bluff?.stage === 'vote';
+  state.deadline = Date.now() + ms;
+  state.hurry = true;
+  clearTimeout(deadlineTimer);
+  deadlineTimer = setTimeout(() => { state.deadline = 0; q.mode === 'bluff' && !voting ? bluffVote() : reveal(); }, ms);
+  broadcast();
+}
 function autoMaybeAllAnswered() {
   if (!quiz.auto || state.phase !== 'question') return;
   const active = Object.values(state.teams).filter(t => t.connected);
   if (!active.length) return;
   if (cur()?.mode === 'bluff' && state.bluff?.stage === 'write') {
-    if (active.every(t => state.bluff.lies[t.id])) after(1, bluffVote);
+    const done = active.filter(t => state.bluff.lies[t.id]).length;
+    if (done === active.length) after(1, bluffVote);
+    else if (active.length >= 3 && done === active.length - 1) hurryDeadline(BLUFF_HURRY);   // bare ett lag igjen: ikke la de andre vente lenge
     return;
   }
   if (active.every(t => state.answers[t.id])) after(1, reveal);
@@ -980,7 +996,11 @@ io.on('connection', (socket) => {
 
   socket.on('join', (data, ack) => {
     const { name, teamId } = data && typeof data === 'object' ? data : {};
-    if (teamId != null && state.teams[String(teamId)]) myTeam = state.teams[String(teamId)];
+    // Lag-ID-en mobilen husker, gjelder bare hvis navnet også stemmer – etter en omstart av serveren
+    // kan samme ID tilhøre et helt annet lag
+    const byId = teamId != null ? state.teams[String(teamId)] : null;
+    const given = String(name || '').trim().slice(0, 24).toLowerCase();
+    if (byId && (!given || byId.name.toLowerCase() === given)) myTeam = byId;
     else {
       const clean = String(name || '').trim().slice(0, 24);
       if (!clean) return ack?.({ error: 'Skriv inn et lagnavn' });

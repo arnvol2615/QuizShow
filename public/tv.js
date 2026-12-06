@@ -654,10 +654,25 @@ const SFX = {
     [523, 659, 784, 1047].forEach(f => tone(f, s + 1.3, 1.6, { ...brass, vol: 0.035 }));
     tone(2093, s + 1.3, 1.4, { type: 'sine', vol: 0.03 });
   },
+  // De siste 5 sekundene: tørt tikk (lysere på det siste)
+  tick: (last) => { tone(last ? 1760 : 1320, 0, 0.06, { type: 'square', vol: 0.025 }); },
+  // Fasit: kort trommevirvel og en lys «ding»
+  reveal: () => {
+    for (let i = 0; i < 9; i++) tone(95 + (i % 2) * 7, i * 0.045, 0.04, { type: 'square', vol: 0.02 + i * 0.002 });
+    [1047, 1319].forEach((f, i) => tone(f, 0.45 + i * 0.07, 0.5, { type: 'sine', vol: 0.07 }));
+  },
+  // Bløff: et lite «plopp» per løgn som avsløres, og en akkord når sannheten kommer
+  bluff: (n, step) => {
+    for (let k = 0; k < n - 1; k++) tone(330 - k * 18, k * step + 0.1, 0.18, { vol: 0.07, glide: 0.6 });
+    const t = (n - 1) * step + 0.1;
+    [523, 659, 784].forEach((f, i) => tone(f, t + i * 0.05, 0.7, { type: 'sine', vol: 0.06 }));
+  },
+  // Ny leder: to raske stigende toner
+  lead: () => { [784, 1175].forEach((f, i) => tone(f, i * 0.12, 0.25, { type: 'triangle', vol: 0.08 })); },
 };
-function sfx(name) {
+function sfx(name, ...args) {
   if (!sfxOn) return;
-  try { actx ||= new AudioContext(); SFX[name](); } catch { /* ingen lyd */ }
+  try { actx ||= new AudioContext(); SFX[name](...args); } catch { /* ingen lyd */ }
 }
 let sfxPrev = null;
 function phaseSfx(s) {
@@ -666,7 +681,15 @@ function phaseSfx(s) {
   if (!prev || key === prev) return;                         // første tilstand etter lasting: ingen lyd
   if (s.phase === 'roundIntro') sfx(s.question?.finale ? 'fanfare' : 'round');   // ny runde (finalen får fanfare)
   else if (s.phase === 'end') sfx('fanfare');                // sluttsummene avsløres
+  else if (s.phase === 'reveal') {
+    const n = s.question?.bluff?.options?.length;
+    if (s.question?.mode === 'bluff' && n) sfx('bluff', n, BLUFF_STEP); else sfx('reveal');
+    // Ny leder etter dette spørsmålet: et lite signal når poengtavla har stokket seg
+    if (s.leader && sfxLeader && s.leader !== sfxLeader && !s.scoresHidden) setTimeout(() => sfx('lead'), (s.question?.mode === 'bluff' ? n * BLUFF_STEP : 1.2) * 1000);
+  }
+  if (s.phase === 'reveal' || s.phase === 'roundIntro') sfxLeader = s.leader;
 }
+let sfxLeader = null, sfxTick = null;
 
 // Valgfri bakgrunnsmelodi under spørsmål uten egen lyd: rolig, syntetisert loop (C – Am – F – G), lavt volum.
 let bgOn = localStorage.getItem('bgm') === 'on';
@@ -856,6 +879,16 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
       ${tvSetup()}
       ${S.bankMode && !S.autopilot ? `<div class="auto-note">🎤 Quizmaster: åpne <b>${esc(S.hostUrl)}</b> på mobil eller PC</div>` : ''}
       ${S.playlistInfo ? `<div class="playlist-info">${esc(S.playlistInfo)}</div>` : ''}`;
+  } else if (phase === 'roundIntro' && q.wager?.open) {
+    // 🎲 Satsing før siste spørsmål: vis hvem som har bestemt seg (beløpene kommer når spørsmålet starter)
+    const placed = q.wager.placed || {};
+    dyn.innerHTML = `
+      <div class="tv-qnum">Siste spørsmål</div>
+      <h1 class="tv-title">🎲 Sats poengene!</h1>
+      <div class="tv-roundinfo">Velg på mobilen hvor mye dere satser: 0–100 % av poengene. <b>Riktig</b> svar vinner innsatsen, <b>feil</b> taper den (aldri mer enn halvparten).</div>
+      <div class="mid-standing wager-standing"><div class="ms-title">Stillingen nå</div>${S.teams.slice(0, 6).map((t, i) => `
+        <div class="ms-row" style="animation-delay:${0.2 + i * 0.15}s"><span>${['🥇', '🥈', '🥉'][i] || (i + 1) + '.'}</span><span>${t.avatar ? t.avatar + ' ' : ''}${esc(t.name)}</span><b>${t.score}</b><small>${placed[t.id] ? '✅ satset' : '⏳ tenker …'}</small></div>`).join('')}</div>
+      ${S.autoNextAt ? `<div class="auto-count">Spørsmålet starter om <span data-countdown></span> s</div>` : ''}`;
   } else if (phase === 'roundIntro') {
     const jokers = S.teams.filter(t => t.jokerRound === q.roundIndex);
     dyn.innerHTML = `
@@ -885,6 +918,7 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
     head.innerHTML = `
       <div class="tv-round">${q.roundIcon ? q.roundIcon + ' ' : ''}${esc(q.round)}${q.variant && q.variant !== q.round ? ' · ' + esc(q.variant) : ''}${q.finale ? ' <span class="finale-tag">🏆 FINALE ×2</span>' : ''}</div>
       <div class="tv-qnum">Spørsmål ${S.qIndex + 1} av ${S.qCount}</div>
+      ${q.wager && phase !== 'reveal' ? wagerStrip(q) : ''}
       ${q.text ? `<div class="tv-qtext ${kind === 'none' && !q.choices ? ([...q.text].length <= 12 ? 'huge' : 'large') : onlyEmoji(q.text) ? 'emoji' : ''}">${esc(q.text)}</div>` : ''}`;
 
     const visual = kind === 'image' || kind === 'youtube' || kind === 'satellite' || kind === 'multi';
@@ -912,12 +946,14 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
       if (!showAnswerGrid && q.mode !== 'order' && q.mode !== 'bluff' && kind !== 'youtube' && kind !== 'image') dyn.innerHTML = cover;
       // Fasit: første linje stort, resten (etter linjeskift) som liten forklaring
       const [ansMain, ...ansNote] = String(q.answer ?? '').split(String.fromCharCode(10));
-      foot.innerHTML = `<div class="answer">${q.mode === 'order' ? 'Riktig rekkefølge' : q.mode === 'bluff' ? '✅ ' + esc(ansMain) : esc(ansMain)}</div>
+      const late = q.mode === 'bluff' ? ` class="late" style="--d:${(((q.bluff?.options?.length || 1) - 1) * BLUFF_STEP + 0.3).toFixed(1)}s"` : '';
+      // Bløff: sannheten er allerede merket «SANT» i lista – ingen stor fasitlinje (lista kan bli høy med stemmene)
+      foot.innerHTML = `<div${late}>${q.mode === 'bluff' ? '' : `<div class="answer">${q.mode === 'order' ? 'Riktig rekkefølge' : esc(ansMain)}</div>`}
         ${ansNote.length ? `<div class="answer-note">${esc(ansNote.join(' '))}</div>` : q.fact ? `<div class="answer-note fact">💡 <b>Visste du?</b> ${esc(q.fact)}</div>` : ''}
         ${q.pastRate != null && (q.pastRate <= 0.35 || q.pastRate >= 0.9) ? `<div class="past-rate">📊 ${q.pastRate <= 0.35 ? `Bare ${Math.round(q.pastRate * 100)} % av lagene har klart denne før` : `${Math.round(q.pastRate * 100)} % av lagene har klart denne før – den var lett!`}</div>` : ''}
         ${kind === 'spotify' && r && q.mode !== 'number' ? `<div class="muted" style="font-size:1.4vw">${esc(r.artist)} – ${esc(r.name)} (${esc(r.year)})</div>` : ''}
         ${q.mode === 'order' ? orderChips(q) : (showAnswerGrid && visual) || q.mode === 'map' ? resultChips(q) : showAnswerGrid ? '' : awardLine(q)}
-        ${S.autoNextAt ? `<div class="auto-count">${S.qIndex + 1 < S.qCount ? 'Neste spørsmål' : 'Resultat'} om <span data-countdown></span> s</div>` : ''}`;
+        </div>${S.autoNextAt ? `<div class="auto-count">${S.qIndex + 1 < S.qCount ? 'Neste spørsmål' : 'Resultat'} om <span data-countdown></span> s</div>` : ''}`;
     } else if (q.mode === 'buzz') {
       const levels = kind === 'image' || kind === 'satellite';
       foot.innerHTML = kind === 'spotify' || kind === 'youtube' || (levels && q.steps.length > 1) ? `<div class="steps">${q.steps.map((sec, i) => `
@@ -950,25 +986,36 @@ function renderBoardEtc(q, phase, inQuestion) {
     const left = Math.max(0, S.deadline - (Date.now() + clockOffset));
     tb.firstElementChild.style.width = Math.min(100, left / ((q?.timer || 30) * 10)) + '%';
     tb.dataset.secs = Math.ceil(left / 1000);
+    const sec = Math.ceil(left / 1000), tk = S.qIndex + ':' + sec;
+    if (sec >= 1 && sec <= 5 && sfxTick !== tk && S.answeredBy.length < S.teams.filter(t => t.connected).length) { sfxTick = tk; sfx('tick', sec === 1); }
   } else tb.classList.add('hidden');
 
   // Poengtavle
   $('boardTitle').textContent = S.scoresHidden ? 'Poeng 🤫 skjult' : 'Poeng';
   const rIdx = q?.roundIndex;
   // Ved fasit: «+poeng» og ▲▼ for plassering i forhold til før spørsmålet (rekkefølgen huskes mens spørsmålet pågår)
-  const atReveal = phase === 'reveal' && q?.awarded && !S.scoresHidden;
-  if (!atReveal) boardBefore = Object.fromEntries(S.teams.map(t => [t.id, t.score]));
+  // Bløff: tavla venter til TV-en har avslørt sannheten (ellers røper «+poeng» svaret)
+  if (phase === 'reveal' && q?.mode === 'bluff' && bluffHoldQ !== S.qIndex) {
+    bluffHoldQ = S.qIndex;
+    const d = ((q.bluff?.options?.length || 1) - 1) * BLUFF_STEP + 0.3;
+    bluffHoldUntil = Date.now() + d * 1000;
+    setTimeout(render, d * 1000 + 50);
+  }
+  const hold = phase === 'reveal' && q?.mode === 'bluff' && Date.now() < bluffHoldUntil;
+  const shown = hold ? S.teams.map(t => ({ ...t, score: boardBefore[t.id] ?? t.score })).sort((a, b) => b.score - a.score) : S.teams;
+  const atReveal = !hold && phase === 'reveal' && q?.awarded && !S.scoresHidden;
+  if (!atReveal && !hold) boardBefore = Object.fromEntries(S.teams.map(t => [t.id, t.score]));
   // Plass = delt plass ved likt. Var alle like før spørsmålet (f.eks. 0–0), sier ▲▼ ingenting
   const prev = Object.values(boardBefore), allTied = new Set(prev).size <= 1;
   const rankIn = (scores, s) => scores.filter(x => x > s).length;
-  const boardHtml = S.teams.map((t, i) => {
-    const gain = atReveal ? q.awarded[t.id] || 0 : 0;
+  const boardHtml = shown.map((t, i) => {
+    const gain = atReveal ? q.awarded[t.id] || 0 : 0, wd = atReveal ? wagerDelta(q, t.id) : 0;
     const was = atReveal && !allTied && t.id in boardBefore ? rankIn(prev, boardBefore[t.id]) : -1;
-    const now = rankIn(S.teams.map(x => x.score), t.score);
+    const now = rankIn(shown.map(x => x.score), t.score);
     const move = was < 0 || was === now ? '' : was > now ? `<b class="mv up">▲${was - now}</b>` : `<b class="mv down">▼${now - was}</b>`;
     const answered = inQuestion && q.mode !== 'buzz' && q.mode !== 'oral' && phase === 'question' && S.answeredBy.includes(t.id);
     return `<li data-id="${t.id}" class="${S.lockedOut.includes(t.id) ? 'out' : ''} ${answered ? 'answered-team' : ''}">
-      <span>${t.jokerRound === rIdx && rIdx != null ? '🃏 ' : ''}${S.leader === t.id && ['lobby', 'end'].includes(phase) ? '👑 ' : ''}${t.avatar ? t.avatar + ' ' : ''}${esc(t.name)}${answered ? ' ✓' : ''}${gain > 0 || move ? `<small class="delta">${gain > 0 ? `<em class="gain">+${gain}</em>` : ''}${move}</small>` : ''}</span>
+      <span>${t.jokerRound === rIdx && rIdx != null ? '🃏 ' : ''}${S.leader === t.id && ['lobby', 'end'].includes(phase) ? '👑 ' : ''}${t.avatar ? t.avatar + ' ' : ''}${esc(t.name)}${answered ? ' ✓' : ''}${gain > 0 || wd || move ? `<small class="delta">${gain + wd ? `<em class="${gain + wd > 0 ? 'gain' : 'wloss'}">${gain + wd > 0 ? '+' : '−'}${Math.abs(gain + wd)}${wd ? ' 🎲' : ''}</em>` : ''}${move}</small>` : ''}</span>
       <span class="s">${t.streak >= 3 ? `<b class="streak${atReveal && gain > 0 ? ' new' : ''}">🔥${t.streak}</b>` : ''}${t.score ?? '?'}</span></li>`;
   }).join('') || '<li class="muted">Ingen lag ennå</li>';
   if (lastBoardHtml !== boardHtml) {   // tegn bare ved endring (ellers spilles «+poeng»-animasjonen om igjen)
@@ -988,11 +1035,19 @@ function renderBoardEtc(q, phase, inQuestion) {
   if (bt) $('buzzWho').textContent = bt.name;
 }
 
-let boardBefore = {}, lastBoardHtml = '';
+let boardBefore = {}, lastBoardHtml = '', bluffHoldQ = null, bluffHoldUntil = 0;
 
 // Emoji-rebus: teksten er bare emojier og er hele spørsmålet – vises stort
 const onlyEmoji = (t) => /\p{Extended_Pictographic}/u.test(t) && /^[\p{Extended_Pictographic}\p{Emoji_Component}‍️\s]+$/u.test(t);
 // «(240 poeng foran)» – viser hvorfor lederen ikke får dobbelt
+// 🎲 Innsatsene under siste spørsmål, og hvordan det gikk ved fasit
+function wagerStrip(q) {
+  const p = q.wager.placed || {};
+  const list = S.teams.filter(t => p[t.id]);
+  return list.length ? `<div class="wager-strip">🎲 Innsatser: ${list.map(t => `<span>${esc(teamName(t.id))} <b>${p[t.id].amt || '🛡️ trygt'}</b></span>`).join('')}</div>` : '';
+}
+// Innsatsen ved fasit vises på poengtavla (🎲±) – ikke som egen rad, så fasitskjermen ikke blir full
+const wagerDelta = (q, id) => q?.wager?.result?.find(r => r.id === id)?.delta || 0;
 function leadBy(id) {
   const sc = S.teams.map(t => t.score).sort((a, b) => b - a), me = S.teams.find(t => t.id === id);
   return me && sc.length > 1 ? ` (${me.score - sc[1]} poeng foran)` : '';
@@ -1036,10 +1091,21 @@ function bluffView(q, phase) {
   if (b.stage === 'write') return `<div class="bluff-write">🤥<div>Finn på et svar som får de andre til å tro det er sant!</div>
     <small>Poeng for å finne sannheten – og for hvert lag dere lurer</small></div>`;
   const rev = phase === 'reveal';
-  return `<ol class="bluff-opts ${rev ? 'revealed' : ''}">${(b.options || []).map((o, i) => `
-    <li class="${rev ? (o.truth ? 'truth' : 'lie') : ''}"><b>${LETTERS[i]}</b><span>${esc(o.text)}</span>
+  // Fasit: én løgn om gangen – husets og de som ikke lurte noen først, så den som lurte flest, sannheten til slutt
+  // (radene blir stående der de var – bare tidspunktet følger rekkefølgen)
+  const rank = bluffRank(b.options || []);
+  return `<ol class="bluff-opts ${rev ? 'revealed stagger' : ''}">${(b.options || []).map((o, i) => `
+    <li class="${rev ? (o.truth ? 'truth' : 'lie') : ''}" style="--d:${(rank[i] * BLUFF_STEP).toFixed(1)}s"><b>${LETTERS[i]}</b><span>${esc(o.text)}</span>
       ${rev ? `<em>${o.truth ? '✅ SANT' : o.by?.length ? '🤥 ' + o.by.map(id => esc(teamName(id))).join(' + ') : '🏠 huset'}</em>
         ${o.voters?.length ? `<i>${o.voters.map(id => esc(teamName(id))).join(', ')}</i>` : ''}` : ''}</li>`).join('')}</ol>`;
+}
+const BLUFF_STEP = 1.3;   // sekunder mellom hver avsløring (samme som i server.js)
+function bluffRank(opts) {
+  const votes = (o) => o.voters?.length || 0;
+  const order = opts.map((o, i) => i).sort((x, y) => (opts[x].truth - opts[y].truth) || (votes(opts[x]) - votes(opts[y])) || ((opts[y].house ? 1 : 0) - (opts[x].house ? 1 : 0)));
+  const rank = [];
+  order.forEach((i, k) => { rank[i] = k; });
+  return rank;
 }
 // Sortering: liste over hendelsene (riktig rekkefølge med årstall ved fasit)
 function orderView(q, phase) {

@@ -66,7 +66,7 @@ function startServer(port, data) {
   if (OPT.game === 'auto') args.push('--auto');
   if (OPT.game === 'bloff') args.push('--bloff');
   const child = spawn(process.execPath, args, {
-    cwd: ROOT, env: { ...process.env, PORT: String(port), QUIZ_DATA_DIR: data, QUIZ_SPEED: String(OPT.speed), ...(process.argv.includes('--no-finale') ? { QUIZ_FINALE: '0' } : {}), ...(process.argv.includes('--no-hurry') ? { QUIZ_HURRY: '0' } : {}), ...(process.argv.includes('--no-catchup') ? { QUIZ_CATCHUP: '0' } : {}), ...(process.argv.includes('--no-mix') ? { QUIZ_MIX: '0' } : {}), ...(process.argv.includes('--no-dynreveal') ? { QUIZ_DYNREVEAL: '0' } : {}), ...(process.argv.includes('--no-lightning') ? { QUIZ_LIGHTNING: '0' } : {}), ...(process.argv.includes('--no-challenge') ? { QUIZ_CHALLENGE: '0' } : {}), PUBLIC_HOST: '', QUIZ_IP: '' },
+    cwd: ROOT, env: { ...process.env, PORT: String(port), QUIZ_DATA_DIR: data, QUIZ_SPEED: String(OPT.speed), ...(process.argv.includes('--no-finale') ? { QUIZ_FINALE: '0' } : {}), ...(process.argv.includes('--no-hurry') ? { QUIZ_HURRY: '0' } : {}), ...(process.argv.includes('--no-catchup') ? { QUIZ_CATCHUP: '0' } : {}), ...(process.argv.includes('--no-mix') ? { QUIZ_MIX: '0' } : {}), ...(process.argv.includes('--no-dynreveal') ? { QUIZ_DYNREVEAL: '0' } : {}), ...(process.argv.includes('--no-lightning') ? { QUIZ_LIGHTNING: '0' } : {}), ...(process.argv.includes('--no-challenge') ? { QUIZ_CHALLENGE: '0' } : {}), ...(process.argv.includes('--no-wager') ? { QUIZ_WAGER: '0' } : {}), PUBLIC_HOST: '', QUIZ_IP: '' },
   });
   let out = '';
   child.stdout.on('data', d => { out += d; });
@@ -191,6 +191,17 @@ async function playOnce(run) {
           const prev = log.questions[log.questions.length - 1];
           if (prev && !prev.tNext) prev.tNext = Date.now();
           log.questions.push(cur);
+        }
+      }
+      // 🎲 Satsing: lederen satser forsiktig, de bak satser mer jo lenger bak de ligger
+      if (s.phase === 'roundIntro' && s.question?.wager?.open) {
+        const top = Math.max(...s.teams.map(x => x.score));
+        for (const t of teams) {
+          const me = s.teams.find(x => x.name === t.name);
+          if (!me || s.question.wager.placed[me.id]) continue;
+          const gap = top > 0 ? (top - me.score) / top : 0;
+          const frac = gap === 0 ? pick([0, 0.25]) : gap > 0.3 ? pick([0.75, 1]) : pick([0.25, 0.5, 0.75]);
+          setTimeout(() => t.s.emit('wager', frac), (1 + 4 * rnd()) * 1000 * OPT.speed);
         }
       }
       if (s.phase === 'question' && s.deadline && q) {

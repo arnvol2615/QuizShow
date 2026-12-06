@@ -137,6 +137,23 @@ document.addEventListener('click', (e) => {
   if (b) socket.emit('challenge', Number(b.dataset.challenge), (r) => { if (r?.error) alert(r.error); });
 });
 // 👍/👎 for en runde (forrige runde på rundeintroen, siste runde på sluttskjermen)
+// 🎲 Satsing før siste spørsmål
+function wagerBox(q, team) {
+  const w = q.wager, mine = w.placed[me.teamId], score = Math.max(0, team?.score || 0);
+  if (!score) return '<div class="wager"><b>🎲 Siste spørsmål – satsing!</b><p class="muted">Dere har ingen poeng å satse, men svar riktig for å klatre!</p></div>';
+  return `<div class="wager"><b>🎲 Siste spørsmål – hvor mye satser dere?</b>
+    <p class="muted">Riktig svar: dere vinner innsatsen. Feil: dere taper den – men aldri mer enn halvparten av poengene.</p>
+    <div class="wager-btns">${w.fracs.map(f => `<button data-wager="${f}" class="${mine?.frac === f ? 'on' : ''}">${f ? Math.round(f * 100) + ' %' : 'Ingenting'}<small>${Math.round(f * score)} p</small></button>`).join('')}</div>
+    ${mine ? `<p class="muted">Innsats: <b>${mine.amt} p</b> – dere kan ombestemme dere til spørsmålet starter</p>` : ''}</div>`;
+}
+function wagerNote(q) {
+  const r = q.wager?.result?.find(x => x.id === me.teamId);
+  return r && r.amt ? `<div class="wager-note ${r.delta > 0 ? 'win' : 'loss'}">🎲 Innsatsen: ${r.delta > 0 ? '+' : '−'}${Math.abs(r.delta)} poeng</div>` : '';
+}
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-wager]');
+  if (b) socket.emit('wager', Number(b.dataset.wager), (r) => { if (r?.error) alert(r.error); });
+});
 function rateBox(i, name) {
   const mine = S.feedback?.[i]?.[me.teamId];
   return `<div class="rate"><span>Hva syntes dere om «${esc(name)}»?</span>
@@ -224,7 +241,7 @@ function render() {
   $('teamName').textContent = (lead ? '👑 ' : '') + me.name;
   $('avatarBtn').textContent = team?.avatar || '';
   $('avatarBtn').classList.toggle('hidden', !team?.avatar);
-  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia, S.setup, S.building, S.playlistInfo, S.leader, S.game?.id, S.feedback, S.challenge, S.challengeMsg, team?.photo, q?.bluff?.stage, q?.bluff?.options?.length, bluffMine.lie != null ? (q?.bluff?.written || []).length : '', ['lobby', 'end'].includes(phase) ? S.teams.map(t => t.id + t.name + t.connected).join() : ''].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
+  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia, S.setup, S.building, S.playlistInfo, S.leader, S.game?.id, S.feedback, S.challenge, S.challengeMsg, q?.wager, team?.photo, q?.bluff?.stage, q?.bluff?.options?.length, bluffMine.lie != null ? (q?.bluff?.written || []).length : '', ['lobby', 'end'].includes(phase) ? S.teams.map(t => t.id + t.name + t.connected).join() : ''].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
   // «Skriv nå!» oppdateres uten å tegne på nytt – ellers mister tekstfeltet fokus (og tastaturet lukkes) midt i skrivingen
   if (S.hurry && mode === 'bluff' && q?.bluff?.stage === 'write' && bluffMine.lie == null) $('msg').textContent = '⏱ Alle de andre har levert – skriv løgnen deres nå!';
   if (key === viewKey) return;     // ikke tegn på nytt (bevarer tekst man skriver)
@@ -252,6 +269,9 @@ function render() {
     $('autoStart')?.addEventListener('click', () => {
       if (S.teams.length > 1 || confirm('Bare ett lag er med. Starte likevel?')) socket.emit('autoStart');
     });
+  } else if (phase === 'roundIntro' && q.wager?.open) {
+    area.innerHTML = `${wagerBox(q, team)}${standing()}`;
+    msg = 'Bestem dere før spørsmålet starter';
   } else if (phase === 'roundIntro') {
     area.innerHTML = `<div class="round-card"><div class="muted">Runde ${q.roundNo} av ${q.roundCount}</div><h2>${esc(q.round)}</h2>
       ${q.roundInfo ? `<p class="muted">${esc(q.roundInfo)}</p>` : ''}</div>
@@ -278,10 +298,12 @@ function render() {
     const opts = q.bluff?.options || [];
     const found = opts.some(o => o.truth && o.voters?.includes(me.teamId));
     const fooled = opts.filter(o => o.by?.includes(me.teamId)).flatMap(o => o.voters || []).filter(id => id !== me.teamId);
-    area.innerHTML = `<div class="big-note">${aw > 0 ? '🎉' : '🤷'}<br><small>${aw > 0 ? '+' + aw + ' poeng' : 'Ingen poeng denne gangen'}</small></div>
+    // Fasiten kommer først når TV-en har avslørt løgnene én om gangen (1,3 s hver)
+    const late = ((opts.length || 1) - 1) * 1.3 + 0.3;
+    area.innerHTML = `<p class="muted late-wait" style="text-align:center;--d:${late.toFixed(1)}s">🥁 Følg med på TV-en …</p><div class="late" style="--d:${late.toFixed(1)}s"><div class="big-note">${aw > 0 ? '🎉' : '🤷'}<br><small>${aw > 0 ? '+' + aw + ' poeng' : 'Ingen poeng denne gangen'}</small></div>
       <div class="reveal-answer">✅ ${esc(q.answer)}</div>
       <p class="muted" style="text-align:center">${found ? 'Dere fant sannheten! ' : opts.some(o => o.voters?.includes(me.teamId)) ? 'Dere ble lurt. ' : 'Dere stemte ikke. '}${fooled.length ? `Løgnen deres lurte ${fooled.map(id => esc(S.teams.find(t => t.id === id)?.name || '?')).join(', ')} 😈` : bluffMine.lie ? 'Ingen gikk på løgnen deres.' : ''}</p>
-      ${standing()}`;
+      ${wagerNote(q)}${standing()}</div>`;
     msg = 'Se hvem som lurte hvem på TV-en';
   } else if (phase === 'reveal') {
     const aw = q.awarded?.[me.teamId] || 0;
@@ -293,7 +315,7 @@ function render() {
       ${aw > 0 && mode !== 'number' ? '' : ownAnswer(q, mode)}
       ${mode === 'order' && q.answers?.[me.teamId]?.frac != null ? `<p class="muted" style="text-align:center">${Math.round(q.answers[me.teamId].frac * 100)} % av parene stod riktig</p>` : ''}
       ${mode === 'map' && dist != null ? `<p class="muted" style="text-align:center">Dere bommet med ${fmtKm(dist)}</p>` : ''}
-      ${mode === 'oral' || mode === 'buzz' ? '' : standing()}`;
+      ${wagerNote(q)}${mode === 'oral' || mode === 'buzz' ? '' : standing()}`;
     msg = 'Fasit vises på TV-en';
   } else if (mode === 'buzz') {
     let label = 'BUZZ!', enabled = false, cls = '';

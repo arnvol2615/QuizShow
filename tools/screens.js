@@ -77,17 +77,20 @@ async function page(url, metrics) {
     let n = 0;
     const deadline = Date.now() + 20 * 60 * 1000;
     while (Date.now() < deadline && !ptDone) {
-      const s = await tv.eval(`JSON.stringify(typeof S === 'undefined' || !S ? null : { p: S.phase, m: S.question?.mode, st: S.question?.bluff?.stage, r: S.question?.round, ch: !!S.challenge })`);
+      const s = await tv.eval(`JSON.stringify(typeof S === 'undefined' || !S ? null : { p: S.phase, m: S.question?.mode, st: S.question?.bluff?.stage, r: S.question?.round, ch: !!S.challenge, w: !!S.question?.wager })`);
       const st = s ? JSON.parse(s) : null;
       if (st) {
-        const key = [st.p, ['question', 'reveal'].includes(st.p) ? st.m : '', st.st || '', st.r === 'Lynrunde' ? 'lyn' : '', st.ch ? 'utfordring' : ''].filter(Boolean).join('-');
+        const key = [st.p, ['question', 'reveal'].includes(st.p) ? st.m : '', st.st || '', st.r === 'Lynrunde' ? 'lyn' : '', st.ch ? 'utfordring' : '', st.w ? 'satsing' : ''].filter(Boolean).join('-');
         if (!seen.has(key)) {
           seen.add(key);
-          await pause(st.p === 'end' ? 2500 : st.p === 'roundIntro' ? 2000 : 700);   // rundeintroen har innglidende rader   // la animasjonene bli ferdige
+          if (st.p === 'roundIntro' && st.w) { await pause(400); await mob.eval(`document.querySelector('[data-wager="0.5"]')?.click()`); await pause(300); }
+          await pause(st.p === 'end' ? 2500 : st.p === 'roundIntro' ? 2000 : st.p === 'reveal' && st.m === 'bluff' ? 1000 : 700);   // rundeintroen har innglidende rader   // la animasjonene bli ferdige
           const name = `${String(++n).padStart(2, '0')}-${key}`;
           await tv.shot(path.join(OUT, `${name}-tv.png`));
           await mob.shot(path.join(OUT, `${name}-mobil.png`));
           console.log('  📸 ' + name);
+          // Bløff-fasiten avsløres én løgn om gangen: ett bilde midt i, ett når sannheten er kommet
+          if (st.p === 'reveal' && st.m === 'bluff') { await pause(4000); await tv.shot(path.join(OUT, `${name}-ferdig-tv.png`)); await mob.shot(path.join(OUT, `${name}-ferdig-mobil.png`)); }
         }
         if (st.p === 'end') break;
         // Mobilen svarer på flervalg, så den får poeng og egne fasitskjermer

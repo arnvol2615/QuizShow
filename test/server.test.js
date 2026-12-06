@@ -550,6 +550,52 @@ test('autopilot: 🎯 laget som ligger alene sist, velger neste kategori på run
   } finally { s.kill(); }
 });
 
+test('autopilot: 🎲 satsing før siste spørsmål – treff vinner innsatsen, bom taper den', { timeout: 60000 }, async () => {
+  const quizFile = path.join(DATA, 'satsing.json');
+  const r = (n) => ({ name: 'Runde ' + n, questions: [1, 2, 3].map(k => ({ text: `Spm ${n}.${k}`, choices: ['Ja', 'Nei'], correct: 0 })) });
+  fs.writeFileSync(quizFile, JSON.stringify({ title: 'Satsing', autopilot: { intro: 2, reveal: 1, timer: 20 }, rounds: [r(1), r(2)] }));
+  const p2 = await freePort();
+  const s = startServer(p2, { QUIZ_SPEED: '0.25', QUIZ_FINALE: '0' }, [quizFile]);
+  try {
+    await s.ready;
+    const u = `http://127.0.0.1:${p2}`;
+    const mk = async (name) => {
+      const p = io(u, { query: { role: 'player' }, transports: ['websocket'], forceNew: true, reconnection: false });
+      sockets.push(p); p.st = null; p.on('state', (x) => { p.st = x; });
+      await new Promise((res) => p.once('connect', res));
+      p.id_ = (await call(p, 'join', { name })).teamId;
+      return p;
+    };
+    const a = await mk('Satserne'), b = await mk('Våghalsene');
+    a.emit('autoStart');
+    for (let i = 0; i < 5; i++) {
+      while (!(a.st?.phase === 'question' && a.st.deadline && a.st.qIndex === i)) await pause(20);
+      assert.equal(a.st.question.wager, null);
+      assert.match((await call(a, 'wager', 0.5)).error, /ikke åpen/);
+      await call(a, 'answer', 0); await call(b, 'answer', 0);
+      while (a.st?.phase !== 'reveal') await pause(20);
+    }
+    // Siste spørsmål: egen intro der lagene satser
+    while (!(a.st?.phase === 'roundIntro' && a.st.qIndex === 5)) await pause(20);
+    assert.equal(a.st.question.wager.open, true);
+    assert.match((await call(a, 'wager', 0.3)).error, /Ugyldig/);
+    const sa = team(a.st, 'Satserne').score, sb = team(a.st, 'Våghalsene').score;
+    assert.deepEqual(await call(a, 'wager', 0.5), { ok: true });
+    assert.deepEqual(await call(b, 'wager', 1), { ok: true });
+    assert.equal(a.st.question.wager.placed[b.id_].amt, sb);
+    // Alle har satset: spørsmålet starter uten å vente ut hele introen
+    while (!(a.st?.phase === 'question' && a.st.deadline)) await pause(20);
+    await call(a, 'answer', 0); await call(b, 'answer', 1);
+    while (a.st?.phase !== 'reveal') await pause(20);
+    const res = a.st.question.wager.result;
+    // Bom: taper innsatsen, men aldri mer enn halvparten av poengene
+    assert.deepEqual(res.find(x => x.id === b.id_), { id: b.id_, amt: sb, hit: false, delta: -Math.floor(sb / 2) });
+    assert.equal(team(a.st, 'Våghalsene').score, sb - Math.floor(sb / 2));
+    assert.ok(team(a.st, 'Satserne').score >= sa + Math.round(sa / 2) + 1, 'treff gir poeng + innsats');
+    a.close(); b.close();
+  } finally { s.kill(); }
+});
+
 test('📷 lagbilde: liten JPEG lagres i minnet og vises via /photo, alt annet avvises', { timeout: 20000 }, async () => {
   const p2 = await freePort();
   const s = startServer(p2, {}, ['--auto']);

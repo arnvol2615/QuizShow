@@ -411,7 +411,7 @@ function leaderId() {
 // ---------- Offentlig tilstand ----------
 function teamList(hide) {
   return Object.values(state.teams)
-    .map(t => ({ id: t.id, name: t.name, connected: t.connected, joker: t.jokerRound != null, jokerRound: t.jokerRound, score: hide ? null : t.score }))
+    .map(t => ({ id: t.id, name: t.name, connected: t.connected, joker: t.jokerRound != null, jokerRound: t.jokerRound, streak: t.streak || 0, score: hide ? null : t.score }))
     .sort((a, b) => (b.score ?? 0) - (a.score ?? 0) || a.name.localeCompare(b.name));
 }
 
@@ -425,6 +425,7 @@ function publicState(forTv) {
     teams: teamList(hide), scoresHidden: hide,
     qIndex: state.qIndex, qCount: quiz.questions.length,
     phase: state.phase, step: state.step, playing: state.playing,
+    awards: state.phase === 'end' && quiz.auto ? awards() : null,
     buzz: state.buzz, lockedOut: state.lockedOut,
     deadline: state.deadline, hurry: !!state.hurry,
     answeredBy: Object.keys(state.answers),
@@ -595,7 +596,7 @@ async function buildGame() {
   state.building = true; broadcast();
   try {
     const setup = { ...state.setup, cats: state.setup.cats || categoriesCache.map(c => c.id) };
-    const { rounds, notes } = await bank.makeRounds(setup, { auto: !!quiz.auto, spotifyQuestions, spotifyOk: !!spotifyAuth?.access });
+    const { rounds, notes } = await bank.makeRounds(setup, { auto: !!quiz.auto, spotifyQuestions, spotifyOk: !!spotifyAuth?.access, mix: process.env.QUIZ_MIX !== '0' });   // QUIZ_MIX=0: ikke gjør flervalg om til skrivesvar
     quizRaw.rounds = rounds;
     quiz = buildQuiz();
     state.resolved = {}; state.ytCheck = {};
@@ -629,7 +630,7 @@ function switchGame(id, force) {
   quiz = loadQuiz();
   Object.assign(state, { qIndex: -1, phase: 'lobby', step: -1, buzz: null, lockedOut: [], answers: {}, awarded: {}, bluff: null, playlistInfo: '', resolved: {} });
   state.setup = { cats: null, perRound: 5, total: null };
-  for (const t of Object.values(state.teams)) { t.score = 0; t.jokerRound = null; }
+  for (const t of Object.values(state.teams)) { t.score = 0; t.jokerRound = null; t.streak = 0; t.stats = null; }
   tvCmd({ type: 'pause' });
   io.to('tv').emit('youtubeIds', youtubeIds());
   io.to('tv').emit('spotifyTracks', spotifyTrackList());
@@ -643,7 +644,7 @@ async function autoStartGame() {
   if (!quiz.auto || !['lobby', 'end'].includes(state.phase)) return;
   if (BANK_MODE) return startBankGame();   // nytt, tilfeldig sett med spørsmål hver gang
   if (state.phase === 'end') {
-    for (const x of Object.values(state.teams)) { x.score = 0; x.jokerRound = null; }
+    for (const x of Object.values(state.teams)) { x.score = 0; x.jokerRound = null; x.streak = 0; x.stats = null; }
     await expandPlaylists();   // nye tilfeldige låter i spilleliste-rundene
   } else await expanding;     // vent hvis rundene fortsatt lages
   if (!['lobby', 'end'].includes(state.phase)) return;
@@ -651,7 +652,7 @@ async function autoStartGame() {
 }
 async function startBankGame() {
   if (!['lobby', 'end'].includes(state.phase)) return;
-  for (const x of Object.values(state.teams)) { x.score = 0; x.jokerRound = null; }
+  for (const x of Object.values(state.teams)) { x.score = 0; x.jokerRound = null; x.streak = 0; x.stats = null; }
   state.qIndex = -1;
   if (await buildGame()) loadQuestion(0);
 }
@@ -845,17 +846,83 @@ function showAnswers() {
 function reveal() {
   if (!cur() || ['lobby', 'roundIntro', 'reveal', 'end'].includes(state.phase)) return;
   clearDeadline();
-  if (cur().mode !== 'buzz' && cur().mode !== 'oral') scoreQuestion();
+  if (cur().mode !== 'buzz' && cur().mode !== 'oral') {
+    scoreQuestion();
+    // «På rad» (🔥): et treff forlenger rekka. Bare til pynt – en poengbonus ville gjort sterke lag enda sterkere
+    const q = cur(), winners = isMeasured(q) ? numberWinners(q) : [];
+    for (const t of Object.values(state.teams)) if (t.connected) t.streak = isHit(q, t.id, winners) ? (t.streak || 0) + 1 : 0;
+    trackStats(cur());
+  }
   state.phase = 'reveal';
   state.buzz = null;
   state.step = Math.max(state.step, cur().steps.length - 1);
   tvCmd({ type: 'reveal' });
   clearAuto();
   if (quiz.auto) {
-    state.autoNextAt = Date.now() + quiz.auto.reveal * 1000 * SPEED;
-    after(quiz.auto.reveal, () => loadQuestion(state.qIndex + 1));
+    const secs = revealSecs(cur());
+    state.autoNextAt = Date.now() + secs * 1000 * SPEED;
+    after(secs, () => loadQuestion(state.qIndex + 1));
   }
   broadcast();
+}
+// Treff: riktig svar, nærmest på tall/kart, helt riktig rekkefølge, eller fant sannheten i Bløff (ikke bare «noen poeng»)
+function isHit(q, id, winners) {
+  const a = state.answers[id];
+  if (!a) return false;
+  if (q.mode === 'choice' || q.mode === 'text') return !!isCorrect(q, a);
+  if (isMeasured(q)) return winners.includes(id);
+  if (q.mode === 'order') return orderFrac(q, a.value) === 1;
+  if (q.mode === 'bluff') return !!state.bluff?.options?.[a.value]?.truth;
+  return false;
+}
+
+// ---------- Kveldens kåringer ----------
+// Samles per lag ved hver fasit og vises på sluttskjermen, så flere lag enn vinneren får noe å glede seg over
+function trackStats(q) {
+  const winners = isMeasured(q) ? numberWinners(q) : [];
+  for (const t of Object.values(state.teams)) {
+    const s = t.stats ||= { timeSum: 0, timeN: 0, bestStreak: 0, closest: 0, fooled: 0 };
+    const a = state.answers[t.id];
+    if (a && (q.mode === 'choice' || q.mode === 'text')) { s.timeSum += a.at - state.openedAt; s.timeN++; }
+    s.bestStreak = Math.max(s.bestStreak, t.streak || 0);
+    if (winners.includes(t.id)) s.closest++;
+    if (q.mode === 'bluff') for (const [id, v] of Object.entries(state.answers)) if (id !== t.id && state.bluff?.options?.[v.value]?.by.includes(t.id)) s.fooled++;
+  }
+}
+function awards() {
+  const teams = Object.values(state.teams).filter(t => t.stats);
+  const got = new Set(), out = [];
+  // Hver kåring: beste verdi vinner; ved likt (eller nesten likt for tid) går den til et lag som ikke har fått noe ennå
+  const give = (icon, title, val, ok, fmt, low = false) => {
+    const c = teams.filter(t => ok(t.stats)).map(t => ({ t, v: val(t.stats) }));
+    if (!c.length) return;
+    const best = low ? Math.min(...c.map(x => x.v)) : Math.max(...c.map(x => x.v));
+    const near = c.filter(x => low ? x.v <= best * 1.05 : x.v === best);
+    const w = near.find(x => !got.has(x.t.id)) || near[0];
+    got.add(w.t.id);
+    out.push({ icon, title, team: w.t.name, what: fmt(w.v) });
+  };
+  const avg = (s) => s.timeSum / s.timeN / 1000 / SPEED;
+  give('🔥', 'Lengste rekke', s => s.bestStreak, s => s.bestStreak >= 3, v => `${v} riktige på rad`);
+  give('🎭', 'Beste bløffer', s => s.fooled, s => s.fooled > 0, v => `lurte ${v} ${v === 1 ? 'lag' : 'ganger'}`);
+  give('🎯', 'Nærmest', s => s.closest, s => s.closest > 0, v => `nærmest på ${v} ${v === 1 ? 'gjetning' : 'gjetninger'}`);
+  give('⚡', 'Raskest på avtrekkeren', avg, s => s.timeN >= 3, v => `${v.toFixed(1)} s i snitt`, true);
+  give('🐢', 'Tenkte seg best om', avg, s => s.timeN >= 3, v => `${v.toFixed(1)} s i snitt`);
+  return out;
+}
+
+// Fasittid i autopilot: kortere når alle svarte det samme (lite å se på), litt lengre i Bløff (hvem lurte hvem).
+// QUIZ_DYNREVEAL=0 gir fast tid (playtest --no-dynreveal)
+const DYNREVEAL = process.env.QUIZ_DYNREVEAL !== '0';
+function revealSecs(q) {
+  const base = quiz.auto.reveal;
+  if (!DYNREVEAL || !q) return base;
+  if (q.mode === 'bluff') return base * 1.25;
+  if (q.mode === 'choice' || q.mode === 'text') {
+    const vals = Object.values(state.answers).map(a => q.mode === 'text' ? norm(String(a.value)) : String(a.value));
+    if (vals.length >= 2 && new Set(vals).size === 1) return base * 0.6;
+  }
+  return base;
 }
 function endQuiz() {
   clearDeadline();
@@ -988,7 +1055,7 @@ io.on('connection', (socket) => {
     socket.on('setup', applySetup);
     socket.on('startGame', () => { if (BANK_MODE) startBankGame(); });
     socket.on('resetGame', () => {
-      for (const t of Object.values(state.teams)) { t.score = 0; t.jokerRound = null; }
+      for (const t of Object.values(state.teams)) { t.score = 0; t.jokerRound = null; t.streak = 0; t.stats = null; }
       clearDeadline(); clearAuto(); state.qIndex = -1; state.phase = 'lobby'; broadcast();
       expandPlaylists();   // nye tilfeldige låter i spilleliste-rundene
     });

@@ -261,8 +261,42 @@ async function makeRounds(setup, ctx) {
     for (const q of questions) { for (const k of q._keys || []) history[k] = now; delete q._keys; }
     rounds.push({ name: cat.name, info: cat.info || '', icon: cat.icon || '', questions });
   }
+  if (ctx.auto && ctx.mix !== false) mixAnswerTypes(rounds);
   saveHistory();
   return { rounds, notes };
+}
+
+// Variasjon i autopilot: mange kategorier er nesten bare flervalg. Kommer det mer enn MAX_CHOICE_RUN flervalg
+// på rad (på tvers av runder), gjøres det neste som passer om til «skriv svaret» (eller tall når alle alternativene er tall).
+const MAX_CHOICE_RUN = 3;
+const isChoice = (q) => !q.mode && Array.isArray(q.choices) && q.correct != null;
+// Svar som er greie å skrive på mobilen: kort, få ord, ingen parenteser/kolon/anførselstegn, og et navn (stor forbokstav/tall) –
+// forklaringer som «modig som en helt» er umulige å gjette ordrett
+const typeable = (s) => /^[\p{Lu}\p{N}]/u.test(s) && s.length >= 3 && s.length <= 24 && s.split(/\s+/).length <= 4 && /^[\p{L}\p{N} .'’&!-]+$/u.test(s);
+// Spørsmål som viser til alternativene («Hvilken av disse …») kan ikke stilles uten dem
+const needsChoices = (t) => /\b(av disse|av dem|alternativ|ikke\b|feil|riktig påstand|sant)/i.test(t || '');
+function toFreeAnswer(q) {
+  if (!isChoice(q) || needsChoices(q.text)) return false;
+  const ans = String(q.choices[q.correct]);
+  if (q.choices.every(c => /^-?\d+$/.test(String(c)))) {              // årstall o.l.: gjett tallet
+    Object.assign(q, { mode: 'number', answer: Number(ans), unit: '', answerText: String(q.answer ?? ans) });
+  } else if (typeable(ans)) {
+    const accept = /^the /i.test(ans) ? [ans.replace(/^the /i, '')] : [];
+    const last = ans.split(' ').pop();
+    if (/^hvem\b/i.test(q.text) && ans.includes(' ') && last.length >= 4) accept.push(last);   // personer: etternavnet holder
+    Object.assign(q, { mode: 'text', answerText: String(q.answer ?? ans), answer: ans, accept, deny: q.choices.filter((c, i) => i !== q.correct).map(String) });
+  } else return false;
+  delete q.choices; delete q.correct;
+  q.variant = (q.variant ? q.variant + ' ' : '') + '✍️';   // kort merke – TV-en sier «Svar på mobilen», mobilen viser skrivefeltet
+  return true;
+}
+function mixAnswerTypes(rounds) {
+  let run = 0;
+  for (const q of rounds.flatMap(r => r.questions)) {
+    if (!isChoice(q)) { run = 0; continue; }
+    if (run >= MAX_CHOICE_RUN && toFreeAnswer(q)) { run = 0; continue; }
+    run++;
+  }
 }
 
 // Kort oversikt til startskjermen. game = spillvarianten kategoriene hører til ("quiz" eller f.eks. "bloff")
@@ -273,4 +307,4 @@ function categoryList(auto, game = 'quiz') {
   }).filter(c => c.variants.length);
 }
 
-module.exports = { makeRounds, categoryList, loadBank, history };
+module.exports = { makeRounds, categoryList, loadBank, history, mixAnswerTypes };

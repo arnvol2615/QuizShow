@@ -870,6 +870,7 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
       <div class="podium">${order.map((t, i) => t ? `
         <div class="pod p${[2, 1, 3][i]}"><div class="pname">${esc(t.name)}</div><div class="pscore">${t.score} p</div>
         <div class="pblock">${[2, 1, 3][i]}</div></div>` : '<div></div>').join('')}</div>
+      ${S.awards?.length ? `<div class="honors"><div class="honors-title">Kveldens kåringer</div>${S.awards.map(a => `<div class="honor"><span class="aicon">${a.icon}</span><div><small>${esc(a.title)}</small><b>${esc(a.team)}</b><span>${esc(a.what)}</span></div></div>`).join('')}</div>` : ''}
       ${S.autopilot ? tvSetup(true) : ''}`;
   } else {
     // ---------- Spørsmål ----------
@@ -945,18 +946,31 @@ function renderBoardEtc(q, phase, inQuestion) {
   // Poengtavle
   $('boardTitle').textContent = S.scoresHidden ? 'Poeng 🤫 skjult' : 'Poeng';
   const rIdx = q?.roundIndex;
-  $('board').innerHTML = S.teams.map(t => {
+  // Ved fasit: «+poeng» og ▲▼ for plassering i forhold til før spørsmålet (rekkefølgen huskes mens spørsmålet pågår)
+  const atReveal = phase === 'reveal' && q?.awarded && !S.scoresHidden;
+  if (!atReveal) boardBefore = Object.fromEntries(S.teams.map(t => [t.id, t.score]));
+  // Plass = delt plass ved likt. Var alle like før spørsmålet (f.eks. 0–0), sier ▲▼ ingenting
+  const prev = Object.values(boardBefore), allTied = new Set(prev).size <= 1;
+  const rankIn = (scores, s) => scores.filter(x => x > s).length;
+  const boardHtml = S.teams.map((t, i) => {
+    const gain = atReveal ? q.awarded[t.id] || 0 : 0;
+    const was = atReveal && !allTied && t.id in boardBefore ? rankIn(prev, boardBefore[t.id]) : -1;
+    const now = rankIn(S.teams.map(x => x.score), t.score);
+    const move = was < 0 || was === now ? '' : was > now ? `<b class="mv up">▲${was - now}</b>` : `<b class="mv down">▼${now - was}</b>`;
     const answered = inQuestion && q.mode !== 'buzz' && q.mode !== 'oral' && phase === 'question' && S.answeredBy.includes(t.id);
     return `<li class="${S.lockedOut.includes(t.id) ? 'out' : ''} ${answered ? 'answered-team' : ''}">
-      <span>${t.jokerRound === rIdx && rIdx != null ? '🃏 ' : ''}${S.leader === t.id && ['lobby', 'end'].includes(phase) ? '👑 ' : ''}${esc(t.name)}${answered ? ' ✓' : ''}</span>
-      <span class="s">${t.score ?? '?'}</span></li>`;
+      <span>${t.jokerRound === rIdx && rIdx != null ? '🃏 ' : ''}${S.leader === t.id && ['lobby', 'end'].includes(phase) ? '👑 ' : ''}${esc(t.name)}${answered ? ' ✓' : ''}${gain > 0 || move ? `<small class="delta">${gain > 0 ? `<em class="gain">+${gain}</em>` : ''}${move}</small>` : ''}</span>
+      <span class="s">${t.streak >= 3 ? `<b class="streak${atReveal && gain > 0 ? ' new' : ''}">🔥${t.streak}</b>` : ''}${t.score ?? '?'}</span></li>`;
   }).join('') || '<li class="muted">Ingen lag ennå</li>';
+  if (lastBoardHtml !== boardHtml) $('board').innerHTML = lastBoardHtml = boardHtml;   // tegn bare ved endring (ellers spilles «+poeng»-animasjonen om igjen)
 
   // Buzz
   const bt = S.teams.find(t => t.id === S.buzz);
   $('buzzOverlay').classList.toggle('hidden', !bt);
   if (bt) $('buzzWho').textContent = bt.name;
 }
+
+let boardBefore = {}, lastBoardHtml = '';
 
 // Emoji-rebus: teksten er bare emojier og er hele spørsmålet – vises stort
 const onlyEmoji = (t) => /\p{Extended_Pictographic}/u.test(t) && /^[\p{Extended_Pictographic}\p{Emoji_Component}‍️\s]+$/u.test(t);

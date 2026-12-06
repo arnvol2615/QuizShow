@@ -123,3 +123,22 @@ test('«Hvem er dette?» og «Hvem er artisten?»: alle alternativene har samme 
   }
   assert.ok(n >= 10, `for få spørsmål å sjekke (${n})`);
 });
+
+test('mixAnswerTypes: maks 3 flervalg på rad når svarene kan skrives, og forklaringer/«av disse» forblir flervalg', () => {
+  const ch = (text, choices, correct = 0) => ({ text, choices, correct, answer: choices[correct], variant: 'V' });
+  const qs = [ch('A?', ['Oslo', 'Bergen', 'Molde', 'Bodø']), ch('B?', ['Rocky', 'Alien', 'Jaws', 'Up']), ch('C?', ['Roma', 'Paris', 'Wien', 'Bern']),
+    ch('Hva betyr «x»?', ['modig som en helt', 'redd', 'sint', 'glad']),          // forklaring: ikke skrivbar
+    ch('Hvilken av disse er ikke en by?', ['Norge', 'Oslo', 'Roma', 'Paris']),    // trenger alternativene
+    ch('Hvem er dette?', ['Bruce Springsteen', 'Bob Dylan', 'Elton John', 'Prince']),
+    ch('År?', ['1977', '1980', '1975', '1983'])];
+  bank.mixAnswerTypes([{ questions: qs }]);
+  assert.deepEqual(qs.map(q => q.mode || 'choice'), ['choice', 'choice', 'choice', 'choice', 'choice', 'text', 'choice']);
+  assert.equal(qs[5].answer, 'Bruce Springsteen');
+  assert.ok(qs[5].accept.includes('Springsteen'));
+  assert.deepEqual(qs[5].deny, ['Bob Dylan', 'Elton John', 'Prince']);
+  assert.equal(qs[5].choices, undefined);
+  const yr = [ch('1?', ['A1', 'B1', 'C1', 'D1']), ch('2?', ['a b c d e f', 'x', 'y', 'z']), ch('3?', ['(x)', 'y', 'z', 'w']), ch('4?', ['ab:c', 'y', 'z', 'w']), ch('År?', ['1977', '1980', '1975', '1983'])];
+  bank.mixAnswerTypes([{ questions: yr }]);
+  assert.equal(yr[4].mode, 'number');
+  assert.equal(yr[4].answer, 1977);
+});

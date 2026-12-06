@@ -66,7 +66,7 @@ function startServer(port, data) {
   if (OPT.game === 'auto') args.push('--auto');
   if (OPT.game === 'bloff') args.push('--bloff');
   const child = spawn(process.execPath, args, {
-    cwd: ROOT, env: { ...process.env, PORT: String(port), QUIZ_DATA_DIR: data, QUIZ_SPEED: String(OPT.speed), ...(process.argv.includes('--no-finale') ? { QUIZ_FINALE: '0' } : {}), ...(process.argv.includes('--no-hurry') ? { QUIZ_HURRY: '0' } : {}), ...(process.argv.includes('--no-catchup') ? { QUIZ_CATCHUP: '0' } : {}), PUBLIC_HOST: '', QUIZ_IP: '' },
+    cwd: ROOT, env: { ...process.env, PORT: String(port), QUIZ_DATA_DIR: data, QUIZ_SPEED: String(OPT.speed), ...(process.argv.includes('--no-finale') ? { QUIZ_FINALE: '0' } : {}), ...(process.argv.includes('--no-hurry') ? { QUIZ_HURRY: '0' } : {}), ...(process.argv.includes('--no-catchup') ? { QUIZ_CATCHUP: '0' } : {}), ...(process.argv.includes('--no-mix') ? { QUIZ_MIX: '0' } : {}), ...(process.argv.includes('--no-dynreveal') ? { QUIZ_DYNREVEAL: '0' } : {}), PUBLIC_HOST: '', QUIZ_IP: '' },
   });
   let out = '';
   child.stdout.on('data', d => { out += d; });

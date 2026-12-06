@@ -128,7 +128,9 @@ function standing() {
       : `${rank(mine)}. plass av ${S.teams.length} · ${above.score - mine} bak ${esc(above.name)}`;
   // Minitabell: laget foran, oss og laget bak
   const row = (t) => t ? `<li class="${t.id === me.teamId ? 'me' : ''}"><span>${rank(t.score)}. ${t.id === me.teamId ? 'Dere' : esc(t.name)}</span><b>${t.score}</b></li>` : '';
-  return `<div class="standing">${txt}<ol class="mini-board">${row(above)}${row(S.teams[i])}${row(below)}</ol></div>`;
+  const st = S.teams[i].streak || 0;   // 🔥 riktige på rad
+  const fire = st >= 3 ? `<div class="streak-note">🔥 ${st} på rad!</div>` : '';
+  return `<div class="standing">${fire}${txt}<ol class="mini-board">${row(above)}${row(S.teams[i])}${row(below)}</ol></div>`;
 }
 // Eget svar på fasitskjermen (vises når det ikke var riktig, så laget ser hva de svarte)
 function ownAnswer(q, mode) {
@@ -331,8 +333,10 @@ function render() {
         : sent ? 'Nål sendt – du kan flytte den til tiden går ut' : 'Trykk på kartet der du tror det er, og send';
     } else {
       const isNum = mode === 'number';
-      area.insertAdjacentHTML('beforeend', `
-        <input id="ans" ${isNum ? 'inputmode="decimal"' : ''} autocomplete="off" maxlength="80"
+      // Flervalg som er gjort om til skrivesvar (merket ✍️): si det tydelig, ellers leter folk etter knappene
+      const converted = /✍️$/.test(q.variant || '');
+      area.insertAdjacentHTML('beforeend', `${converted && open ? `<div class="type-note">✍️ Ingen alternativer denne gangen – ${isNum ? 'gjett tallet' : 'skriv svaret'}!${isNum ? '' : '<small>Små skrivefeil er lov</small>'}</div>` : ''}
+        <input id="ans" ${isNum ? 'inputmode="decimal"' : 'autocapitalize="words" autocorrect="off" spellcheck="false"'} autocomplete="off" maxlength="80"
           placeholder="${isNum ? 'Skriv et tall' + (q.unit ? ' (' + esc(q.unit) + ')' : '') : 'Skriv svaret'}" ${open ? '' : 'disabled'}
           value="${myAnswer != null ? esc(myAnswer) : ''}" style="font-size:1.4rem">
         <button class="primary" id="sendAns" style="font-size:1.2rem" ${open ? '' : 'disabled'}>${myAnswer != null ? 'Oppdater svar' : 'Send svar'}</button>`);

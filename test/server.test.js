@@ -404,3 +404,37 @@ test('autopilot: lederen når finalen starter, får vanlige poeng – de andre d
     lead.close(); chase.close();
   } finally { s.kill(); }
 });
+
+test('autopilot: 🔥 på rad telles, og sluttskjermen får kveldens kåringer', { timeout: 30000 }, async () => {
+  const quizFile = path.join(DATA, 'kaaringer.json');
+  const qs = [1, 2, 3, 4].map(n => ({ text: 'Spm ' + n, choices: ['Ja', 'Nei'], correct: 0 }));
+  fs.writeFileSync(quizFile, JSON.stringify({ title: 'Kåringer', autopilot: { intro: 2, reveal: 1, timer: 20 }, rounds: [{ name: 'R', questions: qs }] }));
+  const p2 = await freePort();
+  const s = startServer(p2, { QUIZ_SPEED: '0.25' }, [quizFile]);
+  try {
+    await s.ready;
+    const u = `http://127.0.0.1:${p2}`;
+    const mk = async (name) => {
+      const p = io(u, { query: { role: 'player' }, transports: ['websocket'], forceNew: true, reconnection: false });
+      sockets.push(p); p.st = null; p.on('state', (x) => { p.st = x; });
+      await new Promise((res) => p.once('connect', res));
+      await call(p, 'join', { name });
+      return p;
+    };
+    const a = await mk('Rekka'), b = await mk('Bommerne');
+    a.emit('autoStart');
+    for (let i = 0; i < 4; i++) {
+      while (!(a.st?.phase === 'question' && a.st.deadline && a.st.qIndex === i)) await pause(20);
+      await call(a, 'answer', 0);
+      await call(b, 'answer', 1);
+      while (a.st?.phase !== 'reveal') await pause(20);
+    }
+    assert.equal(team(a.st, 'Rekka').streak, 4);
+    assert.equal(team(a.st, 'Bommerne').streak, 0);
+    while (a.st?.phase !== 'end') await pause(20);
+    const fire = a.st.awards.find(x => x.icon === '🔥');
+    assert.equal(fire?.team, 'Rekka');
+    assert.ok(a.st.awards.length >= 2, JSON.stringify(a.st.awards));
+    a.close(); b.close();
+  } finally { s.kill(); }
+});

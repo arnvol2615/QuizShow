@@ -30,6 +30,22 @@ function join(name) {
   });
 }
 $('joinBtn').onclick = () => { me = null; join($('name').value); };
+$('avatarBtn').onclick = () => socket.emit('avatar');
+// 🎲 Forslag til lagnavn: faste ordspill eller «adjektiv + dyr/ting», aldri et navn som allerede er tatt
+const NAME_FIXED = ['Svaret er 42', 'Vi gjetter bare', 'Ingen anelse AS', 'Wikipedia-gjengen', 'Sist, men ikke minst', 'Faktafantomene',
+  'Hjernetrusten', 'Quizkameratene', 'De allvitende', 'Halvveis riktig', 'Femti-femti', 'Sofageniene', 'Brunost og briller', 'Nesten-vinnerne'];
+const NAME_ADJ = ['Lynraske', 'Rådville', 'Geniale', 'Sultne', 'Søvnige', 'Mystiske', 'Gylne', 'Glade', 'Bråkete', 'Hemmelige', 'Lune', 'Ville'];
+const NAME_NOUN = ['elger', 'pingviner', 'måker', 'lamaer', 'troll', 'professorer', 'vafler', 'sjiraffer', 'brunoster', 'vikinger', 'ugler', 'pølser'];
+const rndOf = (a) => a[Math.floor(Math.random() * a.length)];
+function suggestName() {
+  const taken = new Set((S?.teams || []).map(t => t.name.toLowerCase()));
+  for (let i = 0; i < 30; i++) {
+    const n = Math.random() < 0.35 ? rndOf(NAME_FIXED) : `${rndOf(NAME_ADJ)} ${rndOf(NAME_NOUN)}`;
+    if (!taken.has(n.toLowerCase()) && n !== $('name').value) return n;
+  }
+  return `${rndOf(NAME_ADJ)} ${rndOf(NAME_NOUN)} ${Math.floor(Math.random() * 90) + 10}`;
+}
+$('dice').onclick = () => { $('name').value = suggestName(); $('name').focus(); };
 $('name').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('joinBtn').click(); });
 $('leave').onclick = () => {
   if (!confirm('Forlate laget på denne mobilen?')) return;
@@ -58,6 +74,12 @@ const canRandom = () => (S.categories || []).length > RANDOM_CATS;
 const selectedCats = () => S.setup?.cats || (S.categories || []).map(c => c.id);
 function categoryPicker(editable) {
   const sel = selectedCats();
+  // Lag som ikke velger: bare de valgte kategoriene som merker (ingen avkrysning de ikke kan bruke)
+  if (!editable) {
+    const chosen = (S.categories || []).filter(c => sel.includes(c.id));
+    return `<div class="pchips-title muted">Valgt så langt (${chosen.length})</div>
+      <div class="pchips">${chosen.map(c => `<span>${c.icon} ${esc(c.name)}</span>`).join('') || '<span class="muted">Ingen ennå</span>'}</div>`;
+  }
   return `<div class="pcats">${(S.categories || []).map(c => `
       <label class="${sel.includes(c.id) ? '' : 'off'}"><input type="checkbox" data-cat="${c.id}" ${sel.includes(c.id) ? 'checked' : ''} ${editable ? '' : 'disabled'}>${c.icon} ${esc(c.name)}</label>`).join('')}</div>
     ${editable && canRandom() ? '<div class="perround"><button data-random>🎲 Tilfeldige 5</button></div>' : ''}
@@ -82,9 +104,51 @@ function leaderBox() {
   return (others.length ? `<div class="give-leader"><span class="muted">Gi 👑 til:</span>${others.map(t => `<button data-give="${t.id}">${esc(t.name)}</button>`).join('')}</div>` : '')
     + (rest.length ? `<div class="give-leader"><span class="muted">Fjern lag:</span>${rest.map(t => `<button data-rm="${t.id}">✕ ${esc(t.name)}${t.connected === false ? ' 💤' : ''}</button>`).join('')}</div>` : '');
 }
+// 📷 Lagbilde i lobbyen (valgfritt): tas med kameraet, krympes til 160×160 her på mobilen før det sendes
+function photoBox() {
+  const t = S.teams.find(x => x.id === me.teamId);
+  return `<div class="photo-box">${t?.photo ? `<img src="/photo/${t.id}?v=${t.photo}" alt="Lagbilde">` : ''}
+    <label>📷 ${t?.photo ? 'Nytt lagbilde' : 'Ta lagbilde'}<input type="file" accept="image/*" capture="user" data-photo></label>
+    ${t?.photo ? '<button data-photo-rm class="link">Fjern</button>' : '<span class="muted" style="font-size:.85rem">vises på pallen</span>'}</div>`;
+}
+document.addEventListener('change', async (e) => {
+  const input = e.target.closest('[data-photo]');
+  if (!input?.files?.[0]) return;
+  try {
+    const img = await createImageBitmap(input.files[0]);
+    const c = document.createElement('canvas'); c.width = c.height = 160;
+    const s = Math.min(img.width, img.height);
+    c.getContext('2d').drawImage(img, (img.width - s) / 2, (img.height - s) / 2, s, s, 0, 0, 160, 160);
+    socket.emit('photo', c.toDataURL('image/jpeg', 0.8), (r) => { if (r?.error) alert(r.error); });
+  } catch { alert('Kunne ikke lese bildet'); }
+});
+document.addEventListener('click', (e) => { if (e.target.closest('[data-photo-rm]')) socket.emit('photo', null); });
+// 🎯 Utfordringskort: laget som ligger sist, velger neste kategori
+function challengeBox() {
+  const c = S.challenge;
+  if (S.challengeMsg) return `<div class="challenge done">${esc(S.challengeMsg)}</div>`;
+  if (!c) return '';
+  if (c.team !== me.teamId) return `<div class="challenge">🎯 ${esc(S.teams.find(t => t.id === c.team)?.name || '?')} ligger sist og velger neste kategori …</div>`;
+  return `<div class="challenge mine"><b>🎯 Dere ligger sist – velg neste kategori!</b>
+    ${c.options.map((o, i) => `<button data-challenge="${o.round}" class="${i ? '' : 'keep'}">${o.icon ? o.icon + ' ' : ''}${esc(o.name)}${i ? '' : ' <small>(som planlagt)</small>'}</button>`).join('')}</div>`;
+}
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-challenge]');
+  if (b) socket.emit('challenge', Number(b.dataset.challenge), (r) => { if (r?.error) alert(r.error); });
+});
+// 👍/👎 for en runde (forrige runde på rundeintroen, siste runde på sluttskjermen)
+function rateBox(i, name) {
+  const mine = S.feedback?.[i]?.[me.teamId];
+  return `<div class="rate"><span>Hva syntes dere om «${esc(name)}»?</span>
+    <button data-rate="1" class="${mine === 1 ? 'on' : ''}" aria-label="Bra runde">👍</button><button data-rate="-1" class="${mine === -1 ? 'on' : ''}" aria-label="Dårlig runde">👎</button></div>`;
+}
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-rate]');
+  if (b) socket.emit('rate', Number(b.dataset.rate));
+});
 function waitLeader(again = false) {
   const l = S.teams.find(t => t.id === S.leader);
-  const count = !S.bankMode ? '' : S.setup.total ? `${S.setup.total} spørsmål totalt · ` : `${S.setup.perRound} spørsmål per kategori · `;
+  const count = !S.bankMode ? '' : S.setup.total ? `${S.setup.total} spørsmål totalt · ` : `${S.setup.perRound} spørsmål per ${S.game?.unit || 'kategori'} · `;
   return `<p class="muted" style="text-align:center">${count}${again ? 'Ny runde startes' : 'Quizen startes'} på TV-en${l ? ` eller av 👑 ${esc(l.name)}` : ''}</p>`;
 }
 document.addEventListener('click', (e) => {
@@ -158,7 +222,9 @@ function render() {
   const phase = S.phase, mode = q?.mode;
   const lead = !!S.autopilot && S.leader === me.teamId;   // 👑 spilleder: kan velge og starte fra mobilen
   $('teamName').textContent = (lead ? '👑 ' : '') + me.name;
-  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia, S.setup, S.building, S.playlistInfo, S.leader, S.game?.id, q?.bluff?.stage, q?.bluff?.options?.length, bluffMine.lie != null ? (q?.bluff?.written || []).length : '', ['lobby', 'end'].includes(phase) ? S.teams.map(t => t.id + t.name + t.connected).join() : ''].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
+  $('avatarBtn').textContent = team?.avatar || '';
+  $('avatarBtn').classList.toggle('hidden', !team?.avatar);
+  const key = [S.qIndex, phase, mode, S.buzz, S.lockedOut.join(), S.step < 0, myAnswer, team?.jokerRound, S.teams.length, S.autopilot, S.waitingMedia, S.setup, S.building, S.playlistInfo, S.leader, S.game?.id, S.feedback, S.challenge, S.challengeMsg, team?.photo, q?.bluff?.stage, q?.bluff?.options?.length, bluffMine.lie != null ? (q?.bluff?.written || []).length : '', ['lobby', 'end'].includes(phase) ? S.teams.map(t => t.id + t.name + t.connected).join() : ''].map(x => typeof x === 'object' ? JSON.stringify(x) : x).join('|');
   // «Skriv nå!» oppdateres uten å tegne på nytt – ellers mister tekstfeltet fokus (og tastaturet lukkes) midt i skrivingen
   if (S.hurry && mode === 'bluff' && q?.bluff?.stage === 'write' && bluffMine.lie == null) $('msg').textContent = '⏱ Alle de andre har levert – skriv løgnen deres nå!';
   if (key === viewKey) return;     // ikke tegn på nytt (bevarer tekst man skriver)
@@ -171,16 +237,16 @@ function render() {
 
   if ((phase === 'lobby' || !q) && S.bankMode) {
     // Startskjerm: kategorier fra spørsmålsbanken (velges her i autopilot, hos quizmaster ellers)
-    area.innerHTML = categoryPicker(lead) + (lead ? `
+    area.innerHTML = photoBox() + categoryPicker(lead) + (lead ? `
       <button class="primary start-btn" id="autoStart" ${S.building || !selectedCats().length ? 'disabled' : ''}>${S.building ? '⏳ Lager quiz …' : '▶ Start quiz'}</button>
       <p class="muted" style="text-align:center;margin:0">${S.teams.length} lag med nå</p>${leaderBox()}` : S.autopilot ? waitLeader() : '');
-    msg = lead ? '👑 Dere er spilleder – velg kategorier og start' : S.autopilot ? 'Kategoriene velges på TV-en' : 'Quizmasteren velger kategorier og starter';
+    msg = lead ? '👑 Dere er spilleder – velg kategorier og start' : S.autopilot ? 'Kategoriene velges på TV-en eller av 👑 spillederen' : 'Quizmasteren velger kategorier og starter';
     if (lead) bindPicker();
     $('autoStart')?.addEventListener('click', () => {
       if (S.teams.length > 1 || confirm('Bare ett lag er med. Starte likevel?')) socket.emit('autoStart');
     });
   } else if (phase === 'lobby' || !q) {
-    area.innerHTML = `<div class="big-note">⏳</div>${lead ? `<button class="primary start-btn" id="autoStart">▶ Start quiz</button>
+    area.innerHTML = `<div class="big-note">⏳</div>${photoBox()}${lead ? `<button class="primary start-btn" id="autoStart">▶ Start quiz</button>
       <p class="muted">Trykk når alle lag er med (${S.teams.length} lag nå)</p>${leaderBox()}` : S.autopilot ? waitLeader() : ''}`;
     msg = S.autopilot ? (S.game?.tagline || 'Raske riktige svar gir mest poeng') : 'Venter på at quizen starter';
     $('autoStart')?.addEventListener('click', () => {
@@ -189,15 +255,19 @@ function render() {
   } else if (phase === 'roundIntro') {
     area.innerHTML = `<div class="round-card"><div class="muted">Runde ${q.roundNo} av ${q.roundCount}</div><h2>${esc(q.round)}</h2>
       ${q.roundInfo ? `<p class="muted">${esc(q.roundInfo)}</p>` : ''}</div>
-      ${q.finale ? `<div class="big-note">🏆<br><small>${q.finaleLeader === me.teamId ? 'Finale! Dere leder og får vanlige poeng – forsvar ledelsen!' : 'Finale – dobbel poeng!'}</small></div><p class="muted" style="text-align:center">Første spørsmål kommer straks – gjør dere klare!</p>${standing()}`
-        : team?.jokerRound == null ? `<button class="gold joker-btn" id="joker">🃏 Bruk joker – dobbel poeng denne runden${q.roundNo === q.roundCount - 1 && q.roundCount >= 3 && S.autopilot ? '<br><small>Siste sjanse – ikke i finalen</small>' : ''}</button>`
-        : team.jokerRound === q.roundIndex ? `<div class="big-note">🃏<br><small>Joker aktiv!</small></div>` : `<p class="muted">Jokeren er brukt.</p>`}`;
+      ${q.finale ? `<div class="big-note">🏆<br><small>${q.finaleLeader === me.teamId ? 'Finale! Dere leder og får vanlige poeng – forsvar ledelsen!' : `Finale – dobbel poeng${q.finaleTail ? ` på de ${q.finaleTail} siste` : ''}!`}</small></div><p class="muted" style="text-align:center">Første spørsmål kommer straks – gjør dere klare!</p>${standing()}`
+        : q.lightning ? (team?.jokerRound == null ? '<p class="muted" style="text-align:center">⚡ Jokeren spares til en vanlig runde.</p>' : '')
+        : team?.jokerRound == null ? `<button class="gold joker-btn" id="joker">🃏 Bruk joker – dobbel poeng denne runden${q.jokerLast ? '<br><small>Siste sjanse – ikke i finalen</small>' : ''}</button>`
+        : team.jokerRound === q.roundIndex ? `<div class="big-note">🃏<br><small>Joker aktiv!</small></div>` : `<p class="muted">Jokeren er brukt.</p>`}
+      ${challengeBox()}
+      ${S.autopilot && q.firstInRound && q.prevRound ? rateBox(q.roundIndex - 1, q.prevRound) : ''}`;
     $('joker')?.addEventListener('click', () => {
       if (confirm('Bruke jokeren på denne runden? Den kan bare brukes én gang.')) socket.emit('joker', (r) => { if (r?.error) alert(r.error); });
     });
   } else if (phase === 'end') {
     const place = S.teams.findIndex(t => t.id === me.teamId) + 1;
     area.innerHTML = `<div class="big-note">${place === 1 ? '🏆' : place <= 3 ? '🥈' : '🎉'}<br><small>Plass ${place} av ${S.teams.length}</small></div>
+      ${S.autopilot && q ? rateBox(q.roundCount - 1, q.round) : ''}
       ${S.autopilot && S.bankMode ? categoryPicker(lead) : ''}
       ${lead ? `<button class="primary start-btn" id="autoStart" ${S.building ? 'disabled' : ''}>${S.building ? '⏳ Lager quiz …' : '↻ Spill igjen'}</button>${leaderBox()}` : S.autopilot ? waitLeader(true) : ''}`;
     msg = lead && S.bankMode ? 'Nye spørsmål hver gang – velg kategorier og spill igjen' : 'Takk for i kveld!';
@@ -210,7 +280,7 @@ function render() {
     const fooled = opts.filter(o => o.by?.includes(me.teamId)).flatMap(o => o.voters || []).filter(id => id !== me.teamId);
     area.innerHTML = `<div class="big-note">${aw > 0 ? '🎉' : '🤷'}<br><small>${aw > 0 ? '+' + aw + ' poeng' : 'Ingen poeng denne gangen'}</small></div>
       <div class="reveal-answer">✅ ${esc(q.answer)}</div>
-      <p class="muted" style="text-align:center">${found ? 'Dere fant sannheten! ' : 'Dere ble lurt. '}${fooled.length ? `Løgnen deres lurte ${fooled.map(id => esc(S.teams.find(t => t.id === id)?.name || '?')).join(', ')} 😈` : bluffMine.lie ? 'Ingen gikk på løgnen deres.' : ''}</p>
+      <p class="muted" style="text-align:center">${found ? 'Dere fant sannheten! ' : opts.some(o => o.voters?.includes(me.teamId)) ? 'Dere ble lurt. ' : 'Dere stemte ikke. '}${fooled.length ? `Løgnen deres lurte ${fooled.map(id => esc(S.teams.find(t => t.id === id)?.name || '?')).join(', ')} 😈` : bluffMine.lie ? 'Ingen gikk på løgnen deres.' : ''}</p>
       ${standing()}`;
     msg = 'Se hvem som lurte hvem på TV-en';
   } else if (phase === 'reveal') {

@@ -31,6 +31,19 @@ let history = {};
 try { history = JSON.parse(fs.readFileSync(HISTORY_FILE, 'utf8')); } catch { /* ingen historikk ennå */ }
 const saveHistory = () => { try { fs.writeFileSync(HISTORY_FILE, JSON.stringify(history)); } catch { /* ok */ } };
 
+// Vanskelighetsgrad lært fra ekte spill: hvor stor andel av lagene som klarte hvert spørsmål (difficulty.json)
+const DIFF_FILE = path.join(process.env.QUIZ_DATA_DIR || __dirname, 'difficulty.json');
+let difficulty = {};
+try { difficulty = JSON.parse(fs.readFileSync(DIFF_FILE, 'utf8')); } catch { /* ingen data ennå */ }
+const DIFF_MIN = 4;   // minst så mange lagsvar før tallet brukes
+function recordResult(key, hits, n) {
+  if (!key || !n) return;
+  const d = difficulty[key] ||= { n: 0, hit: 0 };
+  d.n += n; d.hit += hits;
+  try { fs.writeFileSync(DIFF_FILE, JSON.stringify(difficulty)); } catch { /* ok */ }
+}
+const hitRate = (key) => { const d = difficulty[key]; return d && d.n >= DIFF_MIN ? d.hit / d.n : null; };
+
 const shuffle = (a) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const normKey = (s) => String(s ?? '').toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9æøå]+/g, ' ').trim();
 // Minst nylig spilt først; aldri spilt aller først; tilfeldig blant like
@@ -60,9 +73,38 @@ function rowsFor(cat, v) {
 }
 const rowKey = (cat, v, r) => `${cat.id}/${v.table || v.id}/${r.key ?? r.name ?? JSON.stringify(r)}`;
 
+// «Visste du?» på fasitskjermen: en ekstra opplysning fra samme rad, når den sier noe spørsmålet og fasiten ikke allerede sier
+const FACTS = {
+  land: 'Hovedstaden i {name} er {capital}.',
+  hovedsteder: 'Hovedstaden i {name} er {capital}.',
+  malerier: 'Malt i {year}.',
+  hendelser: 'Det skjedde i {place}.',
+  merker: '{name} ble grunnlagt i {country} i {year}.',
+  klubber: '{name} spiller hjemmekampene på {stadium} i {city}.',
+  landemerker: '{name} ligger i {city}.',
+  byer: '{name} ligger i {country}.',
+  taler: '{who}, {year}: {what}.',
+  oversatt: '«{title}» av {artist} er fra {decade}-tallet.',
+  handling: '«{title}» av {artist} er fra {decade}-tallet.',
+  folk: '{name} har omtrent {mill} millioner innbyggere.',
+  sjangre: '«{title}» av {artist} – sjanger: {genre}.',
+};
+function attachFact(q) {
+  const r = q._row, tpl = typeof q._table === 'string' ? FACTS[q._table] : null;
+  delete q._row; delete q._table;
+  if (!r || !tpl) return q;
+  const fields = [...tpl.matchAll(/\{(\w+)\}/g)].map(m => m[1]);
+  if (fields.some(f => r[f] == null || r[f] === '')) return q;
+  const show = (f) => typeof r[f] === 'number' && !Number.isInteger(r[f]) ? r[f].toLocaleString('nb-NO') : String(r[f]);
+  const known = normKey([q.text, q.answer, q.answerText, q.choices?.[q.correct], ...(q.items || []).map(x => x.text)].filter(x => x != null).join(' '));
+  if (fields.every(f => known.includes(normKey(show(f))))) return q;   // sier ikke noe nytt
+  q.fact = tpl.replace(/\{(\w+)\}/g, (_, f) => show(f));
+  return q;
+}
+
 // Lager en «kilde» som gir ett spørsmål om gangen for en variant
 async function makeSource(cat, v, ctx) {
-  const base = (r) => ({ text: fill(v.text ?? '', r), ...(v.media ? { media: fill(v.media, r) } : {}), ...(v.timer ? { timer: v.timer } : {}) });
+  const base = (r) => ({ _row: r, _table: v.table, text: fill(v.text ?? '', r), ...(v.media ? { media: fill(v.media, r) } : {}), ...(v.timer ? { timer: v.timer } : {}) });
 
   if (v.gen === 'static') {
     const ok = (v.questions || []).filter(q => !ctx.auto || q.choices || ['text', 'number', 'map', 'order', 'bluff'].includes(q.mode));
@@ -258,10 +300,55 @@ async function makeRounds(setup, ctx) {
   for (const { cat, questions, empty } of live) {
     // Færre spørsmål totalt enn kategorier: noen kategorier får 0 – det er ikke en feil
     if (!questions.length) { if (empty) notes.push(`${cat.name}: fant ingen spørsmål`); continue; }
-    for (const q of questions) { for (const k of q._keys || []) history[k] = now; delete q._keys; }
+    for (const q of questions) {
+      for (const k of q._keys || []) history[k] = now;
+      q.statKey = q._keys?.[0] || null;
+      const hr = hitRate(q.statKey);
+      if (hr != null) q.hitRate = hr;
+      delete q._keys; attachFact(q);
+    }
+    // Kjent vanskelighetsgrad: lett først, vanskeligst sist i runden (ukjente regnes som middels)
+    if (questions.filter(q => q.hitRate != null).length >= 2) {
+      const est = (q) => q.hitRate ?? 0.55;
+      questions.sort((a, b) => est(b) - est(a));
+    }
     rounds.push({ name: cat.name, info: cat.info || '', icon: cat.icon || '', questions });
   }
   if (ctx.auto && ctx.mix !== false) mixAnswerTypes(rounds);
+  // ⚡ Lynrunde: korte flervalg fra alle kategoriene, 10 s hver (autopilot med minst 3 runder)
+  if (ctx.auto && ctx.lightning !== false && rounds.length >= 3) {
+    const flash = [], usedV = new Set();   // høyst ett spørsmål per variant (ikke to «Hvilken idrett er X kjent for?»)
+    for (let pass = 0; pass < 4 && flash.length < LIGHTNING_COUNT; pass++) {
+      for (const c of shuffle([...live])) {
+        if (flash.length >= LIGHTNING_COUNT) break;
+        for (let tries = 0; tries < 6; tries++) {
+          const s = c.sources[Math.floor(Math.random() * c.sources.length)];
+          if (usedV.has(s)) continue;
+          const q = s.src.next();
+          if (!q) continue;
+          if (!isChoice(q) || q.media || needsChoices(q.text) || (q._keys || []).some(k => usedKeys.has(k)) || String(q.text).length > 90) continue;
+          for (const k of q._keys || []) { usedKeys.add(k); history[k] = now; }
+          delete q._keys; attachFact(q);
+          usedV.add(s);
+          flash.push(Object.assign(q, { timer: LIGHTNING_TIMER, variant: c.cat.name, lightning: true }));
+          break;
+        }
+      }
+    }
+    // Midt i spillet (etter to runder) og for halv poeng: et temposkifte, ikke noe som avgjør kvelden.
+    // (Rett før finalen med fulle poeng ga raske lag et forsprang: avgjort i siste fjerdedel 9/24 mot 14/24 uten.)
+    if (flash.length >= 5) {
+      const at = Math.min(2, rounds.length - 1);
+      rounds.splice(at, 0, { name: 'Lynrunde', icon: '⚡', lightning: true,
+        info: `${LIGHTNING_TIMER} sekunder per spørsmål og halv poeng – stol på magefølelsen!`, questions: flash });
+      // Lynrunden er bare flervalg: la nabospørsmålene være noe annet der det går (skriv svaret / tall), så det ikke blir 8–9 flervalg på rad
+      if (ctx.mix !== false) {
+        const before = rounds[at - 1]?.questions, after = rounds[at + 1]?.questions;
+        if (before?.length) toFreeAnswer(before[before.length - 1]);
+        if (after?.length) toFreeAnswer(after[0]);
+      }
+    }
+  }
   saveHistory();
   return { rounds, notes };
 }
@@ -269,6 +356,7 @@ async function makeRounds(setup, ctx) {
 // Variasjon i autopilot: mange kategorier er nesten bare flervalg. Kommer det mer enn MAX_CHOICE_RUN flervalg
 // på rad (på tvers av runder), gjøres det neste som passer om til «skriv svaret» (eller tall når alle alternativene er tall).
 const MAX_CHOICE_RUN = 3;
+const LIGHTNING_COUNT = 6, LIGHTNING_TIMER = 10;
 const isChoice = (q) => !q.mode && Array.isArray(q.choices) && q.correct != null;
 // Svar som er greie å skrive på mobilen: kort, få ord, ingen parenteser/kolon/anførselstegn, og et navn (stor forbokstav/tall) –
 // forklaringer som «modig som en helt» er umulige å gjette ordrett
@@ -287,6 +375,7 @@ function toFreeAnswer(q) {
     Object.assign(q, { mode: 'text', answerText: String(q.answer ?? ans), answer: ans, accept, deny: q.choices.filter((c, i) => i !== q.correct).map(String) });
   } else return false;
   delete q.choices; delete q.correct;
+  q.variant = (q.variant || '').replace(/\s*\((flervalg|alternativer)\)/i, '');   // «Hvilket år? (flervalg)» stemmer ikke lenger
   q.variant = (q.variant ? q.variant + ' ' : '') + '✍️';   // kort merke – TV-en sier «Svar på mobilen», mobilen viser skrivefeltet
   return true;
 }
@@ -307,4 +396,4 @@ function categoryList(auto, game = 'quiz') {
   }).filter(c => c.variants.length);
 }
 
-module.exports = { makeRounds, categoryList, loadBank, history, mixAnswerTypes };
+module.exports = { makeRounds, categoryList, loadBank, history, mixAnswerTypes, recordResult, hitRate };

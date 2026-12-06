@@ -142,3 +142,47 @@ test('mixAnswerTypes: maks 3 flervalg på rad når svarene kan skrives, og forkl
   assert.equal(yr[4].mode, 'number');
   assert.equal(yr[4].answer, 1977);
 });
+
+test('⚡ lynrunde: 6 korte flervalg uten media, 10 s, som runde 3 – og ikke med færre enn 3 runder', async () => {
+  const cats = bank.categoryList('quiz').map(c => c.id).filter(id => !/musikk|spotify|lyd/.test(id));
+  const { rounds } = await bank.makeRounds({ cats: cats.slice(0, 4), perRound: 3 }, { auto: true, spotifyOk: false });
+  const i = rounds.findIndex(r => r.lightning);
+  assert.equal(i, 2, 'lynrunden kommer etter to vanlige runder');
+  const L = rounds[i];
+  assert.equal(L.questions.length, 6);
+  for (const q of L.questions) {
+    assert.ok(Array.isArray(q.choices) && q.correct != null && !q.media && q.timer === 10 && q.lightning, q.text);
+  }
+  assert.equal(new Set(L.questions.map(q => q.text)).size, 6);
+  const two = await bank.makeRounds({ cats: cats.slice(0, 2), perRound: 3 }, { auto: true, spotifyOk: false });
+  assert.ok(!two.rounds.some(r => r.lightning));
+  const off = await bank.makeRounds({ cats: cats.slice(0, 4), perRound: 3 }, { auto: true, spotifyOk: false, lightning: false });
+  assert.ok(!off.rounds.some(r => r.lightning));
+});
+
+test('«Visste du?»: fakta fra samme rad, aldri uutfylte felt, og ingen interne felt lekker ut', async () => {
+  const cats = bank.categoryList('quiz').map(c => c.id).filter(id => !/musikk|spotify|lyd/.test(id));
+  const { rounds } = await bank.makeRounds({ cats, perRound: 6 }, { auto: true, spotifyOk: false });
+  const qs = rounds.flatMap(r => r.questions);
+  assert.ok(qs.some(q => q.fact), 'noen spørsmål skal ha fakta');
+  for (const q of qs) {
+    assert.equal(q._row, undefined); assert.equal(q._table, undefined);
+    if (q.fact) assert.doesNotMatch(q.fact, /\{|\}|undefined|null/, q.fact);
+  }
+});
+
+test('vanskelighetsgrad: hitRate først etter nok lagsvar, og rundene går fra lett til vanskelig', async () => {
+  bank.recordResult('test/x', 1, 2);
+  assert.equal(bank.hitRate('test/x'), null, 'for lite data');
+  bank.recordResult('test/x', 0, 3);
+  assert.equal(bank.hitRate('test/x'), 0.2);
+  // Spørsmålene får en statKey, så resultatene kan knyttes til dem
+  const { rounds } = await bank.makeRounds({ cats: ['kunnskap'], perRound: 6 }, { auto: false });
+  const keys = rounds[0].questions.map(q => q.statKey);
+  assert.ok(keys.every(Boolean), 'hvert spørsmål har en statKey');
+  keys.forEach((k, i) => bank.recordResult(k, i, 5));   // 0/5, 1/5, … – stigende letthet
+  // Sorteringen makeRounds bruker: høyest andel riktige først
+  const est = (k) => bank.hitRate(k) ?? 0.55;
+  const sorted = [...keys].sort((a, b) => est(b) - est(a));
+  assert.equal(sorted[0], keys[keys.length - 1]);
+});

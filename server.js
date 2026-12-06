@@ -8,7 +8,7 @@ const os = require('os');
 const fs = require('fs');
 const path = require('path');
 const QRCode = require('qrcode');
-const { norm, autoCorrectText, haversine, orderFrac, validOrder, MAX_ANSWER } = require('./lib/answer');
+const { norm, autoCorrectText, textVerdict, haversine, orderFrac, validOrder, MAX_ANSWER } = require('./lib/answer');
 const addr = require('./lib/address');
 const { Server } = require('socket.io');
 
@@ -108,6 +108,13 @@ app.delete('/api/spotify', (req, res) => {
   spotifyAuth = null;
   try { fs.unlinkSync(TOKEN_FILE); } catch { /* ok */ }
   res.json({ ok: true });
+});
+// Lagbilder (tatt på mobilen i lobbyen): ligger bare i minnet, lagres aldri på disk
+const photos = new Map();   // teamId -> Buffer (jpeg)
+app.get('/photo/:id', (req, res) => {
+  const b = photos.get(String(req.params.id));
+  if (!b) return res.status(404).end();
+  res.set('Content-Type', 'image/jpeg').set('Cache-Control', 'no-store').send(b);
 });
 // Landingssiden: velg spillvariant (bare med spørsmålsbanken – en fast quizfil går rett til quizmasteren)
 app.get('/', (req, res) => BANK_MODE ? res.sendFile(path.join(__dirname, 'public', 'index.html')) : res.redirect('/host'));
@@ -211,7 +218,7 @@ function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
     accept: q.accept || [],
     deny: q.deny || [],                 // skrivesvar: andre gyldige svar som ligner (Island ≠ Irland)
     unit: q.unit || '',
-    points: auto ? [auto.maxPoints] : asArray(q.points, mode === 'buzz' && steps.length > 1 ? Array.from({ length: nPts }, (_, i) => nPts - i) : mode === 'order' ? [3] : [2]),
+    points: auto ? [q.lightning ? Math.round(auto.maxPoints / 2) : auto.maxPoints] : asArray(q.points, mode === 'buzz' && steps.length > 1 ? Array.from({ length: nPts }, (_, i) => nPts - i) : mode === 'order' ? [3] : [2]),
     speedBonus: q.speedBonus ?? (mode === 'choice'),
     timer: auto ? autoTimer : (Number(q.timer) || (mode === 'choice' ? 20 : mode === 'text' || mode === 'number' || mode === 'order' ? 40 : mode === 'map' ? 45 + MAP_EXTRA : mode === 'bluff' ? 60 : 0)),
     voteTimer: Number(q.voteTimer) || 25,   // bløff: tid til å stemme
@@ -221,6 +228,9 @@ function normalizeQuestion(q, round, roundIndex, firstInRound, auto) {
     mapTiles: q.mapTiles || null,       // kartbakgrunn på mobilen: 'osm' (standard) eller 'blank' (uten stedsnavn)
     hint: q.hint || '',
     items: q.items || null,             // sortering: [{ text, value }]
+    fact: q.fact || '',                 // «Visste du?» på fasitskjermen
+    lightning: !!q.lightning,            // ⚡ lynrunde (halv poeng, ingen joker)
+    statKey: q.statKey || null, hitRate: q.hitRate ?? null,   // lært vanskelighetsgrad (difficulty.json)
     answerText: q.answerText || '',     // fasit-tekst for tall (f.eks. «1989 – Berlinmuren faller»)
     variant: q.variant || '',
   };
@@ -278,6 +288,9 @@ const state = {
   setup: { cats: null, perRound: 5, total: null },
   leader: null,        // autopilot: laget (👑) som kan velge kategorier og starte fra mobilen – i tillegg til TV-en   // startskjerm: valgte kategorier, spørsmål per runde – eller totalt (fordeles jevnt)
   building: false,
+  challengeUsed: {},  // 🎯 runder der utfordringskortet er brukt/avgjort
+  challengeMsg: '',
+  feedback: {},      // 👍/👎 per runde i autopilot: { rundeindeks: { teamId: 1 | -1 } }
   bluff: null,        // bløff: { stage: 'write'|'vote', lies: {teamId: tekst}, options: [{ text, truth, by: [teamId], house }] }
 };
 const cur = () => quiz.questions[state.qIndex];
@@ -329,12 +342,22 @@ const isMeasured = (q) => q.mode === 'number' || q.mode === 'map';
 const FINALE = process.env.QUIZ_FINALE !== '0';   // QUIZ_FINALE=0 slår den av (brukes av playtest --no-finale for å sammenligne)
 // Innhenting: laget som leder når finalen starter, spiller for vanlige poeng (QUIZ_CATCHUP=0 slår av, playtest --no-catchup)
 const CATCHUP = process.env.QUIZ_CATCHUP !== '0';
-const isFinale = (q) => !!(FINALE && quiz.auto && q && quiz.rounds.length >= 3 && q.roundIndex === quiz.rounds.length - 1);
+// Med minst 3 runder er hele siste runde finale. Med færre (Bløff har to temaer) er finalen de siste spørsmålene.
+const FINALE_TAIL = 3;
+function isFinale(q) {
+  if (!(FINALE && quiz.auto && q)) return false;
+  const last = quiz.rounds.length - 1;
+  if (q.roundIndex !== last) return false;
+  if (quiz.rounds.length >= 3) return true;
+  const inLast = quiz.questions.filter(x => x.roundIndex === last);
+  return inLast.length > FINALE_TAIL && inLast.indexOf(q) >= inLast.length - FINALE_TAIL;
+}
+const finaleStarts = (i) => isFinale(quiz.questions[i]) && !isFinale(quiz.questions[i - 1]);
 function award(teamId, pts) {
   const t = state.teams[teamId]; const q = cur();
   if (!t || !q) return;
   if (pts > 0 && t.jokerRound === q.roundIndex) pts *= 2;   // joker dobler
-  if (pts > 0 && isFinale(q) && !(CATCHUP && teamId === state.finaleLeader)) pts *= 2;   // finalen dobler – men ikke for lederen
+  else if (pts > 0 && isFinale(q) && !(CATCHUP && teamId === state.finaleLeader)) pts *= 2;   // finalen dobler – men ikke for lederen (og ikke oppå jokeren)
   t.score += pts;
   state.awarded[teamId] = (state.awarded[teamId] || 0) + pts;
 }
@@ -411,7 +434,7 @@ function leaderId() {
 // ---------- Offentlig tilstand ----------
 function teamList(hide) {
   return Object.values(state.teams)
-    .map(t => ({ id: t.id, name: t.name, connected: t.connected, joker: t.jokerRound != null, jokerRound: t.jokerRound, streak: t.streak || 0, score: hide ? null : t.score }))
+    .map(t => ({ id: t.id, name: t.name, connected: t.connected, joker: t.jokerRound != null, jokerRound: t.jokerRound, streak: t.streak || 0, avatar: t.avatar || '', photo: t.photo || 0, score: hide ? null : t.score }))
     .sort((a, b) => (b.score ?? 0) - (a.score ?? 0) || a.name.localeCompare(b.name));
 }
 
@@ -426,6 +449,10 @@ function publicState(forTv) {
     qIndex: state.qIndex, qCount: quiz.questions.length,
     phase: state.phase, step: state.step, playing: state.playing,
     awards: state.phase === 'end' && quiz.auto ? awards() : null,
+    feedback: quiz.auto ? state.feedback : null,
+    challenge: challengeInfo(),
+    challengeMsg: state.phase === 'roundIntro' ? state.challengeMsg : '',
+    roundVotes: state.phase === 'end' && quiz.auto ? roundVotes() : null,
     buzz: state.buzz, lockedOut: state.lockedOut,
     deadline: state.deadline, hurry: !!state.hurry,
     answeredBy: Object.keys(state.answers),
@@ -440,7 +467,9 @@ function publicState(forTv) {
   if (q) {
     s.question = {
       roundIndex: q.roundIndex, round: q.round, roundInfo: q.roundInfo, firstInRound: q.firstInRound,
-      roundNo: q.roundIndex + 1, roundCount: quiz.rounds.length, finale: isFinale(q), finaleLeader: isFinale(q) && CATCHUP ? state.finaleLeader : null,
+      roundNo: q.roundIndex + 1, roundCount: quiz.rounds.length, lightning: q.lightning,
+      // Siste runde jokeren kan brukes: ingen vanlige runder igjen før finalen (lynrunden teller ikke)
+      jokerLast: !!quiz.auto && quiz.rounds.length >= 3 && !q.lightning && q.roundIndex < quiz.rounds.length - 1 && quizRaw.rounds.slice(q.roundIndex + 1, -1).every(r => r?.lightning), prevRound: q.roundIndex > 0 ? quiz.rounds[q.roundIndex - 1].name : null, finale: isFinale(q), finaleTail: isFinale(q) && quiz.rounds.length < 3 ? FINALE_TAIL : 0, finaleLeader: isFinale(q) && CATCHUP ? state.finaleLeader : null,
       text: q.text, mode: q.mode, choices: q.choices, steps: q.steps, points: q.points, unit: q.unit, timer: q.timer,
       mediaKind: q.media.kind,
       mapView: q.mode === 'map' ? q.mapView : null,
@@ -449,9 +478,12 @@ function publicState(forTv) {
       items: q.items ? q.items.map(x => ({ text: x.text, value: state.phase === 'reveal' ? x.value : null })) : null,
       location: state.phase === 'reveal' ? q.location : null,
       answer: state.phase === 'reveal' ? displayAnswer(q) : null,
+      fact: state.phase === 'reveal' ? q.fact || null : null,
+      pastRate: state.phase === 'reveal' ? q.hitRate : null,
       correct: state.phase === 'reveal' ? q.correct : null,
       answers: showAnswers ? Object.fromEntries(Object.entries(state.answers).map(([id, a]) => [id, {
         value: a.value, correct: state.phase === 'reveal' ? isCorrect(q, a) : null,
+        verdict: state.phase === 'reveal' && q.mode === 'text' && a.override == null ? textVerdict(q, a.value) : null,
         dist: state.phase === 'reveal' && isMeasured(q) ? distanceOf(q, a.value) : null,
         frac: state.phase === 'reveal' && q.mode === 'order' ? orderFrac(q, a.value) : null,
       }])) : null,
@@ -596,7 +628,7 @@ async function buildGame() {
   state.building = true; broadcast();
   try {
     const setup = { ...state.setup, cats: state.setup.cats || categoriesCache.map(c => c.id) };
-    const { rounds, notes } = await bank.makeRounds(setup, { auto: !!quiz.auto, spotifyQuestions, spotifyOk: !!spotifyAuth?.access, mix: process.env.QUIZ_MIX !== '0' });   // QUIZ_MIX=0: ikke gjør flervalg om til skrivesvar
+    const { rounds, notes } = await bank.makeRounds(setup, { auto: !!quiz.auto, spotifyQuestions, spotifyOk: !!spotifyAuth?.access, mix: process.env.QUIZ_MIX !== '0', lightning: process.env.QUIZ_LIGHTNING !== '0' });   // QUIZ_MIX=0: ikke gjør flervalg om til skrivesvar
     quizRaw.rounds = rounds;
     quiz = buildQuiz();
     state.resolved = {}; state.ytCheck = {};
@@ -630,7 +662,7 @@ function switchGame(id, force) {
   quiz = loadQuiz();
   Object.assign(state, { qIndex: -1, phase: 'lobby', step: -1, buzz: null, lockedOut: [], answers: {}, awarded: {}, bluff: null, playlistInfo: '', resolved: {} });
   state.setup = { cats: null, perRound: 5, total: null };
-  for (const t of Object.values(state.teams)) { t.score = 0; t.jokerRound = null; t.streak = 0; t.stats = null; }
+  for (const t of Object.values(state.teams)) { t.score = 0; t.jokerRound = null; t.streak = 0; t.stats = null; } state.feedback = {}; state.challengeUsed = {}; state.challengeMsg = "";
   tvCmd({ type: 'pause' });
   io.to('tv').emit('youtubeIds', youtubeIds());
   io.to('tv').emit('spotifyTracks', spotifyTrackList());
@@ -644,7 +676,7 @@ async function autoStartGame() {
   if (!quiz.auto || !['lobby', 'end'].includes(state.phase)) return;
   if (BANK_MODE) return startBankGame();   // nytt, tilfeldig sett med spørsmål hver gang
   if (state.phase === 'end') {
-    for (const x of Object.values(state.teams)) { x.score = 0; x.jokerRound = null; x.streak = 0; x.stats = null; }
+    for (const x of Object.values(state.teams)) { x.score = 0; x.jokerRound = null; x.streak = 0; x.stats = null; } state.feedback = {}; state.challengeUsed = {}; state.challengeMsg = "";
     await expandPlaylists();   // nye tilfeldige låter i spilleliste-rundene
   } else await expanding;     // vent hvis rundene fortsatt lages
   if (!['lobby', 'end'].includes(state.phase)) return;
@@ -652,7 +684,7 @@ async function autoStartGame() {
 }
 async function startBankGame() {
   if (!['lobby', 'end'].includes(state.phase)) return;
-  for (const x of Object.values(state.teams)) { x.score = 0; x.jokerRound = null; x.streak = 0; x.stats = null; }
+  for (const x of Object.values(state.teams)) { x.score = 0; x.jokerRound = null; x.streak = 0; x.stats = null; } state.feedback = {}; state.challengeUsed = {}; state.challengeMsg = "";
   state.qIndex = -1;
   if (await buildGame()) loadQuestion(0);
 }
@@ -733,13 +765,14 @@ function autoBeginQuestion() {
 function autoAfterLoad() {
   if (!quiz.auto) return;
   if (state.phase === 'roundIntro') {
-    state.autoNextAt = Date.now() + quiz.auto.intro * 1000 * SPEED;
-    after(quiz.auto.intro, startRound);
+    const secs = quiz.auto.intro + (challengeInfo() ? CHALLENGE_EXTRA : 0);   // sisteplass trenger litt tid til å velge
+    state.autoNextAt = Date.now() + secs * 1000 * SPEED;
+    after(secs, startRound);
     broadcast();
   } else after(1.5, autoBeginQuestion);   // gi TV-en et øyeblikk til å laste låta
 }
 // Kort ned gjenværende tid (f.eks. når bare ett lag mangler i Bløff). Forlenger aldri.
-const BLUFF_HURRY = process.env.QUIZ_HURRY === '0' ? 0 : 15;   // QUIZ_HURRY=0 slår av (playtest --no-hurry)
+const BLUFF_HURRY = process.env.QUIZ_HURRY === '0' ? 0 : 12;   // QUIZ_HURRY=0 slår av (playtest --no-hurry)
 function hurryDeadline(secs, quiet = false) {
   const q = cur();
   const ms = secs * 1000 * SPEED;
@@ -759,10 +792,12 @@ function autoMaybeAllAnswered() {
     const done = active.filter(t => state.bluff.lies[t.id]).length;
     if (done === active.length) after(1, bluffVote);
     else if (active.length >= 3 && done === active.length - 1) hurryDeadline(BLUFF_HURRY);   // bare ett lag igjen: ikke la de andre vente lenge
-    else if (active.length >= 3 && done * 2 >= active.length) hurryDeadline(BLUFF_HURRY * 2, true);   // halvparten har levert: maks 30 s igjen
+    else if (active.length >= 3 && done * 2 >= active.length) hurryDeadline(BLUFF_HURRY * 2, true);   // halvparten har levert: maks 24 s igjen
     return;
   }
   if (active.every(t => state.answers[t.id])) after(1, reveal);
+  // Bløff-stemmingen: bare ett lag igjen – ikke la resten sitte og vente hele stemmetiden
+  else if (cur()?.mode === 'bluff' && active.length >= 3 && active.filter(t => state.answers[t.id]).length === active.length - 1) hurryDeadline(BLUFF_HURRY * 2 / 3);
 }
 
 // ---------- Bløff ----------
@@ -802,13 +837,13 @@ function loadQuestion(i, skipIntro = false) {
   clearDeadline();
   state.qIndex = i;
   // Finalen starter: noter lederen (bare ved én klar leder – ved delt ledelse får alle dobbelt)
-  if (isFinale(quiz.questions[i]) && quiz.questions[i].firstInRound) {
+  if (finaleStarts(i)) {
     const top = Object.values(state.teams).sort((a, b) => b.score - a.score);
     // Bare ved en klar ledelse (minst 15 % av lederens poeng) – i jevne spill får alle dobbelt, ellers taper lederen nesten alltid
     state.finaleLeader = top[0] && top[0].score > 0 && (!top[1] || top[0].score - top[1].score >= 0.15 * top[0].score) ? top[0].id : null;
   } else if (!isFinale(quiz.questions[i])) state.finaleLeader = null;
   const q = cur();
-  state.phase = (q.firstInRound || introFromSkipped) && !skipIntro ? 'roundIntro' : 'question';
+  state.phase = (q.firstInRound || introFromSkipped || finaleStarts(i)) && !skipIntro ? 'roundIntro' : 'question';   // finale midt i en runde får også sitt banner
   state.step = ['image', 'satellite', 'none'].includes(q.media.kind) ? 0 : -1;
   state.playing = false;
   state.buzz = null;
@@ -826,6 +861,7 @@ function startRound() {
   if (state.phase !== 'roundIntro') return;
   clearAuto();
   state.phase = 'question';
+  state.challengeMsg = '';
   state.openedAt = Date.now();
   broadcast();
   if (quiz.auto) after(1, autoBeginQuestion);
@@ -852,6 +888,7 @@ function reveal() {
     const q = cur(), winners = isMeasured(q) ? numberWinners(q) : [];
     for (const t of Object.values(state.teams)) if (t.connected) t.streak = isHit(q, t.id, winners) ? (t.streak || 0) + 1 : 0;
     trackStats(cur());
+    learnDifficulty(q, winners);
   }
   state.phase = 'reveal';
   state.buzz = null;
@@ -883,7 +920,7 @@ function trackStats(q) {
   for (const t of Object.values(state.teams)) {
     const s = t.stats ||= { timeSum: 0, timeN: 0, bestStreak: 0, closest: 0, fooled: 0 };
     const a = state.answers[t.id];
-    if (a && (q.mode === 'choice' || q.mode === 'text')) { s.timeSum += a.at - state.openedAt; s.timeN++; }
+    if (a && (q.mode === 'choice' || q.mode === 'text')) { s.timeSum += Math.max(0, a.at - state.openedAt); s.timeN++; }
     s.bestStreak = Math.max(s.bestStreak, t.streak || 0);
     if (winners.includes(t.id)) s.closest++;
     if (q.mode === 'bluff') for (const [id, v] of Object.entries(state.answers)) if (id !== t.id && state.bluff?.options?.[v.value]?.by.includes(t.id)) s.fooled++;
@@ -894,20 +931,21 @@ function awards() {
   const got = new Set(), out = [];
   // Hver kåring: beste verdi vinner; ved likt (eller nesten likt for tid) går den til et lag som ikke har fått noe ennå
   const give = (icon, title, val, ok, fmt, low = false) => {
-    const c = teams.filter(t => ok(t.stats)).map(t => ({ t, v: val(t.stats) }));
+    const c = teams.filter(t => ok(t.stats)).map(t => ({ t, v: val(t.stats) })).filter(x => Number.isFinite(x.v));
     if (!c.length) return;
     const best = low ? Math.min(...c.map(x => x.v)) : Math.max(...c.map(x => x.v));
-    const near = c.filter(x => low ? x.v <= best * 1.05 : x.v === best);
+    const near = c.filter(x => low ? x.v <= best + Math.abs(best) * 0.05 : x.v === best);
     const w = near.find(x => !got.has(x.t.id)) || near[0];
     got.add(w.t.id);
     out.push({ icon, title, team: w.t.name, what: fmt(w.v) });
   };
-  const avg = (s) => s.timeSum / s.timeN / 1000 / SPEED;
+  const avg = (s) => Math.max(0, s.timeSum / s.timeN / 1000 / SPEED);
   give('🔥', 'Lengste rekke', s => s.bestStreak, s => s.bestStreak >= 3, v => `${v} riktige på rad`);
   give('🎭', 'Beste bløffer', s => s.fooled, s => s.fooled > 0, v => `lurte ${v} ${v === 1 ? 'lag' : 'ganger'}`);
   give('🎯', 'Nærmest', s => s.closest, s => s.closest > 0, v => `nærmest på ${v} ${v === 1 ? 'gjetning' : 'gjetninger'}`);
-  give('⚡', 'Raskest på avtrekkeren', avg, s => s.timeN >= 3, v => `${v.toFixed(1)} s i snitt`, true);
-  give('🐢', 'Tenkte seg best om', avg, s => s.timeN >= 3, v => `${v.toFixed(1)} s i snitt`);
+  const sec = (v) => v.toFixed(1).replace('.', ',') + ' s i snitt';
+  give('⚡', 'Raskest på avtrekkeren', avg, s => s.timeN >= 3, sec, true);
+  give('🐢', 'Tenkte seg best om', avg, s => s.timeN >= 3, sec);
   return out;
 }
 
@@ -922,15 +960,112 @@ function revealSecs(q) {
     const vals = Object.values(state.answers).map(a => q.mode === 'text' ? norm(String(a.value)) : String(a.value));
     if (vals.length >= 2 && new Set(vals).size === 1) return base * 0.6;
   }
+  // Mange ulike skrevne svar/tall/kartnåler å lese: litt lengre (latteren kommer her)
+  if (['text', 'number', 'map'].includes(q.mode)) {
+    const n = new Set(Object.values(state.answers).map(a => JSON.stringify(a.value))).size;
+    if (n >= 5) return base * 1.2;
+  }
   return base;
 }
 function endQuiz() {
   clearDeadline();
   clearAuto();
+  if (state.phase !== 'end') { state.feedbackAt = new Date().toISOString(); saveFeedback(); }
   state.phase = 'end';
   state.buzz = null;
   tvCmd({ type: 'pause' });
   broadcast();
+}
+
+// Lær vanskelighetsgrad: andel av lagene som svarte riktig (bare der «riktig» betyr noe – ikke «nærmest»)
+function learnDifficulty(q, winners) {
+  if (!quiz.auto || !BANK_MODE || !q.statKey || !['choice', 'text', 'order'].includes(q.mode)) return;
+  const ids = Object.keys(state.answers);
+  if (!ids.length) return;
+  bank.recordResult(q.statKey, ids.filter(id => isHit(q, id, winners)).length, ids.length);
+}
+
+// ---------- 🎯 Utfordringskort ----------
+// På rundeintroen (fra runde 2, ikke lynrunden eller finalen) får laget som ligger alene sist velge hvilken
+// av de gjenstående kategoriene som kommer nå. Bare runder med like mange spørsmål byttes, så resten står fast.
+const CHALLENGE = process.env.QUIZ_CHALLENGE !== '0';   // QUIZ_CHALLENGE=0 slår av (playtest --no-challenge)
+const CHALLENGE_EXTRA = 6;
+function challengeInfo() {
+  if (!CHALLENGE || !quiz.auto || !BANK_MODE || state.phase !== 'roundIntro') return null;
+  const q = cur();
+  if (!q || !q.firstInRound || q.roundIndex < 1 || isFinale(q) || state.challengeUsed?.[q.roundIndex]) return null;
+  if (quizRaw.rounds.length !== quiz.rounds.length) return null;
+  const teams = Object.values(state.teams).filter(t => t.connected).sort((a, b) => a.score - b.score);
+  if (teams.length < 3 || teams[0].score === teams[1].score) return null;
+  const r = q.roundIndex, last = quiz.rounds.length - 1;
+  const len = (i) => quiz.questions.filter(x => x.roundIndex === i).length;
+  const opts = [];
+  for (let i = r; i < last; i++) if (!quizRaw.rounds[i].lightning && len(i) === len(r)) opts.push(i);
+  if (opts.length < 2 || opts[0] !== r) return null;
+  return { team: teams[0].id, options: opts.map(i => ({ round: i, name: quiz.rounds[i].name, icon: quiz.rounds[i].icon })) };
+}
+function pickChallenge(teamId, round) {
+  const info = challengeInfo();
+  if (!info || info.team !== teamId) return 'Ikke deres tur';
+  const r = cur().roundIndex;
+  if (!info.options.some(o => o.round === round)) return 'Ukjent kategori';
+  const t = state.teams[teamId];
+  state.challengeUsed[r] = true;
+  state.challengeMsg = `🎯 ${t.name} ${round === r ? 'beholdt' : 'valgte'} «${quiz.rounds[round].name}»`;
+  if (round !== r) {
+    // Bytt de to rundene (like lange): spørsmål og Spotify-oppslag følger med
+    const start = (i) => quiz.questions.findIndex(x => x.roundIndex === i);
+    const a = start(r), b = start(round), n = quiz.questions.filter(x => x.roundIndex === r).length;
+    for (let k = 0; k < n; k++) [state.resolved[a + k], state.resolved[b + k]] = [state.resolved[b + k], state.resolved[a + k]];
+    [quizRaw.rounds[r], quizRaw.rounds[round]] = [quizRaw.rounds[round], quizRaw.rounds[r]];
+    quiz = buildQuiz();
+    io.to('tv').emit('spotifyTracks', spotifyTrackList());
+    io.to('tv').emit('youtubeIds', youtubeIds());
+    loadQuestion(state.qIndex);   // ny rundeintro for den valgte kategorien
+  } else broadcast();
+  return null;
+}
+
+// ---------- Lagavatarer ----------
+// Hvert lag får et dyr (lett å finne seg selv på TV-en fra sofaen). Trykk på det på mobilen for å bytte.
+const AVATARS = ['🦊', '🐼', '🐸', '🦉', '🐙', '🦄', '🐧', '🦁', '🐢', '🦋', '🐝', '🦖', '🐳', '🦩', '🐯', '🦔', '🐨', '🦀', '🐺', '🦜'];
+function freeAvatar(current) {
+  const used = new Set(Object.values(state.teams).map(t => t.avatar));
+  const start = current ? AVATARS.indexOf(current) + 1 : Math.floor(Math.random() * AVATARS.length);
+  for (let k = 0; k < AVATARS.length; k++) { const a = AVATARS[(start + k) % AVATARS.length]; if (!used.has(a)) return a; }
+  return AVATARS[start % AVATARS.length];   // flere lag enn dyr: gjenta
+}
+
+// ---------- 👍/👎 per runde ----------
+// Lagene sier hva de syntes om forrige runde (på rundeintroen) og siste runde (på sluttskjermen).
+// Lagres i feedback.json, så loopen får ekte data fra quizkveldene.
+const FEEDBACK_FILE = path.join(DATA_DIR, 'feedback.json');
+function roundVotes() {
+  return quiz.rounds.map((r, i) => {
+    const v = Object.values(state.feedback[i] || {});
+    return { name: r.name, icon: r.icon || '', up: v.filter(x => x > 0).length, down: v.filter(x => x < 0).length };
+  });
+}
+function saveFeedback() {
+  const rounds = roundVotes().filter(r => r.up || r.down);
+  if (!rounds.length) return;
+  try {
+    let all = [];
+    try { all = JSON.parse(fs.readFileSync(FEEDBACK_FILE, 'utf8')); } catch {}
+    if (!Array.isArray(all)) all = [];
+    // Samme spill (stemmer på sluttskjermen kommer etter at spillet er lagret): oppdater i stedet for ny rad
+    const entry = { at: state.feedbackAt, game: game().id, teams: Object.keys(state.teams).length, rounds };
+    const k = all.findIndex(x => x.at === entry.at);
+    k >= 0 ? (all[k] = entry) : all.push(entry);
+    fs.writeFileSync(FEEDBACK_FILE, JSON.stringify(all.slice(-500), null, 1));
+  } catch (e) { console.warn('Kunne ikke lagre feedback.json:', e.message); }
+}
+// Hvilken runde kan laget gi dom over nå? Forrige runde på rundeintroen, siste runde på sluttskjermen.
+function ratableRound() {
+  if (!quiz.auto) return -1;
+  if (state.phase === 'end') return quiz.rounds.length - 1;
+  const q = cur();
+  return state.phase === 'roundIntro' && q && q.firstInRound && q.roundIndex > 0 ? q.roundIndex - 1 : -1;
 }
 
 // ---------- Sockets ----------
@@ -1055,7 +1190,7 @@ io.on('connection', (socket) => {
     socket.on('setup', applySetup);
     socket.on('startGame', () => { if (BANK_MODE) startBankGame(); });
     socket.on('resetGame', () => {
-      for (const t of Object.values(state.teams)) { t.score = 0; t.jokerRound = null; t.streak = 0; t.stats = null; }
+      for (const t of Object.values(state.teams)) { t.score = 0; t.jokerRound = null; t.streak = 0; t.stats = null; } state.feedback = {}; state.challengeUsed = {}; state.challengeMsg = "";
       clearDeadline(); clearAuto(); state.qIndex = -1; state.phase = 'lobby'; broadcast();
       expandPlaylists();   // nye tilfeldige låter i spilleliste-rundene
     });
@@ -1081,7 +1216,7 @@ io.on('connection', (socket) => {
       const clean = String(name || '').trim().slice(0, 24);
       if (!clean) return ack?.({ error: 'Skriv inn et lagnavn' });
       const existing = Object.values(state.teams).find(t => t.name.toLowerCase() === clean.toLowerCase());
-      myTeam = existing || { id: String(nextTeamId++), name: clean, score: 0, jokerRound: null };
+      myTeam = existing || { id: String(nextTeamId++), name: clean, score: 0, jokerRound: null, avatar: freeAvatar() };
       state.teams[myTeam.id] = myTeam;
     }
     myTeam.connected = true;
@@ -1161,10 +1296,48 @@ io.on('connection', (socket) => {
     dropTeam(id); broadcast();
   });
 
+  socket.on('rate', (vote, ack) => {
+    const t = mine(), i = ratableRound();
+    if (!t || i < 0 || (vote !== 1 && vote !== -1)) return ack?.({ error: 'Ikke nå' });
+    (state.feedback[i] ||= {})[t.id] = vote;
+    if (state.phase === 'end') saveFeedback();
+    ack?.({ ok: true });
+    broadcast();
+  });
+
+  socket.on('challenge', (round, ack) => {
+    const t = mine();
+    const err = t ? pickChallenge(t.id, Number(round)) : 'Ikke med';
+    ack?.(err ? { error: err } : { ok: true });
+  });
+
+  // 📷 Lagbilde: liten JPEG (mobilen krymper bildet først). Tomt = fjern bildet.
+  socket.on('photo', (data, ack) => {
+    const t = mine();
+    if (!t) return ack?.({ error: 'Ikke med' });
+    if (!data) { photos.delete(t.id); t.photo = 0; broadcast(); return ack?.({ ok: true }); }
+    const m = /^data:image\/jpeg;base64,([A-Za-z0-9+/=]+)$/.exec(String(data));
+    const buf = m ? Buffer.from(m[1], 'base64') : null;
+    if (!buf || buf.length > 60000 || buf[0] !== 0xff || buf[1] !== 0xd8) return ack?.({ error: 'Ugyldig bilde' });
+    photos.set(t.id, buf); t.photo = Date.now();
+    ack?.({ ok: true });
+    broadcast();
+  });
+
+  // Bytt avatar: neste ledige emoji i lista
+  socket.on('avatar', (ack) => {
+    const t = mine();
+    if (!t) return ack?.({ error: 'Ikke med' });
+    t.avatar = freeAvatar(t.avatar);
+    ack?.({ ok: true, avatar: t.avatar });
+    broadcast();
+  });
+
   socket.on('joker', (ack) => {
     const t = mine(); const q = cur();
     if (!t || !q || state.phase !== 'roundIntro' || t.jokerRound != null) return ack?.({ error: 'Joker kan bare brukes på rundens startskjerm' });
     if (isFinale(q)) return ack?.({ error: 'Finalen gir allerede dobbel poeng – jokeren kan ikke brukes her' });
+    if (q.lightning) return ack?.({ error: 'Lynrunden gir halv poeng – spar jokeren til en vanlig runde' });
     t.jokerRound = q.roundIndex;
     ack?.({ ok: true });
     broadcast();
@@ -1175,7 +1348,7 @@ io.on('connection', (socket) => {
     const t = mine(); myTeam = null; socket.data.teamId = null;
     if (!t) return;
     if (others(t.id)) return broadcast();
-    delete state.teams[t.id]; delete state.answers[t.id];
+    delete state.teams[t.id]; delete state.answers[t.id]; photos.delete(t.id);
     if (state.buzz === t.id) state.buzz = null;
     broadcast();
   });

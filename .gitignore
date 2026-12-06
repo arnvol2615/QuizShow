@@ -4,3 +4,5 @@ spotify-token.json
 played.json
 tools/out/
 ip.json
+feedback.json
+difficulty.json

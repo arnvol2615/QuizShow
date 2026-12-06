@@ -61,7 +61,7 @@ exports.vitenskap = C([
 
 exports.sport = C([
   ['Hvor mange spillere har et håndballag på banen (med keeper)?', ['5', '6', '7', '8'], 2],
-  ['Hvem har vunnet flest OL-gull gjennom tidene?', ['Usain Bolt', 'Michael Phelps', 'Marit Bjørgen', 'Carl Lewis'], 1],
+  ['Hvem har vunnet flest gull i sommer-OL gjennom tidene?', ['Usain Bolt', 'Michael Phelps', 'Marit Bjørgen', 'Carl Lewis'], 1],
   ['Hvem har flest medaljer fra vinter-OL?', ['Ole Einar Bjørndalen', 'Marit Bjørgen', 'Bjørn Dæhlie', 'Johannes Thingnes Bø'], 1],
   ['Hvor mange sett må en mannlig spiller vinne for å vinne en Grand Slam-kamp i tennis?', ['2', '3', '4', '5'], 1],
   ['Hvilket land kommer judo fra?', ['Kina', 'Japan', 'Korea', 'Thailand'], 1],

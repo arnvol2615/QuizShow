@@ -438,3 +438,141 @@ test('autopilot: 🔥 på rad telles, og sluttskjermen får kveldens kåringer',
     a.close(); b.close();
   } finally { s.kill(); }
 });
+
+test('autopilot med to runder (Bløff): de 3 siste spørsmålene er finale, med eget banner', { timeout: 30000 }, async () => {
+  const quizFile = path.join(DATA, 'finale-tail.json');
+  const qs = (n, k) => Array.from({ length: k }, (_, j) => ({ text: `Spm ${n}.${j}`, choices: ['Ja', 'Nei'], correct: 0 }));
+  fs.writeFileSync(quizFile, JSON.stringify({ title: 'Kort', autopilot: { intro: 1, reveal: 1, timer: 20 },
+    rounds: [{ name: 'Runde 1', questions: qs(1, 2) }, { name: 'Runde 2', questions: qs(2, 5) }] }));
+  const p2 = await freePort();
+  const s = startServer(p2, { QUIZ_SPEED: '0.2' }, [quizFile]);
+  try {
+    await s.ready;
+    const pl = io(`http://127.0.0.1:${p2}`, { query: { role: 'player' }, transports: ['websocket'], forceNew: true, reconnection: false });
+    sockets.push(pl);
+    let st = null;
+    const seen = {};
+    pl.on('state', (x) => { st = x; if (x.question) seen[x.qIndex + ':' + x.phase] = { finale: x.question.finale, tail: x.question.finaleTail }; });
+    await new Promise((res) => pl.once('connect', res));
+    await call(pl, 'join', { name: 'Bløfferne' });
+    pl.emit('autoStart');
+    while (!(st?.qIndex === 4 && st.phase === 'question')) {
+      if (st?.phase === 'question' && st.deadline && !st.answeredBy?.length) await call(pl, 'answer', 0).catch(() => {});
+      await pause(20);
+    }
+    assert.equal(seen['3:question']?.finale, false, 'spørsmål 2 i runde 2 er ikke finale');
+    assert.deepEqual(seen['4:roundIntro'], { finale: true, tail: 3 }, 'finalen midt i runden får rundeintro med banner');
+    assert.equal(seen['2:roundIntro']?.finale, false);
+    pl.close();
+  } finally { s.kill(); }
+});
+
+test('autopilot: 👍/👎 for forrige runde på rundeintroen og siste runde på sluttskjermen, lagret i feedback.json', { timeout: 30000 }, async () => {
+  const quizFile = path.join(DATA, 'rate.json');
+  const r = (n) => ({ name: 'Runde ' + n, questions: [{ text: 'Spm ' + n, choices: ['Ja', 'Nei'], correct: 0 }] });
+  fs.writeFileSync(quizFile, JSON.stringify({ title: 'Dom', autopilot: { intro: 2, reveal: 1, timer: 20 }, rounds: [r(1), r(2)] }));
+  const fbFile = path.join(DATA, 'feedback.json');
+  fs.rmSync(fbFile, { force: true });
+  const p2 = await freePort();
+  const s = startServer(p2, { QUIZ_SPEED: '0.25' }, [quizFile]);
+  try {
+    await s.ready;
+    const pl = io(`http://127.0.0.1:${p2}`, { query: { role: 'player' }, transports: ['websocket'], forceNew: true, reconnection: false });
+    sockets.push(pl);
+    let st = null;
+    pl.on('state', (x) => { st = x; });
+    await new Promise((res) => pl.once('connect', res));
+    await call(pl, 'join', { name: 'Dommerne' });
+    assert.match((await call(pl, 'rate', 1)).error, /Ikke nå/, 'ingen dom før en runde er spilt');
+    pl.emit('autoStart');
+    while (!(st?.phase === 'roundIntro' && st.question?.roundIndex === 1)) await pause(20);
+    assert.equal(st.question.prevRound, 'Runde 1');
+    assert.deepEqual(await call(pl, 'rate', 1), { ok: true });
+    assert.match((await call(pl, 'rate', 5)).error, /Ikke nå/);
+    while (st?.phase !== 'end') await pause(20);
+    assert.deepEqual(await call(pl, 'rate', -1), { ok: true });
+    await pause(100);
+    assert.deepEqual(st.roundVotes.map(x => [x.up, x.down]), [[1, 0], [0, 1]]);
+    const saved = JSON.parse(fs.readFileSync(fbFile, 'utf8'));
+    assert.equal(saved.length, 1, 'én rad per spill, også når siste dom kommer etter slutt');
+    assert.deepEqual(saved[0].rounds.map(x => x.name), ['Runde 1', 'Runde 2']);
+    pl.close();
+  } finally { s.kill(); }
+});
+
+test('autopilot: 🎯 laget som ligger alene sist, velger neste kategori på rundeintroen', { timeout: 60000 }, async () => {
+  const p2 = await freePort();
+  const s = startServer(p2, { QUIZ_SPEED: '0.15', QUIZ_MIX: '0' }, ['--auto']);
+  try {
+    await s.ready;
+    const u = `http://127.0.0.1:${p2}`;
+    const mk = (role) => { const x = io(u, { query: { role }, transports: ['websocket'], forceNew: true, reconnection: false }); sockets.push(x); return x; };
+    const tv = mk('tv'), host = mk('host');
+    let H = null;
+    host.on('hostState', (x) => { H = x; });
+    const pl = {}, st = {};
+    for (const n of ['Ener', 'Toer', 'Sist']) {
+      pl[n] = mk('player');
+      pl[n].on('state', (x) => { st[n] = x; });
+      await new Promise((res) => pl[n].once('connect', res));
+      await call(pl[n], 'join', { name: n });
+    }
+    tv.emit('setup', { cats: ['kunnskap', 'sprak', 'gjett', 'skriv'], perRound: 2 });
+    await pause(200);
+    tv.emit('autoStart');
+    const S = () => st.Sist;
+    // Runde 1: Ener og Toer svarer riktig, Sist svarer ikke
+    const answered = new Set();
+    while (!(S()?.phase === 'roundIntro' && S().question?.roundIndex === 1)) {
+      const q = H?.current;
+      if (S()?.phase === 'question' && S().deadline && q && !answered.has(S().qIndex)) {
+        answered.add(S().qIndex);
+        const v = q.mode === 'choice' ? q.correct : q.mode === 'text' ? q.answer : q.mode === 'number' ? Number(q.answer) : q.mode === 'order' ? q.items.map((x, i) => [x.value, i]).sort((a, b) => a[0] - b[0]).map(x => x[1]) : q.location;
+        for (const n of ['Ener', 'Toer']) await call(pl[n], 'answer', v);
+      }
+      await pause(20);
+    }
+    const c = S().challenge;
+    assert.ok(c, 'utfordringskortet skal vises');
+    assert.equal(S().teams.find(t => t.id === c.team).name, 'Sist');
+    assert.equal(c.options[0].round, 1);
+    assert.ok(!c.options.some(o => o.name === 'Lynrunde'), 'lynrunden kan ikke velges');
+    assert.match((await call(pl.Ener, 'challenge', c.options[1].round)).error, /Ikke deres tur/);
+    const want = c.options[1].name;
+    assert.deepEqual(await call(pl.Sist, 'challenge', c.options[1].round), { ok: true });
+    while (!(S()?.phase === 'roundIntro' && S().question?.round === want)) await pause(20);
+    assert.equal(S().question.roundIndex, 1);
+    assert.match(S().challengeMsg, /Sist valgte/);
+    assert.equal(S().challenge, null, 'bare ett valg per runde');
+    // Vanskelighetsgraden læres fra svarene (2 av 2 svar riktige i runde 1)
+    const diff = JSON.parse(fs.readFileSync(path.join(DATA, 'difficulty.json'), 'utf8'));
+    assert.ok(Object.values(diff).some(d => d.n === 2 && d.hit === 2), JSON.stringify(diff));
+  } finally { s.kill(); }
+});
+
+test('📷 lagbilde: liten JPEG lagres i minnet og vises via /photo, alt annet avvises', { timeout: 20000 }, async () => {
+  const p2 = await freePort();
+  const s = startServer(p2, {}, ['--auto']);
+  try {
+    await s.ready;
+    const u = `http://127.0.0.1:${p2}`;
+    const pl = io(u, { query: { role: 'player' }, transports: ['websocket'], forceNew: true, reconnection: false });
+    sockets.push(pl);
+    let st = null;
+    pl.on('state', (x) => { st = x; });
+    await new Promise((res) => pl.once('connect', res));
+    const { teamId } = await call(pl, 'join', { name: 'Fotogruppa' });
+    const jpeg = Buffer.from([0xff, 0xd8, 0xff, 0xe0, 1, 2, 3, 0xff, 0xd9]);
+    assert.match((await call(pl, 'photo', 'data:image/png;base64,AAAA')).error, /Ugyldig/);
+    assert.match((await call(pl, 'photo', 'data:image/jpeg;base64,' + Buffer.from('ikke et bilde').toString('base64'))).error, /Ugyldig/);
+    assert.deepEqual(await call(pl, 'photo', 'data:image/jpeg;base64,' + jpeg.toString('base64')), { ok: true });
+    await pause(50);
+    assert.ok(st.teams.find(t => t.id === teamId).photo > 0);
+    assert.ok(st.teams.find(t => t.id === teamId).avatar, 'laget har fått et dyr');
+    const r = await fetch(`${u}/photo/${teamId}`);
+    assert.equal(r.headers.get('content-type'), 'image/jpeg');
+    assert.deepEqual(Buffer.from(await r.arrayBuffer()), jpeg);
+    await call(pl, 'photo', null);
+    assert.equal((await fetch(`${u}/photo/${teamId}`)).status, 404);
+  } finally { s.kill(); }
+});

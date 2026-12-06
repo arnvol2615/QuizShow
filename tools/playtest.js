@@ -66,7 +66,7 @@ function startServer(port, data) {
   if (OPT.game === 'auto') args.push('--auto');
   if (OPT.game === 'bloff') args.push('--bloff');
   const child = spawn(process.execPath, args, {
-    cwd: ROOT, env: { ...process.env, PORT: String(port), QUIZ_DATA_DIR: data, QUIZ_SPEED: String(OPT.speed), ...(process.argv.includes('--no-finale') ? { QUIZ_FINALE: '0' } : {}), ...(process.argv.includes('--no-hurry') ? { QUIZ_HURRY: '0' } : {}), ...(process.argv.includes('--no-catchup') ? { QUIZ_CATCHUP: '0' } : {}), ...(process.argv.includes('--no-mix') ? { QUIZ_MIX: '0' } : {}), ...(process.argv.includes('--no-dynreveal') ? { QUIZ_DYNREVEAL: '0' } : {}), PUBLIC_HOST: '', QUIZ_IP: '' },
+    cwd: ROOT, env: { ...process.env, PORT: String(port), QUIZ_DATA_DIR: data, QUIZ_SPEED: String(OPT.speed), ...(process.argv.includes('--no-finale') ? { QUIZ_FINALE: '0' } : {}), ...(process.argv.includes('--no-hurry') ? { QUIZ_HURRY: '0' } : {}), ...(process.argv.includes('--no-catchup') ? { QUIZ_CATCHUP: '0' } : {}), ...(process.argv.includes('--no-mix') ? { QUIZ_MIX: '0' } : {}), ...(process.argv.includes('--no-dynreveal') ? { QUIZ_DYNREVEAL: '0' } : {}), ...(process.argv.includes('--no-lightning') ? { QUIZ_LIGHTNING: '0' } : {}), ...(process.argv.includes('--no-challenge') ? { QUIZ_CHALLENGE: '0' } : {}), PUBLIC_HOST: '', QUIZ_IP: '' },
   });
   let out = '';
   child.stdout.on('data', d => { out += d; });
@@ -246,6 +246,7 @@ async function playOnce(run) {
         else if (Date.now() - lastChange > stuckMs) { log.stuck = `ingen endring på ${Math.round(realS(Date.now() - lastChange))} s (spm ${H?.qIndex}, fase ${H?.phase})`; clearInterval(iv); res(); }
       }, 200);
     });
+    if (OPT.watch && H?.phase === 'end') await pause(10000);   // la sluttskjermen stå litt for den som ser på
     log.final = H.teams.map(t => ({ name: t.name, score: t.score }));
     log.rounds = H.rounds?.map(r => r.name) || [];
     log.chosen = chosen;

@@ -395,7 +395,11 @@ function getImage(src) {
 }
 function rng(seed) { let s = seed * 9301 + 49297; return () => ((s = (s * 9301 + 49297) % 233280) / 233280); }
 
+// Tegn bildet på nytt når scenen endrer størrelse (f.eks. når fasiten dukker opp) – ellers strekkes det
+let lastImageArgs = null;
+new ResizeObserver(() => { if (lastImageArgs && !$('imgCanvas').classList.contains('hidden')) drawImageStage(...lastImageArgs); }).observe(document.getElementById('stage'));
 function drawImageStage(media, level, total, full) {
+  lastImageArgs = [media, level, total, full];
   const cv = $('imgCanvas');
   const img = getImage(media.src);
   const box = $('stage').getBoundingClientRect();
@@ -745,7 +749,7 @@ addEventListener('keydown', (e) => {
 // =====================================================================
 // Visning
 // =====================================================================
-const teamName = (id) => S.teams.find(t => t.id === id)?.name || '?';
+const teamName = (id) => { const t = S.teams.find(x => x.id === id); return t ? (t.avatar ? t.avatar + ' ' : '') + t.name : '?'; };
 function fmtAnswer(q, v) {
   if (v == null) return '–';
   if (q.mode === 'choice') return `${LETTERS[v]}: ${q.choices?.[v] ?? ''}`;
@@ -858,8 +862,11 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
       <div class="tv-qnum">Runde ${q.roundNo} av ${q.roundCount}</div>
       <h1 class="tv-title">${q.roundIcon ? q.roundIcon + ' ' : ''}${esc(q.round)}</h1>
       ${q.roundInfo ? `<div class="tv-roundinfo">${esc(q.roundInfo)}</div>` : ''}
-      ${q.finale ? `<div class="finale-call">🏆 FINALE – <b>dobbel poeng</b> på alle spørsmål!<small>${q.finaleLeader ? `👑 ${esc(teamName(q.finaleLeader))} leder klart${leadBy(q.finaleLeader)} og spiller for vanlige poeng – alle andre får dobbelt!` : 'Alt kan fortsatt skje'}</small></div>`
-        : `<div class="joker-call">🃏 ${q.roundNo === q.roundCount - 1 && q.roundCount >= 3 && S.autopilot ? '<b>Siste sjanse</b> for jokeren – den kan ikke brukes i finalen!' : 'Vil dere doble poengene i denne runden? Bruk jokeren på mobilen <b>nå</b>!'}</div>`}
+      ${q.finale ? `<div class="finale-call">🏆 FINALE – <b>dobbel poeng</b> på ${q.finaleTail ? `de ${q.finaleTail} siste spørsmålene` : 'alle spørsmål'}!<small>${q.finaleLeader ? `👑 ${esc(teamName(q.finaleLeader))} leder klart${leadBy(q.finaleLeader)} og spiller for vanlige poeng – alle andre får dobbelt!` : 'Alt kan fortsatt skje'}</small></div>`
+        : q.lightning ? `<div class="joker-call">⚡ Jokeren kan ikke brukes i lynrunden – spar den til en vanlig runde</div>`
+        : `<div class="joker-call">🃏 ${q.jokerLast ? '<b>Siste sjanse</b> for jokeren – den kan ikke brukes i finalen!' : 'Vil dere doble poengene i denne runden? Bruk jokeren på mobilen <b>nå</b>!'}</div>`}
+      ${S.challengeMsg ? `<div class="challenge-call">${esc(S.challengeMsg)}</div>` : S.challenge ? `<div class="challenge-call">🎯 <b>${esc(teamName(S.challenge.team))}</b> ligger sist og får velge neste kategori på mobilen!</div>` : ''}
+      ${q.roundIndex > 0 && q.firstInRound && S.teams.length > 1 && !S.scoresHidden ? midStanding() : ''}
       ${jokers.length ? `<div class="joker-list">${jokers.map(t => `<span>🃏 ${esc(t.name)}</span>`).join('')}</div>` : ''}
       ${S.autoNextAt ? `<div class="auto-count">Starter om <span data-countdown></span> s</div>` : ''}`;
   } else if (phase === 'end') {
@@ -868,9 +875,10 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
     dyn.innerHTML = `
       <h1 class="tv-title">Resultat</h1>
       <div class="podium">${order.map((t, i) => t ? `
-        <div class="pod p${[2, 1, 3][i]}"><div class="pname">${esc(t.name)}</div><div class="pscore">${t.score} p</div>
+        <div class="pod p${[2, 1, 3][i]}"><div class="pname">${t.photo ? `<img class="pphoto" src="/photo/${t.id}?v=${t.photo}" alt="">` : t.avatar ? `<span class="pav">${t.avatar}</span>` : ''}${esc(t.name)}</div><div class="pscore">${t.score} p</div>
         <div class="pblock">${[2, 1, 3][i]}</div></div>` : '<div></div>').join('')}</div>
       ${S.awards?.length ? `<div class="honors"><div class="honors-title">Kveldens kåringer</div>${S.awards.map(a => `<div class="honor"><span class="aicon">${a.icon}</span><div><small>${esc(a.title)}</small><b>${esc(a.team)}</b><span>${esc(a.what)}</span></div></div>`).join('')}</div>` : ''}
+      ${S.roundVotes?.some(r => r.up || r.down) ? `<div class="votes">Rundenes dom: ${S.roundVotes.filter(r => r.up || r.down).map(r => `<span>${r.icon ? r.icon + ' ' : ''}${esc(r.name)} <b>👍${r.up}</b> <b>👎${r.down}</b></span>`).join('')}</div>` : ''}
       ${S.autopilot ? tvSetup(true) : ''}`;
   } else {
     // ---------- Spørsmål ----------
@@ -905,7 +913,8 @@ function renderContent(q, phase, kind, showAnswerGrid, head, dyn, foot, parts = 
       // Fasit: første linje stort, resten (etter linjeskift) som liten forklaring
       const [ansMain, ...ansNote] = String(q.answer ?? '').split(String.fromCharCode(10));
       foot.innerHTML = `<div class="answer">${q.mode === 'order' ? 'Riktig rekkefølge' : q.mode === 'bluff' ? '✅ ' + esc(ansMain) : esc(ansMain)}</div>
-        ${ansNote.length ? `<div class="answer-note">${esc(ansNote.join(' '))}</div>` : ''}
+        ${ansNote.length ? `<div class="answer-note">${esc(ansNote.join(' '))}</div>` : q.fact ? `<div class="answer-note fact">💡 <b>Visste du?</b> ${esc(q.fact)}</div>` : ''}
+        ${q.pastRate != null && (q.pastRate <= 0.35 || q.pastRate >= 0.9) ? `<div class="past-rate">📊 ${q.pastRate <= 0.35 ? `Bare ${Math.round(q.pastRate * 100)} % av lagene har klart denne før` : `${Math.round(q.pastRate * 100)} % av lagene har klart denne før – den var lett!`}</div>` : ''}
         ${kind === 'spotify' && r && q.mode !== 'number' ? `<div class="muted" style="font-size:1.4vw">${esc(r.artist)} – ${esc(r.name)} (${esc(r.year)})</div>` : ''}
         ${q.mode === 'order' ? orderChips(q) : (showAnswerGrid && visual) || q.mode === 'map' ? resultChips(q) : showAnswerGrid ? '' : awardLine(q)}
         ${S.autoNextAt ? `<div class="auto-count">${S.qIndex + 1 < S.qCount ? 'Neste spørsmål' : 'Resultat'} om <span data-countdown></span> s</div>` : ''}`;
@@ -958,11 +967,20 @@ function renderBoardEtc(q, phase, inQuestion) {
     const now = rankIn(S.teams.map(x => x.score), t.score);
     const move = was < 0 || was === now ? '' : was > now ? `<b class="mv up">▲${was - now}</b>` : `<b class="mv down">▼${now - was}</b>`;
     const answered = inQuestion && q.mode !== 'buzz' && q.mode !== 'oral' && phase === 'question' && S.answeredBy.includes(t.id);
-    return `<li class="${S.lockedOut.includes(t.id) ? 'out' : ''} ${answered ? 'answered-team' : ''}">
-      <span>${t.jokerRound === rIdx && rIdx != null ? '🃏 ' : ''}${S.leader === t.id && ['lobby', 'end'].includes(phase) ? '👑 ' : ''}${esc(t.name)}${answered ? ' ✓' : ''}${gain > 0 || move ? `<small class="delta">${gain > 0 ? `<em class="gain">+${gain}</em>` : ''}${move}</small>` : ''}</span>
+    return `<li data-id="${t.id}" class="${S.lockedOut.includes(t.id) ? 'out' : ''} ${answered ? 'answered-team' : ''}">
+      <span>${t.jokerRound === rIdx && rIdx != null ? '🃏 ' : ''}${S.leader === t.id && ['lobby', 'end'].includes(phase) ? '👑 ' : ''}${t.avatar ? t.avatar + ' ' : ''}${esc(t.name)}${answered ? ' ✓' : ''}${gain > 0 || move ? `<small class="delta">${gain > 0 ? `<em class="gain">+${gain}</em>` : ''}${move}</small>` : ''}</span>
       <span class="s">${t.streak >= 3 ? `<b class="streak${atReveal && gain > 0 ? ' new' : ''}">🔥${t.streak}</b>` : ''}${t.score ?? '?'}</span></li>`;
   }).join('') || '<li class="muted">Ingen lag ennå</li>';
-  if (lastBoardHtml !== boardHtml) $('board').innerHTML = lastBoardHtml = boardHtml;   // tegn bare ved endring (ellers spilles «+poeng»-animasjonen om igjen)
+  if (lastBoardHtml !== boardHtml) {   // tegn bare ved endring (ellers spilles «+poeng»-animasjonen om igjen)
+    // Lagene glir til ny plass når rekkefølgen endres (FLIP: husk gammel posisjon, tegn, animer fra gammel til ny)
+    const board = $('board'), old = {};
+    for (const li of board.querySelectorAll('li[data-id]')) old[li.dataset.id] = li.getBoundingClientRect().top;
+    board.innerHTML = lastBoardHtml = boardHtml;
+    for (const li of board.querySelectorAll('li[data-id]')) {
+      const dy = old[li.dataset.id] - li.getBoundingClientRect().top;
+      if (dy && Math.abs(dy) > 2) li.animate([{ transform: `translateY(${dy}px)`, zIndex: 2 }, { transform: 'none', zIndex: 2 }], { duration: 900, delay: 350, easing: 'cubic-bezier(.3,.9,.3,1.1)', fill: 'backwards' });
+    }
+  }
 
   // Buzz
   const bt = S.teams.find(t => t.id === S.buzz);
@@ -979,6 +997,15 @@ function leadBy(id) {
   const sc = S.teams.map(t => t.score).sort((a, b) => b - a), me = S.teams.find(t => t.id === id);
   return me && sc.length > 1 ? ` (${me.score - sc[1]} poeng foran)` : '';
 }
+// Mellomstilling på rundeintroen: hvem leder, og hvor langt bak er de andre (alle med i jakten)
+function midStanding() {
+  const top = S.teams[0], gap = (t) => top.score - t.score;
+  const medal = ['🥇', '🥈', '🥉'];
+  return `<div class="mid-standing"><div class="ms-title">Stillingen før runden</div>${S.teams.slice(0, 5).map((t, i) => `
+    <div class="ms-row" style="animation-delay:${0.25 + i * 0.18}s"><span>${medal[i] || (i + 1) + '.'}</span><span>${t.avatar ? t.avatar + ' ' : ''}${esc(t.name)}</span><b>${t.score}</b><small>${i ? (gap(t) ? '−' + gap(t) : 'likt') : 'leder'}</small></div>`).join('')}</div>`;
+}
+// 🃏 ved poengene når laget har jokeren i denne runden (forklarer dobbel poeng)
+const jokerMark = (id, q) => S.teams.find(t => t.id === id)?.jokerRound === q.roundIndex ? '🃏' : '';
 function answerGrid(q) {
   const ans = q.answers || {};
   const ids = S.teams.map(t => t.id).filter(id => ans[id]);
@@ -993,12 +1020,14 @@ function answerGrid(q) {
   // Lag som ikke rakk å svare, får et grått kort – så ingen forsvinner fra fasiten (og rommet kan erte dem litt)
   const silent = S.phase === 'reveal' ? S.teams.filter(t => t.connected && !ans[t.id]).map(t => t.id) : [];
   const none = silent.map(id => `<div class="acard none"><div class="aname"><span>${esc(teamName(id))}</span></div><div class="aval">💤 Ikke svart</div></div>`).join('');
-  return dist + `<div class="agrid ${ids.length + silent.length > 4 ? 'many' : ''}">${ids.map(id => {
+  return dist + `<div class="agrid ${ids.length + silent.length >= 4 ? 'many' : ''}">${ids.map(id => {
     const a = ans[id];
     let cls = '';
-    if (S.phase === 'reveal') cls = q.mode === 'number' ? ((q.winners || []).includes(id) ? 'right' : 'wrong') : (a.correct ? 'right' : 'wrong');
-    const pts = S.phase === 'reveal' && q.awarded?.[id] ? `<b class="apts">+${q.awarded[id]}</b>` : '';   // poengene står på kortet (ingen egen poenglinje under fasiten)
-    return `<div class="acard ${cls}"><div class="aname"><span>${esc(teamName(id))}</span>${pts}</div><div class="aval">${esc(fmtAnswer(q, a.value))}</div></div>`;
+    if (S.phase === 'reveal') cls = q.mode === 'number' ? ((q.winners || []).includes(id) ? 'right' : q.awarded?.[id] > 0 ? 'part' : 'wrong') : (a.correct ? 'right' : 'wrong');   // nest nærmest med poeng: ikke strøket over
+    const pts = S.phase === 'reveal' && q.awarded?.[id] ? `<b class="apts">${jokerMark(id, q)}+${q.awarded[id]}</b>` : '';   // poengene står på kortet (ingen egen poenglinje under fasiten)
+    // Skrivesvar: vis om skrivefeilen ble godtatt – eller hvor nære de var
+    const tag = S.phase !== 'reveal' ? '' : a.verdict === 'typo' && a.correct ? '<div class="atag">✓ godtatt (skrivefeil)</div>' : a.verdict === 'near' && !a.correct ? '<div class="atag">✗ så nære!</div>' : '';
+    return `<div class="acard ${cls}${tag && !a.correct ? ' near' : ''}"><div class="aname"><span>${esc(teamName(id))}</span>${pts}</div><div class="aval">${esc(fmtAnswer(q, a.value))}</div>${tag}</div>`;
   }).join('')}${none}</div>`;
 }
 // Bløff: alternativene (alle løgnene + sannheten). Ved fasit: hvem skrev hva, og hvem ble lurt.
@@ -1035,7 +1064,8 @@ function resultChips(q) {
   return `<div class="awards">${ids.map(id => {
     const ok = measured ? (q.winners || []).includes(id) : ans[id].correct;
     const val = q.mode === 'map' ? fmtKm(ans[id].dist) : fmtAnswer(q, ans[id].value);
-    return `<span class="${ok ? 'chip-right' : 'chip-wrong'}">${esc(teamName(id))}: ${esc(val)}${aw[id] ? ` <b>+${aw[id]}</b>` : ''}</span>`;
+    const part = !ok && aw[id] > 0;   // fikk poeng uten å være nærmest: ikke strøket over
+    return `<span class="${ok ? 'chip-right' : part ? 'chip-part' : 'chip-wrong'}">${ok ? '✓' : part ? '' : '✗'} ${esc(teamName(id))}: ${esc(val)}${aw[id] ? ` <b>${jokerMark(id, q)}+${aw[id]}</b>` : ''}</span>`;
   }).join('')}</div>`;
 }
 function awardLine(q) {

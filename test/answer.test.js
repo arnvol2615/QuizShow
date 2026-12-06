@@ -1,7 +1,7 @@
 // Retting av svar: skrivefeil, fyllord, lignende svar (deny), tall, sortering og kartavstand
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { norm, lev, autoCorrectText, tolerance, haversine, validOrder, orderFrac, MAX_ANSWER } = require('../lib/answer');
+const { norm, lev, autoCorrectText, textVerdict, tolerance, haversine, validOrder, orderFrac, MAX_ANSWER } = require('../lib/answer');
 
 const Q = (answer, accept = [], deny = []) => ({ answer, accept, deny });
 const ok = (q, v) => assert.equal(autoCorrectText(q, v), true, `«${v}» skal godtas for «${q.answer}»`);
@@ -112,4 +112,14 @@ test('orderFrac: andel par i riktig rekkefølge, ugyldig svar gir 0 i stedet for
   assert.equal(orderFrac(q, [0.5, 1, 2]), 0);
   assert.equal(orderFrac(q, [7, 8, 9]), 0);
   assert.equal(orderFrac({}, [0]), 0);
+});
+
+test('textVerdict: helt likt, godtatt skrivefeil og «så nære» til TV-fasiten', () => {
+  const q = Q('Island', [], ['Irland']);
+  assert.equal(textVerdict(q, 'island'), 'exact');
+  assert.equal(textVerdict(q, 'Isand'), 'typo');
+  assert.equal(textVerdict(q, 'Irland'), 'near');
+  assert.equal(textVerdict(q, 'Norge'), null);
+  assert.equal(textVerdict(q, ''), null);
+  assert.equal(textVerdict(Q('Beyoncé'), 'Bejonse'), 'near');
 });

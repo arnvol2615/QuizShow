@@ -366,3 +366,8 @@ exports.sport.push(...R([
   ['Hvor langt er et halvmaraton (avrundet)?', '21 km', ['20 km', '25 km', '18 km']],
   ['Hvilken by arrangerte sommer-OL i 2016?', 'Rio de Janeiro', ['London', 'Tokyo', 'Beijing']],
 ]));
+
+// Utvidelse (desember 2026)
+{ const more = require('./more-static');
+  exports.emoji.push(...more.emoji.map(([emoji, answer, kind]) => ({ emoji, answer, kind })));
+  exports.quotes.push(...more.quotes.map(([quote, film]) => ({ quote, film, key: quote }))); }

@@ -272,6 +272,51 @@ const brands = [
   ['Energizer', 'Energizer', 'annet', 'USA', 1980, 'It keeps going and going and going'],
   ['Tesco', 'Tesco', 'annet', 'Storbritannia', 1919, 'Every little helps'],
   ['Avis', 'Avis Car Rental', 'annet', 'USA', 1946, 'We try harder'],
+  // Symbol-merker og organisasjoner (desember 2026) – brukes mest i «Hvilket merke er dette?» med logo uten navn
+  ['Google Chrome', 'Google Chrome', 'tek', 'USA', 2008, null], ['Windows', 'Microsoft Windows', 'tek', 'USA', 1985, null],
+  ['Bluetooth', 'Bluetooth', 'tek', 'Sverige', 1998, null], ['Messenger', 'Facebook Messenger', 'tek', 'USA', 2011, null],
+  ['Dropbox', 'Dropbox', 'tek', 'USA', 2007, null], ['Slack', 'Slack (software)', 'tek', 'USA', 2013, null],
+  ['VLC', 'VLC media player', 'tek', 'Frankrike', 2001, null], ['Linux', 'Linux', 'tek', 'Finland', 1991, null],
+  ['Wikipedia', 'Wikipedia', 'tek', 'USA', 2001, null], ['Safari', 'Safari (web browser)', 'tek', 'USA', 2003, null],
+  ['Shazam', 'Shazam (application)', 'tek', 'Storbritannia', 2002, null], ['Telegram', 'Telegram (software)', 'tek', 'Russland', 2013, null],
+  ['Twitter', 'Twitter', 'tek', 'USA', 2006, null], ['Tinder', 'Tinder (app)', 'tek', 'USA', 2012, null],
+  ['Røde Kors', 'International Red Cross and Red Crescent Movement', 'org', 'Sveits', 1863, null],
+  ['De olympiske leker', 'Olympic Games', 'org', 'Sveits', 1894, null], ['FN', 'United Nations', 'org', 'USA', 1945, null],
+  ['NATO', 'NATO', 'org', 'Belgia', 1949, null], ['EU', 'European Union', 'org', 'Belgia', 1993, null],
+  ['Speiderbevegelsen', 'Scouting', 'org', 'Storbritannia', 1907, null], ['Paralympics', 'Paralympic Games', 'org', 'Tyskland', 1960, null],
+  ['Gmail', 'Gmail', 'tek', 'USA', 2004, null], ['Google Maps', 'Google Maps', 'tek', 'USA', 2005, null], ['Google Drive', 'Google Drive', 'tek', 'USA', 2012, null],
+  ['Google Play', 'Google Play', 'tek', 'USA', 2012, null], ['App Store', 'App Store (Apple)', 'tek', 'USA', 2008, null], ['Bitcoin', 'Bitcoin', 'tek', 'USA', 2009, null],
+  ['GitHub', 'GitHub', 'tek', 'USA', 2008, null], ['Signal', 'Signal (software)', 'tek', 'USA', 2014, null],
+  ['USB', 'USB', 'tek', 'USA', 1996, null], ['Røde Halvmåne', 'International Red Cross and Red Crescent Movement', 'org', 'Sveits', 1876, null],
+  // Flere symbol-merker (desember 2026, runde 2)
+  ["Google Photos", "Google Photos", 'tek', 'USA', 2015, null],
+  ["Google Kalender", "Google Calendar", 'tek', 'USA', 2006, null],
+  ["Google Meet", "Google Meet", 'tek', 'USA', 2017, null],
+  ["Google Oversetter", "Google Translate", 'tek', 'USA', 2006, null],
+  ["Google Assistant", "Google Assistant", 'tek', 'USA', 2016, null],
+  ["Microsoft Word", "Microsoft Word", 'tek', 'USA', 1983, null],
+  ["Microsoft Excel", "Microsoft Excel", 'tek', 'USA', 1985, null],
+  ["PowerPoint", "Microsoft PowerPoint", 'tek', 'USA', 1987, null],
+  ["Outlook", "Microsoft Outlook", 'tek', 'USA', 1997, null],
+  ["Microsoft Teams", "Microsoft Teams", 'tek', 'USA', 2017, null],
+  ["Microsoft Edge", "Microsoft Edge", 'tek', 'USA', 2015, null],
+  ["OneDrive", "OneDrive", 'tek', 'USA', 2007, null],
+  ["Apple Music", "Apple Music", 'tek', 'USA', 2015, null],
+  ["iMessage", "IMessage", 'tek', 'USA', 2011, null],
+  ["Bluesky", "Bluesky", 'tek', 'USA', 2019, null],
+  ["Threads", "Threads (social network)", 'tek', 'USA', 2023, null],
+  ["Mastodon", "Mastodon (social network)", 'tek', 'Tyskland', 2016, null],
+  ["Viber", "Viber", 'tek', 'Israel', 2010, null],
+  ["OBS Studio", "OBS Studio", 'tek', 'USA', 2012, null],
+  ["Blender", "Blender (software)", 'tek', 'Nederland', 1994, null],
+  ["Python", "Python (programming language)", 'tek', 'Nederland', 1991, null],
+  ["Ubuntu", "Ubuntu", 'tek', 'Storbritannia', 2004, null],
+  ["Ethereum", "Ethereum", 'tek', 'Sveits', 2015, null],
+  ["Thunderbird", "Mozilla Thunderbird", 'tek', 'USA', 2003, null],
+  ["Wikimedia", "Wikimedia Foundation", 'org', 'USA', 2003, null],
+  ["Wikimedia Commons", "Wikimedia Commons", 'tek', 'USA', 2004, null],
+  ["Creative Commons", "Creative Commons", 'org', 'USA', 2001, null],
+  ["Deutsche Bank", "Deutsche Bank", 'annet', 'Tyskland', 1870, null],
 ].map(([name, wiki, group, country, year, slogan]) => ({ name, wiki, group, country, year, slogan }));
 
 const REGION = { Norge: 'norden', Sverige: 'norden', Danmark: 'norden', Finland: 'norden', USA: 'amerika', Japan: 'asia', 'Sør-Korea': 'asia', Kina: 'asia' };
@@ -353,6 +398,11 @@ const names = [
 // Logoer som build-logos.js fant, men som er feil (undermerke, gammel logo, foto o.l.) – sjekket for hånd.
 // Disse merkene brukes fortsatt i slagord, tidslinje og «hva betyr navnet», bare ikke med logo.
 const badLogos = ['Volvo', 'Porsche', 'Tesla', 'Lacoste', 'Gillette', 'Amazon', 'Instagram', 'YouTube', 'Samsung', 'Sony',
-  'Intel', 'NRK', 'TV 2', 'Michelin', 'PayPal', 'Jordan'];
+  'Intel', 'NRK', 'TV 2', 'Michelin', 'PayPal', 'Jordan',
+  'Carlsberg', 'Coop', 'Pampers'];   // Carlsberg Ukraina / Coop Italia (feil land), Pampers = foto av en pakke
 
-module.exports = { brands, names, badLogos };
+// Logoer UTEN merkenavnet, til «Hvilket merke er dette?»: { merke: 'File:…' } – funnet med tools/build-symbols.js
+// og sjekket med øynene (OCR alene finner ikke all stilisert tekst). Merker uten slik logo får ikke bildespørsmål.
+const marks = require('./marks');
+
+module.exports = { brands, names, badLogos, marks };

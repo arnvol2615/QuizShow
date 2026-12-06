@@ -554,6 +554,2043 @@
       "Frykt for Bibelen",
       "Frykt for papir"
      ]
+    },
+    {
+     "text": "Hva betyr «kakistokrati»?",
+     "mode": "bluff",
+     "answer": "Styre av de minst egnede",
+     "accept": [
+      "styre av de verste",
+      "de dårligste styrer",
+      "udugelig styre"
+     ],
+     "fakes": [
+      "Frykt for kaker",
+      "Et gresk ølkrus",
+      "En fugl som ligner kakadue"
+     ]
+    },
+    {
+     "text": "Hva betyr «sesquipedalian (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Glad i veldig lange ord",
+     "accept": [
+      "lange ord",
+      "som bruker lange ord"
+     ],
+     "fakes": [
+      "En med halvannen fot",
+      "En fotgjenger på stylter",
+      "En som løper baklengs"
+     ]
+    },
+    {
+     "text": "Hva betyr «flibbertigibbet (engelsk)»?",
+     "mode": "bluff",
+     "answer": "En pratsom og flyktig person",
+     "accept": [
+      "skravlebøtte",
+      "pratmaker",
+      "en som prater mye"
+     ],
+     "fakes": [
+      "En liten fugl",
+      "En kakeform",
+      "Et barneleketøy"
+     ]
+    },
+    {
+     "text": "Hva betyr «collywobbles (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Nervøs uro i magen",
+     "accept": [
+      "vondt i magen",
+      "nerver i magen",
+      "sommerfugler i magen"
+     ],
+     "fakes": [
+      "En vaklende kollega",
+      "En hunderase",
+      "Skjelving i knærne"
+     ]
+    },
+    {
+     "text": "Hva betyr «widdershins (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Mot klokka",
+     "accept": [
+      "motsols",
+      "mot urviseren",
+      "baklengs rundt"
+     ],
+     "fakes": [
+      "En hekseskog",
+      "Skinnbukser",
+      "En sjøfugl"
+     ]
+    },
+    {
+     "text": "Hva betyr «gardyloo (skotsk)»?",
+     "mode": "bluff",
+     "answer": "Advarsel før man tømte nattpotta ut av vinduet",
+     "accept": [
+      "ropet før nattpotta",
+      "se opp",
+      "pass på",
+      "nattpott"
+     ],
+     "fakes": [
+      "En skotsk hagefest",
+      "En type sekkepipe",
+      "En havregrøt"
+     ]
+    },
+    {
+     "text": "Hva betyr «absquatulate (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Å stikke av i full fart",
+     "accept": [
+      "stikke av",
+      "rømme",
+      "løpe sin vei"
+     ],
+     "fakes": [
+      "Å sitte på huk",
+      "Å telle kvadrater",
+      "Å sette seg ned"
+     ]
+    },
+    {
+     "text": "Hva betyr «hobbledehoy (engelsk)»?",
+     "mode": "bluff",
+     "answer": "En klossete tenåringsgutt",
+     "accept": [
+      "klossete gutt",
+      "slamsete ungdom"
+     ],
+     "fakes": [
+      "En haltende hest",
+      "En sjørøver",
+      "En folkedans"
+     ]
+    },
+    {
+     "text": "Hva betyr «mumpsimus (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Å holde fast på en feil selv etter å ha blitt rettet",
+     "accept": [
+      "sta feil",
+      "stahet",
+      "en som ikke lar seg rette"
+     ],
+     "fakes": [
+      "Kusma hos mus",
+      "En gammel medisin",
+      "Mumling i søvne"
+     ]
+    },
+    {
+     "text": "Hva betyr «jentacular (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Som har med frokost å gjøre",
+     "accept": [
+      "frokost",
+      "om frokost"
+     ],
+     "fakes": [
+      "Om jenter",
+      "Om jentenes skjørt",
+      "Høflig og vennlig"
+     ]
+    },
+    {
+     "text": "Hva betyr «groak (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Å stirre stille på noen som spiser, i håp om å få noe",
+     "accept": [
+      "stirre på mat",
+      "tigge med blikket",
+      "glo på noen som spiser"
+     ],
+     "fakes": [
+      "Å kvekke som en frosk",
+      "Å grynte i søvne",
+      "Å gro mose"
+     ]
+    },
+    {
+     "text": "Hva betyr «pogonotrofi»?",
+     "mode": "bluff",
+     "answer": "Å dyrke skjegg",
+     "accept": [
+      "skjeggdyrking",
+      "la skjegget gro"
+     ],
+     "fakes": [
+      "Å dyrke poteter",
+      "Kjærlighet til griser",
+      "Å trene på rekkverk"
+     ]
+    },
+    {
+     "text": "Hva betyr «filtrum»?",
+     "mode": "bluff",
+     "answer": "Renna mellom nesa og overleppa",
+     "accept": [
+      "renna under nesa",
+      "furen over leppa"
+     ],
+     "fakes": [
+      "Et kaffefilter",
+      "Hulrommet i kneet",
+      "En pustegang i ørene"
+     ]
+    },
+    {
+     "text": "Hva betyr «lunula»?",
+     "mode": "bluff",
+     "answer": "Den lyse halvmånen nederst på neglen",
+     "accept": [
+      "halvmånen på neglen",
+      "neglemånen"
+     ],
+     "fakes": [
+      "En liten måne rundt Jupiter",
+      "En gammel mynt",
+      "Et vindu i en kirke"
+     ]
+    },
+    {
+     "text": "Hva betyr «zugzwang (sjakk)»?",
+     "mode": "bluff",
+     "answer": "Å måtte gjøre et trekk som gjør stillingen verre",
+     "accept": [
+      "trekktvang",
+      "tvunget til å trekke"
+     ],
+     "fakes": [
+      "Å ofre dronningen",
+      "Når toget går",
+      "Å bytte to brikker"
+     ]
+    },
+    {
+     "text": "Hva betyr «Treppenwitz (tysk)»?",
+     "mode": "bluff",
+     "answer": "Det gode svaret man kommer på for sent",
+     "accept": [
+      "svaret man kommer på etterpå",
+      "for sent svar",
+      "trappevittighet"
+     ],
+     "fakes": [
+      "En vits om trapper",
+      "Å snuble i trappa",
+      "Et svimmelhetsanfall"
+     ]
+    },
+    {
+     "text": "Hva betyr «Ohrwurm (tysk)»?",
+     "mode": "bluff",
+     "answer": "En låt man ikke får ut av hodet",
+     "accept": [
+      "øreorm",
+      "sang på hjernen",
+      "låt på hjernen"
+     ],
+     "fakes": [
+      "Ørevoks",
+      "En mark i jorda",
+      "Øresus"
+     ]
+    },
+    {
+     "text": "Hva betyr «Fremdschämen (tysk)»?",
+     "mode": "bluff",
+     "answer": "Å skjemmes på vegne av andre",
+     "accept": [
+      "skjemmes for andre",
+      "flaut på andres vegne"
+     ],
+     "fakes": [
+      "Frykt for fremmede",
+      "Skam over eget hjemland",
+      "Hjemlengsel"
+     ]
+    },
+    {
+     "text": "Hva betyr «Verschlimmbessern (tysk)»?",
+     "mode": "bluff",
+     "answer": "Å gjøre noe verre ved å prøve å forbedre det",
+     "accept": [
+      "forverre ved å forbedre",
+      "gjøre vondt verre"
+     ],
+     "fakes": [
+      "Å vaske slim",
+      "Å reparere med tape",
+      "Å glemme noe viktig"
+     ]
+    },
+    {
+     "text": "Hva betyr «Sitzfleisch (tysk)»?",
+     "mode": "bluff",
+     "answer": "Evnen til å sitte lenge og jobbe",
+     "accept": [
+      "utholdenhet",
+      "å sitte lenge",
+      "tålmodighet"
+     ],
+     "fakes": [
+      "Setekjøtt fra okse",
+      "Gnagsår",
+      "En pølse til frokost"
+     ]
+    },
+    {
+     "text": "Hva betyr «mångata (svensk)»?",
+     "mode": "bluff",
+     "answer": "Månestripen som glitrer på vannet",
+     "accept": [
+      "månestripe",
+      "månelys på vannet",
+      "månegate"
+     ],
+     "fakes": [
+      "En gate i Stockholm",
+      "Månedens gåte",
+      "En søvnløs natt"
+     ]
+    },
+    {
+     "text": "Hva betyr «gökotta (svensk)»?",
+     "mode": "bluff",
+     "answer": "Å stå opp tidlig for å høre fuglesangen",
+     "accept": [
+      "høre fugler om morgenen",
+      "tidlig morgentur",
+      "fuglesang"
+     ],
+     "fakes": [
+      "En kakefest",
+      "En gjøkunge",
+      "En fyllekule"
+     ]
+    },
+    {
+     "text": "Hva betyr «tartle (skotsk)»?",
+     "mode": "bluff",
+     "answer": "Å nøle fordi man har glemt navnet på den man skal presentere",
+     "accept": [
+      "glemme navn",
+      "nøle ved presentasjon"
+     ],
+     "fakes": [
+      "Å spise terte",
+      "En liten skilpadde",
+      "Å stamme"
+     ]
+    },
+    {
+     "text": "Hva betyr «iktsuarpok (inuittisk)»?",
+     "mode": "bluff",
+     "answer": "Å gå ut igjen og igjen for å se om noen kommer",
+     "accept": [
+      "vente på besøk",
+      "se etter gjester",
+      "utålmodig venting"
+     ],
+     "fakes": [
+      "Et iglosted",
+      "Å fiske gjennom isen",
+      "En hundespannstur"
+     ]
+    },
+    {
+     "text": "Hva betyr «komorebi (japansk)»?",
+     "mode": "bluff",
+     "answer": "Sollys som siler gjennom løvverket",
+     "accept": [
+      "sollys gjennom trær",
+      "lys gjennom blader"
+     ],
+     "fakes": [
+      "En lunsjboks",
+      "Morgenkaffe",
+      "En type sushi"
+     ]
+    },
+    {
+     "text": "Hva betyr «age-otori (japansk)»?",
+     "mode": "bluff",
+     "answer": "Å se verre ut etter en hårklipp",
+     "accept": [
+      "dårlig hårklipp",
+      "stygg sveis"
+     ],
+     "fakes": [
+      "En kampsport",
+      "Å bli eldre med verdighet",
+      "En gammel samurai"
+     ]
+    },
+    {
+     "text": "Hva betyr «kuchisabishii (japansk)»?",
+     "mode": "bluff",
+     "answer": "Å spise fordi munnen kjeder seg",
+     "accept": [
+      "ensom munn",
+      "småspising av kjedsomhet",
+      "spise uten sult"
+     ],
+     "fakes": [
+      "Trist musikk",
+      "Et kyss på kinnet",
+      "Søtt godteri"
+     ]
+    },
+    {
+     "text": "Hva betyr «culaccino (italiensk)»?",
+     "mode": "bluff",
+     "answer": "Ringen et kaldt glass etterlater på bordet",
+     "accept": [
+      "merket etter glasset",
+      "glassring",
+      "ring etter glass"
+     ],
+     "fakes": [
+      "En liten kopp kaffe",
+      "En rumpe-pute",
+      "En type pasta"
+     ]
+    },
+    {
+     "text": "Hva betyr «abbiocco (italiensk)»?",
+     "mode": "bluff",
+     "answer": "Søvnigheten etter et stort måltid",
+     "accept": [
+      "matkoma",
+      "trøtt etter mat",
+      "søvnig etter middag"
+     ],
+     "fakes": [
+      "En gammel bestefar",
+      "En kirkeklokke",
+      "Et kjærtegn"
+     ]
+    },
+    {
+     "text": "Hva betyr «gattara (italiensk)»?",
+     "mode": "bluff",
+     "answer": "En dame som mater gatekattene",
+     "accept": [
+      "kattedame",
+      "kattemor",
+      "mater katter"
+     ],
+     "fakes": [
+      "Et gatekjøkken",
+      "En gammel portvakt",
+      "En italiensk gitar"
+     ]
+    },
+    {
+     "text": "Hva betyr «sobremesa (spansk)»?",
+     "mode": "bluff",
+     "answer": "Pratingen rundt bordet etter maten",
+     "accept": [
+      "prat etter middag",
+      "bli sittende ved bordet"
+     ],
+     "fakes": [
+      "Dessert",
+      "Bordduken",
+      "En liten middagslur"
+     ]
+    },
+    {
+     "text": "Hva betyr «jayus (indonesisk)»?",
+     "mode": "bluff",
+     "answer": "En vits som er så dårlig at man må le",
+     "accept": [
+      "dårlig vits",
+      "så dårlig at det er morsomt"
+     ],
+     "fakes": [
+      "Et sjalusianfall",
+      "En hellig dag",
+      "En tropisk frukt"
+     ]
+    },
+    {
+     "text": "Hva betyr «pisan zapra (malayisk)»?",
+     "mode": "bluff",
+     "answer": "Tiden det tar å spise en banan",
+     "accept": [
+      "banantid",
+      "tid for en banan",
+      "et kort øyeblikk"
+     ],
+     "fakes": [
+      "En bananpannekake",
+      "En kort lur",
+      "Et regnskyll"
+     ]
+    },
+    {
+     "text": "Hva betyr «poronkusema (finsk)»?",
+     "mode": "bluff",
+     "answer": "Hvor langt en rein går før den må tisse (ca. 7,5 km)",
+     "accept": [
+      "reintiss",
+      "avstand en rein går",
+      "reinens tisseavstand"
+     ],
+     "fakes": [
+      "En reinsdyrstek",
+      "Et samisk telt",
+      "Reinens parringslek"
+     ]
+    },
+    {
+     "text": "Hva betyr «hyppytyynytyydytys (finsk)»?",
+     "mode": "bluff",
+     "answer": "Tilfredsstillelsen ved å sitte på en sprettende pute",
+     "accept": [
+      "sprettpute",
+      "deilig pute",
+      "myk pute"
+     ],
+     "fakes": [
+      "Gleden ved å hoppe i snø",
+      "En barneregle",
+      "Hikke"
+     ]
+    },
+    {
+     "text": "Hva betyr «pana po’o (hawaiisk)»?",
+     "mode": "bluff",
+     "answer": "Å klø seg i hodet for å huske noe",
+     "accept": [
+      "klø seg i hodet",
+      "klø hodet for å huske"
+     ],
+     "fakes": [
+      "En surfeteknikk",
+      "Et kyss på panna",
+      "Taro-grøt"
+     ]
+    },
+    {
+     "text": "Hva betyr «tingo (rapanui)»?",
+     "mode": "bluff",
+     "answer": "Å låne ting av naboen til man har tatt alt",
+     "accept": [
+      "låne alt",
+      "tømme naboens hus"
+     ],
+     "fakes": [
+      "En liten båt",
+      "En vulkan",
+      "Å synge for fiskene"
+     ]
+    },
+    {
+     "text": "Hva betyr «dépaysement (fransk)»?",
+     "mode": "bluff",
+     "answer": "Følelsen av å være utenfor sitt hjemland",
+     "accept": [
+      "fremmedfølelse",
+      "utlengsel",
+      "føle seg fremmed"
+     ],
+     "fakes": [
+      "Å betale gjeld",
+      "Å rydde huset",
+      "En landtur"
+     ]
+    },
+    {
+     "text": "Hva betyr «råk»?",
+     "mode": "bluff",
+     "answer": "En åpen renne i isen",
+     "accept": [
+      "renne i isen",
+      "åpning i isen",
+      "vak"
+     ],
+     "fakes": [
+      "En rå fisk",
+      "Et rop på fjellet",
+      "Et ekorn"
+     ]
+    },
+    {
+     "text": "Hva betyr «skavl»?",
+     "mode": "bluff",
+     "answer": "En hard snøfonn formet av vinden",
+     "accept": [
+      "snøfonn",
+      "vindskavl",
+      "snøkant"
+     ],
+     "fakes": [
+      "Et sjal av ull",
+      "En trefjøl",
+      "Et svinetrau"
+     ]
+    },
+    {
+     "text": "Hva betyr «kaun»?",
+     "mode": "bluff",
+     "answer": "En byll",
+     "accept": [
+      "verkebyll",
+      "byll"
+     ],
+     "fakes": [
+      "Et lite fjøs",
+      "En kjøttkake",
+      "En kulp i elva"
+     ]
+    },
+    {
+     "text": "Hva betyr «fjåg»?",
+     "mode": "bluff",
+     "answer": "Glad og livlig",
+     "accept": [
+      "glad",
+      "blid",
+      "munter",
+      "livlig"
+     ],
+     "fakes": [
+      "Lat og treg",
+      "Fjern og drømmende",
+      "Våt og kald"
+     ]
+    },
+    {
+     "text": "Hva betyr «gjel»?",
+     "mode": "bluff",
+     "answer": "En trang, dyp kløft",
+     "accept": [
+      "kløft",
+      "juv",
+      "trang dal"
+     ],
+     "fakes": [
+      "En gammel mynt",
+      "En slags rakefisk",
+      "Et rop"
+     ]
+    },
+    {
+     "text": "Hva betyr «kverulant»?",
+     "mode": "bluff",
+     "answer": "En som stadig klager og krangler",
+     "accept": [
+      "klagemaker",
+      "en som klager",
+      "kranglefant"
+     ],
+     "fakes": [
+      "En tryllekunstner",
+      "En type fisk",
+      "En taleskriver"
+     ]
+    },
+    {
+     "text": "Hva betyr «ekvilibrist»?",
+     "mode": "bluff",
+     "answer": "En som er flink til å balansere",
+     "accept": [
+      "linedanser",
+      "akrobat",
+      "balansekunstner"
+     ],
+     "fakes": [
+      "En som teller likt",
+      "En hesteoppdretter",
+      "En snakkende papegøye"
+     ]
+    },
+    {
+     "text": "Hva betyr «numismatiker»?",
+     "mode": "bluff",
+     "answer": "En som samler og studerer mynter",
+     "accept": [
+      "myntsamler",
+      "myntekspert"
+     ],
+     "fakes": [
+      "En som studerer tall",
+      "En tungetaler",
+      "En lungelege"
+     ]
+    },
+    {
+     "text": "Hva betyr «vexillolog»?",
+     "mode": "bluff",
+     "answer": "En som studerer flagg",
+     "accept": [
+      "flaggekspert",
+      "flaggforsker"
+     ],
+     "fakes": [
+      "En vokskunstner",
+      "En vepseforsker",
+      "En vinduspusser"
+     ]
+    },
+    {
+     "text": "Hva betyr «deltiolog»?",
+     "mode": "bluff",
+     "answer": "En som samler postkort",
+     "accept": [
+      "postkortsamler",
+      "samler postkort"
+     ],
+     "fakes": [
+      "En som studerer elvedeltaer",
+      "En matematiker",
+      "En delfintrener"
+     ]
+    },
+    {
+     "text": "Hva betyr «oologi»?",
+     "mode": "bluff",
+     "answer": "Studiet av fugleegg",
+     "accept": [
+      "eggforskning",
+      "læren om egg"
+     ],
+     "fakes": [
+      "Læren om ugler",
+      "Studiet av ører",
+      "Ost-kunnskap"
+     ]
+    },
+    {
+     "text": "Hva betyr «tegestologi»?",
+     "mode": "bluff",
+     "answer": "Å samle ølbrikker",
+     "accept": [
+      "ølbrikker",
+      "samle ølbrikker",
+      "ølbrikkesamling"
+     ],
+     "fakes": [
+      "Studiet av tegl",
+      "Læren om tenner",
+      "Å samle tekopper"
+     ]
+    },
+    {
+     "text": "Hva betyr «sfragistikk»?",
+     "mode": "bluff",
+     "answer": "Læren om segl",
+     "accept": [
+      "segl",
+      "studiet av segl"
+     ],
+     "fakes": [
+      "En type sfinks",
+      "Gresk bryting",
+      "Å spå i stjerner"
+     ]
+    },
+    {
+     "text": "Hva betyr «omfaloskepsis»?",
+     "mode": "bluff",
+     "answer": "Navlebeskuelse",
+     "accept": [
+      "se på navlen",
+      "navlebeskuing",
+      "stirre på navlen"
+     ],
+     "fakes": [
+      "Tvil på alt",
+      "Skrekk for omelett",
+      "Frykt for åpne plasser"
+     ]
+    },
+    {
+     "text": "Hva betyr «arakibutyrofobi»?",
+     "mode": "bluff",
+     "answer": "Frykt for at peanøttsmør setter seg fast i ganen",
+     "accept": [
+      "peanøttsmør",
+      "frykt for peanøttsmør"
+     ],
+     "fakes": [
+      "Frykt for edderkopper i smør",
+      "Frykt for arabisk mat",
+      "Frykt for bøtter"
+     ]
+    },
+    {
+     "text": "Hva betyr «nomofobi»?",
+     "mode": "bluff",
+     "answer": "Frykt for å være uten mobilen",
+     "accept": [
+      "mobilskrekk",
+      "uten mobil",
+      "frykt for å miste mobilen"
+     ],
+     "fakes": [
+      "Frykt for nomader",
+      "Frykt for navn",
+      "Frykt for regler"
+     ]
+    },
+    {
+     "text": "Hva betyr «triskaidekafobi»?",
+     "mode": "bluff",
+     "answer": "Frykt for tallet 13",
+     "accept": [
+      "13",
+      "frykt for 13",
+      "tretten"
+     ],
+     "fakes": [
+      "Frykt for trehjulssykler",
+      "Frykt for tre-kløver",
+      "Frykt for tidsfrister"
+     ]
+    },
+    {
+     "text": "Hva betyr «pogonofobi»?",
+     "mode": "bluff",
+     "answer": "Frykt for skjegg",
+     "accept": [
+      "skjegg",
+      "skjeggskrekk"
+     ],
+     "fakes": [
+      "Frykt for pinnsvin",
+      "Frykt for polakker",
+      "Frykt for å falle"
+     ]
+    },
+    {
+     "text": "Hva betyr «ombrofobi»?",
+     "mode": "bluff",
+     "answer": "Frykt for regn",
+     "accept": [
+      "regn",
+      "regnskrekk"
+     ],
+     "fakes": [
+      "Frykt for skygger",
+      "Frykt for ombudsmenn",
+      "Frykt for paraplyer"
+     ]
+    },
+    {
+     "text": "Hva betyr «scrumdiddlyumptious (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Kjempegodt",
+     "accept": [
+      "nydelig",
+      "superdigg",
+      "veldig godt"
+     ],
+     "fakes": [
+      "Svært rotete",
+      "Trist og lei",
+      "Et rugbytrekk"
+     ]
+    },
+    {
+     "text": "Hva betyr «brouhaha»?",
+     "mode": "bluff",
+     "answer": "Ståhei og oppstyr",
+     "accept": [
+      "oppstyr",
+      "ståhei",
+      "bråk"
+     ],
+     "fakes": [
+      "En fransk ost",
+      "En latterkule",
+      "En gammel dans"
+     ]
+    },
+    {
+     "text": "Hva betyr «lollygag (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Å somle og kaste bort tiden",
+     "accept": [
+      "somle",
+      "drive dank",
+      "nøle"
+     ],
+     "fakes": [
+      "Å slikke på en kjærlighet på pinne",
+      "Å fnise",
+      "Å snakke i munnen på hverandre"
+     ]
+    },
+    {
+     "text": "Hva betyr «gobbledygook (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Uforståelig byråkratspråk",
+     "accept": [
+      "kaudervelsk",
+      "tull",
+      "uforståelig språk"
+     ],
+     "fakes": [
+      "Kalkunmat",
+      "En slimete fisk",
+      "En skrekkfilm"
+     ]
+    },
+    {
+     "text": "Hva betyr «muliebrity (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Kvinnelighet",
+     "accept": [
+      "det kvinnelige",
+      "kvinnelige egenskaper"
+     ],
+     "fakes": [
+      "Å være sta som et muldyr",
+      "Å drikke mye melk",
+      "En gammel mynt"
+     ]
+    },
+    {
+     "text": "Hva betyr «hircine (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Som lukter geit",
+     "accept": [
+      "geitelukt",
+      "lukter bukk"
+     ],
+     "fakes": [
+      "Som er hårete",
+      "Som har horn",
+      "Som hører dårlig"
+     ]
+    },
+    {
+     "text": "Hva betyr «lalochezia»?",
+     "mode": "bluff",
+     "answer": "Å banne for å lindre smerte",
+     "accept": [
+      "banne når det gjør vondt",
+      "banne av smerte"
+     ],
+     "fakes": [
+      "Å le av egne vitser",
+      "Å snakke i søvne",
+      "Frykt for prat"
+     ]
+    },
+    {
+     "text": "Hva betyr «clinomania»?",
+     "mode": "bluff",
+     "answer": "En overdreven trang til å ligge i senga",
+     "accept": [
+      "ligge i senga",
+      "sengetrang"
+     ],
+     "fakes": [
+      "Frykt for leger",
+      "Besatthet av klinikker",
+      "Å klatre på alt"
+     ]
+    },
+    {
+     "text": "Hva betyr «dysania»?",
+     "mode": "bluff",
+     "answer": "Vansker med å komme seg ut av senga om morgenen",
+     "accept": [
+      "ikke komme seg opp",
+      "morgentrøtthet"
+     ],
+     "fakes": [
+      "Søvngjengeri",
+      "Dårlig hukommelse",
+      "Lang vinterdepresjon"
+     ]
+    },
+    {
+     "text": "Hva betyr «bibliopole»?",
+     "mode": "bluff",
+     "answer": "En bokhandler",
+     "accept": [
+      "bokselger",
+      "antikvar"
+     ],
+     "fakes": [
+      "En bokorm",
+      "En bibelforsker",
+      "En boksamlerhylle"
+     ]
+    },
+    {
+     "text": "Hva betyr «filematologi»?",
+     "mode": "bluff",
+     "answer": "Læren om kyssing",
+     "accept": [
+      "kyssing",
+      "studiet av kyss"
+     ],
+     "fakes": [
+      "Læren om fila",
+      "Frimerkesamling",
+      "Studiet av filmer"
+     ]
+    },
+    {
+     "text": "Hva betyr «oscitasjon»?",
+     "mode": "bluff",
+     "answer": "Gjesping",
+     "accept": [
+      "gjespe",
+      "gjesp"
+     ],
+     "fakes": [
+      "Svingning",
+      "Skjelving",
+      "Kyssing"
+     ]
+    },
+    {
+     "text": "Hva betyr «sternutasjon»?",
+     "mode": "bluff",
+     "answer": "Nysing",
+     "accept": [
+      "nyse",
+      "nys"
+     ],
+     "fakes": [
+      "Stjernekikking",
+      "Hoste",
+      "Stamming"
+     ]
+    },
+    {
+     "text": "Hva betyr «eruktasjon»?",
+     "mode": "bluff",
+     "answer": "Raping",
+     "accept": [
+      "rape",
+      "rap"
+     ],
+     "fakes": [
+      "Vulkanutbrudd",
+      "Ereksjon",
+      "Hikke"
+     ]
+    },
+    {
+     "text": "Hva betyr «horripilasjon»?",
+     "mode": "bluff",
+     "answer": "Gåsehud",
+     "accept": [
+      "gåsehud",
+      "håret reiser seg"
+     ],
+     "fakes": [
+      "Skrekk for hester",
+      "Hårtap",
+      "Grøssende skrik"
+     ]
+    },
+    {
+     "text": "Hva betyr «tintinnabulasjon»?",
+     "mode": "bluff",
+     "answer": "Klang av bjeller",
+     "accept": [
+      "bjelleklang",
+      "klokkeklang",
+      "ringing"
+     ],
+     "fakes": [
+      "Øresus",
+      "Tegneserie-lesing",
+      "Tinnsoldat-lek"
+     ]
+    },
+    {
+     "text": "Hva betyr «ninnyhammer (engelsk)»?",
+     "mode": "bluff",
+     "answer": "En tosk",
+     "accept": [
+      "dust",
+      "idiot",
+      "tosk"
+     ],
+     "fakes": [
+      "En liten hammer",
+      "En barnepike",
+      "En snekker"
+     ]
+    },
+    {
+     "text": "Hva betyr «zenzizenzizenzic (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Et tall opphøyd i åttende potens",
+     "accept": [
+      "åttende potens",
+      "x i åttende"
+     ],
+     "fakes": [
+      "En zen-meditasjon",
+      "En summende bie",
+      "Et kinesisk instrument"
+     ]
+    },
+    {
+     "text": "Hva betyr «Schnapsidee (tysk)»?",
+     "mode": "bluff",
+     "answer": "En dum idé man får når man har drukket",
+     "accept": [
+      "fylleidé",
+      "dum idé",
+      "fylla-idé"
+     ],
+     "fakes": [
+      "En smart forretningsidé",
+      "En oppskrift på snaps",
+      "En drøm om natta"
+     ]
+    },
+    {
+     "text": "Hva betyr «Warmduscher (tysk)»?",
+     "mode": "bluff",
+     "answer": "En pyse – en som dusjer varmt",
+     "accept": [
+      "pyse",
+      "feiging",
+      "en som dusjer varmt"
+     ],
+     "fakes": [
+      "En varmtvannsbereder",
+      "En badstue",
+      "En som er glad i sommer"
+     ]
+    },
+    {
+     "text": "Hva betyr «Pantoffelheld (tysk)»?",
+     "mode": "bluff",
+     "answer": "En mann som lar seg styre av kona",
+     "accept": [
+      "tøffelhelt",
+      "kuet ektemann",
+      "styrt av kona"
+     ],
+     "fakes": [
+      "En helt i tøfler",
+      "En sofagris",
+      "En brannmann"
+     ]
+    },
+    {
+     "text": "Hva betyr «mono no aware (japansk)»?",
+     "mode": "bluff",
+     "answer": "Vemodet over at alt forgår",
+     "accept": [
+      "vemod",
+      "forgjengelighet",
+      "sorg over at ting forsvinner"
+     ],
+     "fakes": [
+      "En mono-lydplate",
+      "Å bo alene",
+      "Bevissthet om én ting"
+     ]
+    },
+    {
+     "text": "Hva betyr «kintsugi (japansk)»?",
+     "mode": "bluff",
+     "answer": "Å reparere knust keramikk med gull",
+     "accept": [
+      "gullreparasjon",
+      "lime med gull"
+     ],
+     "fakes": [
+      "Japansk bryting",
+      "En sverdteknikk",
+      "Sushirull med gull"
+     ]
+    },
+    {
+     "text": "Hva betyr «cwtch (walisisk)»?",
+     "mode": "bluff",
+     "answer": "En god klem",
+     "accept": [
+      "klem",
+      "kos",
+      "kosekrok"
+     ],
+     "fakes": [
+      "En kuskrue",
+      "Et walisisk slott",
+      "En slags pai"
+     ]
+    },
+    {
+     "text": "Hva betyr «sgiomlaireachd (skotsk-gælisk)»?",
+     "mode": "bluff",
+     "answer": "Vanen å stikke innom akkurat ved måltidene",
+     "accept": [
+      "dukke opp til middag",
+      "snylte middag"
+     ],
+     "fakes": [
+      "En sekkepipe-melodi",
+      "Skotsk tåke",
+      "Whiskysmaking"
+     ]
+    },
+    {
+     "text": "Hva betyr «jijivisha (hindi)»?",
+     "mode": "bluff",
+     "answer": "Sterk vilje til å leve",
+     "accept": [
+      "livsvilje",
+      "livslyst"
+     ],
+     "fakes": [
+      "En hellig ku",
+      "Et krydder",
+      "En dans"
+     ]
+    },
+    {
+     "text": "Hva betyr «kakse»?",
+     "mode": "bluff",
+     "answer": "En rik og mektig mann",
+     "accept": [
+      "rikmann",
+      "pamp",
+      "rik mann"
+     ],
+     "fakes": [
+      "En liten kake",
+      "En kakeboks",
+      "En kranglefant"
+     ]
+    },
+    {
+     "text": "Hva betyr «snerk»?",
+     "mode": "bluff",
+     "answer": "Skinnet på kokt melk",
+     "accept": [
+      "melkeskinn",
+      "hinna på melka"
+     ],
+     "fakes": [
+      "En snerpete person",
+      "Et snøskred",
+      "En trelleborg"
+     ]
+    },
+    {
+     "text": "Hva betyr «durabelig»?",
+     "mode": "bluff",
+     "answer": "Svær og kraftig",
+     "accept": [
+      "diger",
+      "kraftig",
+      "stor"
+     ],
+     "fakes": [
+      "Holdbar",
+      "Lettbent",
+      "Lat"
+     ]
+    },
+    {
+     "text": "Hva betyr «trugsmål»?",
+     "mode": "bluff",
+     "answer": "En trussel",
+     "accept": [
+      "trussel",
+      "trusler"
+     ],
+     "fakes": [
+      "Et trau",
+      "En truse",
+      "En trosbekjennelse"
+     ]
+    },
+    {
+     "text": "Hva betyr «sneip»?",
+     "mode": "bluff",
+     "answer": "En sigarettstump",
+     "accept": [
+      "stump",
+      "sigarettsneip"
+     ],
+     "fakes": [
+      "En sniktitt",
+      "En snipp",
+      "En sneglerase"
+     ]
+    },
+    {
+     "text": "Hva betyr «hybelkanin»?",
+     "mode": "bluff",
+     "answer": "En støvdott",
+     "accept": [
+      "støvdott",
+      "støv under senga"
+     ],
+     "fakes": [
+      "En student som flytter mye",
+      "Et kjæledyr på hybel",
+      "En liten leilighet"
+     ]
+    },
+    {
+     "text": "Hva betyr «quaquaversal (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Som peker i alle retninger",
+     "accept": [
+      "alle retninger",
+      "peker overalt"
+     ],
+     "fakes": [
+      "Som kvekker som en and",
+      "Som snakker to språk",
+      "Hver fjerde uke"
+     ]
+    },
+    {
+     "text": "Hva betyr «bibliotaf»?",
+     "mode": "bluff",
+     "answer": "En som gjemmer og hamstrer bøker",
+     "accept": [
+      "hamstrer bøker",
+      "bokhamster",
+      "gjemmer bøker"
+     ],
+     "fakes": [
+      "En bibliotekar uten jobb",
+      "Et gravsted for bøker",
+      "En boklus"
+     ]
+    },
+    {
+     "text": "Hva betyr «xenoglossi»?",
+     "mode": "bluff",
+     "answer": "Å snakke et språk man aldri har lært",
+     "accept": [
+      "snakke ukjent språk",
+      "tungetale"
+     ],
+     "fakes": [
+      "Frykt for fremmede",
+      "En gresk tunge",
+      "Glemme morsmålet"
+     ]
+    },
+    {
+     "text": "Hva betyr «pareidoli»?",
+     "mode": "bluff",
+     "answer": "Å se ansikter og figurer i ting",
+     "accept": [
+      "se ansikter i ting",
+      "se figurer i skyer"
+     ],
+     "fakes": [
+      "Frykt for foreldre",
+      "En gresk dans",
+      "Å høre stemmer"
+     ]
+    },
+    {
+     "text": "Hva betyr «onomastikk»?",
+     "mode": "bluff",
+     "answer": "Læren om navn",
+     "accept": [
+      "navneforskning",
+      "studiet av navn"
+     ],
+     "fakes": [
+      "Læren om lydord",
+      "Å spå med tall",
+      "Gresk bryting"
+     ]
+    },
+    {
+     "text": "Hva betyr «anosmi»?",
+     "mode": "bluff",
+     "answer": "Å mangle luktesans",
+     "accept": [
+      "ingen luktesans",
+      "ikke kunne lukte"
+     ],
+     "fakes": [
+      "Mangel på søvn",
+      "Pustestopp",
+      "Frykt for lukter"
+     ]
+    },
+    {
+     "text": "Hva betyr «koumpounofobi»?",
+     "mode": "bluff",
+     "answer": "Frykt for knapper",
+     "accept": [
+      "knapper",
+      "knappeskrekk"
+     ],
+     "fakes": [
+      "Frykt for kumøkk",
+      "Frykt for kompasser",
+      "Frykt for kopper"
+     ]
+    },
+    {
+     "text": "Hva betyr «turofobi»?",
+     "mode": "bluff",
+     "answer": "Frykt for ost",
+     "accept": [
+      "ost",
+      "osteskrekk"
+     ],
+     "fakes": [
+      "Frykt for turer",
+      "Frykt for tårn",
+      "Frykt for turbulens"
+     ]
+    },
+    {
+     "text": "Hva betyr «aibofobi»?",
+     "mode": "bluff",
+     "answer": "Frykt for palindromer",
+     "accept": [
+      "palindromer",
+      "ord som er like baklengs"
+     ],
+     "fakes": [
+      "Frykt for aber",
+      "Frykt for ibis-fugler",
+      "Frykt for bobler"
+     ]
+    },
+    {
+     "text": "Hva betyr «nyktofobi»?",
+     "mode": "bluff",
+     "answer": "Frykt for mørket",
+     "accept": [
+      "mørkeredsel",
+      "mørket"
+     ],
+     "fakes": [
+      "Frykt for nøtter",
+      "Frykt for natteravner",
+      "Frykt for nyheter"
+     ]
+    },
+    {
+     "text": "Hva betyr «luftmensch (jiddisk)»?",
+     "mode": "bluff",
+     "answer": "En drømmende, upraktisk person",
+     "accept": [
+      "drømmer",
+      "upraktisk person",
+      "luftslottsbygger"
+     ],
+     "fakes": [
+      "En pilot",
+      "En ballongskipper",
+      "En som puster tungt"
+     ]
+    },
+    {
+     "text": "Hva betyr «schlimazel (jiddisk)»?",
+     "mode": "bluff",
+     "answer": "En som alltid har uflaks",
+     "accept": [
+      "uflaksfant",
+      "uheldig person"
+     ],
+     "fakes": [
+      "En klønete kelner",
+      "En slimete suppe",
+      "En falsk venn"
+     ]
+    },
+    {
+     "text": "Hva betyr «kvell (jiddisk)»?",
+     "mode": "bluff",
+     "answer": "Å stråle av stolthet",
+     "accept": [
+      "være stolt",
+      "bli stolt",
+      "svulme av stolthet"
+     ],
+     "fakes": [
+      "Å klage",
+      "Å svelge feil",
+      "Å drepe tiden"
+     ]
+    },
+    {
+     "text": "Hva betyr «nudnik (jiddisk)»?",
+     "mode": "bluff",
+     "answer": "En plagsom, masete person",
+     "accept": [
+      "masekopp",
+      "plageånd"
+     ],
+     "fakes": [
+      "En naken mann",
+      "En liten nudel",
+      "En nyfødt"
+     ]
+    },
+    {
+     "text": "Hva betyr «Kopfkino (tysk)»?",
+     "mode": "bluff",
+     "answer": "Å se ting for seg som en film i hodet",
+     "accept": [
+      "film i hodet",
+      "fantasere",
+      "dagdrømme"
+     ],
+     "fakes": [
+      "Hodepine på kino",
+      "En kino med hodetelefoner",
+      "Hjernerystelse"
+     ]
+    },
+    {
+     "text": "Hva betyr «Drachenfutter (tysk)»?",
+     "mode": "bluff",
+     "answer": "En gave man gir for å bli tilgitt",
+     "accept": [
+      "gave for tilgivelse",
+      "unnskyldningsgave",
+      "blomster etter krangel"
+     ],
+     "fakes": [
+      "Mat til kjæledyret",
+      "Sterk chili",
+      "Et dragekostyme"
+     ]
+    },
+    {
+     "text": "Hva betyr «Kabelsalat (tysk)»?",
+     "mode": "bluff",
+     "answer": "Floke av ledninger",
+     "accept": [
+      "ledningsfloke",
+      "kabelrot",
+      "sammenfiltrede ledninger"
+     ],
+     "fakes": [
+      "En salat med reker",
+      "Et tau i en båt",
+      "En dårlig TV-kanal"
+     ]
+    },
+    {
+     "text": "Hva betyr «Handschuhschneeballwerfer (tysk)»?",
+     "mode": "bluff",
+     "answer": "En feiging",
+     "accept": [
+      "feig person",
+      "pyse",
+      "en som kritiserer i trygghet"
+     ],
+     "fakes": [
+      "En profesjonell skiløper",
+      "En snøplog",
+      "En dyktig kaster"
+     ]
+    },
+    {
+     "text": "Hva betyr «Fingerspitzengefühl (tysk)»?",
+     "mode": "bluff",
+     "answer": "Fintfølelse og takt",
+     "accept": [
+      "fingerspissfølelse",
+      "takt",
+      "intuisjon"
+     ],
+     "fakes": [
+      "Frostskader i fingrene",
+      "Pianospill",
+      "Neglebiting"
+     ]
+    },
+    {
+     "text": "Hva betyr «Lampenfieber (tysk)»?",
+     "mode": "bluff",
+     "answer": "Sceneskrekk",
+     "accept": [
+      "nerver før scenen",
+      "nervøsitet"
+     ],
+     "fakes": [
+      "Feber om natta",
+      "Lyskaster-allergi",
+      "En lampeforretning"
+     ]
+    },
+    {
+     "text": "Hva betyr «Waldeinsamkeit (tysk)»?",
+     "mode": "bluff",
+     "answer": "Følelsen av å være alene i skogen",
+     "accept": [
+      "alene i skogen",
+      "skogsensomhet"
+     ],
+     "fakes": [
+      "Et villsvin",
+      "En skogbrann",
+      "Hogst av gammel skog"
+     ]
+    },
+    {
+     "text": "Hva betyr «gluggaveður (islandsk)»?",
+     "mode": "bluff",
+     "answer": "Vær som ser fint ut gjennom vinduet, men er kaldt",
+     "accept": [
+      "vindusvær",
+      "fint men kaldt"
+     ],
+     "fakes": [
+      "Et vulkanutbrudd",
+      "Tåke over fjorden",
+      "Midnattssol"
+     ]
+    },
+    {
+     "text": "Hva betyr «resfeber (svensk)»?",
+     "mode": "bluff",
+     "answer": "Nervøs uro før en reise",
+     "accept": [
+      "reisefeber",
+      "nervøs før reise"
+     ],
+     "fakes": [
+      "Sjøsyke",
+      "Feber etter ferien",
+      "Rester av mat"
+     ]
+    },
+    {
+     "text": "Hva betyr «smultronställe (svensk)»?",
+     "mode": "bluff",
+     "answer": "Et hemmelig yndlingssted",
+     "accept": [
+      "yndlingssted",
+      "favorittsted",
+      "hemmelig sted"
+     ],
+     "fakes": [
+      "En jordbæråker",
+      "En sommerkafé",
+      "En syltetøyfabrikk"
+     ]
+    },
+    {
+     "text": "Hva betyr «tretår (svensk)»?",
+     "mode": "bluff",
+     "answer": "Påfyll nummer to av kaffe",
+     "accept": [
+      "tredje kopp",
+      "andre påfyll",
+      "påfyll av kaffe"
+     ],
+     "fakes": [
+      "Tre dråper",
+      "En treårig hest",
+      "Treroms leilighet"
+     ]
+    },
+    {
+     "text": "Hva betyr «boketto (japansk)»?",
+     "mode": "bluff",
+     "answer": "Å stirre tomt ut i lufta",
+     "accept": [
+      "stirre tomt",
+      "dagdrømme",
+      "glo ut i lufta"
+     ],
+     "fakes": [
+      "En bokhylle",
+      "En liten båt",
+      "En svak te"
+     ]
+    },
+    {
+     "text": "Hva betyr «shinrin-yoku (japansk)»?",
+     "mode": "bluff",
+     "answer": "Skogsbad – å ta inn skogen for helsen",
+     "accept": [
+      "skogsbad",
+      "tur i skogen",
+      "skogbading"
+     ],
+     "fakes": [
+      "Et kokende bad",
+      "En slags sushi",
+      "Tempeldans"
+     ]
+    },
+    {
+     "text": "Hva betyr «desenrascanço (portugisisk)»?",
+     "mode": "bluff",
+     "answer": "Å improvisere seg ut av et problem i siste liten",
+     "accept": [
+      "improvisere",
+      "redde situasjonen",
+      "fikse noe i siste liten"
+     ],
+     "fakes": [
+      "Å skjule seg",
+      "En gammel fiskerbåt",
+      "Et krangel om penger"
+     ]
+    },
+    {
+     "text": "Hva betyr «flâneur (fransk)»?",
+     "mode": "bluff",
+     "answer": "En som rusler formålsløst rundt i byen",
+     "accept": [
+      "slentrer",
+      "dagdriver",
+      "byrusler"
+     ],
+     "fakes": [
+      "En pannekakebaker",
+      "En flamencodanser",
+      "En flasketut"
+     ]
+    },
+    {
+     "text": "Hva betyr «l’appel du vide (fransk)»?",
+     "mode": "bluff",
+     "answer": "Trangen til å hoppe når man står høyt oppe",
+     "accept": [
+      "trang til å hoppe",
+      "kallet fra tomrommet"
+     ],
+     "fakes": [
+      "Hjemlengsel",
+      "Kjedsomhet en søndag",
+      "Sult om natta"
+     ]
+    },
+    {
+     "text": "Hva betyr «retrouvailles (fransk)»?",
+     "mode": "bluff",
+     "answer": "Gleden ved å møte noen igjen etter lang tid",
+     "accept": [
+      "gjensynsglede",
+      "gjensyn",
+      "møtes igjen"
+     ],
+     "fakes": [
+      "Søppelsortering",
+      "Å finne noe man mistet",
+      "Sorg etter et brudd"
+     ]
+    },
+    {
+     "text": "Hva betyr «uitwaaien (nederlandsk)»?",
+     "mode": "bluff",
+     "answer": "Å gå ut i vinden for å klarne hodet",
+     "accept": [
+      "lufte hodet",
+      "gå tur i vinden",
+      "blåse hodet rent"
+     ],
+     "fakes": [
+      "Å vifte bort fluer",
+      "Å seile",
+      "Å puste ut"
+     ]
+    },
+    {
+     "text": "Hva betyr «voorpret (nederlandsk)»?",
+     "mode": "bluff",
+     "answer": "Forhåndsglede",
+     "accept": [
+      "glede seg",
+      "forventning",
+      "glede seg på forhånd"
+     ],
+     "fakes": [
+      "Forrett",
+      "En forhastet avgjørelse",
+      "Forkjølelse"
+     ]
+    },
+    {
+     "text": "Hva betyr «friolero (spansk)»?",
+     "mode": "bluff",
+     "answer": "En som lett fryser",
+     "accept": [
+      "fryser lett",
+      "frysepinne"
+     ],
+     "fakes": [
+      "En isbilselger",
+      "En kald drink",
+      "En frivillig"
+     ]
+    },
+    {
+     "text": "Hva betyr «empalagar (spansk)»?",
+     "mode": "bluff",
+     "answer": "Å bli kvalm av noe som er altfor søtt",
+     "accept": [
+      "for søtt",
+      "kvalm av søtt"
+     ],
+     "fakes": [
+      "Å pakke inn",
+      "Å slå noen med en pinne",
+      "Å sove på stranda"
+     ]
+    },
+    {
+     "text": "Hva betyr «nefelibata (portugisisk)»?",
+     "mode": "bluff",
+     "answer": "En som går med hodet i skyene",
+     "accept": [
+      "drømmer",
+      "hode i skyene",
+      "skyvandrer"
+     ],
+     "fakes": [
+      "En sjømann",
+      "En røykdykker",
+      "En flamenco-gitar"
+     ]
+    },
+    {
+     "text": "Hva betyr «interrobang»?",
+     "mode": "bluff",
+     "answer": "Et spørsmålstegn og utropstegn i ett: ‽",
+     "accept": [
+      "‽",
+      "?!",
+      "spørsmålsutropstegn"
+     ],
+     "fakes": [
+      "Et brak i en tegneserie",
+      "Et avhør",
+      "En type pistol"
+     ]
+    },
+    {
+     "text": "Hva betyr «pilcrow (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Avsnittstegnet ¶",
+     "accept": [
+      "¶",
+      "avsnittstegn"
+     ],
+     "fakes": [
+      "En liten kråke",
+      "Et pilegrimskors",
+      "En type fjærpenn"
+     ]
+    },
+    {
+     "text": "Hva betyr «obelus»?",
+     "mode": "bluff",
+     "answer": "Delingstegnet ÷",
+     "accept": [
+      "÷",
+      "divisjonstegn",
+      "deletegn"
+     ],
+     "fakes": [
+      "En egyptisk søyle",
+      "En gresk mynt",
+      "En type kreps"
+     ]
+    },
+    {
+     "text": "Hva betyr «lemniskate»?",
+     "mode": "bluff",
+     "answer": "Uendelig-tegnet ∞",
+     "accept": [
+      "∞",
+      "uendelighetstegn"
+     ],
+     "fakes": [
+      "En sitronkake",
+      "En skøyteløype",
+      "En lemen-flokk"
+     ]
+    },
+    {
+     "text": "Hva betyr «griffonage (engelsk)»?",
+     "mode": "bluff",
+     "answer": "Uleselig håndskrift",
+     "accept": [
+      "kråketær",
+      "dårlig håndskrift",
+      "rablerier"
+     ],
+     "fakes": [
+      "Et fabeldyr",
+      "Gardinstoff",
+      "Sinne"
+     ]
+    },
+    {
+     "text": "Hva betyr «brontide»?",
+     "mode": "bluff",
+     "answer": "Lavt drønn som av torden, fra fjerne jordskjelv",
+     "accept": [
+      "drønn",
+      "tordenlyd",
+      "buldring"
+     ],
+     "fakes": [
+      "En type dinosaur",
+      "Brunt tidevann",
+      "Tung brontes-stein"
+     ]
+    },
+    {
+     "text": "Hva betyr «susurrus»?",
+     "mode": "bluff",
+     "answer": "Svak hvisking eller sus",
+     "accept": [
+      "hvisking",
+      "sus",
+      "mumling"
+     ],
+     "fakes": [
+      "En surmule",
+      "Et sukkerrør",
+      "En gresk grøt"
+     ]
+    },
+    {
+     "text": "Hva betyr «krepuskulær»?",
+     "mode": "bluff",
+     "answer": "Aktiv i skumringen",
+     "accept": [
+      "skumring",
+      "aktiv i tussmørket",
+      "skumringsdyr"
+     ],
+     "fakes": [
+      "Sprø og knasende",
+      "Rynkete",
+      "Kvalm"
+     ]
+    },
+    {
+     "text": "Hva betyr «snoutfair (gammel engelsk)»?",
+     "mode": "bluff",
+     "answer": "En pen person",
+     "accept": [
+      "pen",
+      "vakker person",
+      "kjekk"
+     ],
+     "fakes": [
+      "Et grisemarked",
+      "En snørrete forkjølelse",
+      "En urettferdig dommer"
+     ]
+    },
+    {
+     "text": "Hva betyr «mølje»?",
+     "mode": "bluff",
+     "answer": "En rett med fisk, rogn og lever",
+     "accept": [
+      "fiskerett",
+      "torsk med rogn og lever",
+      "leverrett"
+     ],
+     "fakes": [
+      "Et rot i huset",
+      "En slags møll",
+      "Et kjøkkenredskap"
+     ]
+    },
+    {
+     "text": "Hva betyr «ljore»?",
+     "mode": "bluff",
+     "answer": "Røykhull i taket på gamle hus",
+     "accept": [
+      "røykhull",
+      "hull i taket"
+     ],
+     "fakes": [
+      "En ljå",
+      "En gammel lyre",
+      "En lys sommernatt"
+     ]
+    },
+    {
+     "text": "Hva betyr «hjell»?",
+     "mode": "bluff",
+     "answer": "Stativ for tørking av fisk",
+     "accept": [
+      "tørkestativ",
+      "fiskehjell",
+      "tørkehjell"
+     ],
+     "fakes": [
+      "En høy fjelltopp",
+      "Et hjul",
+      "En gammel helt"
+     ]
+    },
+    {
+     "text": "Hva betyr «gnål»?",
+     "mode": "bluff",
+     "answer": "Mas og sutring",
+     "accept": [
+      "mas",
+      "sutring",
+      "gnål og mas"
+     ],
+     "fakes": [
+      "En liten nål",
+      "En gnager",
+      "En sang"
+     ]
+    },
+    {
+     "text": "Hva betyr «sjaber»?",
+     "mode": "bluff",
+     "answer": "I dårlig form",
+     "accept": [
+      "dårlig form",
+      "ikke i form",
+      "sliten og syk"
+     ],
+     "fakes": [
+      "Pen og pyntet",
+      "Sur og gretten",
+      "Glad og fornøyd"
+     ]
+    },
+    {
+     "text": "Hva betyr «kløv»?",
+     "mode": "bluff",
+     "answer": "Pakning som henges på hver side av et dyr",
+     "accept": [
+      "oppakning",
+      "kløvsal",
+      "last på hest"
+     ],
+     "fakes": [
+      "En kløver",
+      "En spalte i berg",
+      "Et hovslag"
+     ]
     }
    ]
   }

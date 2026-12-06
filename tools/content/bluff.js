@@ -213,4 +213,12 @@ words.push(
   ['abibliofobi', 'Frykten for å gå tom for noe å lese', ['frykt for å gå tom for lesestoff', 'frykt for å ikke ha noe å lese'], ['Frykt for bibliotek', 'Frykt for Bibelen', 'Frykt for papir']],
 );
 
+// Utvidelse (desember 2026)
+const more = require('./more-bluff');
+facts.push(...more.facts); words.push(...more.words); music.push(...more.music);
+const more2 = require('./more-bluff2');
+const more3 = require('./more-bluff3');
+facts.push(...more3.facts); words.push(...more3.words); music.push(...more3.music);
+words.push(...more2.words); music.push(...more2.music);
+
 module.exports = { facts, words, music };

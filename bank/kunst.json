@@ -581,6 +581,454 @@
     "year": 1500,
     "key": "Self-Portrait (Dürer, Munich)",
     "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/D%C3%BCrer_Alte_Pinakothek.jpg/1280px-D%C3%BCrer_Alte_Pinakothek.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Stjernenatt over Rhône",
+    "artist": "Vincent van Gogh",
+    "wiki": "Starry Night Over the Rhône",
+    "year": 1888,
+    "key": "Starry Night Over the Rhône",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_Starry_Night_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Kafeterrassen om natten",
+    "artist": "Vincent van Gogh",
+    "wiki": "Café Terrace at Night",
+    "year": 1888,
+    "key": "Café Terrace at Night",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg/1280px-Van_Gogh_-_Terrace_of_a_Caf%C3%A9_at_Night_%28Place_du_Forum%29_1888.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Iris",
+    "artist": "Vincent van Gogh",
+    "wiki": "Irises (painting)",
+    "year": 1889,
+    "key": "Irises (painting)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Irises-Vincent_van_Gogh.jpg/1280px-Irises-Vincent_van_Gogh.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Mandelblomster",
+    "artist": "Vincent van Gogh",
+    "wiki": "Almond Blossoms",
+    "year": 1890,
+    "key": "Almond Blossoms",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Vincent_van_Gogh_-_Almond_blossom_-_Google_Art_Project.jpg/1280px-Vincent_van_Gogh_-_Almond_blossom_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den røde vingården",
+    "artist": "Vincent van Gogh",
+    "wiki": "The Red Vineyard",
+    "year": 1888,
+    "key": "The Red Vineyard",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Vincent_van_Gogh_-_Red_Vineyard_at_Arles_%281888%29.jpg/1280px-Vincent_van_Gogh_-_Red_Vineyard_at_Arles_%281888%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Kvinne med parasoll",
+    "artist": "Claude Monet",
+    "wiki": "Woman with a Parasol – Madame Monet and Her Son",
+    "year": 1875,
+    "key": "Woman with a Parasol – Madame Monet and Her Son",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg/1280px-Claude_Monet_-_Woman_with_a_Parasol_-_Madame_Monet_and_Her_Son_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Høystakker",
+    "artist": "Claude Monet",
+    "wiki": "Haystacks (Monet series)",
+    "year": 1890,
+    "key": "Haystacks (Monet series)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg/1280px-Claude_Monet_-_Stacks_of_Wheat_%28End_of_Summer%29_-_1985.1103_-_Art_Institute_of_Chicago.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Robåtfolkets lunsj",
+    "artist": "Pierre-Auguste Renoir",
+    "wiki": "Luncheon of the Boating Party",
+    "year": 1881,
+    "key": "Luncheon of the Boating Party",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg/1280px-Pierre-Auguste_Renoir_-_Luncheon_of_the_Boating_Party_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Badende ved Asnières",
+    "artist": "Georges Seurat",
+    "wiki": "Bathers at Asnières",
+    "year": 1884,
+    "key": "Bathers at Asnières",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Baigneurs_a_Asnieres.jpg/1280px-Baigneurs_a_Asnieres.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "De store badende",
+    "artist": "Paul Cézanne",
+    "wiki": "The Bathers (Cézanne)",
+    "year": 1906,
+    "key": "The Bathers (Cézanne)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Paul_C%C3%A9zanne%2C_French_-_The_Large_Bathers_-_Google_Art_Project.jpg/1280px-Paul_C%C3%A9zanne%2C_French_-_The_Large_Bathers_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den sovende sigøynerkvinnen",
+    "artist": "Henri Rousseau",
+    "wiki": "The Sleeping Gypsy",
+    "year": 1897,
+    "key": "The Sleeping Gypsy",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/La_Boh%C3%A9mienne_endormie.jpg/1280px-La_Boh%C3%A9mienne_endormie.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Tiger i tropisk storm",
+    "artist": "Henri Rousseau",
+    "wiki": "Tiger in a Tropical Storm (Surprised!)",
+    "year": 1891,
+    "key": "Tiger in a Tropical Storm (Surprised!)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Surprised-Rousseau.jpg/1280px-Surprised-Rousseau.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Fløytespilleren",
+    "artist": "Édouard Manet",
+    "wiki": "The Fifer",
+    "year": 1866,
+    "key": "The Fifer",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Manet%2C_Edouard_-_Young_Flautist%2C_or_The_Fifer%2C_1866_%282%29.jpg/1280px-Manet%2C_Edouard_-_Young_Flautist%2C_or_The_Fifer%2C_1866_%282%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Aksplukkerne",
+    "artist": "Jean-François Millet",
+    "wiki": "The Gleaners",
+    "year": 1857,
+    "key": "The Gleaners",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg/1280px-Jean-Fran%C3%A7ois_Millet_-_Gleaners_-_Google_Art_Project_2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Angelus",
+    "artist": "Jean-François Millet",
+    "wiki": "The Angelus (painting)",
+    "year": 1859,
+    "key": "The Angelus (painting)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_%28Museo_de_Orsay%2C_1857-1859._%C3%93leo_sobre_lienzo%2C_55.5_x_66_cm%29.jpg/1280px-JEAN-FRAN%C3%87OIS_MILLET_-_El_%C3%81ngelus_%28Museo_de_Orsay%2C_1857-1859._%C3%93leo_sobre_lienzo%2C_55.5_x_66_cm%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Barneleker",
+    "artist": "Pieter Bruegel den eldre",
+    "wiki": "Children's Games (Bruegel)",
+    "year": 1560,
+    "key": "Children's Games (Bruegel)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg/1280px-Pieter_Bruegel_the_Elder_-_Children%E2%80%99s_Games_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Nederlandske ordtak",
+    "artist": "Pieter Bruegel den eldre",
+    "wiki": "Netherlandish Proverbs",
+    "year": 1559,
+    "key": "Netherlandish Proverbs",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg/1280px-Pieter_Brueghel_the_Elder_-_The_Dutch_Proverbs_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Medusa",
+    "artist": "Caravaggio",
+    "wiki": "Medusa (Caravaggio)",
+    "year": 1597,
+    "key": "Medusa (Caravaggio)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Caravaggio_-_Medusa_-_Google_Art_Project.jpg/1280px-Caravaggio_-_Medusa_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Bacchus",
+    "artist": "Caravaggio",
+    "wiki": "Bacchus (Caravaggio)",
+    "year": 1596,
+    "key": "Bacchus (Caravaggio)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Bacchus_by_Caravaggio_1.jpg/1280px-Bacchus_by_Caravaggio_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Narkissos",
+    "artist": "Caravaggio",
+    "wiki": "Narcissus (Caravaggio)",
+    "year": 1599,
+    "key": "Narcissus (Caravaggio)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Narcissus-Caravaggio_%281594-96%29_edited.jpg/1280px-Narcissus-Caravaggio_%281594-96%29_edited.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Anatomitimen",
+    "artist": "Rembrandt",
+    "wiki": "The Anatomy Lesson of Dr. Nicolaes Tulp",
+    "year": 1632,
+    "key": "The Anatomy Lesson of Dr. Nicolaes Tulp",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg/1280px-Rembrandt_-_The_Anatomy_Lesson_of_Dr_Nicolaes_Tulp.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den bortkomne sønns hjemkomst",
+    "artist": "Rembrandt",
+    "wiki": "The Return of the Prodigal Son (Rembrandt)",
+    "year": 1669,
+    "key": "The Return of the Prodigal Son (Rembrandt)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg/1280px-Rembrandt_Harmensz_van_Rijn_-_Return_of_the_Prodigal_Son_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Brevleseren ved det åpne vinduet",
+    "artist": "Johannes Vermeer",
+    "wiki": "Girl Reading a Letter at an Open Window",
+    "year": 1659,
+    "key": "Girl Reading a Letter at an Open Window",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Jan_Vermeer_van_Delft_-_Brieflezend_meisje_bij_het_venster_%28ca._1657-59%29.jpg/1280px-Jan_Vermeer_van_Delft_-_Brieflezend_meisje_bij_het_venster_%28ca._1657-59%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Utsikt over Delft",
+    "artist": "Johannes Vermeer",
+    "wiki": "View of Delft",
+    "year": 1661,
+    "key": "View of Delft",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Vermeer-view-of-delft.jpg/1280px-Vermeer-view-of-delft.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Malerkunsten",
+    "artist": "Johannes Vermeer",
+    "wiki": "The Art of Painting",
+    "year": 1668,
+    "key": "The Art of Painting",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg/1280px-Jan_Vermeer_-_The_Art_of_Painting_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den lille gaten",
+    "artist": "Johannes Vermeer",
+    "wiki": "The Little Street",
+    "year": 1658,
+    "key": "The Little Street",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Johannes_Vermeer_-_Gezicht_op_huizen_in_Delft%2C_bekend_als_%27Het_straatje%27_-_Google_Art_Project.jpg/1280px-Johannes_Vermeer_-_Gezicht_op_huizen_in_Delft%2C_bekend_als_%27Het_straatje%27_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den vitruvianske mann",
+    "artist": "Leonardo da Vinci",
+    "wiki": "Vitruvian Man",
+    "year": 1490,
+    "key": "Vitruvian Man",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Da_Vinci_Vitruve_Luc_Viatour.jpg/1280px-Da_Vinci_Vitruve_Luc_Viatour.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Madonna i klippegrotten",
+    "artist": "Leonardo da Vinci",
+    "wiki": "Virgin of the Rocks",
+    "year": 1483,
+    "key": "Virgin of the Rocks",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Leonardo_Da_Vinci_-_Vergine_delle_Rocce_%28Louvre%29.jpg/1280px-Leonardo_Da_Vinci_-_Vergine_delle_Rocce_%28Louvre%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Bebudelsen",
+    "artist": "Leonardo da Vinci",
+    "wiki": "Annunciation (Leonardo)",
+    "year": 1475,
+    "key": "Annunciation (Leonardo)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg/1280px-Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Dommedag",
+    "artist": "Michelangelo",
+    "wiki": "The Last Judgment (Michelangelo)",
+    "year": 1541,
+    "key": "The Last Judgment (Michelangelo)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Last_Judgement_%28Michelangelo%29.jpg/1280px-Last_Judgement_%28Michelangelo%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Bacchus og Ariadne",
+    "artist": "Tizian",
+    "wiki": "Bacchus and Ariadne",
+    "year": 1523,
+    "key": "Bacchus and Ariadne",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Titian_Bacchus_and_Ariadne.jpg/1280px-Titian_Bacchus_and_Ariadne.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Himmelsk og jordisk kjærlighet",
+    "artist": "Tizian",
+    "wiki": "Sacred and Profane Love",
+    "year": 1514,
+    "key": "Sacred and Profane Love",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Amor_sacro_e_amor_profano_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Pave Innocens X",
+    "artist": "Diego Velázquez",
+    "wiki": "Portrait of Innocent X",
+    "year": 1650,
+    "key": "Portrait of Innocent X",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Retrato_del_Papa_Inocencio_X._Roma%2C_by_Diego_Vel%C3%A1zquez.jpg/1280px-Retrato_del_Papa_Inocencio_X._Roma%2C_by_Diego_Vel%C3%A1zquez.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den påkledde maja",
+    "artist": "Francisco Goya",
+    "wiki": "La maja vestida",
+    "year": 1805,
+    "key": "La maja vestida",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Goya_Maja_ubrana2.jpg/1280px-Goya_Maja_ubrana2.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den blå gutten",
+    "artist": "Thomas Gainsborough",
+    "wiki": "The Blue Boy",
+    "year": 1770,
+    "key": "The Blue Boy",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/The_Blue_Boy.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Regn, damp og fart",
+    "artist": "William Turner",
+    "wiki": "Rain, Steam and Speed – The Great Western Railway",
+    "year": 1844,
+    "key": "Rain, Steam and Speed – The Great Western Railway",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Rain_Steam_and_Speed_the_Great_Western_Railway.jpg/1280px-Rain_Steam_and_Speed_the_Great_Western_Railway.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Slaveskipet",
+    "artist": "William Turner",
+    "wiki": "The Slave Ship",
+    "year": 1840,
+    "key": "The Slave Ship",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Slave-ship.jpg/1280px-Slave-ship.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "The Lady of Shalott",
+    "artist": "John William Waterhouse",
+    "wiki": "The Lady of Shalott (painting)",
+    "year": 1888,
+    "key": "The Lady of Shalott (painting)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Elizabeth_Siddal_-_The_Lady_of_Shalott.jpg/1280px-Elizabeth_Siddal_-_The_Lady_of_Shalott.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Danaë",
+    "artist": "Gustav Klimt",
+    "wiki": "Danaë (Klimt)",
+    "year": 1907,
+    "key": "Danaë (Klimt)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Gustav_Klimt_010.jpg/1280px-Gustav_Klimt_010.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Kritthvite klipper på Rügen",
+    "artist": "Caspar David Friedrich",
+    "wiki": "Chalk Cliffs on Rügen",
+    "year": 1818,
+    "key": "Chalk Cliffs on Rügen",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Caspar_David_Friedrich%27s_Chalk_Cliffs_on_R%C3%BCgen.jpg/1280px-Caspar_David_Friedrich%27s_Chalk_Cliffs_on_R%C3%BCgen.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Ishavet",
+    "artist": "Caspar David Friedrich",
+    "wiki": "The Sea of Ice",
+    "year": 1824,
+    "key": "The Sea of Ice",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Caspar_David_Friedrich_-_Das_Eismeer_-_Hamburger_Kunsthalle_-_02.jpg/1280px-Caspar_David_Friedrich_-_Das_Eismeer_-_Hamburger_Kunsthalle_-_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Angst",
+    "artist": "Edvard Munch",
+    "wiki": "Anxiety (Munch)",
+    "year": 1894,
+    "key": "Anxiety (Munch)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Edvard_Munch_-_Anxiety_-_Google_Art_Project.jpg/1280px-Edvard_Munch_-_Anxiety_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Aften på Karl Johan",
+    "artist": "Edvard Munch",
+    "wiki": "Evening on Karl Johan",
+    "year": 1892,
+    "key": "Evening on Karl Johan",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Edvard_Munch_-_Evening_on_Karl_Johan_Street_%281892%29.jpg/1280px-Edvard_Munch_-_Evening_on_Karl_Johan_Street_%281892%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Madame X",
+    "artist": "John Singer Sargent",
+    "wiki": "Portrait of Madame X",
+    "year": 1884,
+    "key": "Portrait of Madame X",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Madame_X_%28Madame_Pierre_Gautreau%29%2C_John_Singer_Sargent%2C_1884_%28unfree_frame_crop%29.jpg/1280px-Madame_X_%28Madame_Pierre_Gautreau%29%2C_John_Singer_Sargent%2C_1884_%28unfree_frame_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Carnation, Lily, Lily, Rose",
+    "artist": "John Singer Sargent",
+    "wiki": "Carnation, Lily, Lily, Rose",
+    "year": 1886,
+    "key": "Carnation, Lily, Lily, Rose",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/John_Singer_Sargent_-_Carnation%2C_Lily%2C_Lily%2C_Rose_-_Google_Art_Project.jpg/1280px-John_Singer_Sargent_-_Carnation%2C_Lily%2C_Lily%2C_Rose_-_Google_Art_Project.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Flaming June",
+    "artist": "Frederic Leighton",
+    "wiki": "Flaming June",
+    "year": 1895,
+    "key": "Flaming June",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Flaming_June%2C_by_Frederic_Lord_Leighton_%281830-1896%29.jpg/1280px-Flaming_June%2C_by_Frederic_Lord_Leighton_%281830-1896%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Venus’ fødsel (Bouguereau)",
+    "artist": "William-Adolphe Bouguereau",
+    "wiki": "The Birth of Venus (Bouguereau)",
+    "year": 1879,
+    "key": "The Birth of Venus (Bouguereau)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/William-Adolphe_Bouguereau_%281825-1905%29_-_The_Birth_of_Venus_%281879%29.jpg/1280px-William-Adolphe_Bouguereau_%281825-1905%29_-_The_Birth_of_Venus_%281879%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Huska",
+    "artist": "Jean-Honoré Fragonard",
+    "wiki": "The Swing (Fragonard)",
+    "year": 1767,
+    "key": "The Swing (Fragonard)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/The_Swing_%28P430%29.jpg/1280px-The_Swing_%28P430%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "På Moulin Rouge",
+    "artist": "Henri de Toulouse-Lautrec",
+    "wiki": "At the Moulin Rouge",
+    "year": 1895,
+    "key": "At the Moulin Rouge",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Henri_de_Toulouse-Lautrec%2C_At_the_Moulin_Rouge.jpg/1280px-Henri_de_Toulouse-Lautrec%2C_At_the_Moulin_Rouge.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Når skal du gifte deg?",
+    "artist": "Paul Gauguin",
+    "wiki": "When Will You Marry?",
+    "year": 1892,
+    "key": "When Will You Marry?",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Paul_Gauguin%2C_Nafea_Faa_Ipoipo%3F_1892%2C_oil_on_canvas%2C_101_x_77_cm.jpg/1280px-Paul_Gauguin%2C_Nafea_Faa_Ipoipo%3F_1892%2C_oil_on_canvas%2C_101_x_77_cm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den døde Kristus",
+    "artist": "Andrea Mantegna",
+    "wiki": "Lamentation of Christ (Mantegna)",
+    "year": 1480,
+    "key": "Lamentation of Christ (Mantegna)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/The_dead_Christ_and_three_mourners%2C_by_Andrea_Mantegna.jpg/1280px-The_dead_Christ_and_three_mourners%2C_by_Andrea_Mantegna.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Uværet",
+    "artist": "Giorgione",
+    "wiki": "The Tempest (Giorgione)",
+    "year": 1508,
+    "key": "The Tempest (Giorgione)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Giorgione_-_Das_Gewitter.jpg/1280px-Giorgione_-_Das_Gewitter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Den leende kavaler",
+    "artist": "Frans Hals",
+    "wiki": "The Laughing Cavalier",
+    "year": 1624,
+    "key": "The Laughing Cavalier",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Cavalier_soldier_Hals-1624x.jpg/1280px-Cavalier_soldier_Hals-1624x.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Salvator Mundi",
+    "artist": "Leonardo da Vinci",
+    "wiki": "Salvator Mundi (Leonardo)",
+    "year": 1500,
+    "key": "Salvator Mundi (Leonardo)",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Leonardo_da_Vinci%2C_Salvator_Mundi%2C_c.1500%2C_oil_on_walnut%2C_45.4_%C3%97_65.6_cm.jpg/1280px-Leonardo_da_Vinci%2C_Salvator_Mundi%2C_c.1500%2C_oil_on_walnut%2C_45.4_%C3%97_65.6_cm.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+   },
+   {
+    "name": "Galateas triumf",
+    "artist": "Rafael",
+    "wiki": "Triumph of Galatea",
+    "year": 1514,
+    "key": "Triumph of Galatea",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/20/Galatea_Raphael.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+   },
+   {
+    "name": "Ikaros’ fall",
+    "artist": "Pieter Bruegel den eldre",
+    "wiki": "Landscape with the Fall of Icarus",
+    "year": 1560,
+    "key": "Landscape with the Fall of Icarus",
+    "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Pieter_Bruegel_the_Elder_-_Landscape_with_the_Fall_of_Icarus_-_Brussels%2C_Royal_Museums_of_Fine_Arts_of_Belgium_-_Google_Arts_%26_Culture.jpg/1280px-Pieter_Bruegel_the_Elder_-_Landscape_with_the_Fall_of_Icarus_-_Brussels%2C_Royal_Museums_of_Fine_Arts_of_Belgium_-_Google_Arts_%26_Culture.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
    }
   ]
  },

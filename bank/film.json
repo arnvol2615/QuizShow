@@ -240,6 +240,436 @@
     "quote": "With great power comes great responsibility",
     "film": "Spider-Man",
     "key": "With great power comes great responsibility"
+   },
+   {
+    "quote": "Keep your friends close, but your enemies closer",
+    "film": "Gudfaren del II",
+    "key": "Keep your friends close, but your enemies closer"
+   },
+   {
+    "quote": "No, I am your father",
+    "film": "Star Wars: Imperiet slår tilbake",
+    "key": "No, I am your father"
+   },
+   {
+    "quote": "Do, or do not. There is no try.",
+    "film": "Star Wars: Imperiet slår tilbake",
+    "key": "Do, or do not. There is no try."
+   },
+   {
+    "quote": "It's a trap!",
+    "film": "Star Wars: Jediridderen vender tilbake",
+    "key": "It's a trap!"
+   },
+   {
+    "quote": "Hello there!",
+    "film": "Star Wars: Episode III",
+    "key": "Hello there!"
+   },
+   {
+    "quote": "Carpe diem. Seize the day, boys.",
+    "film": "Døde poeters klubb",
+    "key": "Carpe diem. Seize the day, boys."
+   },
+   {
+    "quote": "Run, Forrest, run!",
+    "film": "Forrest Gump",
+    "key": "Run, Forrest, run!"
+   },
+   {
+    "quote": "Toto, I've a feeling we're not in Kansas anymore",
+    "film": "Trollmannen fra Oz",
+    "key": "Toto, I've a feeling we're not in Kansas anymore"
+   },
+   {
+    "quote": "I'm walking here!",
+    "film": "Midnight Cowboy",
+    "key": "I'm walking here!"
+   },
+   {
+    "quote": "Go ahead, make my day",
+    "film": "Sudden Impact",
+    "key": "Go ahead, make my day"
+   },
+   {
+    "quote": "You're a wizard, Harry",
+    "film": "Harry Potter og de vises stein",
+    "key": "You're a wizard, Harry"
+   },
+   {
+    "quote": "I solemnly swear that I am up to no good",
+    "film": "Harry Potter og fangen fra Azkaban",
+    "key": "I solemnly swear that I am up to no good"
+   },
+   {
+    "quote": "After all this time? Always.",
+    "film": "Harry Potter og dødstalismanene – del 2",
+    "key": "After all this time? Always."
+   },
+   {
+    "quote": "Just when I thought I was out, they pull me back in",
+    "film": "Gudfaren del III",
+    "key": "Just when I thought I was out, they pull me back in"
+   },
+   {
+    "quote": "Snakes. Why'd it have to be snakes?",
+    "film": "Jakten på den forsvunne skatten",
+    "key": "Snakes. Why'd it have to be snakes?"
+   },
+   {
+    "quote": "It belongs in a museum!",
+    "film": "Indiana Jones og det siste korstog",
+    "key": "It belongs in a museum!"
+   },
+   {
+    "quote": "I am Spartacus!",
+    "film": "Spartacus",
+    "key": "I am Spartacus!"
+   },
+   {
+    "quote": "Rosebud",
+    "film": "Citizen Kane",
+    "key": "Rosebud"
+   },
+   {
+    "quote": "I'm sorry, Dave. I'm afraid I can't do that",
+    "film": "2001: En romodyssé",
+    "key": "I'm sorry, Dave. I'm afraid I can't do that"
+   },
+   {
+    "quote": "They're here!",
+    "film": "Poltergeist",
+    "key": "They're here!"
+   },
+   {
+    "quote": "Be afraid. Be very afraid.",
+    "film": "The Fly",
+    "key": "Be afraid. Be very afraid."
+   },
+   {
+    "quote": "Gentlemen, you can't fight in here! This is the War Room!",
+    "film": "Dr. Strangelove",
+    "key": "Gentlemen, you can't fight in here! This is the War Room!"
+   },
+   {
+    "quote": "I love the smell of napalm in the morning",
+    "film": "Apocalypse Now",
+    "key": "I love the smell of napalm in the morning"
+   },
+   {
+    "quote": "Yo, Adrian!",
+    "film": "Rocky",
+    "key": "Yo, Adrian!"
+   },
+   {
+    "quote": "Get busy living, or get busy dying",
+    "film": "The Shawshank Redemption",
+    "key": "Get busy living, or get busy dying"
+   },
+   {
+    "quote": "Life, uh, finds a way",
+    "film": "Jurassic Park",
+    "key": "Life, uh, finds a way"
+   },
+   {
+    "quote": "Clever girl",
+    "film": "Jurassic Park",
+    "key": "Clever girl"
+   },
+   {
+    "quote": "Some people are worth melting for",
+    "film": "Frost",
+    "key": "Some people are worth melting for"
+   },
+   {
+    "quote": "Ohana means family",
+    "film": "Lilo & Stitch",
+    "key": "Ohana means family"
+   },
+   {
+    "quote": "Remember who you are",
+    "film": "Løvenes konge",
+    "key": "Remember who you are"
+   },
+   {
+    "quote": "Fish are friends, not food",
+    "film": "Oppdrag Nemo",
+    "key": "Fish are friends, not food"
+   },
+   {
+    "quote": "I'm not bad. I'm just drawn that way",
+    "film": "Hvem snørte Roger Rabbit?",
+    "key": "I'm not bad. I'm just drawn that way"
+   },
+   {
+    "quote": "I drink your milkshake!",
+    "film": "There Will Be Blood",
+    "key": "I drink your milkshake!"
+   },
+   {
+    "quote": "Bueller? … Bueller?",
+    "film": "Ferris Bueller's Day Off",
+    "key": "Bueller? … Bueller?"
+   },
+   {
+    "quote": "Nobody calls me chicken!",
+    "film": "Tilbake til fremtiden del II",
+    "key": "Nobody calls me chicken!"
+   },
+   {
+    "quote": "Great Scott!",
+    "film": "Tilbake til fremtiden",
+    "key": "Great Scott!"
+   },
+   {
+    "quote": "You either die a hero, or you live long enough to see yourself become the villain",
+    "film": "The Dark Knight",
+    "key": "You either die a hero, or you live long enough to see yourself become the villain"
+   },
+   {
+    "quote": "The Dude abides",
+    "film": "The Big Lebowski",
+    "key": "The Dude abides"
+   },
+   {
+    "quote": "Say what again!",
+    "film": "Pulp Fiction",
+    "key": "Say what again!"
+   },
+   {
+    "quote": "Royale with cheese",
+    "film": "Pulp Fiction",
+    "key": "Royale with cheese"
+   },
+   {
+    "quote": "Mrs. Robinson, you're trying to seduce me",
+    "film": "The Graduate",
+    "key": "Mrs. Robinson, you're trying to seduce me"
+   },
+   {
+    "quote": "I'll get you, my pretty, and your little dog too!",
+    "film": "Trollmannen fra Oz",
+    "key": "I'll get you, my pretty, and your little dog too!"
+   },
+   {
+    "quote": "Come with me if you want to live",
+    "film": "Terminator 2",
+    "key": "Come with me if you want to live"
+   },
+   {
+    "quote": "There's no crying in baseball!",
+    "film": "A League of Their Own",
+    "key": "There's no crying in baseball!"
+   },
+   {
+    "quote": "Leave the gun. Take the cannoli.",
+    "film": "Gudfaren",
+    "key": "Leave the gun. Take the cannoli."
+   },
+   {
+    "quote": "I am Iron Man",
+    "film": "Iron Man",
+    "key": "I am Iron Man"
+   },
+   {
+    "quote": "I can do this all day",
+    "film": "Captain America: The First Avenger",
+    "key": "I can do this all day"
+   },
+   {
+    "quote": "May the odds be ever in your favor",
+    "film": "The Hunger Games",
+    "key": "May the odds be ever in your favor"
+   },
+   {
+    "quote": "One does not simply walk into Mordor",
+    "film": "Ringenes herre: Ringens brorskap",
+    "key": "One does not simply walk into Mordor"
+   },
+   {
+    "quote": "Fly, you fools!",
+    "film": "Ringenes herre: Ringens brorskap",
+    "key": "Fly, you fools!"
+   },
+   {
+    "quote": "Witness me!",
+    "film": "Mad Max: Fury Road",
+    "key": "Witness me!"
+   },
+   {
+    "quote": "Hey, you guys!",
+    "film": "The Goonies",
+    "key": "Hey, you guys!"
+   },
+   {
+    "quote": "Don't cross the streams",
+    "film": "Ghostbusters",
+    "key": "Don't cross the streams"
+   },
+   {
+    "quote": "I'm too old for this",
+    "film": "Dødelig våpen",
+    "key": "I'm too old for this"
+   },
+   {
+    "quote": "Hulk smash!",
+    "film": "The Avengers",
+    "key": "Hulk smash!"
+   },
+   {
+    "quote": "That's no moon",
+    "film": "Star Wars",
+    "key": "That's no moon"
+   },
+   {
+    "quote": "Is it safe?",
+    "film": "Maratonmannen",
+    "key": "Is it safe?"
+   },
+   {
+    "quote": "Wilson!",
+    "film": "Cast Away",
+    "key": "Wilson!"
+   },
+   {
+    "quote": "On Wednesdays we wear pink",
+    "film": "Mean Girls",
+    "key": "On Wednesdays we wear pink"
+   },
+   {
+    "quote": "As if!",
+    "film": "Clueless",
+    "key": "As if!"
+   },
+   {
+    "quote": "Feed me, Seymour!",
+    "film": "Little Shop of Horrors",
+    "key": "Feed me, Seymour!"
+   },
+   {
+    "quote": "You sit on a throne of lies",
+    "film": "Elf",
+    "key": "You sit on a throne of lies"
+   },
+   {
+    "quote": "Son of a nutcracker!",
+    "film": "Elf",
+    "key": "Son of a nutcracker!"
+   },
+   {
+    "quote": "I'm just a girl, standing in front of a boy",
+    "film": "Notting Hill",
+    "key": "I'm just a girl, standing in front of a boy"
+   },
+   {
+    "quote": "Wiggle your big toe",
+    "film": "Kill Bill",
+    "key": "Wiggle your big toe"
+   },
+   {
+    "quote": "Jeg har en plan!",
+    "film": "Olsenbanden",
+    "key": "Jeg har en plan!"
+   },
+   {
+    "quote": "Winter is coming",
+    "film": "Game of Thrones",
+    "key": "Winter is coming"
+   },
+   {
+    "quote": "You know nothing, Jon Snow",
+    "film": "Game of Thrones",
+    "key": "You know nothing, Jon Snow"
+   },
+   {
+    "quote": "Hold the door!",
+    "film": "Game of Thrones",
+    "key": "Hold the door!"
+   },
+   {
+    "quote": "How you doin'?",
+    "film": "Venner",
+    "key": "How you doin'?"
+   },
+   {
+    "quote": "We were on a break!",
+    "film": "Venner",
+    "key": "We were on a break!"
+   },
+   {
+    "quote": "D'oh!",
+    "film": "The Simpsons",
+    "key": "D'oh!"
+   },
+   {
+    "quote": "Eat my shorts!",
+    "film": "The Simpsons",
+    "key": "Eat my shorts!"
+   },
+   {
+    "quote": "Bazinga!",
+    "film": "The Big Bang Theory",
+    "key": "Bazinga!"
+   },
+   {
+    "quote": "That's what she said",
+    "film": "The Office",
+    "key": "That's what she said"
+   },
+   {
+    "quote": "Yada, yada, yada",
+    "film": "Seinfeld",
+    "key": "Yada, yada, yada"
+   },
+   {
+    "quote": "Live long and prosper",
+    "film": "Star Trek",
+    "key": "Live long and prosper"
+   },
+   {
+    "quote": "Say my name",
+    "film": "Breaking Bad",
+    "key": "Say my name"
+   },
+   {
+    "quote": "I am the one who knocks",
+    "film": "Breaking Bad",
+    "key": "I am the one who knocks"
+   },
+   {
+    "quote": "Cool cool cool",
+    "film": "Brooklyn Nine-Nine",
+    "key": "Cool cool cool"
+   },
+   {
+    "quote": "Legen … wait for it … dary!",
+    "film": "How I Met Your Mother",
+    "key": "Legen … wait for it … dary!"
+   },
+   {
+    "quote": "Oh my God, they killed Kenny!",
+    "film": "South Park",
+    "key": "Oh my God, they killed Kenny!"
+   },
+   {
+    "quote": "Allons-y!",
+    "film": "Doctor Who",
+    "key": "Allons-y!"
+   },
+   {
+    "quote": "Wubba lubba dub dub",
+    "film": "Rick and Morty",
+    "key": "Wubba lubba dub dub"
+   },
+   {
+    "quote": "This is the way",
+    "film": "The Mandalorian",
+    "key": "This is the way"
+   },
+   {
+    "quote": "Pivot! Pivot!",
+    "film": "Venner",
+    "key": "Pivot! Pivot!"
    }
   ]
  },

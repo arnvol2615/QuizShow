@@ -27,7 +27,7 @@ const covers = require('./content/covers');
 const { genres } = require('./content/genres');
 const genreRows = (() => { try { return require('./content/genres.json'); } catch { return []; } })();   // fra tools/find-genres.js
 const read8bit = () => { try { return require('./content/8bit.json'); } catch { return []; } };
-const { brands, names: brandNames, badLogos } = require('./content/brands');
+const { brands, names: brandNames, badLogos, marks } = require('./content/brands');
 const bluff = require('./content/bluff');
 const music = require('./content/music');
 const W = require('./content/write');
@@ -312,18 +312,32 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
   // ---------- Logoer og merker ----------
   // Logoene slås opp av tools/build-logos.js (frie filer fra Commons) -> out/logos.json
   const logos = read('logos.json', {});
-  const LOGO = (reveal, extra = {}) => ({ kind: 'image', src: '{logo}', bg: '#ffffff', ...(reveal ? { reveal, levels: 5 } : {}), ...extra });
-  const brandRows = brands.map(b => ({ ...b, key: b.name, logo: badLogos.includes(b.name) ? null : logos[b.wiki]?.url || null }));
+  // «Hvilket merke er dette?» bruker bare logoer UTEN merkenavnet (symbolet alene), valgt for hånd etter
+  // tools/build-symbols.js + øyekontroll (content/brands.js: marks). Ordmerker (Coca-Cola, IKEA …) brukes bare der
+  // navnet står i spørsmålet uansett (land, grunnlagt). Småbilder (640 px) slås opp én gang -> out/marks.json
+  const markCache = read('marks.json', {});
+  const needMarks = Object.entries(marks).filter(([k, f]) => k !== 'alt' && !(f in markCache)).map(([, f]) => f);
+  if (needMarks.length) {
+    const info = await fileInfo(needMarks, 640);
+    for (const f of needMarks) markCache[f] = info[f] ? (info[f].thumb || info[f].url) : null;
+    fs.writeFileSync(path.join(OUT, 'marks.json'), JSON.stringify(markCache, null, 1));
+  }
+  const LOGO = (reveal, extra = {}, src = '{logo}') => ({ kind: 'image', src, bg: '#ffffff', ...(reveal ? { reveal, levels: 5 } : {}), ...extra });
+  const MARK = (reveal, extra = {}) => LOGO(reveal, extra, '{mark}');
+  const brandRows = brands.map(b => ({ ...b, key: b.name, logo: badLogos.includes(b.name) ? null : logos[b.wiki]?.url || null, mark: (marks[b.name] && markCache[marks[b.name]]) || null }));
   write('logoer', {
     id: 'logoer', name: 'Logoer og merker', icon: '™️', order: 13, info: 'Kjenner dere igjen logoen før den er helt skarp?',
     tables: { merker: brandRows, navn: brandNames },
     variants: [
-      { id: 'piksel', name: 'Pikselert logo', gen: 'choice', table: 'merker', requires: ['logo'], text: 'Hvilket merke er dette?', media: LOGO('pixelate'), answer: 'name', groups: ['group', 'country'], weight: 2 },
-      { id: 'detalj', name: 'Logo-detaljen', gen: 'choice', table: 'merker', requires: ['logo'], text: 'Et lite utsnitt – hvilken logo?', media: LOGO('zoom', { zoom: 6 }), answer: 'name', groups: ['group'] },
-      { id: 'uskarp', name: 'Uskarp logo', gen: 'choice', table: 'merker', requires: ['logo'], text: 'Hvilket merke er dette?', media: LOGO('blur'), answer: 'name', groups: ['group'] },
+      { id: 'piksel', name: 'Pikselert logo', gen: 'choice', table: 'merker', requires: ['mark'], text: 'Hvilket merke er dette?', media: MARK('pixelate'), answer: 'name', groups: ['group', 'country'], weight: 2 },
+      { id: 'detalj', name: 'Logo-detaljen', gen: 'choice', table: 'merker', requires: ['mark'], text: 'Et lite utsnitt – hvilken logo?', media: MARK('zoom', { zoom: 6 }), answer: 'name', groups: ['group'] },
+      { id: 'uskarp', name: 'Uskarp logo', gen: 'choice', table: 'merker', requires: ['mark'], text: 'Hvilket merke er dette?', media: MARK('blur'), answer: 'name', groups: ['group'] },
       { id: 'slagord', name: 'Slagordet', gen: 'choice', table: 'merker', requires: ['slogan'], text: '«{slogan}» – hvilket merke?', answer: 'name', groups: ['group'] },
-      { id: 'land', name: 'Hvor kommer merket fra?', gen: 'choice', table: 'merker', requires: ['logo'], text: 'Fra hvilket land kommer {name}?', media: LOGO(null), answer: 'country', groups: ['region'] },
-      { id: 'aar', name: 'Når ble det grunnlagt?', gen: 'number', table: 'merker', requires: ['logo', 'year'], text: 'Hvilket år ble {name} grunnlagt?', media: LOGO(null), answer: 'year', unit: '', answerText: '{name}: {year}' },
+      // Ingen logo med navnet i noe logospørsmål: merker med symbol viser symbolet, de andre vises uten bilde
+      { id: 'land', name: 'Hvor kommer merket fra?', gen: 'choice', table: 'merker', requires: ['mark'], text: 'Fra hvilket land kommer {name}?', media: MARK(null), answer: 'country', groups: ['region'] },
+      { id: 'land-tekst', name: 'Hvor kommer merket fra?', gen: 'choice', table: 'merker', requires: ['logo'], text: 'Fra hvilket land kommer {name}?', answer: 'country', groups: ['region'] },
+      { id: 'aar', name: 'Når ble det grunnlagt?', gen: 'number', table: 'merker', requires: ['mark', 'year'], text: 'Hvilket år ble {name} grunnlagt?', media: MARK(null), answer: 'year', unit: '', answerText: '{name}: {year}' },
+      { id: 'aar-tekst', name: 'Når ble det grunnlagt?', gen: 'number', table: 'merker', requires: ['logo', 'year'], text: 'Hvilket år ble {name} grunnlagt?', answer: 'year', unit: '', answerText: '{name}: {year}' },
       { id: 'tidslinje', name: 'Eldst først', gen: 'order', table: 'merker', requires: ['year'], text: 'Sorter merkene – eldst først!', label: '{name}', value: 'year', count: 4, minRatio: 1.004 },
       { id: 'navn', name: 'Hva betyr navnet?', gen: 'choice', table: 'navn', text: 'Hva betyr – eller står – navnet «{name}» for?', answer: 'meaning', answerText: '{name}: {meaning}' },
     ],
@@ -339,7 +353,7 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
       land: countries.map(c => ({ ...c, alt: [...new Set([enName(c), ...(W.countryAlt[c.name] || [])])].filter(a => a !== c.name) })),
       hovedsteder: countries.filter(c => c.capital !== c.name).map(c => ({ ...c, alt: W.capitalAlt[c.capital] || [] })),
       personer: W.personAlts(pplRows),
-      merker: brandRows.filter(b => b.logo).map(b => ({ ...b, alt: [] })),
+      merker: brandRows.filter(b => b.mark).map(b => ({ ...b, alt: marks.alt?.[b.name] || [] })),
       anagram: W.anagrams(),
     },
     variants: [
@@ -348,7 +362,7 @@ const DECADES = ['year:1960-1969', 'year:1970-1979', 'year:1980-1989', 'year:199
       { id: 'flagg', name: 'Hvilket land? (flagg)', gen: 'text', table: 'land', requires: ['flag'], text: 'Hvilket land har dette flagget?', media: { kind: 'image', src: '{flag}' }, answer: 'name' },
       { id: 'omriss', name: 'Hvilket land? (omriss)', gen: 'text', table: 'land', requires: ['outline'], text: 'Hvilket land har denne formen?', media: { kind: 'image', src: '{outline}' }, answer: 'name' },
       { id: 'ansikt', name: 'Hvem er dette?', gen: 'text', table: 'personer', text: 'Hvem er dette? (etternavn holder)', media: { kind: 'image', src: '{image}', reveal: 'blur', levels: 5 }, answer: 'name' },
-      { id: 'logo', name: 'Hvilket merke?', gen: 'text', table: 'merker', text: 'Hvilket merke er dette?', media: LOGO('pixelate'), answer: 'name' },
+      { id: 'logo', name: 'Hvilket merke?', gen: 'text', table: 'merker', requires: ['mark'], text: 'Hvilket merke er dette?', media: MARK('pixelate'), answer: 'name' },
       { id: 'anagram', name: 'Anagram', gen: 'text', table: 'anagram', text: 'Stokk om bokstavene – det er {kind}:  {mixed}', answer: 'word' },
     ],
   });

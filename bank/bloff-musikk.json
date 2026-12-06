@@ -666,6 +666,1881 @@
       "Kokk",
       "Pilot"
      ]
+    },
+    {
+     "text": "Hva heter Lady Gaga egentlig?",
+     "mode": "bluff",
+     "answer": "Stefani Germanotta",
+     "accept": [
+      "stefani joanne angelina germanotta",
+      "germanotta",
+      "stefani"
+     ],
+     "fakes": [
+      "Gabriella Gallo",
+      "Lucy Gaskell",
+      "Stephanie Garibaldi"
+     ]
+    },
+    {
+     "text": "Hva heter Lorde egentlig?",
+     "mode": "bluff",
+     "answer": "Ella Yelich-O’Connor",
+     "accept": [
+      "ella",
+      "ella yelich oconnor",
+      "ella marija"
+     ],
+     "fakes": [
+      "Lauren Ordway",
+      "Laura Dempsey",
+      "Olivia Lord"
+     ]
+    },
+    {
+     "text": "Hva heter Snoop Dogg egentlig?",
+     "mode": "bluff",
+     "answer": "Calvin Broadus",
+     "accept": [
+      "calvin cordozar broadus",
+      "calvin"
+     ],
+     "fakes": [
+      "Cornell Dawson",
+      "Snooper Davis",
+      "Clarence Dodd"
+     ]
+    },
+    {
+     "text": "Hva heter Jay-Z egentlig?",
+     "mode": "bluff",
+     "answer": "Shawn Carter",
+     "accept": [
+      "shawn corey carter",
+      "shawn"
+     ],
+     "fakes": [
+      "Jason Zimmer",
+      "Jerome Zeller",
+      "James Zachary"
+     ]
+    },
+    {
+     "text": "Hva heter Lana Del Rey egentlig?",
+     "mode": "bluff",
+     "answer": "Elizabeth Grant",
+     "accept": [
+      "lizzy grant",
+      "elizabeth woolridge grant"
+     ],
+     "fakes": [
+      "Alana Rodriguez",
+      "Lana Delgado",
+      "Rebecca Rey"
+     ]
+    },
+    {
+     "text": "Hva heter Iggy Pop egentlig?",
+     "mode": "bluff",
+     "answer": "James Osterberg",
+     "accept": [
+      "jim osterberg",
+      "james newell osterberg"
+     ],
+     "fakes": [
+      "Ignatius Popovic",
+      "Igor Pollack",
+      "Peter Iglesias"
+     ]
+    },
+    {
+     "text": "Hva heter Alice Cooper egentlig?",
+     "mode": "bluff",
+     "answer": "Vincent Furnier",
+     "accept": [
+      "vince furnier",
+      "vincent damon furnier"
+     ],
+     "fakes": [
+      "Alice Cooper",
+      "Allen Cooperman",
+      "Albert Cook"
+     ]
+    },
+    {
+     "text": "Hva heter Slash fra Guns N’ Roses egentlig?",
+     "mode": "bluff",
+     "answer": "Saul Hudson",
+     "accept": [
+      "saul",
+      "saul hudson"
+     ],
+     "fakes": [
+      "Steven Slasher",
+      "Simon Ashe",
+      "Stanley Lash"
+     ]
+    },
+    {
+     "text": "Hva heter Billy Idol egentlig?",
+     "mode": "bluff",
+     "answer": "William Broad",
+     "accept": [
+      "william michael albert broad",
+      "billy broad"
+     ],
+     "fakes": [
+      "William Idelson",
+      "Billy Moore",
+      "Bill Ivanhoe"
+     ]
+    },
+    {
+     "text": "Hva heter Cat Stevens egentlig – før han ble Yusuf Islam?",
+     "mode": "bluff",
+     "answer": "Steven Georgiou",
+     "accept": [
+      "steven demetre georgiou",
+      "georgiou"
+     ],
+     "fakes": [
+      "Catherine Stevens",
+      "Stefan Katz",
+      "Kenneth Stevenson"
+     ]
+    },
+    {
+     "text": "Hva het Prince egentlig?",
+     "mode": "bluff",
+     "answer": "Prince Rogers Nelson",
+     "accept": [
+      "prince nelson",
+      "prince"
+     ],
+     "fakes": [
+      "Roger Princeton",
+      "Paul Nelson",
+      "Patrick Rogers"
+     ]
+    },
+    {
+     "text": "Hva het Stevie Wonder ved fødselen?",
+     "mode": "bluff",
+     "answer": "Stevland Hardaway Judkins",
+     "accept": [
+      "stevland judkins",
+      "stevland morris",
+      "stevland"
+     ],
+     "fakes": [
+      "Steven Wondell",
+      "Stanley Wonders",
+      "Stephen Woodard"
+     ]
+    },
+    {
+     "text": "Hvorfor la Blink til «182» bak navnet sitt?",
+     "mode": "bluff",
+     "answer": "Et irsk band het allerede Blink",
+     "accept": [
+      "navnet var tatt",
+      "irsk band",
+      "rettighetsstrid"
+     ],
+     "fakes": [
+      "Det var husnummeret der de øvde",
+      "Det var antall låter de hadde skrevet",
+      "Det var vekta til trommisen"
+     ]
+    },
+    {
+     "text": "Hvor kom navnet «Metallica» fra?",
+     "mode": "bluff",
+     "answer": "Et navneforslag til et metal-blad",
+     "accept": [
+      "et magasin",
+      "fanzine",
+      "et blad"
+     ],
+     "fakes": [
+      "En gruve i California",
+      "En robot i en tegneserie",
+      "Et mineral"
+     ]
+    },
+    {
+     "text": "Duran Duran er oppkalt etter …?",
+     "mode": "bluff",
+     "answer": "En skurk i filmen Barbarella",
+     "accept": [
+      "barbarella",
+      "en filmskurk",
+      "dr. durand durand"
+     ],
+     "fakes": [
+      "En fransk vinmark",
+      "Et sted i Birmingham",
+      "To brødre som het Duran"
+     ]
+    },
+    {
+     "text": "The Doors er oppkalt etter …?",
+     "mode": "bluff",
+     "answer": "En bok av Aldous Huxley",
+     "accept": [
+      "the doors of perception",
+      "aldous huxley",
+      "en bok"
+     ],
+     "fakes": [
+      "En bar i Los Angeles",
+      "Et dikt av Jim Morrisons far",
+      "En skrekkfilm"
+     ]
+    },
+    {
+     "text": "Black Sabbath er oppkalt etter …?",
+     "mode": "bluff",
+     "answer": "En skrekkfilm med Boris Karloff",
+     "accept": [
+      "en skrekkfilm",
+      "film",
+      "boris karloff"
+     ],
+     "fakes": [
+      "En gammel kirke i Birmingham",
+      "En svart katt",
+      "En bok om hekser"
+     ]
+    },
+    {
+     "text": "Foo Fighters er oppkalt etter …?",
+     "mode": "bluff",
+     "answer": "Ukjente lys som piloter så under andre verdenskrig",
+     "accept": [
+      "ufoer",
+      "ufo",
+      "lysfenomen",
+      "mystiske lys"
+     ],
+     "fakes": [
+      "Et kampsportklubb",
+      "En tegneseriehelt",
+      "Et kinesisk kjøkken"
+     ]
+    },
+    {
+     "text": "Hva het Maroon 5 før de ble Maroon 5?",
+     "mode": "bluff",
+     "answer": "Kara’s Flowers",
+     "accept": [
+      "karas flowers",
+      "kara flowers"
+     ],
+     "fakes": [
+      "Red Room",
+      "The Five Maroons",
+      "Adam & the Ants"
+     ]
+    },
+    {
+     "text": "Navnet «Imagine Dragons» er …?",
+     "mode": "bluff",
+     "answer": "Et anagram av en hemmelig frase",
+     "accept": [
+      "anagram",
+      "et anagram"
+     ],
+     "fakes": [
+      "En replikk fra Game of Thrones",
+      "Navnet på en barnebok",
+      "Et kinesisk ordtak"
+     ]
+    },
+    {
+     "text": "Hva er en «røyksopp», som Röyksopp har navnet fra?",
+     "mode": "bluff",
+     "answer": "En sopp som støver sporer som røyk",
+     "accept": [
+      "sopp",
+      "en sopp",
+      "røyksopp"
+     ],
+     "fakes": [
+      "En røykete gryterett",
+      "En gammel pipe",
+      "En sigarettsort"
+     ]
+    },
+    {
+     "text": "The Killers er oppkalt etter …?",
+     "mode": "bluff",
+     "answer": "Et oppdiktet band i en New Order-video",
+     "accept": [
+      "new order",
+      "band i en musikkvideo",
+      "en musikkvideo"
+     ],
+     "fakes": [
+      "En seriemorder i Las Vegas",
+      "En Hemingway-novelle",
+      "Et videospill"
+     ]
+    },
+    {
+     "text": "Fleetwood Mac er oppkalt etter …?",
+     "mode": "bluff",
+     "answer": "Trommeslageren og bassisten",
+     "accept": [
+      "mick fleetwood og john mcvie",
+      "medlemmene",
+      "fleetwood og mcvie"
+     ],
+     "fakes": [
+      "En badeby i England",
+      "En regnfrakk",
+      "En skotsk whisky"
+     ]
+    },
+    {
+     "text": "Procol Harum er oppkalt etter …?",
+     "mode": "bluff",
+     "answer": "En venns katt",
+     "accept": [
+      "en katt",
+      "katt"
+     ],
+     "fakes": [
+      "En romersk general",
+      "En latinsk bønn",
+      "Et skip"
+     ]
+    },
+    {
+     "text": "The Rolling Stones er oppkalt etter …?",
+     "mode": "bluff",
+     "answer": "En Muddy Waters-låt",
+     "accept": [
+      "muddy waters",
+      "en låt",
+      "en blueslåt"
+     ],
+     "fakes": [
+      "Et ordtak om mose",
+      "En steinrøys i Kent",
+      "Et tidsskrift"
+     ]
+    },
+    {
+     "text": "Roxette er oppkalt etter …?",
+     "mode": "bluff",
+     "answer": "En låt av Dr. Feelgood",
+     "accept": [
+      "dr. feelgood",
+      "en låt"
+     ],
+     "fakes": [
+      "En parfyme",
+      "En fransk film",
+      "En hund"
+     ]
+    },
+    {
+     "text": "Hva het Europe («The Final Countdown») først?",
+     "mode": "bluff",
+     "answer": "Force",
+     "accept": [
+      "force"
+     ],
+     "fakes": [
+      "Countdown",
+      "Viking",
+      "Nordic Thunder"
+     ]
+    },
+    {
+     "text": "Motorpsycho er oppkalt etter …?",
+     "mode": "bluff",
+     "answer": "En film av Russ Meyer",
+     "accept": [
+      "en film",
+      "russ meyer",
+      "film"
+     ],
+     "fakes": [
+      "En motorsykkelklubb i Trondheim",
+      "En Hitchcock-film",
+      "En bensinstasjon"
+     ]
+    },
+    {
+     "text": "Hva het DumDum Boys først?",
+     "mode": "bluff",
+     "answer": "Wannskrækk",
+     "accept": [
+      "wannskraekk",
+      "wannskrekk"
+     ],
+     "fakes": [
+      "Trondheimsguttene",
+      "Dum og Dummere",
+      "Kjøtt"
+     ]
+    },
+    {
+     "text": "Hvilket instrument spilte Bill Clinton?",
+     "mode": "bluff",
+     "answer": "Saksofon",
+     "accept": [
+      "sax",
+      "saksofonen"
+     ],
+     "fakes": [
+      "Trompet",
+      "Klarinett",
+      "Trombone"
+     ]
+    },
+    {
+     "text": "Hvem laget oppstartslyden til Windows 95?",
+     "mode": "bluff",
+     "answer": "Brian Eno",
+     "accept": [
+      "eno"
+     ],
+     "fakes": [
+      "Hans Zimmer",
+      "Jean-Michel Jarre",
+      "Vangelis"
+     ]
+    },
+    {
+     "text": "Den klassiske Nokia-ringetonen er hentet fra et gitarstykke av …?",
+     "mode": "bluff",
+     "answer": "Francisco Tárrega",
+     "accept": [
+      "tarrega",
+      "en spansk gitarist"
+     ],
+     "fakes": [
+      "Johann Sebastian Bach",
+      "Edvard Grieg",
+      "Antonio Vivaldi"
+     ]
+    },
+    {
+     "text": "Hvilken rocklåt ble sendt ut i verdensrommet på Voyager-platene (1977)?",
+     "mode": "bluff",
+     "answer": "Johnny B. Goode",
+     "accept": [
+      "chuck berry",
+      "johnny b goode"
+     ],
+     "fakes": [
+      "Rock Around the Clock",
+      "Hound Dog",
+      "Satisfaction"
+     ]
+    },
+    {
+     "text": "Hvilken låt sang astronauten Chris Hadfield på romstasjonen i 2013?",
+     "mode": "bluff",
+     "answer": "Space Oddity",
+     "accept": [
+      "space oddity",
+      "major tom"
+     ],
+     "fakes": [
+      "Rocket Man",
+      "Fly Me to the Moon",
+      "Walking on the Moon"
+     ]
+    },
+    {
+     "text": "Hva het Michael Jacksons «Thriller» mens den ble laget?",
+     "mode": "bluff",
+     "answer": "Starlight",
+     "accept": [
+      "starlight"
+     ],
+     "fakes": [
+      "Midnight Man",
+      "Moonwalk",
+      "Creature Feature"
+     ]
+    },
+    {
+     "text": "Hva het «Yesterday» mens Paul McCartney skrev den?",
+     "mode": "bluff",
+     "answer": "Scrambled Eggs",
+     "accept": [
+      "eggerøre",
+      "scrambled eggs"
+     ],
+     "fakes": [
+      "Tomorrow",
+      "Lonely Day",
+      "Sunday Morning"
+     ]
+    },
+    {
+     "text": "«Hey Jude» ble skrevet for å trøste …?",
+     "mode": "bluff",
+     "answer": "John Lennons sønn Julian",
+     "accept": [
+      "julian lennon",
+      "julian",
+      "lennons sønn"
+     ],
+     "fakes": [
+      "Pauls hund",
+      "En fan i Hamburg",
+      "Ringos nevø"
+     ]
+    },
+    {
+     "text": "Hva bet Ozzy Osbourne hodet av på en konsert i 1982?",
+     "mode": "bluff",
+     "answer": "En flaggermus",
+     "accept": [
+      "flaggermus"
+     ],
+     "fakes": [
+      "En rotte",
+      "En kylling",
+      "En slange"
+     ]
+    },
+    {
+     "text": "Hvilket band spilte en konsert i Antarktis i 2013?",
+     "mode": "bluff",
+     "answer": "Metallica",
+     "accept": [
+      "metallica"
+     ],
+     "fakes": [
+      "Coldplay",
+      "a-ha",
+      "Iron Maiden"
+     ]
+    },
+    {
+     "text": "Hva var spesielt med prisen da Radiohead slapp «In Rainbows» (2007)?",
+     "mode": "bluff",
+     "answer": "Fansen betalte hva de ville",
+     "accept": [
+      "betal hva du vil",
+      "valgfri pris",
+      "gratis om man ville"
+     ],
+     "fakes": [
+      "Den var gratis med en avis",
+      "Den kostet én penny",
+      "Den ble solgt bare på kassett"
+     ]
+    },
+    {
+     "text": "Hvem skrev «Manic Monday» for The Bangles?",
+     "mode": "bluff",
+     "answer": "Prince",
+     "accept": [
+      "prince"
+     ],
+     "fakes": [
+      "Madonna",
+      "Cyndi Lauper",
+      "Bruce Springsteen"
+     ]
+    },
+    {
+     "text": "Hvem skrev «I’m a Believer» for The Monkees?",
+     "mode": "bluff",
+     "answer": "Neil Diamond",
+     "accept": [
+      "neil diamond"
+     ],
+     "fakes": [
+      "Paul Simon",
+      "Carole King",
+      "Bob Dylan"
+     ]
+    },
+    {
+     "text": "Hvem spilte inn «Me and Bobby McGee» før Janis Joplin?",
+     "mode": "bluff",
+     "answer": "Roger Miller",
+     "accept": [
+      "roger miller",
+      "kris kristofferson"
+     ],
+     "fakes": [
+      "Johnny Cash",
+      "Bob Dylan",
+      "Willie Nelson"
+     ]
+    },
+    {
+     "text": "Hvem spilte inn «Blinded by the Light» først – før Manfred Mann?",
+     "mode": "bluff",
+     "answer": "Bruce Springsteen",
+     "accept": [
+      "springsteen"
+     ],
+     "fakes": [
+      "Bob Seger",
+      "Tom Petty",
+      "Elton John"
+     ]
+    },
+    {
+     "text": "Hvem spilte inn «I Love Rock ’n’ Roll» først – før Joan Jett?",
+     "mode": "bluff",
+     "answer": "The Arrows",
+     "accept": [
+      "arrows"
+     ],
+     "fakes": [
+      "The Runaways",
+      "Suzi Quatro",
+      "The Sweet"
+     ]
+    },
+    {
+     "text": "Hvem spilte inn «Red Red Wine» først – før UB40?",
+     "mode": "bluff",
+     "answer": "Neil Diamond",
+     "accept": [
+      "neil diamond"
+     ],
+     "fakes": [
+      "Bob Marley",
+      "Desmond Dekker",
+      "Jimmy Cliff"
+     ]
+    },
+    {
+     "text": "Hvem spilte inn «Valerie» først – før Amy Winehouse?",
+     "mode": "bluff",
+     "answer": "The Zutons",
+     "accept": [
+      "zutons"
+     ],
+     "fakes": [
+      "The Kooks",
+      "Arctic Monkeys",
+      "Mark Ronson"
+     ]
+    },
+    {
+     "text": "Hvem spilte inn «All Along the Watchtower» først – før Jimi Hendrix?",
+     "mode": "bluff",
+     "answer": "Bob Dylan",
+     "accept": [
+      "dylan"
+     ],
+     "fakes": [
+      "Eric Clapton",
+      "The Doors",
+      "Neil Young"
+     ]
+    },
+    {
+     "text": "Hvem spilte inn «Killing Me Softly» først – før Roberta Flack og Fugees?",
+     "mode": "bluff",
+     "answer": "Lori Lieberman",
+     "accept": [
+      "lori lieberman"
+     ],
+     "fakes": [
+      "Carly Simon",
+      "Joni Mitchell",
+      "Carole King"
+     ]
+    },
+    {
+     "text": "Hvem spilte inn «Mad World» først – før Gary Jules?",
+     "mode": "bluff",
+     "answer": "Tears for Fears",
+     "accept": [
+      "tears for fears"
+     ],
+     "fakes": [
+      "Depeche Mode",
+      "The Cure",
+      "Duran Duran"
+     ]
+    },
+    {
+     "text": "Hvem spilte inn «The Man Who Sold the World» først – før Nirvana?",
+     "mode": "bluff",
+     "answer": "David Bowie",
+     "accept": [
+      "bowie"
+     ],
+     "fakes": [
+      "Iggy Pop",
+      "Lou Reed",
+      "Neil Young"
+     ]
+    },
+    {
+     "text": "Hvilket land vant Eurovision med en nesten instrumental låt i 1995?",
+     "mode": "bluff",
+     "answer": "Norge",
+     "accept": [
+      "norge",
+      "secret garden"
+     ],
+     "fakes": [
+      "Irland",
+      "Sverige",
+      "Island"
+     ]
+    },
+    {
+     "text": "Hvilket år vant Norge Eurovision første gang?",
+     "mode": "bluff",
+     "answer": "1985",
+     "accept": [
+      "1985"
+     ],
+     "fakes": [
+      "1978",
+      "1991",
+      "1995"
+     ]
+    },
+    {
+     "text": "Hvilket finsk band vant Eurovision i 2006, utkledd som monstre?",
+     "mode": "bluff",
+     "answer": "Lordi",
+     "accept": [
+      "lordi"
+     ],
+     "fakes": [
+      "Children of Bodom",
+      "Nightwish",
+      "HIM"
+     ]
+    },
+    {
+     "text": "Hva heter de to rapperne i Karpe?",
+     "mode": "bluff",
+     "answer": "Chirag og Magdi",
+     "accept": [
+      "chirag patel og magdi abdelmaguid",
+      "chirag og magdi",
+      "magdi og chirag"
+     ],
+     "fakes": [
+      "Ravi og Mustafa",
+      "Kamal og Petter",
+      "Arif og Ahmed"
+     ]
+    },
+    {
+     "text": "Chopins hjerte ble etter hans død ført hjem til …?",
+     "mode": "bluff",
+     "answer": "Warszawa",
+     "accept": [
+      "warszawa",
+      "polen",
+      "en kirke i warszawa"
+     ],
+     "fakes": [
+      "Paris",
+      "Wien",
+      "Kraków"
+     ]
+    },
+    {
+     "text": "Hvor mange symfonier fullførte Beethoven?",
+     "mode": "bluff",
+     "answer": "Ni",
+     "accept": [
+      "9",
+      "ni"
+     ],
+     "fakes": [
+      "Sju",
+      "Tolv",
+      "Tjueto"
+     ]
+    },
+    {
+     "text": "Hva kalles Lady Gagas fans?",
+     "mode": "bluff",
+     "answer": "Little Monsters",
+     "accept": [
+      "little monsters",
+      "monsters"
+     ],
+     "fakes": [
+      "Gaga Gang",
+      "Pokerfaces",
+      "Glitter Army"
+     ]
+    },
+    {
+     "text": "Hva kalles Beyoncés fans?",
+     "mode": "bluff",
+     "answer": "The Beyhive",
+     "accept": [
+      "beyhive",
+      "bikuben"
+     ],
+     "fakes": [
+      "The Queendom",
+      "Sasha’s Army",
+      "Destiny’s Children"
+     ]
+    },
+    {
+     "text": "Hva kalles Justin Biebers fans?",
+     "mode": "bluff",
+     "answer": "Beliebers",
+     "accept": [
+      "beliebers"
+     ],
+     "fakes": [
+      "Bieberettes",
+      "Purpose Kids",
+      "Baby Crew"
+     ]
+    },
+    {
+     "text": "Hva kalles Grateful Dead-fansen?",
+     "mode": "bluff",
+     "answer": "Deadheads",
+     "accept": [
+      "deadheads",
+      "dead heads"
+     ],
+     "fakes": [
+      "Skull Crew",
+      "Gratefuls",
+      "Dead Riders"
+     ]
+    },
+    {
+     "text": "Hva kalles Kiss-fansen?",
+     "mode": "bluff",
+     "answer": "Kiss Army",
+     "accept": [
+      "kiss army"
+     ],
+     "fakes": [
+      "The Kissers",
+      "Starchildren",
+      "Demon Legion"
+     ]
+    },
+    {
+     "text": "Hva heter Iron Maidens maskot?",
+     "mode": "bluff",
+     "answer": "Eddie",
+     "accept": [
+      "eddie the head",
+      "eddie"
+     ],
+     "fakes": [
+      "Vic",
+      "Snaggletooth",
+      "Murray"
+     ]
+    },
+    {
+     "text": "Hva heter Motörheads maskot?",
+     "mode": "bluff",
+     "answer": "Snaggletooth",
+     "accept": [
+      "snaggletooth",
+      "war-pig",
+      "warpig"
+     ],
+     "fakes": [
+      "Eddie",
+      "Skully",
+      "Iron Lemmy"
+     ]
+    },
+    {
+     "text": "Hvor gammel var Stevie Wonder da han fikk sin første listetopp i USA?",
+     "mode": "bluff",
+     "answer": "13 år",
+     "accept": [
+      "13",
+      "tretten"
+     ],
+     "fakes": [
+      "9 år",
+      "16 år",
+      "19 år"
+     ]
+    },
+    {
+     "text": "Hvor gammel var Michael Jackson da Jackson 5 fikk sin første listetopp i USA?",
+     "mode": "bluff",
+     "answer": "11 år",
+     "accept": [
+      "11",
+      "elleve"
+     ],
+     "fakes": [
+      "7 år",
+      "14 år",
+      "16 år"
+     ]
+    },
+    {
+     "text": "Hvilken musikkvideo var den aller første som ble vist på MTV (1981)?",
+     "mode": "bluff",
+     "answer": "Video Killed the Radio Star",
+     "accept": [
+      "the buggles",
+      "video killed the radio star"
+     ],
+     "fakes": [
+      "Thriller",
+      "Bohemian Rhapsody",
+      "Money for Nothing"
+     ]
+    },
+    {
+     "text": "Hvilket land kommer AC/DC fra?",
+     "mode": "bluff",
+     "answer": "Australia",
+     "accept": [
+      "australia"
+     ],
+     "fakes": [
+      "Storbritannia",
+      "USA",
+      "Canada"
+     ]
+    },
+    {
+     "text": "Hvilket land kommer Nightwish fra?",
+     "mode": "bluff",
+     "answer": "Finland",
+     "accept": [
+      "finland"
+     ],
+     "fakes": [
+      "Sverige",
+      "Nederland",
+      "Tyskland"
+     ]
+    },
+    {
+     "text": "Hvilket land kommer The Cardigans fra?",
+     "mode": "bluff",
+     "answer": "Sverige",
+     "accept": [
+      "sverige"
+     ],
+     "fakes": [
+      "Storbritannia",
+      "Danmark",
+      "Irland"
+     ]
+    },
+    {
+     "text": "Hvilket land kommer Aqua («Barbie Girl») fra?",
+     "mode": "bluff",
+     "answer": "Danmark",
+     "accept": [
+      "danmark"
+     ],
+     "fakes": [
+      "Sverige",
+      "Nederland",
+      "Norge"
+     ]
+    },
+    {
+     "text": "Hvilket land kommer Vengaboys fra?",
+     "mode": "bluff",
+     "answer": "Nederland",
+     "accept": [
+      "nederland",
+      "holland"
+     ],
+     "fakes": [
+      "Belgia",
+      "Tyskland",
+      "Spania"
+     ]
+    },
+    {
+     "text": "Hvilket land kommer Eiffel 65 («Blue») fra?",
+     "mode": "bluff",
+     "answer": "Italia",
+     "accept": [
+      "italia"
+     ],
+     "fakes": [
+      "Frankrike",
+      "Belgia",
+      "Tyskland"
+     ]
+    },
+    {
+     "text": "Hvilket land kommer Las Ketchup fra?",
+     "mode": "bluff",
+     "answer": "Spania",
+     "accept": [
+      "spania"
+     ],
+     "fakes": [
+      "Mexico",
+      "Portugal",
+      "Argentina"
+     ]
+    },
+    {
+     "text": "Hvilket land kommer O-Zone («Dragostea din tei») fra?",
+     "mode": "bluff",
+     "answer": "Moldova",
+     "accept": [
+      "moldova",
+      "moldavia"
+     ],
+     "fakes": [
+      "Romania",
+      "Bulgaria",
+      "Ungarn"
+     ]
+    },
+    {
+     "text": "Hvilket land kommer Enya fra?",
+     "mode": "bluff",
+     "answer": "Irland",
+     "accept": [
+      "irland"
+     ],
+     "fakes": [
+      "Skottland",
+      "Wales",
+      "Island"
+     ]
+    },
+    {
+     "text": "Hvilket land kommer Kraftwerk fra?",
+     "mode": "bluff",
+     "answer": "Tyskland",
+     "accept": [
+      "tyskland"
+     ],
+     "fakes": [
+      "Østerrike",
+      "Nederland",
+      "Sveits"
+     ]
+    },
+    {
+     "text": "Hvor vokste brødrene i Bee Gees opp?",
+     "mode": "bluff",
+     "answer": "Australia",
+     "accept": [
+      "australia",
+      "brisbane"
+     ],
+     "fakes": [
+      "Irland",
+      "Canada",
+      "Sør-Afrika"
+     ]
+    },
+    {
+     "text": "Hvor ble Freddie Mercury født?",
+     "mode": "bluff",
+     "answer": "Zanzibar",
+     "accept": [
+      "zanzibar",
+      "tanzania",
+      "stone town"
+     ],
+     "fakes": [
+      "India",
+      "Iran",
+      "Egypt"
+     ]
+    },
+    {
+     "text": "Hvor ble Rihanna født?",
+     "mode": "bluff",
+     "answer": "Barbados",
+     "accept": [
+      "barbados"
+     ],
+     "fakes": [
+      "Jamaica",
+      "Trinidad",
+      "Bahamas"
+     ]
+    },
+    {
+     "text": "Hvor ble Bruno Mars født?",
+     "mode": "bluff",
+     "answer": "Hawaii",
+     "accept": [
+      "honolulu",
+      "hawaii"
+     ],
+     "fakes": [
+      "Puerto Rico",
+      "Las Vegas",
+      "Filippinene"
+     ]
+    },
+    {
+     "text": "Hva heter Beethovens eneste opera?",
+     "mode": "bluff",
+     "answer": "Fidelio",
+     "accept": [
+      "fidelio"
+     ],
+     "fakes": [
+      "Leonora",
+      "Don Giovanni",
+      "Egmont"
+     ]
+    },
+    {
+     "text": "Hvem komponerte «Boléro»?",
+     "mode": "bluff",
+     "answer": "Maurice Ravel",
+     "accept": [
+      "ravel"
+     ],
+     "fakes": [
+      "Claude Debussy",
+      "Erik Satie",
+      "Georges Bizet"
+     ]
+    },
+    {
+     "text": "Hvor mange strenger har en hardingfele vanligvis?",
+     "mode": "bluff",
+     "answer": "Åtte eller ni",
+     "accept": [
+      "8",
+      "9",
+      "åtte",
+      "ni",
+      "8 eller 9"
+     ],
+     "fakes": [
+      "Fire",
+      "Seks",
+      "Tolv"
+     ]
+    },
+    {
+     "text": "Hvilket år ble «Take On Me» nummer én i USA?",
+     "mode": "bluff",
+     "answer": "1985",
+     "accept": [
+      "1985"
+     ],
+     "fakes": [
+      "1983",
+      "1986",
+      "1988"
+     ]
+    },
+    {
+     "text": "Hvilken nordmann skrev melodien til «You Raise Me Up»?",
+     "mode": "bluff",
+     "answer": "Rolf Løvland",
+     "accept": [
+      "løvland",
+      "rolf lovland",
+      "secret garden"
+     ],
+     "fakes": [
+      "Morten Harket",
+      "Kygo",
+      "Magne Furuholmen"
+     ]
+    },
+    {
+     "text": "Hvilken låt sang Bobbysocks da Norge vant Eurovision i 1985?",
+     "mode": "bluff",
+     "answer": "La det swinge",
+     "accept": [
+      "let it swing",
+      "la det swinge"
+     ],
+     "fakes": [
+      "Romeo",
+      "Mil etter mil",
+      "Sommer i Palma"
+     ]
+    },
+    {
+     "text": "Hvem sang «Lys og varme»?",
+     "mode": "bluff",
+     "answer": "Åge Aleksandersen",
+     "accept": [
+      "åge",
+      "aage aleksandersen",
+      "sambandet"
+     ],
+     "fakes": [
+      "Halvdan Sivertsen",
+      "Jonas Fjeld",
+      "Bjørn Eidsvåg"
+     ]
+    },
+    {
+     "text": "Hvem skrev og sang «Sommerfuggel i vinterland»?",
+     "mode": "bluff",
+     "answer": "Halvdan Sivertsen",
+     "accept": [
+      "halvdan",
+      "sivertsen"
+     ],
+     "fakes": [
+      "Åge Aleksandersen",
+      "Kari Bremnes",
+      "Ole Paus"
+     ]
+    },
+    {
+     "text": "Hvilket kallenavn hadde Victoria Beckham i Spice Girls?",
+     "mode": "bluff",
+     "answer": "Posh Spice",
+     "accept": [
+      "posh"
+     ],
+     "fakes": [
+      "Sporty Spice",
+      "Ginger Spice",
+      "Classy Spice"
+     ]
+    },
+    {
+     "text": "Hvem forlot One Direction i 2015?",
+     "mode": "bluff",
+     "answer": "Zayn Malik",
+     "accept": [
+      "zayn"
+     ],
+     "fakes": [
+      "Harry Styles",
+      "Niall Horan",
+      "Louis Tomlinson"
+     ]
+    },
+    {
+     "text": "Hvem spilte trommer på «Smells Like Teen Spirit»?",
+     "mode": "bluff",
+     "answer": "Dave Grohl",
+     "accept": [
+      "grohl"
+     ],
+     "fakes": [
+      "Chad Channing",
+      "Taylor Hawkins",
+      "Krist Novoselic"
+     ]
+    },
+    {
+     "text": "Hvor mange strenger har en vanlig fiolin?",
+     "mode": "bluff",
+     "answer": "Fire",
+     "accept": [
+      "4",
+      "fire"
+     ],
+     "fakes": [
+      "Fem",
+      "Seks",
+      "Tre"
+     ]
+    },
+    {
+     "text": "Hva heter Sting egentlig?",
+     "mode": "bluff",
+     "answer": "Gordon Sumner",
+     "accept": [
+      "gordon matthew thomas sumner",
+      "gordon"
+     ],
+     "fakes": [
+      "Steven Tingley",
+      "Simon Stringer",
+      "Graham Stanley"
+     ]
+    },
+    {
+     "text": "Hva heter The Edge i U2 egentlig?",
+     "mode": "bluff",
+     "answer": "David Evans",
+     "accept": [
+      "dave evans",
+      "david howell evans"
+     ],
+     "fakes": [
+      "Edward Gale",
+      "Daniel Edgeworth",
+      "Eamon Doyle"
+     ]
+    },
+    {
+     "text": "Hva heter Pink egentlig?",
+     "mode": "bluff",
+     "answer": "Alecia Moore",
+     "accept": [
+      "alecia beth moore",
+      "alecia"
+     ],
+     "fakes": [
+      "Patricia Inkster",
+      "Penny Moore",
+      "Pamela Rose"
+     ]
+    },
+    {
+     "text": "Hva heter Rihanna egentlig?",
+     "mode": "bluff",
+     "answer": "Robyn Fenty",
+     "accept": [
+      "robyn rihanna fenty",
+      "robyn"
+     ],
+     "fakes": [
+      "Rianne Foster",
+      "Hannah Robinson",
+      "Riley Fenton"
+     ]
+    },
+    {
+     "text": "Hva heter Drake egentlig?",
+     "mode": "bluff",
+     "answer": "Aubrey Graham",
+     "accept": [
+      "aubrey drake graham",
+      "aubrey"
+     ],
+     "fakes": [
+      "Andrew Drakeford",
+      "Derek Graves",
+      "Duncan Reed"
+     ]
+    },
+    {
+     "text": "Hva heter Nicki Minaj egentlig?",
+     "mode": "bluff",
+     "answer": "Onika Maraj",
+     "accept": [
+      "onika tanya maraj",
+      "onika"
+     ],
+     "fakes": [
+      "Nicole Minaya",
+      "Monique Jackson",
+      "Nikita Marley"
+     ]
+    },
+    {
+     "text": "Hva heter Post Malone egentlig?",
+     "mode": "bluff",
+     "answer": "Austin Post",
+     "accept": [
+      "austin richard post",
+      "austin"
+     ],
+     "fakes": [
+      "Malone Postman",
+      "Peter Malloy",
+      "Paul Mason"
+     ]
+    },
+    {
+     "text": "Hva heter Lil Nas X egentlig?",
+     "mode": "bluff",
+     "answer": "Montero Hill",
+     "accept": [
+      "montero lamar hill",
+      "montero"
+     ],
+     "fakes": [
+      "Nasir Xavier",
+      "Lionel Nash",
+      "Leroy Nasby"
+     ]
+    },
+    {
+     "text": "Hva heter Elvis Costello egentlig?",
+     "mode": "bluff",
+     "answer": "Declan MacManus",
+     "accept": [
+      "declan patrick macmanus",
+      "declan"
+     ],
+     "fakes": [
+      "Elvin Costa",
+      "Edward Collins",
+      "Ellis Castle"
+     ]
+    },
+    {
+     "text": "Hva het Bonnie Tyler da hun ble født?",
+     "mode": "bluff",
+     "answer": "Gaynor Hopkins",
+     "accept": [
+      "gaynor hopkins",
+      "gaynor"
+     ],
+     "fakes": [
+      "Bonita Taylor",
+      "Barbara Tilley",
+      "Betty Hopper"
+     ]
+    },
+    {
+     "text": "Hva het Tina Turner da hun ble født?",
+     "mode": "bluff",
+     "answer": "Anna Mae Bullock",
+     "accept": [
+      "anna mae",
+      "anna mae bullock",
+      "bullock"
+     ],
+     "fakes": [
+      "Christina Turner",
+      "Tina Mae Jones",
+      "Martha Tina Brown"
+     ]
+    },
+    {
+     "text": "Hva heter Avicii egentlig?",
+     "mode": "bluff",
+     "answer": "Tim Bergling",
+     "accept": [
+      "tim",
+      "tim bergling"
+     ],
+     "fakes": [
+      "Victor Aviksson",
+      "Anders Vilhelmsson",
+      "Tommy Berg"
+     ]
+    },
+    {
+     "text": "Hva heter Marshmello egentlig?",
+     "mode": "bluff",
+     "answer": "Christopher Comstock",
+     "accept": [
+      "chris comstock",
+      "christopher comstock"
+     ],
+     "fakes": [
+      "Marshall Mellon",
+      "Martin Melton",
+      "Michael Shaw"
+     ]
+    },
+    {
+     "text": "Hva heter Madonna egentlig?",
+     "mode": "bluff",
+     "answer": "Madonna Ciccone",
+     "accept": [
+      "madonna louise ciccone",
+      "ciccone"
+     ],
+     "fakes": [
+      "Maria Donatelli",
+      "Louise Veronica",
+      "Donna Mancini"
+     ]
+    },
+    {
+     "text": "Hva het Sid Vicious i Sex Pistols egentlig?",
+     "mode": "bluff",
+     "answer": "John Ritchie",
+     "accept": [
+      "john simon ritchie",
+      "simon ritchie"
+     ],
+     "fakes": [
+      "Sidney Vickers",
+      "Simon Vincent",
+      "Steven Vise"
+     ]
+    },
+    {
+     "text": "Hva heter Johnny Rotten egentlig?",
+     "mode": "bluff",
+     "answer": "John Lydon",
+     "accept": [
+      "john joseph lydon",
+      "lydon"
+     ],
+     "fakes": [
+      "Jonathan Rotherham",
+      "John Rotterdam",
+      "Jack Ross"
+     ]
+    },
+    {
+     "text": "Hva heter Dr. Dre egentlig?",
+     "mode": "bluff",
+     "answer": "Andre Young",
+     "accept": [
+      "andre romelle young",
+      "andre"
+     ],
+     "fakes": [
+      "Derek Drexler",
+      "Dennis Reed",
+      "Andrew Drew"
+     ]
+    },
+    {
+     "text": "Hva heter 50 Cent egentlig?",
+     "mode": "bluff",
+     "answer": "Curtis Jackson",
+     "accept": [
+      "curtis james jackson",
+      "curtis"
+     ],
+     "fakes": [
+      "Fifty Carter",
+      "Cecil Johnson",
+      "Clarence Fields"
+     ]
+    },
+    {
+     "text": "Hva heter Ice-T egentlig?",
+     "mode": "bluff",
+     "answer": "Tracy Marrow",
+     "accept": [
+      "tracy lauren marrow",
+      "tracy"
+     ],
+     "fakes": [
+      "Isaac Thompson",
+      "Terrence Ice",
+      "Tyrone Mitchell"
+     ]
+    },
+    {
+     "text": "Artisten Moby fikk kallenavnet sitt fordi …?",
+     "mode": "bluff",
+     "answer": "Han er i slekt med forfatteren av Moby Dick",
+     "accept": [
+      "moby dick",
+      "slekt med herman melville",
+      "oldefar herman melville"
+     ],
+     "fakes": [
+      "Han var redd for hvaler",
+      "Han jobbet på en hvalbåt",
+      "Han var stor som barn"
+     ]
+    },
+    {
+     "text": "Hva heter Astrid S egentlig?",
+     "mode": "bluff",
+     "answer": "Astrid Smeplass",
+     "accept": [
+      "smeplass",
+      "astrid smeplass"
+     ],
+     "fakes": [
+      "Astrid Solberg",
+      "Astrid Sandvik",
+      "Astrid Strand"
+     ]
+    },
+    {
+     "text": "Hva heter Matoma egentlig?",
+     "mode": "bluff",
+     "answer": "Tom Stræte Lagergren",
+     "accept": [
+      "tom lagergren",
+      "tom stræte lagergren"
+     ],
+     "fakes": [
+      "Mats Tomasgaard",
+      "Martin Torkildsen",
+      "Matias Moen"
+     ]
+    },
+    {
+     "text": "Hva het Kiss-gitaristen Paul Stanley ved fødselen?",
+     "mode": "bluff",
+     "answer": "Stanley Eisen",
+     "accept": [
+      "stanley bert eisen",
+      "stanley eisen"
+     ],
+     "fakes": [
+      "Paul Stanislaw",
+      "Peter Stein",
+      "Steven Paulson"
+     ]
+    },
+    {
+     "text": "Hva het Kiss-bassisten Gene Simmons ved fødselen?",
+     "mode": "bluff",
+     "answer": "Chaim Witz",
+     "accept": [
+      "chaim weitz",
+      "chaim witz"
+     ],
+     "fakes": [
+      "Eugene Simon",
+      "Gene Kleinberg",
+      "Jean Simonetti"
+     ]
+    },
+    {
+     "text": "Hva het Motörhead-vokalisten Lemmy egentlig?",
+     "mode": "bluff",
+     "answer": "Ian Kilmister",
+     "accept": [
+      "ian fraser kilmister",
+      "ian"
+     ],
+     "fakes": [
+      "Lemuel Moore",
+      "Leonard Hemmings",
+      "Lee Kilburn"
+     ]
+    },
+    {
+     "text": "Hva heter Red Hot Chili Peppers-bassisten Flea egentlig?",
+     "mode": "bluff",
+     "answer": "Michael Balzary",
+     "accept": [
+      "michael peter balzary",
+      "michael"
+     ],
+     "fakes": [
+      "Frederick Lee",
+      "Felix Peabody",
+      "Fletcher Banks"
+     ]
+    },
+    {
+     "text": "Hva het Ozzy Osbourne egentlig?",
+     "mode": "bluff",
+     "answer": "John Michael Osbourne",
+     "accept": [
+      "john osbourne",
+      "john michael"
+     ],
+     "fakes": [
+      "Oswald Osbourne",
+      "Oscar Osbourne",
+      "Ozzie Ozwald"
+     ]
+    },
+    {
+     "text": "Hvilket instrument spiller Lisa Simpson?",
+     "mode": "bluff",
+     "answer": "Barytonsaksofon",
+     "accept": [
+      "saksofon",
+      "sax",
+      "barytonsax"
+     ],
+     "fakes": [
+      "Klarinett",
+      "Fiolin",
+      "Fløyte"
+     ]
+    },
+    {
+     "text": "Hvor lenge skal framføringen av John Cages orgelverk i Halberstadt i Tyskland vare?",
+     "mode": "bluff",
+     "answer": "639 år",
+     "accept": [
+      "639",
+      "over 600 år",
+      "til år 2640"
+     ],
+     "fakes": [
+      "24 timer",
+      "7 år",
+      "100 år"
+     ]
+    },
+    {
+     "text": "John Cages kjente stykke «4′33″» består av …?",
+     "mode": "bluff",
+     "answer": "Stillhet",
+     "accept": [
+      "ingenting",
+      "ingen musikk",
+      "stille"
+     ],
+     "fakes": [
+      "Fire toner i 33 takter",
+      "Et kor av 433 stemmer",
+      "Lyden av en stoppeklokke"
+     ]
+    },
+    {
+     "text": "Hvor mange strenger har en vanlig konsertharpe?",
+     "mode": "bluff",
+     "answer": "47",
+     "accept": [
+      "47",
+      "førtisju"
+     ],
+     "fakes": [
+      "22",
+      "36",
+      "88"
+     ]
+    },
+    {
+     "text": "Hva er spesielt med medlemmene i bandet Gorillaz?",
+     "mode": "bluff",
+     "answer": "De er tegnefigurer",
+     "accept": [
+      "tegneserie",
+      "tegnet",
+      "animerte figurer"
+     ],
+     "fakes": [
+      "De er ekte gorillaer",
+      "De har aldri møttes",
+      "De er tvillinger"
+     ]
+    },
+    {
+     "text": "Hvilken rekord satte Alexander Rybak da han vant Eurovision i 2009?",
+     "mode": "bluff",
+     "answer": "Flest poeng noensinne",
+     "accept": [
+      "flest poeng",
+      "poengrekord",
+      "387 poeng"
+     ],
+     "fakes": [
+      "Yngste vinner",
+      "Lengste låt",
+      "Raskeste fele"
+     ]
+    },
+    {
+     "text": "Hvilken by kommer Kaizers Orchestra fra?",
+     "mode": "bluff",
+     "answer": "Bryne",
+     "accept": [
+      "bryne"
+     ],
+     "fakes": [
+      "Sandnes",
+      "Egersund",
+      "Haugesund"
+     ]
+    },
+    {
+     "text": "Hva het bandet Jahn Teigen var vokalist i på 70-tallet?",
+     "mode": "bluff",
+     "answer": "Popol Vuh",
+     "accept": [
+      "popol ace",
+      "popol vuh"
+     ],
+     "fakes": [
+      "Prudence",
+      "Folque",
+      "Saft"
+     ]
+    },
+    {
+     "text": "Hvor gammel var Mozart da han skrev sin første symfoni?",
+     "mode": "bluff",
+     "answer": "Åtte år",
+     "accept": [
+      "8",
+      "åtte",
+      "8 år"
+     ],
+     "fakes": [
+      "Fire år",
+      "Tolv år",
+      "Seksten år"
+     ]
+    },
+    {
+     "text": "Melodien til «Happy Birthday» ble laget av …?",
+     "mode": "bluff",
+     "answer": "To søstre som var lærere",
+     "accept": [
+      "to lærere",
+      "søstrene hill",
+      "to søstre"
+     ],
+     "fakes": [
+      "En militærmusiker",
+      "En prest i Boston",
+      "En operasanger i Wien"
+     ]
+    },
+    {
+     "text": "Hvilken artist har vunnet flest Grammy-priser?",
+     "mode": "bluff",
+     "answer": "Beyoncé",
+     "accept": [
+      "beyonce"
+     ],
+     "fakes": [
+      "Taylor Swift",
+      "Quincy Jones",
+      "Michael Jackson"
+     ]
+    },
+    {
+     "text": "Elvis Presley hadde en tvillingbror som døde ved fødselen. Hva het han?",
+     "mode": "bluff",
+     "answer": "Jesse",
+     "accept": [
+      "jesse garon",
+      "jesse"
+     ],
+     "fakes": [
+      "Aaron",
+      "Vernon",
+      "Jimmy"
+     ]
+    },
+    {
+     "text": "Hvorfor kalles Bruce Springsteen «The Boss»?",
+     "mode": "bluff",
+     "answer": "Han samlet inn og delte ut bandets lønn",
+     "accept": [
+      "han betalte bandet",
+      "han delte ut pengene",
+      "han tok seg av lønna"
+     ],
+     "fakes": [
+      "Han jobbet som formann på en fabrikk",
+      "Han eide en bar",
+      "Han kalte alle andre «boss»"
+     ]
+    },
+    {
+     "text": "Hvilken låt sendte KEiiNO til Eurovision for Norge i 2019?",
+     "mode": "bluff",
+     "answer": "Spirit in the Sky",
+     "accept": [
+      "spirit in the sky"
+     ],
+     "fakes": [
+      "Fairytale",
+      "Monument",
+      "Queen of Kings"
+     ]
     }
    ]
   }

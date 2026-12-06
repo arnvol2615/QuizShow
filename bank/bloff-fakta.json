@@ -1586,6 +1586,1210 @@
       "Peru",
       "Kina"
      ]
+    },
+    {
+     "text": "Den klonede sauen Dolly (1996) ble oppkalt etter …?",
+     "mode": "bluff",
+     "answer": "Dolly Parton",
+     "accept": [
+      "dolly parton",
+      "en countrysangerinne"
+     ],
+     "fakes": [
+      "Forskerens bestemor",
+      "En sau i en barnebok",
+      "Gårdens gjeterhund"
+     ]
+    },
+    {
+     "text": "Hvilket dyr kan ikke stikke ut tunga?",
+     "mode": "bluff",
+     "answer": "Krokodillen",
+     "accept": [
+      "krokodille",
+      "krokodiller"
+     ],
+     "fakes": [
+      "Flodhesten",
+      "Strutsen",
+      "Isbjørnen"
+     ]
+    },
+    {
+     "text": "Hva fant Louis Braille opp som 15-åring?",
+     "mode": "bluff",
+     "answer": "Punktskrift",
+     "accept": [
+      "blindeskrift",
+      "skrift for blinde"
+     ],
+     "fakes": [
+      "Stetoskopet",
+      "Regnestaven",
+      "Fyllepennen"
+     ]
+    },
+    {
+     "text": "Hvor lenge varte den lengste tenniskampen i historien (Wimbledon 2010)?",
+     "mode": "bluff",
+     "answer": "Over elleve timer",
+     "accept": [
+      "11 timer",
+      "elleve timer",
+      "tre dager",
+      "over 11 timer"
+     ],
+     "fakes": [
+      "Sju timer",
+      "Fem og en halv time",
+      "Ni timer"
+     ]
+    },
+    {
+     "text": "Hvilket land har flest tidssoner, når oversjøiske områder regnes med?",
+     "mode": "bluff",
+     "answer": "Frankrike",
+     "accept": [
+      "frankrike"
+     ],
+     "fakes": [
+      "Russland",
+      "USA",
+      "Kina"
+     ]
+    },
+    {
+     "text": "Hvilken delstat i USA ligger nærmest Afrika?",
+     "mode": "bluff",
+     "answer": "Maine",
+     "accept": [
+      "maine"
+     ],
+     "fakes": [
+      "Florida",
+      "Georgia",
+      "Sør-Carolina"
+     ]
+    },
+    {
+     "text": "Reno i Nevada ligger lenger vest enn en storby i California. Hvilken?",
+     "mode": "bluff",
+     "answer": "Los Angeles",
+     "accept": [
+      "la",
+      "los angeles"
+     ],
+     "fakes": [
+      "San Francisco",
+      "Sacramento",
+      "San Jose"
+     ]
+    },
+    {
+     "text": "Hva het Twitter-fuglen?",
+     "mode": "bluff",
+     "answer": "Larry",
+     "accept": [
+      "larry the bird",
+      "larry"
+     ],
+     "fakes": [
+      "Tweety",
+      "Jack",
+      "Chirpy"
+     ]
+    },
+    {
+     "text": "Hva er det vitenskapelige navnet på vestlig lavlandsgorilla?",
+     "mode": "bluff",
+     "answer": "Gorilla gorilla gorilla",
+     "accept": [
+      "gorilla gorilla gorilla"
+     ],
+     "fakes": [
+      "Troglodytes magnus",
+      "Pan giganteus",
+      "Homo silvestris"
+     ]
+    },
+    {
+     "text": "Hvilket dyr har de største øynene i dyreriket?",
+     "mode": "bluff",
+     "answer": "Kolossblekkspruten",
+     "accept": [
+      "kjempeblekksprut",
+      "blekksprut",
+      "kolossblekksprut"
+     ],
+     "fakes": [
+      "Blåhvalen",
+      "Strutsen",
+      "Spøkelsesdyret"
+     ]
+    },
+    {
+     "text": "Strutsens øye er større enn …?",
+     "mode": "bluff",
+     "answer": "Hjernen dens",
+     "accept": [
+      "hjernen",
+      "sin egen hjerne"
+     ],
+     "fakes": [
+      "Hjertet dens",
+      "En tennisball",
+      "Nebbet dens"
+     ]
+    },
+    {
+     "text": "Hva lagde Peugeot før de begynte med biler?",
+     "mode": "bluff",
+     "answer": "Pepperkverner",
+     "accept": [
+      "pepperkvern",
+      "kaffekverner",
+      "kverner"
+     ],
+     "fakes": [
+      "Skrivemaskiner",
+      "Kanoner",
+      "Sko"
+     ]
+    },
+    {
+     "text": "Hva lagde Lamborghini før sportsbilene?",
+     "mode": "bluff",
+     "answer": "Traktorer",
+     "accept": [
+      "traktor"
+     ],
+     "fakes": [
+      "Fly",
+      "Symaskiner",
+      "Hagemøbler"
+     ]
+    },
+    {
+     "text": "Hva solgte Colgate da selskapet startet i 1806?",
+     "mode": "bluff",
+     "answer": "Såpe og stearinlys",
+     "accept": [
+      "såpe",
+      "stearinlys",
+      "lys og såpe"
+     ],
+     "fakes": [
+      "Parfyme",
+      "Hermetikk",
+      "Børster av hestehår"
+     ]
+    },
+    {
+     "text": "Hvilken by fikk verdens første trafikklys (1868)?",
+     "mode": "bluff",
+     "answer": "London",
+     "accept": [
+      "london"
+     ],
+     "fakes": [
+      "Paris",
+      "New York",
+      "Berlin"
+     ]
+    },
+    {
+     "text": "Hvilket stort land har ingen permanente elver?",
+     "mode": "bluff",
+     "answer": "Saudi-Arabia",
+     "accept": [
+      "saudi arabia",
+      "saudi"
+     ],
+     "fakes": [
+      "Iran",
+      "Marokko",
+      "Jordan"
+     ]
+    },
+    {
+     "text": "Hvilket land har det eneste nasjonalflagget som ikke er firkantet?",
+     "mode": "bluff",
+     "answer": "Nepal",
+     "accept": [
+      "nepal"
+     ],
+     "fakes": [
+      "Bhutan",
+      "Sri Lanka",
+      "Brunei"
+     ]
+    },
+    {
+     "text": "Hvilket land har et automatgevær i flagget?",
+     "mode": "bluff",
+     "answer": "Mosambik",
+     "accept": [
+      "mozambique",
+      "mosambik"
+     ],
+     "fakes": [
+      "Angola",
+      "Zimbabwe",
+      "Eritrea"
+     ]
+    },
+    {
+     "text": "Hva er avbildet midt i Kypros’ flagg?",
+     "mode": "bluff",
+     "answer": "Et kart over øya",
+     "accept": [
+      "kart",
+      "kartet over kypros",
+      "øya"
+     ],
+     "fakes": [
+      "En due",
+      "En sol",
+      "En amfora"
+     ]
+    },
+    {
+     "text": "Hollywood-skiltet ble satt opp i 1923 for å reklamere for …?",
+     "mode": "bluff",
+     "answer": "Et boligfelt",
+     "accept": [
+      "boliger",
+      "tomter",
+      "nytt boligområde",
+      "hollywoodland"
+     ],
+     "fakes": [
+      "Et filmstudio",
+      "En radiostasjon",
+      "En flyplass"
+     ]
+    },
+    {
+     "text": "Hva var planen for Eiffeltårnet etter 20 år?",
+     "mode": "bluff",
+     "answer": "Det skulle rives",
+     "accept": [
+      "rives",
+      "tas ned",
+      "demonteres"
+     ],
+     "fakes": [
+      "Det skulle flyttes til London",
+      "Det skulle males i gull",
+      "Det skulle bli et fyrtårn"
+     ]
+    },
+    {
+     "text": "Hvilken farge hadde Frihetsgudinnen da hun var ny?",
+     "mode": "bluff",
+     "answer": "Kobberbrun",
+     "accept": [
+      "kobberfarget",
+      "brun",
+      "kobber",
+      "rødbrun"
+     ],
+     "fakes": [
+      "Gull",
+      "Hvit",
+      "Sølvgrå"
+     ]
+    },
+    {
+     "text": "Hva er egentlig «Big Ben»?",
+     "mode": "bluff",
+     "answer": "Den store klokka (bjella) i tårnet",
+     "accept": [
+      "klokka",
+      "bjella",
+      "kirkeklokka",
+      "klokken inne i tårnet"
+     ],
+     "fakes": [
+      "Urskiven mot nord",
+      "Tårnets arkitekt",
+      "Hele parlamentsbygningen"
+     ]
+    },
+    {
+     "text": "Hva er Norges nasjonalfugl?",
+     "mode": "bluff",
+     "answer": "Fossekall",
+     "accept": [
+      "fossekallen"
+     ],
+     "fakes": [
+      "Havørn",
+      "Lirype",
+      "Kongeørn"
+     ]
+    },
+    {
+     "text": "Hva oppfant den norskfødte Ole Evinrude?",
+     "mode": "bluff",
+     "answer": "Påhengsmotoren",
+     "accept": [
+      "påhengsmotor",
+      "båtmotor"
+     ],
+     "fakes": [
+      "Snøscooteren",
+      "Motorsagen",
+      "Vannscooteren"
+     ]
+    },
+    {
+     "text": "Hvilket dyr var «ordfører» i småbyen Talkeetna i Alaska i nesten 20 år?",
+     "mode": "bluff",
+     "answer": "En katt",
+     "accept": [
+      "katt",
+      "katten stubbs"
+     ],
+     "fakes": [
+      "En hund",
+      "En elg",
+      "En papegøye"
+     ]
+    },
+    {
+     "text": "Hvilket dyr lyser blågrønt under UV-lys?",
+     "mode": "bluff",
+     "answer": "Skorpionen",
+     "accept": [
+      "skorpion"
+     ],
+     "fakes": [
+      "Tusenbeinet",
+      "Edderkoppen",
+      "Snegla"
+     ]
+    },
+    {
+     "text": "Hvilket landdyr har høyest blodtrykk?",
+     "mode": "bluff",
+     "answer": "Sjiraffen",
+     "accept": [
+      "sjiraff"
+     ],
+     "fakes": [
+      "Elefanten",
+      "Neshornet",
+      "Gepard"
+     ]
+    },
+    {
+     "text": "Hvilket land dyrker mest kiwi i verden?",
+     "mode": "bluff",
+     "answer": "Kina",
+     "accept": [
+      "kina"
+     ],
+     "fakes": [
+      "New Zealand",
+      "Italia",
+      "Chile"
+     ]
+    },
+    {
+     "text": "Hva er peanøtter, botanisk sett?",
+     "mode": "bluff",
+     "answer": "Belgfrukter",
+     "accept": [
+      "belgfrukt",
+      "bønner",
+      "erter"
+     ],
+     "fakes": [
+      "Ekte nøtter",
+      "Røtter",
+      "Frø fra en palme"
+     ]
+    },
+    {
+     "text": "Hvilken grønnsak var den første som ble dyrket i verdensrommet (1995)?",
+     "mode": "bluff",
+     "answer": "Potet",
+     "accept": [
+      "poteter"
+     ],
+     "fakes": [
+      "Salat",
+      "Reddik",
+      "Gulrot"
+     ]
+    },
+    {
+     "text": "Hvilke dyr ble de første som ble sendt til verdensrommet (1947)?",
+     "mode": "bluff",
+     "answer": "Bananfluer",
+     "accept": [
+      "fruktfluer",
+      "fluer",
+      "bananflue"
+     ],
+     "fakes": [
+      "Mus",
+      "Aper",
+      "Hunder"
+     ]
+    },
+    {
+     "text": "Hva het Super Mario i det aller første spillet han var med i?",
+     "mode": "bluff",
+     "answer": "Jumpman",
+     "accept": [
+      "jump man"
+     ],
+     "fakes": [
+      "Hammerman",
+      "Plumber Joe",
+      "Barrel Boy"
+     ]
+    },
+    {
+     "text": "Hva het Pac-Man da spillet kom ut i Japan?",
+     "mode": "bluff",
+     "answer": "Puck-Man",
+     "accept": [
+      "puckman",
+      "puck man"
+     ],
+     "fakes": [
+      "Pizza-Man",
+      "Mouth-Man",
+      "Chomp"
+     ]
+    },
+    {
+     "text": "Hvilket yrke hadde Mario i det første Donkey Kong-spillet?",
+     "mode": "bluff",
+     "answer": "Snekker",
+     "accept": [
+      "tømrer",
+      "snekkeren"
+     ],
+     "fakes": [
+      "Rørlegger",
+      "Murer",
+      "Brannmann"
+     ]
+    },
+    {
+     "text": "Hva het Monopol-mannen med flosshatt opprinnelig?",
+     "mode": "bluff",
+     "answer": "Rich Uncle Pennybags",
+     "accept": [
+      "pennybags",
+      "uncle pennybags"
+     ],
+     "fakes": [
+      "Mister Moneybags",
+      "Sir Richmond",
+      "Banker Bob"
+     ]
+    },
+    {
+     "text": "Hvorfor laget Ernő Rubik kuben sin i 1974?",
+     "mode": "bluff",
+     "answer": "For å forklare 3D-former for studentene sine",
+     "accept": [
+      "undervisning",
+      "til studentene",
+      "for å undervise",
+      "forklare geometri"
+     ],
+     "fakes": [
+      "Som bursdagsgave til sønnen",
+      "For en mattekonkurranse",
+      "For å trene etter en håndskade"
+     ]
+    },
+    {
+     "text": "Hvilket kjent brettspill het først «Lexiko»?",
+     "mode": "bluff",
+     "answer": "Scrabble",
+     "accept": [
+      "scrabble",
+      "alfapet"
+     ],
+     "fakes": [
+      "Boggle",
+      "Trivial Pursuit",
+      "Cluedo"
+     ]
+    },
+    {
+     "text": "Pizza Margherita sies å være oppkalt etter …?",
+     "mode": "bluff",
+     "answer": "En italiensk dronning",
+     "accept": [
+      "dronning margherita",
+      "en dronning"
+     ],
+     "fakes": [
+      "Kokkens datter",
+      "En blomst",
+      "En opera"
+     ]
+    },
+    {
+     "text": "Hva er «wasabi» i de fleste sushirestauranter utenfor Japan egentlig?",
+     "mode": "bluff",
+     "answer": "Pepperrot farget grønn",
+     "accept": [
+      "pepperrot",
+      "grønnfarget pepperrot",
+      "sennep og pepperrot"
+     ],
+     "fakes": [
+      "Avokado med chili",
+      "Ingefær",
+      "Erter og sennep"
+     ]
+    },
+    {
+     "text": "Hvilken farge har en «svart boks» (ferdsskriver) i fly?",
+     "mode": "bluff",
+     "answer": "Oransje",
+     "accept": [
+      "oransje",
+      "orange"
+     ],
+     "fakes": [
+      "Gul",
+      "Rød",
+      "Sølv"
+     ]
+    },
+    {
+     "text": "Hvilket dyr har tenner i magen?",
+     "mode": "bluff",
+     "answer": "Hummeren",
+     "accept": [
+      "hummer",
+      "krabbe"
+     ],
+     "fakes": [
+      "Strutsen",
+      "Krokodillen",
+      "Haien"
+     ]
+    },
+    {
+     "text": "Hvilken fugl kan fly baklengs?",
+     "mode": "bluff",
+     "answer": "Kolibrien",
+     "accept": [
+      "kolibri"
+     ],
+     "fakes": [
+      "Svalen",
+      "Tårnseileren",
+      "Vandrefalken"
+     ]
+    },
+    {
+     "text": "Hvor lenge er en elefant drektig?",
+     "mode": "bluff",
+     "answer": "Nesten to år",
+     "accept": [
+      "22 måneder",
+      "to år",
+      "2 år",
+      "22 mnd"
+     ],
+     "fakes": [
+      "Ni måneder",
+      "Ett år",
+      "Tre år"
+     ]
+    },
+    {
+     "text": "En knelerreke slår så hardt at den kan …?",
+     "mode": "bluff",
+     "answer": "Knuse akvarieglass",
+     "accept": [
+      "knuse glass",
+      "knuse et akvarium"
+     ],
+     "fakes": [
+      "Bedøve en hai",
+      "Kaste seg en meter opp av vannet",
+      "Lage hull i en båt"
+     ]
+    },
+    {
+     "text": "Hvorfor gikk Mars-sonden Mars Climate Orbiter tapt i 1999?",
+     "mode": "bluff",
+     "answer": "Noen regnet i fot og pund, andre i meter",
+     "accept": [
+      "feil måleenheter",
+      "imperiske og metriske enheter",
+      "enhetsfeil",
+      "pund og newton"
+     ],
+     "fakes": [
+      "En meteor traff den",
+      "Batteriet frøs",
+      "En programmerer glemte et minustegn"
+     ]
+    },
+    {
+     "text": "Hvorfor er Post-it-lapper gule?",
+     "mode": "bluff",
+     "answer": "Laboratoriet ved siden av hadde bare gult kladdepapir",
+     "accept": [
+      "tilfeldig",
+      "det var gult papir tilgjengelig",
+      "restpapir var gult"
+     ],
+     "fakes": [
+      "Gult synes best i kontorlys",
+      "Gul var gründerens favorittfarge",
+      "Gult papir var billigst i 1980"
+     ]
+    },
+    {
+     "text": "Hva var limet på Post-it-lappene egentlig ment å bli?",
+     "mode": "bluff",
+     "answer": "Et supersterkt lim",
+     "accept": [
+      "sterkt lim",
+      "superlim",
+      "et veldig sterkt lim"
+     ],
+     "fakes": [
+      "Et lim for tapet",
+      "Plaster for sår",
+      "Fluepapir"
+     ]
+    },
+    {
+     "text": "Mikrobølgeovnen ble oppfunnet etter at noe smeltet i lomma til en ingeniør. Hva?",
+     "mode": "bluff",
+     "answer": "En sjokoladeplate",
+     "accept": [
+      "sjokolade",
+      "en sjokolade",
+      "peanøttsjokolade"
+     ],
+     "fakes": [
+      "En tyggegummi",
+      "Et stearinlys",
+      "En smørbrødpakke"
+     ]
+    },
+    {
+     "text": "Hvorfor oppdaget Alexander Fleming penicillin i 1928?",
+     "mode": "bluff",
+     "answer": "Han dro på ferie og glemte noen petriskåler",
+     "accept": [
+      "glemte petriskåler",
+      "ferie",
+      "uryddig laboratorium",
+      "mugg på skåler"
+     ],
+     "fakes": [
+      "Han nøs i en bakteriekultur",
+      "Han spilte i et ost-eksperiment",
+      "Han testet gammelt brød på mus"
+     ]
+    },
+    {
+     "text": "Superlim ble først oppdaget av forskere som prøvde å lage …?",
+     "mode": "bluff",
+     "answer": "Gjennomsiktige sikter til våpen",
+     "accept": [
+      "sikter",
+      "siktekorn",
+      "plast til våpensikter"
+     ],
+     "fakes": [
+      "Kunstig hud",
+      "Uknuselige brilleglass",
+      "Tetning til ubåter"
+     ]
+    },
+    {
+     "text": "Leketøyet Slinky ble oppfunnet da en ingeniør mistet …?",
+     "mode": "bluff",
+     "answer": "En fjær til et skipsinstrument",
+     "accept": [
+      "en fjær",
+      "fjær",
+      "en stålfjær"
+     ],
+     "fakes": [
+      "En gardinstang",
+      "En kobberledning",
+      "En bilfjær"
+     ]
+    },
+    {
+     "text": "Den første som fikk fartsbot i Storbritannia (1896) kjørte i hvilken fart?",
+     "mode": "bluff",
+     "answer": "Rundt 13 km/t",
+     "accept": [
+      "8 mph",
+      "13 km/t",
+      "12 km/t",
+      "8 miles i timen"
+     ],
+     "fakes": [
+      "50 km/t",
+      "30 km/t",
+      "80 km/t"
+     ]
+    },
+    {
+     "text": "Hvilket bilmerke er oppkalt etter en ti år gammel jente?",
+     "mode": "bluff",
+     "answer": "Mercedes",
+     "accept": [
+      "mercedes-benz",
+      "mercedes benz"
+     ],
+     "fakes": [
+      "Lancia",
+      "Alfa Romeo",
+      "Opel"
+     ]
+    },
+    {
+     "text": "Hvilket merke er oppkalt etter den greske seiersgudinnen?",
+     "mode": "bluff",
+     "answer": "Nike",
+     "accept": [
+      "nike"
+     ],
+     "fakes": [
+      "Adidas",
+      "Puma",
+      "Asics"
+     ]
+    },
+    {
+     "text": "Hva står «Asics» for?",
+     "mode": "bluff",
+     "answer": "Anima sana in corpore sano",
+     "accept": [
+      "en sunn sjel i et sunt legeme",
+      "sunn sjel i sunn kropp"
+     ],
+     "fakes": [
+      "Athletic Shoes In Classic Style",
+      "Asia Sports Industrial Company",
+      "Alle sko i samme størrelse"
+     ]
+    },
+    {
+     "text": "Hva betyr «Häagen-Dazs»?",
+     "mode": "bluff",
+     "answer": "Ingenting – det er oppdiktet",
+     "accept": [
+      "ingenting",
+      "oppdiktet",
+      "det betyr ingenting"
+     ],
+     "fakes": [
+      "Kald krem på dansk",
+      "Hellig fløte på nederlandsk",
+      "Etternavnene til gründerne"
+     ]
+    },
+    {
+     "text": "Hvilket dyr har vært avbildet på Ferraris logo?",
+     "mode": "bluff",
+     "answer": "En steilende hest",
+     "accept": [
+      "hest",
+      "en hest"
+     ],
+     "fakes": [
+      "En okse",
+      "En løve",
+      "En ørn"
+     ]
+    },
+    {
+     "text": "Den steilende hesten i Ferraris logo var opprinnelig malt på …?",
+     "mode": "bluff",
+     "answer": "Et jagerfly",
+     "accept": [
+      "fly",
+      "et fly",
+      "jagerflyet til en pilot"
+     ],
+     "fakes": [
+      "En vinflaske",
+      "En rustning",
+      "En kirkedør"
+     ]
+    },
+    {
+     "text": "Hva kalles en gruppe pandaer på engelsk?",
+     "mode": "bluff",
+     "answer": "An embarrassment",
+     "accept": [
+      "embarrassment"
+     ],
+     "fakes": [
+      "A bamboo",
+      "A cuddle",
+      "A monochrome"
+     ]
+    },
+    {
+     "text": "Hva kalles en flokk sebraer på engelsk?",
+     "mode": "bluff",
+     "answer": "A dazzle",
+     "accept": [
+      "dazzle"
+     ],
+     "fakes": [
+      "A barcode",
+      "A stripe",
+      "A zigzag"
+     ]
+    },
+    {
+     "text": "Hva kalles en flokk nesehorn på engelsk?",
+     "mode": "bluff",
+     "answer": "A crash",
+     "accept": [
+      "crash"
+     ],
+     "fakes": [
+      "A tank",
+      "A charge",
+      "A boulder"
+     ]
+    },
+    {
+     "text": "Hvor mange kamre har magen til en ku?",
+     "mode": "bluff",
+     "answer": "Fire",
+     "accept": [
+      "4",
+      "fire kamre"
+     ],
+     "fakes": [
+      "To",
+      "Tre",
+      "Sju"
+     ]
+    },
+    {
+     "text": "Hvor mange ganger kan en kolibri slå med vingene i sekundet?",
+     "mode": "bluff",
+     "answer": "Opptil 80",
+     "accept": [
+      "80",
+      "rundt 80",
+      "over 50"
+     ],
+     "fakes": [
+      "Opptil 20",
+      "Opptil 500",
+      "Opptil 1000"
+     ]
+    },
+    {
+     "text": "Hvilket land tok først i bruk papirpenger?",
+     "mode": "bluff",
+     "answer": "Kina",
+     "accept": [
+      "kina",
+      "kinesere"
+     ],
+     "fakes": [
+      "Italia",
+      "Persia",
+      "Egypt"
+     ]
+    },
+    {
+     "text": "Hva het Hello Kitty-figuren egentlig, ifølge produsenten?",
+     "mode": "bluff",
+     "answer": "Kitty White",
+     "accept": [
+      "kitty white"
+     ],
+     "fakes": [
+      "Kitty Tanaka",
+      "Hello Smith",
+      "Kiki Sanrio"
+     ]
+    },
+    {
+     "text": "Ifølge produsenten Sanrio er Hello Kitty ikke en katt, men …?",
+     "mode": "bluff",
+     "answer": "En liten jente",
+     "accept": [
+      "jente",
+      "en jente",
+      "et barn"
+     ],
+     "fakes": [
+      "En kanin",
+      "En bjørn",
+      "Et romvesen"
+     ]
+    },
+    {
+     "text": "Hvilket land spiser mest sjokolade per innbygger?",
+     "mode": "bluff",
+     "answer": "Sveits",
+     "accept": [
+      "sveits"
+     ],
+     "fakes": [
+      "Belgia",
+      "Norge",
+      "USA"
+     ]
+    },
+    {
+     "text": "Hva var golfballene på 1600-tallet fylt med?",
+     "mode": "bluff",
+     "answer": "Fjær",
+     "accept": [
+      "fjær",
+      "gåsefjær",
+      "fuglefjær"
+     ],
+     "fakes": [
+      "Sand",
+      "Kork",
+      "Hestehår"
+     ]
+    },
+    {
+     "text": "Hvor lenge varte den lengste brytekampen i OL-historien (1912)?",
+     "mode": "bluff",
+     "answer": "Over 11 timer",
+     "accept": [
+      "11 timer",
+      "elleve timer",
+      "nesten 12 timer"
+     ],
+     "fakes": [
+      "Tre timer",
+      "To døgn",
+      "Seks timer"
+     ]
+    },
+    {
+     "text": "Hvilken sport ble spilt på månen (1971)?",
+     "mode": "bluff",
+     "answer": "Golf",
+     "accept": [
+      "golf",
+      "en golfball"
+     ],
+     "fakes": [
+      "Baseball",
+      "Frisbee",
+      "Fotball"
+     ]
+    },
+    {
+     "text": "Hvilket land har verdens lengste kystlinje?",
+     "mode": "bluff",
+     "answer": "Canada",
+     "accept": [
+      "canada"
+     ],
+     "fakes": [
+      "Norge",
+      "Russland",
+      "Indonesia"
+     ]
+    },
+    {
+     "text": "Venezia er bygget på rundt hvor mange småøyer?",
+     "mode": "bluff",
+     "answer": "118",
+     "accept": [
+      "118",
+      "over 100",
+      "rundt 120"
+     ],
+     "fakes": [
+      "12",
+      "40",
+      "400"
+     ]
+    },
+    {
+     "text": "Hvor mange land grenser til Kina?",
+     "mode": "bluff",
+     "answer": "14",
+     "accept": [
+      "14",
+      "fjorten"
+     ],
+     "fakes": [
+      "8",
+      "11",
+      "19"
+     ]
+    },
+    {
+     "text": "Hvilken farge har en flamingo-unge?",
+     "mode": "bluff",
+     "answer": "Grå",
+     "accept": [
+      "grå",
+      "gråhvit",
+      "hvit"
+     ],
+     "fakes": [
+      "Knallrosa",
+      "Gul",
+      "Lyseblå"
+     ]
+    },
+    {
+     "text": "Hva kalles en pinnsvinunge på engelsk?",
+     "mode": "bluff",
+     "answer": "Hoglet",
+     "accept": [
+      "hoglet"
+     ],
+     "fakes": [
+      "Spikelet",
+      "Hedgling",
+      "Pricklet"
+     ]
+    },
+    {
+     "text": "Hvilken fugl legger det største egget i forhold til kroppen sin?",
+     "mode": "bluff",
+     "answer": "Kiwi",
+     "accept": [
+      "kiwien",
+      "kiwi"
+     ],
+     "fakes": [
+      "Strutsen",
+      "Emuen",
+      "Kolibrien"
+     ]
+    },
+    {
+     "text": "Hvilket pattedyr har den tetteste pelsen i verden?",
+     "mode": "bluff",
+     "answer": "Sjøoteren",
+     "accept": [
+      "sjøoter",
+      "havoter"
+     ],
+     "fakes": [
+      "Isbjørnen",
+      "Moskusoksen",
+      "Chinchillaen"
+     ]
+    },
+    {
+     "text": "Hvilket stort kattedyr har stripete hud – ikke bare stripete pels?",
+     "mode": "bluff",
+     "answer": "Tigeren",
+     "accept": [
+      "tiger"
+     ],
+     "fakes": [
+      "Sebraen",
+      "Leoparden",
+      "Jaguaren"
+     ]
+    },
+    {
+     "text": "Hvilket år startet de faste TV-sendingene i Norge?",
+     "mode": "bluff",
+     "answer": "1960",
+     "accept": [
+      "1960"
+     ],
+     "fakes": [
+      "1954",
+      "1966",
+      "1972"
+     ]
+    },
+    {
+     "text": "Hvilket land fikk verdens første kvinnelige statsminister (1960)?",
+     "mode": "bluff",
+     "answer": "Sri Lanka",
+     "accept": [
+      "ceylon",
+      "sri lanka"
+     ],
+     "fakes": [
+      "India",
+      "Israel",
+      "Storbritannia"
+     ]
+    },
+    {
+     "text": "Hva er Afrikas minste land i areal?",
+     "mode": "bluff",
+     "answer": "Seychellene",
+     "accept": [
+      "seychellene",
+      "seychelles"
+     ],
+     "fakes": [
+      "Gambia",
+      "Kapp Verde",
+      "Komorene"
+     ]
+    },
+    {
+     "text": "Hva kalles en kengurunge?",
+     "mode": "bluff",
+     "answer": "Joey",
+     "accept": [
+      "joey"
+     ],
+     "fakes": [
+      "Kangalet",
+      "Roo-roo",
+      "Pouchling"
+     ]
+    },
+    {
+     "text": "Hvilket land har flere sauer enn mennesker – rundt fem sauer per innbygger?",
+     "mode": "bluff",
+     "answer": "New Zealand",
+     "accept": [
+      "new zealand"
+     ],
+     "fakes": [
+      "Skottland",
+      "Island",
+      "Wales"
+     ]
+    },
+    {
+     "text": "Hvilket hav er det saltest av de store?",
+     "mode": "bluff",
+     "answer": "Atlanterhavet",
+     "accept": [
+      "atlanterhavet",
+      "atlantern"
+     ],
+     "fakes": [
+      "Stillehavet",
+      "Indiahavet",
+      "Nordishavet"
+     ]
     }
    ]
   }

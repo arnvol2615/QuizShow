@@ -61,3 +61,6 @@ module.exports.push(...[
   ['Ambassadørene', 'Hans Holbein den yngre', 'The Ambassadors (Holbein)', 1533], ['Henrik VIII', 'Hans Holbein den yngre', 'Portrait of Henry VIII', 1537],
   ['Ung hare', 'Albrecht Dürer', 'Young Hare', 1502], ['Selvportrett i pels', 'Albrecht Dürer', 'Self-Portrait (Dürer, Munich)', 1500],
 ].map(([name, artist, wiki, year]) => ({ name, artist, wiki, year })));
+
+// Utvidelse (desember 2026)
+module.exports.push(...require('./more-art'));
